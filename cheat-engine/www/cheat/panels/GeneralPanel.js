@@ -1,6 +1,8 @@
 import { GeneralCheat } from "../js/cheats/GeneralCheat.js";
 import { SceneCheat } from "../js/cheats/SceneCheat.js";
 import { GameSpeedCheat, SpeedCheat } from "../js/cheats/SpeedCheat.js";
+import { HoldSpeedBoost } from "../js/cheats/HoldSpeedBoost.js";
+import { getGameWindow } from "../js/runtime/FeatureRuntime.js";
 import {
   applyPanelSnapshot,
   coercePanelNumber,
@@ -174,6 +176,16 @@ export default {
                 label="Battle scenes"
                 @change="onApplyBattleForGameSpeedChange" />
         </div>
+        <v-checkbox
+            data-feature="hold-speed-boost"
+            v-model="holdSpeedBoost"
+            :disabled="!gameReady"
+            class="cheat-checkbox"
+            hide-details
+            dense
+            label="Hold left Ctrl for x2 speed"
+            @change="onHoldSpeedBoostChange" />
+        <div class="caption cheat-muted">Releasing Ctrl restores the previous game speed. Other keys cancel the boost.</div>
     </section>
 
     <section class="cheat-section">
@@ -236,6 +248,7 @@ export default {
       stepGameSpeed: 0.1,
       applyAllForGameSpeed: false,
       applyBattleForGameSpeed: false,
+      holdSpeedBoost: true,
       forceSave: false,
       mouseMove: false,
       mouseTeleport: false,
@@ -366,6 +379,13 @@ export default {
         this.maxGameSpeed,
       );
       this.onGameSpeedChange();
+    },
+
+    onHoldSpeedBoostChange() {
+      this.holdSpeedBoost = HoldSpeedBoost.setEnabled(
+        this.holdSpeedBoost,
+        getGameWindow(),
+      );
     },
 
     setGameSpeed(amount) {

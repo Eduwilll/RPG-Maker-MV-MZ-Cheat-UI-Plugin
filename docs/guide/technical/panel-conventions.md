@@ -100,7 +100,7 @@ initializeVariables() {
 `applyPanelSnapshot(target, snapshot)` (in `PanelGameState.js`) copies each key
 of the snapshot onto the panel and skips values that did not change. That last
 part matters for panels that poll: `GeneralPanel` re-reads every 500 ms and
-`LocksPanel` every 1000 ms, and an identical poll should not dirty the panel.
+`UtilitiesPanel` every 1000 ms, and an identical poll should not dirty the panel.
 
 Rules for this layer:
 

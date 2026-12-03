@@ -3433,28 +3433,154 @@ function Xt() {
 	[N.__readSettings, M.__readSettings].forEach((e) => Yt(e, 500, 100));
 }
 Xt();
+var Zt = class e {
+	constructor(e, t) {
+		let n = t || {};
+		this.game = e || null, this.delay = Number.isFinite(n.delay) ? Number(n.delay) : 200, this.rate = Number.isFinite(n.rate) ? Number(n.rate) : 2, this.speed = n.speed || M, this.storage = n.storage || null, this.enabled = !0, this._attached = !1, this._ctrlDown = !1, this._suspended = !1, this._active = !1, this._backup = null, this._boostRate = 0, this._boostSceneOption = null, this._timer = null, this._otherKeysDown = /* @__PURE__ */ new Set(), this._onKeyDown = this._handleKeyDown.bind(this), this._onKeyUp = this._handleKeyUp.bind(this), this._onBlur = this._handleBlur.bind(this);
+	}
+	static initialize(t, n) {
+		let r = t || (typeof window < "u" ? window : null);
+		if (!r) return null;
+		if (r.__cheatHoldSpeedBoost) return r.__cheatHoldSpeedBoost;
+		let i = new e(r, n);
+		return r.__cheatHoldSpeedBoost = i, i.attach(), i.readSettingsWithRetry(), i;
+	}
+	static isEnabled(e) {
+		let t = e || (typeof window < "u" ? window : null), n = t && t.__cheatHoldSpeedBoost;
+		return !n || n.isEnabled();
+	}
+	static setEnabled(t, n) {
+		let r = n || (typeof window < "u" ? window : null);
+		if (!r) return !!t;
+		let i = r.__cheatHoldSpeedBoost || e.initialize(r);
+		return i ? i.setEnabled(t) : !!t;
+	}
+	attach() {
+		this._attached || !this.game || typeof this.game.addEventListener != "function" || (this.game.addEventListener("keydown", this._onKeyDown, !0), this.game.addEventListener("keyup", this._onKeyUp, !0), this.game.addEventListener("blur", this._onBlur), this._attached = !0);
+	}
+	detach() {
+		!this._attached || !this.game || (this.game.removeEventListener("keydown", this._onKeyDown, !0), this.game.removeEventListener("keyup", this._onKeyUp, !0), this.game.removeEventListener("blur", this._onBlur), this._attached = !1, this._cancelPress());
+	}
+	isEnabled() {
+		return this.enabled;
+	}
+	setEnabled(e) {
+		return this.enabled = !!e, this.enabled || this._cancelPress(), this.writeSettings(), this.enabled;
+	}
+	readSettings() {
+		let e = (this.storage || this._createStorage()).getItem("data");
+		if (!e) return this.enabled;
+		let t = JSON.parse(e);
+		return t && typeof t.enabled == "boolean" && (this.enabled = t.enabled), this.enabled || this._cancelPress(), this.enabled;
+	}
+	readSettingsWithRetry(e) {
+		let t = typeof e == "number" ? e : 0;
+		try {
+			this.readSettings();
+		} catch (e) {
+			if (t >= 20) {
+				console.warn("[HoldSpeedBoost] Failed to read settings", e);
+				return;
+			}
+			let n = this;
+			setTimeout(function() {
+				n.readSettingsWithRetry(t + 1);
+			}, 500);
+		}
+	}
+	writeSettings() {
+		try {
+			(this.storage || this._createStorage()).setItem("data", JSON.stringify({ enabled: this.enabled }));
+		} catch (e) {
+			console.warn("[HoldSpeedBoost] Failed to write settings", e);
+		}
+	}
+	_handleKeyDown(e) {
+		if (!e) return;
+		let t = Number(e.keyCode);
+		if (t === 17) {
+			if (e.location === 2 || e.repeat || this._ctrlDown) return;
+			this._ctrlDown = !0, this._suspended = this._otherKeysDown.size > 0, this._schedule();
+			return;
+		}
+		t > 0 && this._otherKeysDown.add(t), this._ctrlDown && (this._suspended = !0, this._cancelPending(), this._active && this._deactivate());
+	}
+	_handleKeyUp(e) {
+		if (!e) return;
+		let t = Number(e.keyCode);
+		if (t === 17) {
+			if (e.location === 2 || !this._ctrlDown) return;
+			this._ctrlDown = !1, this._suspended = !1, this._cancelPending(), this._active && this._deactivate();
+			return;
+		}
+		t > 0 && this._otherKeysDown.delete(t);
+	}
+	_handleBlur() {
+		this._ctrlDown = !1, this._suspended = !1, this._otherKeysDown.clear(), this._cancelPending(), this._active && this._deactivate();
+	}
+	_schedule() {
+		if (this._cancelPending(), !this.enabled || !this._ctrlDown || this._suspended || this._active) return;
+		if (this._otherKeysDown.size > 0) {
+			this._suspended = !0;
+			return;
+		}
+		let e = this;
+		this._timer = setTimeout(function() {
+			e._timer = null, !(!e.enabled || !e._ctrlDown || e._suspended || e._active) && e._activate();
+		}, this.delay);
+	}
+	_cancelPending() {
+		this._timer !== null && (clearTimeout(this._timer), this._timer = null);
+	}
+	_cancelPress() {
+		this._ctrlDown = !1, this._suspended = !1, this._otherKeysDown.clear(), this._cancelPending(), this._active && this._deactivate();
+	}
+	_activate() {
+		try {
+			let e = {
+				rate: this.speed.getRate(),
+				sceneOption: this.speed.getSceneOption()
+			}, t = Number(e.rate), n = Math.max(this.rate, Number.isFinite(t) ? t : 1);
+			this._backup = e, this._boostRate = n, this._boostSceneOption = this.speed.sceneOptions().all, this._active = !0, this.speed.setGameSpeed(n, this._boostSceneOption);
+		} catch (e) {
+			this._backup = null, this._boostRate = 0, this._boostSceneOption = null, this._active = !1, console.warn("[HoldSpeedBoost] Could not apply the speed boost", e);
+		}
+	}
+	_deactivate() {
+		let e = this._backup;
+		if (this._backup = null, this._active = !1, e) try {
+			if (this.speed.getRate() !== this._boostRate || this.speed.getSceneOption() !== this._boostSceneOption) return;
+			this.speed.setGameSpeed(e.rate, e.sceneOption);
+		} catch (e) {
+			console.warn("[HoldSpeedBoost] Could not restore game speed", e);
+		}
+	}
+	_createStorage() {
+		return new h("./" + i() + "/cheat-settings/hold-speed-boost.json");
+	}
+};
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/PanelGameState.js
-function Zt(e) {
+function Qt(e) {
 	return $gameParty.members().find((t) => t._actorId === e) || null;
 }
-function Qt(e) {
+function $t(e) {
 	let t = [], n = e, r = Array.isArray(n._paramPlus) ? n._paramPlus.length : 0;
 	for (let e = 0; e < r; e++) t.push(n.param(e));
 	return t;
 }
-function $t(e) {
+function en(e) {
 	return String(e || "").trim().toLowerCase();
 }
-function en(e, t) {
-	let n = $t(e);
+function tn(e, t) {
+	let n = en(e);
 	return !n || t.some((e) => String(e || "").toLowerCase().includes(n));
 }
 function P(e, t = {}) {
 	let { fallback: n = 0, integer: r = !1, min: i = -Infinity, max: a = Infinity } = t, o = Number(e);
 	return Number.isFinite(o) || (o = n), r && (o = Math.trunc(o)), o < i && (o = i), o > a && (o = a), o;
 }
-function tn(e, t) {
+function nn(e, t) {
 	if (!e || !t) return 0;
 	let n = 0;
 	for (let r of Object.keys(t)) {
@@ -3467,17 +3593,17 @@ function F(e, t) {
 	let n = t();
 	return e && typeof e.initializeVariables == "function" && e.initializeVariables(), n;
 }
-async function nn(e, t) {
+async function rn(e, t) {
 	typeof t == "function" && t(), e && typeof e.initializeVariables == "function" && await e.initializeVariables();
 }
-function rn(e) {
+function an(e) {
 	return JSON.parse(JSON.stringify(e));
 }
-function an(e, t) {
+function on(e, t) {
 	if (!e) return [];
 	let n = e.filter(Boolean), r = e.map((e) => e ? t(e.name || "") : "");
 	return n.map((t) => {
-		let n = on(e, t.id).map((e) => r[e] || "");
+		let n = sn(e, t.id).map((e) => r[e] || "");
 		return {
 			id: t.id,
 			name: r[t.id] || "",
@@ -3486,7 +3612,7 @@ function an(e, t) {
 		};
 	});
 }
-function on(e, t) {
+function sn(e, t) {
 	let n = [], r = /* @__PURE__ */ new Set(), i = t;
 	for (; i && !r.has(i);) {
 		let t = e[i];
@@ -3497,18 +3623,18 @@ function on(e, t) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/general/GeneralPanelState.js
-function sn() {
+function cn() {
 	return typeof $gameParty > "u" || !$gameParty ? 0 : Number($gameParty._gold || 0);
 }
-function cn() {
+function ln() {
 	return typeof $gamePlayer < "u" && !!$gamePlayer && typeof $gamePlayer.moveSpeed == "function" && typeof $gameParty < "u" && !!$gameParty;
 }
-function ln() {
+function un() {
 	let e = typeof $gamePlayer > "u" ? null : $gamePlayer, t = M.getSceneOption(), n = t === M.sceneOptions().all;
 	return {
-		gameReady: cn(),
+		gameReady: ln(),
 		noClip: !!(e && e._through),
-		gold: sn(),
+		gold: cn(),
 		moveSpeed: N.isFixed() ? N.fixedSpeed : e && typeof e.moveSpeed == "function" ? e.moveSpeed() : 4,
 		fixSpeed: N.isFixed(),
 		forceSave: A.isForceSaveEnabled(),
@@ -3516,12 +3642,13 @@ function ln() {
 		mouseTeleport: A.isMouseTeleportEnabled(),
 		gameSpeed: M.getRate(),
 		applyAllForGameSpeed: n,
-		applyBattleForGameSpeed: n || t === M.sceneOptions().battle
+		applyBattleForGameSpeed: n || t === M.sceneOptions().battle,
+		holdSpeedBoost: Zt.isEnabled(D())
 	};
 }
 //#endregion
 //#region cheat-engine/www/cheat/components/LockFavoriteControls.js
-var un = {
+var dn = {
 	name: "LockFavoriteControls",
 	inject: { cheatRuntime: { default: null } },
 	props: {
@@ -3579,10 +3706,10 @@ var un = {
 			this.refresh(), this.$emit("change");
 		}
 	}
-}, dn = {
+}, fn = {
 	name: "GeneralPanel",
-	components: { LockFavoriteControls: un },
-	template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Gameplay</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Changes apply to the running game immediately' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload values from game data\"\n            aria-label=\"Reload values from game data\"\n            @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use gameplay controls. Other cheat panels remain available.\n    </v-alert>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Toggles</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"no-clip\"\n                v-model=\"noClip\"\n                :disabled=\"!gameReady\"\n                label=\"No clip\"\n                hide-details\n                dense\n                @change=\"onNoClipChange\" />\n            <v-checkbox\n                v-model=\"forceSave\"\n                :disabled=\"!gameReady\"\n                label=\"Force save\"\n                hide-details\n                dense\n                @change=\"onForceSaveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-controls\"\n                v-model=\"mouseMove\"\n                :disabled=\"!gameReady\"\n                label=\"Mouse controls\"\n                hide-details\n                dense\n                @change=\"onMouseMoveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-teleport\"\n                v-model=\"mouseTeleport\"\n                :disabled=\"!gameReady\"\n                label=\"Click to teleport\"\n                hide-details\n                dense\n                @change=\"onMouseTeleportChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Gold</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                data-feature=\"gold\"\n                v-model=\"gold\"\n                :disabled=\"!gameReady\"\n                label=\"Party gold\"\n                outlined\n                dense\n                hide-details\n                class=\"cheat-field-gold\"\n                @keydown.self.stop\n                @change=\"onGoldChange\"\n                @focus=\"$event.target.select()\" />\n            <lock-favorite-controls v-if=\"gameReady\" :target=\"{kind:'gold'}\" :value=\"Number(gold)\" @change=\"initializeVariables\"/>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Speeds</div>\n\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">Move speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease move speed\" @click=\"addSpeed(-stepSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ speed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase move speed\" @click=\"addSpeed(stepSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"move-speed\"\n            v-model=\"speed\"\n            :disabled=\"!gameReady\"\n            :min=\"minSpeed\"\n            :max=\"maxSpeed\"\n            :step=\"stepSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onSpeedChange\" />\n        <v-checkbox\n            v-model=\"fixSpeed\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Keep move speed fixed\"\n            @change=\"onSpeedChange\" />\n\n        <div class=\"cheat-slider__head cheat-slider__head--spaced\">\n            <span class=\"cheat-slider__label\">Game speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease game speed\" @click=\"addGameSpeed(-stepGameSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">x{{ gameSpeed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase game speed\" @click=\"addGameSpeed(stepGameSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n                <button type=\"button\" class=\"cheat-stepper cheat-stepper--reset\" aria-label=\"Reset game speed to normal\" title=\"Reset to normal speed\" @click=\"setGameSpeed(1)\">\n                    <v-icon small>mdi-restore</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"game-speed\"\n            v-model=\"gameSpeed\"\n            :disabled=\"!gameReady\"\n            :min=\"minGameSpeed\"\n            :max=\"maxGameSpeed\"\n            :step=\"stepGameSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onGameSpeedChange\" />\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-checkbox\n                v-model=\"applyAllForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"All scenes\"\n                @change=\"onApplyAllForGameSpeedChange\" />\n            <v-checkbox\n                v-model=\"applyBattleForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"Battle scenes\"\n                @change=\"onApplyBattleForGameSpeedChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screens</div>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"toggleSaveScene\">Open Save</v-btn>\n            <v-btn small outlined @click=\"toggleLoadScene\">Open Load</v-btn>\n            <v-btn small outlined @click=\"gotoTitle\">To Title</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Developer</div>\n        <div class=\"cheat-actions\">\n            <v-btn\n                small\n                outlined\n                :disabled=\"!gameReady\"\n                title=\"Open RPG Maker Debug Menu (F9)\"\n                @click=\"openDebugMenu\">\n                Debug Menu\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                outlined\n                title=\"Open NW.js Developer Console\"\n                @click=\"openConsole\">\n                Open Console\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                color=\"primary\"\n                title=\"Pop out Cheat Engine to a separate window\"\n                @click=\"openCheatWindow\">\n                Pop Out\n            </v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
+	components: { LockFavoriteControls: dn },
+	template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Gameplay</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Changes apply to the running game immediately' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload values from game data\"\n            aria-label=\"Reload values from game data\"\n            @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use gameplay controls. Other cheat panels remain available.\n    </v-alert>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Toggles</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"no-clip\"\n                v-model=\"noClip\"\n                :disabled=\"!gameReady\"\n                label=\"No clip\"\n                hide-details\n                dense\n                @change=\"onNoClipChange\" />\n            <v-checkbox\n                v-model=\"forceSave\"\n                :disabled=\"!gameReady\"\n                label=\"Force save\"\n                hide-details\n                dense\n                @change=\"onForceSaveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-controls\"\n                v-model=\"mouseMove\"\n                :disabled=\"!gameReady\"\n                label=\"Mouse controls\"\n                hide-details\n                dense\n                @change=\"onMouseMoveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-teleport\"\n                v-model=\"mouseTeleport\"\n                :disabled=\"!gameReady\"\n                label=\"Click to teleport\"\n                hide-details\n                dense\n                @change=\"onMouseTeleportChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Gold</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                data-feature=\"gold\"\n                v-model=\"gold\"\n                :disabled=\"!gameReady\"\n                label=\"Party gold\"\n                outlined\n                dense\n                hide-details\n                class=\"cheat-field-gold\"\n                @keydown.self.stop\n                @change=\"onGoldChange\"\n                @focus=\"$event.target.select()\" />\n            <lock-favorite-controls v-if=\"gameReady\" :target=\"{kind:'gold'}\" :value=\"Number(gold)\" @change=\"initializeVariables\"/>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Speeds</div>\n\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">Move speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease move speed\" @click=\"addSpeed(-stepSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ speed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase move speed\" @click=\"addSpeed(stepSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"move-speed\"\n            v-model=\"speed\"\n            :disabled=\"!gameReady\"\n            :min=\"minSpeed\"\n            :max=\"maxSpeed\"\n            :step=\"stepSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onSpeedChange\" />\n        <v-checkbox\n            v-model=\"fixSpeed\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Keep move speed fixed\"\n            @change=\"onSpeedChange\" />\n\n        <div class=\"cheat-slider__head cheat-slider__head--spaced\">\n            <span class=\"cheat-slider__label\">Game speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease game speed\" @click=\"addGameSpeed(-stepGameSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">x{{ gameSpeed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase game speed\" @click=\"addGameSpeed(stepGameSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n                <button type=\"button\" class=\"cheat-stepper cheat-stepper--reset\" aria-label=\"Reset game speed to normal\" title=\"Reset to normal speed\" @click=\"setGameSpeed(1)\">\n                    <v-icon small>mdi-restore</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"game-speed\"\n            v-model=\"gameSpeed\"\n            :disabled=\"!gameReady\"\n            :min=\"minGameSpeed\"\n            :max=\"maxGameSpeed\"\n            :step=\"stepGameSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onGameSpeedChange\" />\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-checkbox\n                v-model=\"applyAllForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"All scenes\"\n                @change=\"onApplyAllForGameSpeedChange\" />\n            <v-checkbox\n                v-model=\"applyBattleForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"Battle scenes\"\n                @change=\"onApplyBattleForGameSpeedChange\" />\n        </div>\n        <v-checkbox\n            data-feature=\"hold-speed-boost\"\n            v-model=\"holdSpeedBoost\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Hold left Ctrl for x2 speed\"\n            @change=\"onHoldSpeedBoostChange\" />\n        <div class=\"caption cheat-muted\">Releasing Ctrl restores the previous game speed. Other keys cancel the boost.</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screens</div>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"toggleSaveScene\">Open Save</v-btn>\n            <v-btn small outlined @click=\"toggleLoadScene\">Open Load</v-btn>\n            <v-btn small outlined @click=\"gotoTitle\">To Title</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Developer</div>\n        <div class=\"cheat-actions\">\n            <v-btn\n                small\n                outlined\n                :disabled=\"!gameReady\"\n                title=\"Open RPG Maker Debug Menu (F9)\"\n                @click=\"openDebugMenu\">\n                Debug Menu\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                outlined\n                title=\"Open NW.js Developer Console\"\n                @click=\"openConsole\">\n                Open Console\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                color=\"primary\"\n                title=\"Pop out Cheat Engine to a separate window\"\n                @click=\"openCheatWindow\">\n                Pop Out\n            </v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
 	data() {
 		return {
 			gameReady: !1,
@@ -3600,6 +3727,7 @@ var un = {
 			stepGameSpeed: .1,
 			applyAllForGameSpeed: !1,
 			applyBattleForGameSpeed: !1,
+			holdSpeedBoost: !0,
 			forceSave: !1,
 			mouseMove: !1,
 			mouseTeleport: !1,
@@ -3611,7 +3739,7 @@ var un = {
 	},
 	mounted() {
 		this._sessionCheck = setInterval(() => {
-			cn() !== this.gameReady && this.initializeVariables();
+			ln() !== this.gameReady && this.initializeVariables();
 		}, 500), window.addEventListener("cheat-move-speed-change", this.initializeVariables), window.addEventListener("cheat-game-speed-change", this.initializeVariables);
 	},
 	beforeDestroy() {
@@ -3619,14 +3747,14 @@ var un = {
 	},
 	methods: {
 		initializeVariables() {
-			let { moveSpeed: e, ...t } = ln();
-			tn(this, {
+			let { moveSpeed: e, ...t } = un();
+			nn(this, {
 				...t,
 				speed: e
 			});
 		},
 		runGameMutation(e) {
-			if (!cn()) {
+			if (!ln()) {
 				this.initializeVariables();
 				return;
 			}
@@ -3646,18 +3774,18 @@ var un = {
 			this.speed = Math.min(Math.max(this.speed + e, this.minSpeed), this.maxSpeed), this.onSpeedChange();
 		},
 		onGoldChange() {
-			if (!cn()) {
+			if (!ln()) {
 				this.initializeVariables();
 				return;
 			}
 			this.gold = P(this.gold, {
-				fallback: sn(),
+				fallback: cn(),
 				integer: !0,
 				min: 0
 			});
-			let e = sn(), t = this.gold - e;
+			let e = cn(), t = this.gold - e;
 			t < 0 ? $gameParty.loseGold(-t) : t > 0 && $gameParty.gainGold(t), F(this, () => {
-				this.gold = sn();
+				this.gold = cn();
 			});
 		},
 		gotoTitle() {
@@ -3677,6 +3805,9 @@ var un = {
 		},
 		addGameSpeed(e) {
 			this.gameSpeed = Math.min(Math.max(this.gameSpeed + e, this.minGameSpeed), this.maxGameSpeed), this.onGameSpeedChange();
+		},
+		onHoldSpeedBoostChange() {
+			this.holdSpeedBoost = Zt.setEnabled(this.holdSpeedBoost, D());
 		},
 		setGameSpeed(e) {
 			this.gameSpeed = 1, this.onGameSpeedChange();
@@ -3716,33 +3847,33 @@ var un = {
 };
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/actors/ActorPanelState.js
-function fn(e) {
+function pn(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function pn(e) {
+function mn(e) {
 	try {
 		if (typeof $gameActors < "u" && $gameActors) return $gameActors.actor(e);
 	} catch (e) {}
 	return null;
 }
-function mn(e) {
-	var t = fn("$dataSkills")[e];
+function hn(e) {
+	var t = pn("$dataSkills")[e];
 	return t && t.name ? t.name : "Skill " + e;
 }
-function hn(e) {
-	var t = fn("$dataStates")[e];
+function gn(e) {
+	var t = pn("$dataStates")[e];
 	return t && t.name ? t.name : "State " + e;
 }
-function gn(e) {
-	var t = fn("$dataClasses")[e];
+function _n(e) {
+	var t = pn("$dataClasses")[e];
 	return t && t.name ? t.name : "Class " + e;
 }
-function _n(e) {
-	var t = pn(e);
+function vn(e) {
+	var t = mn(e);
 	if (!t) return null;
 	var n = t, r = "";
 	try {
@@ -3769,7 +3900,7 @@ function _n(e) {
 			var u = c[l];
 			u && typeof u.id == "number" && s.push({
 				id: u.id,
-				name: u.name || mn(u.id)
+				name: u.name || hn(u.id)
 			});
 		}
 	} catch (e) {
@@ -3781,7 +3912,7 @@ function _n(e) {
 			var m = f[p];
 			m && typeof m.id == "number" && d.push({
 				id: m.id,
-				name: m.name || hn(m.id)
+				name: m.name || gn(m.id)
 			});
 		}
 	} catch (e) {
@@ -3811,16 +3942,16 @@ function _n(e) {
 		tp: _,
 		mhp: v,
 		mmp: y,
-		param: Qt(t),
+		param: $t(t),
 		godMode: A.isGodMode(t),
 		learnedSkills: s,
 		activeStates: d
 	};
 }
 function I(e) {
-	return pn(e);
+	return mn(e);
 }
-function vn() {
+function yn() {
 	var e = {}, t = {}, n = 0;
 	try {
 		for (var r = $gameParty.allMembers() || [], i = 0; i < r.length; i++) e[r[i].actorId()] = !0;
@@ -3838,10 +3969,10 @@ function vn() {
 	} catch (e) {
 		n = 0;
 	}
-	for (var c = [], l = fn("$dataActors"), u = 1; u < l.length; u++) {
+	for (var c = [], l = pn("$dataActors"), u = 1; u < l.length; u++) {
 		var d = l[u];
 		if (!(!d || !d.name)) {
-			var f = pn(u), p = {
+			var f = mn(u), p = {
 				id: u,
 				name: d.name,
 				nickname: "",
@@ -3874,8 +4005,8 @@ function vn() {
 				} catch (e) {
 					p.classId = 0;
 				}
-				p.className = gn(p.classId);
-			} else d.classId && (p.classId = d.classId, p.className = gn(d.classId));
+				p.className = _n(p.classId);
+			} else d.classId && (p.classId = d.classId, p.className = _n(d.classId));
 			c.push(p);
 		}
 	}
@@ -3894,21 +4025,21 @@ function vn() {
 			"LUK"
 		];
 	}
-	for (var g = [], _ = fn("$dataClasses"), v = 1; v < _.length; v++) {
+	for (var g = [], _ = pn("$dataClasses"), v = 1; v < _.length; v++) {
 		var y = _[v];
 		y && y.name && g.push({
 			id: y.id || v,
 			name: y.name
 		});
 	}
-	for (var b = [], x = fn("$dataSkills"), S = 1; S < x.length; S++) {
+	for (var b = [], x = pn("$dataSkills"), S = 1; S < x.length; S++) {
 		var C = x[S];
 		C && C.name && b.push({
 			id: C.id || S,
 			name: C.name
 		});
 	}
-	for (var ee = [], te = fn("$dataStates"), ne = 1; ne < te.length; ne++) {
+	for (var ee = [], te = pn("$dataStates"), ne = 1; ne < te.length; ne++) {
 		var w = te[ne];
 		w && w.name && ee.push({
 			id: w.id || ne,
@@ -3923,19 +4054,19 @@ function vn() {
 		allStates: ee
 	};
 }
-function yn(e, t) {
-	var n = pn(e);
+function bn(e, t) {
+	var n = mn(e);
 	n && A.changeName(n, t);
 }
-function bn(e, t) {
-	var n = pn(e);
+function xn(e, t) {
+	var n = mn(e);
 	if (n) try {
 		n.setNickname(t);
 	} catch (e) {}
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/DatabaseDetails.js
-var xn = {
+var Sn = {
 	item: "$dataItems",
 	weapon: "$dataWeapons",
 	armor: "$dataArmors",
@@ -3943,7 +4074,7 @@ var xn = {
 	class: "$dataClasses",
 	state: "$dataStates",
 	enemy: "$dataEnemies"
-}, Sn = {
+}, Cn = {
 	11: "Element Rate",
 	12: "Debuff Rate",
 	13: "State Rate",
@@ -3968,7 +4099,7 @@ var xn = {
 	62: "Special Flag",
 	63: "Collapse Type",
 	64: "Party Ability"
-}, Cn = {
+}, wn = {
 	11: "Recover HP",
 	12: "Recover MP",
 	13: "Gain TP",
@@ -3982,7 +4113,7 @@ var xn = {
 	42: "Grow Parameter",
 	43: "Learn Skill",
 	44: "Common Event"
-}, wn = [
+}, Tn = [
 	"Max HP",
 	"Max MP",
 	"Attack",
@@ -3991,7 +4122,7 @@ var xn = {
 	"Magic Defense",
 	"Agility",
 	"Luck"
-], Tn = [
+], En = [
 	"Hit",
 	"Evasion",
 	"Critical",
@@ -4002,7 +4133,7 @@ var xn = {
 	"HP Regen",
 	"MP Regen",
 	"TP Regen"
-], En = [
+], Dn = [
 	"Target Rate",
 	"Guard",
 	"Recovery",
@@ -4013,11 +4144,11 @@ var xn = {
 	"Magic Damage",
 	"Floor Damage",
 	"EXP Rate"
-], Dn = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
-function On(e) {
-	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || wn;
+], On = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
+function kn(e) {
+	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || Tn;
 }
-function kn(e, t) {
+function An(e, t) {
 	let n = e.$dataSystem || {}, r = "#" + t.dataId, i = {
 		13: "$dataStates",
 		14: "$dataStates",
@@ -4026,9 +4157,9 @@ function kn(e, t) {
 		44: "$dataSkills"
 	}[t.code];
 	if (i) r = e[i] && e[i][t.dataId] ? e[i][t.dataId].name : r;
-	else if ([12, 21].includes(t.code)) r = On(e)[t.dataId] || r;
-	else if (t.code === 22) r = Tn[t.dataId] || r;
-	else if (t.code === 23) r = En[t.dataId] || r;
+	else if ([12, 21].includes(t.code)) r = kn(e)[t.dataId] || r;
+	else if (t.code === 22) r = En[t.dataId] || r;
+	else if (t.code === 23) r = Dn[t.dataId] || r;
 	else {
 		let e = {
 			11: "elements",
@@ -4052,20 +4183,20 @@ function kn(e, t) {
 		32,
 		61
 	].includes(t.code);
-	return (Sn[t.code] || "Trait " + t.code) + ": " + r + " = " + (a ? Dn(t.value) : t.value);
+	return (Cn[t.code] || "Trait " + t.code) + ": " + r + " = " + (a ? On(t.value) : t.value);
 }
-function An(e, t) {
+function jn(e, t) {
 	let n = "";
-	return n = [11, 12].includes(t.code) ? Dn(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? "Normal attack states" : "#" + t.dataId) + " " + Dn(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
+	return n = [11, 12].includes(t.code) ? On(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? "Normal attack states" : "#" + t.dataId) + " " + On(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
 		31,
 		32,
 		33,
 		34,
 		42
-	].includes(t.code) ? (On(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (Cn[t.code] || "Effect " + t.code) + ": " + n;
+	].includes(t.code) ? (kn(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (wn[t.code] || "Effect " + t.code) + ": " + n;
 }
-function jn(e, t, n) {
-	let r = Object.prototype.hasOwnProperty.call(xn, t) ? e[xn[t]] : null, i = r && r[n];
+function Mn(e, t, n) {
+	let r = Object.prototype.hasOwnProperty.call(Sn, t) ? e[Sn[t]] : null, i = r && r[n];
 	if (!i) return null;
 	let a = [], o = (e, t) => {
 		t.length && a.push({
@@ -4078,13 +4209,13 @@ function jn(e, t, n) {
 		"weapon",
 		"armor"
 	].includes(t) && typeof i.price == "number" && o("Price", [i.price + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")]), Array.isArray(i.params) && o("Parameters", i.params.map((t, n) => {
-		let r = On(e)[n] || wn[n];
+		let r = kn(e)[n] || Tn[n];
 		return Array.isArray(t) ? r + ": Lv1 " + t[1] + " / Lv" + (t.length - 1) + " " + t[t.length - 1] : r + ": " + t;
 	})), t === "skill" && (o("Skill", ["MP " + (i.mpCost || 0) + " / TP " + (i.tpCost || 0), "Success " + i.successRate + "% / Repeats " + (i.repeats || 1)]), i.damage && i.damage.type && o("Damage", [
 		"Type " + i.damage.type + " / Element " + (e.$dataSystem && e.$dataSystem.elements && e.$dataSystem.elements[i.damage.elementId] || i.damage.elementId),
 		"Formula: " + i.damage.formula,
 		"Variance " + i.damage.variance + "%"
-	])), i.expParams && o("EXP Curve", ["Base " + i.expParams[0] + ", Extra " + i.expParams[1] + ", Acceleration " + i.expParams[2] + "/" + i.expParams[3]]), i.learnings && o("Level-up Skills", i.learnings.map((t) => "Lv" + t.level + ": " + (e.$dataSkills && e.$dataSkills[t.skillId] ? e.$dataSkills[t.skillId].name : "#" + t.skillId))), i.traits && o("Traits", i.traits.map((t) => kn(e, t))), i.effects && o("Effects", i.effects.map((t) => An(e, t))), t === "enemy" && (o("Base Rewards", ["EXP " + (i.exp || 0), "Gold " + (i.gold || 0)]), o("Base Drops", (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
+	])), i.expParams && o("EXP Curve", ["Base " + i.expParams[0] + ", Extra " + i.expParams[1] + ", Acceleration " + i.expParams[2] + "/" + i.expParams[3]]), i.learnings && o("Level-up Skills", i.learnings.map((t) => "Lv" + t.level + ": " + (e.$dataSkills && e.$dataSkills[t.skillId] ? e.$dataSkills[t.skillId].name : "#" + t.skillId))), i.traits && o("Traits", i.traits.map((t) => An(e, t))), i.effects && o("Effects", i.effects.map((t) => jn(e, t))), t === "enemy" && (o("Base Rewards", ["EXP " + (i.exp || 0), "Gold " + (i.gold || 0)]), o("Base Drops", (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
 		let n = {
 			1: e.$dataItems,
 			2: e.$dataWeapons,
@@ -4101,18 +4232,18 @@ function jn(e, t, n) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/RecordNavigation.js
-function Mn(e, t) {
+function Nn(e, t) {
 	let n = t || window;
 	!Number.isInteger(Number(e)) || Number(e) < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-actor", { detail: Number(e) }));
 }
-function Nn(e, t, n) {
+function Pn(e, t, n) {
 	let r = n || window;
 	[e, t].every((e) => Number.isInteger(e) && e > 0) && r.dispatchEvent(new r.CustomEvent("cheat-navigate-event", { detail: {
 		mapId: e,
 		eventId: t
 	} }));
 }
-function Pn(e, t) {
+function Fn(e, t) {
 	let n = t || window;
 	!e || !Number.isInteger(e.mapId) || e.mapId < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-map", { detail: e }));
 }
@@ -4164,7 +4295,7 @@ var L = {
 	},
 	methods: {
 		openActor(e) {
-			this.actorId && (e && e.stopPropagation(), Mn(this.actorId));
+			this.actorId && (e && e.stopPropagation(), Nn(this.actorId));
 		},
 		async draw() {
 			var e = this;
@@ -4176,7 +4307,7 @@ var L = {
 			!i && e.asset && e.asset.actorId && r() && (i = await n.assets.paint(e.$refs.image, n.assets.describe("actorSprite", e.asset.actorId), r)), r() && (e.ready = i);
 		}
 	}
-}, Fn = {
+}, In = {
 	name: "DatabaseTooltip",
 	components: { GameAsset: L },
 	props: {
@@ -4192,7 +4323,7 @@ var L = {
 	},
 	watch: { open(e) {
 		if (e) try {
-			this.details = jn(D(), this.kind, this.recordId);
+			this.details = Mn(D(), this.kind, this.recordId);
 		} catch (e) {
 			this.details = null;
 		}
@@ -4201,9 +4332,6 @@ var L = {
 };
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/locks/LockPanelState.js
-function In(e = O()) {
-	return e ? e.locks.list() : [];
-}
 function Ln(e, t, n = O()) {
 	return n ? n.locks.sortFavorites(e, t) : e;
 }
@@ -4437,7 +4565,7 @@ function Vn(e, t, n, r) {
 var Hn = {
 	name: "ActorSkillsEditor",
 	components: {
-		DatabaseTooltip: Fn,
+		DatabaseTooltip: In,
 		VirtualList: R,
 		SkillSwitchInspector: {
 			name: "SkillSwitchInspector",
@@ -4538,7 +4666,7 @@ var Hn = {
 					}
 				},
 				inspect(e) {
-					Nn(e.mapId, e.eventId);
+					Pn(e.mapId, e.eventId);
 				}
 			}
 		}
@@ -4618,8 +4746,8 @@ var Kn = {
 	name: "ActorSettingPanel",
 	inject: { cheatRuntime: { default: null } },
 	components: {
-		DatabaseTooltip: Fn,
-		LockFavoriteControls: un,
+		DatabaseTooltip: In,
+		LockFavoriteControls: dn,
 		GameAsset: L,
 		VirtualList: R,
 		ActorSkillsEditor: Hn
@@ -4708,7 +4836,7 @@ var Kn = {
 	methods: {
 		showOnMap() {
 			let e = D(), t = Un(e).find((e) => e.actorId === this.selectedActorId);
-			t && Pn(Object.assign({ mapId: e.$gameMap.mapId() }, t));
+			t && Fn(Object.assign({ mapId: e.$gameMap.mapId() }, t));
 		},
 		changeParty() {
 			this.partyConfirmation = !1;
@@ -4719,27 +4847,27 @@ var Kn = {
 			}
 		},
 		initializeVariables() {
-			var e = this.selectedActorId, t = vn();
-			if (tn(this, t), this.actors.length > 0) {
+			var e = this.selectedActorId, t = yn();
+			if (nn(this, t), this.actors.length > 0) {
 				for (var n = !1, r = 0; r < this.actors.length; r++) if (this.actors[r].id === e) {
 					n = !0;
 					break;
 				}
-				this.selectedActorId = n ? e : this.actors[0].id, this.detail = _n(this.selectedActorId);
+				this.selectedActorId = n ? e : this.actors[0].id, this.detail = vn(this.selectedActorId);
 			} else this.selectedActorId = null, this.detail = null;
 		},
 		selectActor(e) {
-			this.selectedActorId = e, this.detail = _n(e), this.stateToAdd = null;
+			this.selectedActorId = e, this.detail = vn(e), this.stateToAdd = null;
 		},
 		liveActor() {
 			return I(this.selectedActorId);
 		},
 		onNameChange() {
 			var e = String(this.detail && this.detail.name || "").trim();
-			e && yn(this.selectedActorId, e), F(this, function() {});
+			e && bn(this.selectedActorId, e), F(this, function() {});
 		},
 		onNicknameChange() {
-			bn(this.selectedActorId, String(this.detail && this.detail.nickname || "")), F(this, function() {});
+			xn(this.selectedActorId, String(this.detail && this.detail.nickname || "")), F(this, function() {});
 		},
 		onLevelChange() {
 			var e = this.liveActor(), t = e ? e.level : 1, n = P(this.detail.level, {
@@ -4878,7 +5006,7 @@ var Kn = {
 	}
 ]);
 function Jn(e) {
-	return rn(e);
+	return an(e);
 }
 //#endregion
 //#region cheat-engine/www/cheat/panels/HealthSettingTab.js
@@ -5051,7 +5179,7 @@ var $n = {
 	},
 	methods: {
 		initializeVariables() {
-			tn(this, Zn());
+			nn(this, Zn());
 		},
 		recoverAllEnemy() {
 			F(this, () => z.recoverAllEnemy());
@@ -5180,7 +5308,7 @@ function tr(e) {
 		godMode: A.isGodMode(e),
 		level: e.level,
 		exp: e.currentExp(),
-		param: Qt(e)
+		param: $t(e)
 	};
 }
 function nr() {
@@ -5225,10 +5353,10 @@ var ar = {
 			});
 		},
 		manageActor(e) {
-			Mn(e);
+			Nn(e);
 		},
 		initializeVariables() {
-			tn(this, nr());
+			nn(this, nr());
 		},
 		startNameEdit(e, t) {
 			this.selectedTab = t, this.editingNameActorId = e.id, this.nameEditDraft = e.name, this.$nextTick(() => {
@@ -5245,7 +5373,7 @@ var ar = {
 			this.editingNameActorId = null, this.nameEditDraft = "";
 		},
 		onLevelChange(e) {
-			let t = Zt(e.id);
+			let t = Qt(e.id);
 			F(this, () => {
 				t && t.changeLevel(P(e.level, {
 					fallback: t.level,
@@ -5254,7 +5382,7 @@ var ar = {
 			});
 		},
 		onExpChange(e) {
-			let t = Zt(e.id);
+			let t = Qt(e.id);
 			F(this, () => {
 				t && t.changeExp(P(e.exp, {
 					fallback: t.currentExp(),
@@ -5263,7 +5391,7 @@ var ar = {
 			});
 		},
 		onParamChange(e, t) {
-			let n = Zt(e.id);
+			let n = Qt(e.id);
 			F(this, () => {
 				if (n) {
 					let r = P(e.param[t], {
@@ -5275,7 +5403,7 @@ var ar = {
 			});
 		},
 		onGodModeChange(e) {
-			let t = Zt(e.id);
+			let t = Qt(e.id);
 			F(this, () => {
 				t && A.toggleGodMode(t);
 			});
@@ -6461,8 +6589,8 @@ function $r(e) {
 var ei = "itemTable.hideNamelessItems", ti = {
 	name: "ItemTableTab",
 	components: {
-		LockFavoriteControls: un,
-		DatabaseTooltip: Fn
+		LockFavoriteControls: dn,
+		DatabaseTooltip: In
 	},
 	template: "\n<v-card flat class=\"ma-0 pa-0\">\n <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"visibleTableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortTableItems\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload from game data</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload from game data\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"initializeVariables\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"cheat-filter-bar\" role=\"group\" aria-label=\"Table display options\">\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    label=\"Hide Nameless Items\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-model=\"onlyOwnedItems\"\n                    dense\n                    hide-details\n                    label=\"Only Owned Items\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasPriceColumn\"\n                    v-model=\"showPriceColumn\"\n                    dense\n                    hide-details\n                    label=\"Show Price\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasDetailColumn\"\n                    v-model=\"showDetailColumn\"\n                    dense\n                    hide-details\n                    :label=\"detailColumnToggleLabel\">\n                </v-checkbox>\n            </div>\n        </template>\n        <template\n            v-slot:item.name=\"{ item }\">\n            <div class=\"cheat-cell-clamp cheat-cell-clamp--sm\">\n                <database-tooltip :kind=\"item._itemKind\" :record-id=\"item._itemId\" :label=\"item.name\"/>\n            </div>\n        </template>\n        <template\n            v-slot:item.desc=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--lg\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.desc }}\n                    </div>\n                </template>\n                <span>{{ item.desc }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.effects=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.effects }}\n                    </div>\n                </template>\n                <span>{{ item.effects }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.params=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.params }}\n                    </div>\n                </template>\n                <span>{{ item.params }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:item._itemKind,id:item._itemId}\" :value=\"item.amount\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.amount=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                :value=\"item.amount\"\n                label=\"Amount\"\n                dense\n                @keydown.self.stop\n                @click.native.stop\n                @change=\"onItemChange(item, $event)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 	data() {
@@ -6520,7 +6648,7 @@ var ei = "itemTable.hideNamelessItems", ti = {
 	},
 	methods: {
 		initializeVariables() {
-			tn(this, Qr(this.headers, this.items, this.asTableData));
+			nn(this, Qr(this.headers, this.items, this.asTableData));
 		},
 		onItemChange(e, t) {
 			let n = $r(e);
@@ -6537,7 +6665,7 @@ var ei = "itemTable.hideNamelessItems", ti = {
 			y(ei, this.excludeNameless);
 		},
 		tableItemFilter(e, t, n) {
-			return en(t, this.searchableAttrs.map((e) => n[e]));
+			return tn(t, this.searchableAttrs.map((e) => n[e]));
 		},
 		sortTableItems(e, t, n) {
 			return !Array.isArray(t) || !t.length ? Ln(e, (e) => ({
@@ -6940,7 +7068,7 @@ var Wi = S([
 	}
 ]), Ki = {
 	name: "VariableSettingPanel",
-	components: { LockFavoriteControls: un },
+	components: { LockFavoriteControls: dn },
 	template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload variables and translations</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload variables and translations\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n              <div class=\"d-flex px-3 pt-3 pb-3\">\n                  <v-checkbox\n                      v-model=\"excludeNameless\"\n                      dense\n                      hide-details\n                      label=\"Hide Nameless Variables\">\n                  </v-checkbox>\n                  <v-spacer></v-spacer>\n                  <v-select\n                      v-model=\"valueFilter\"\n                      :items=\"valueFilterOptions\"\n                      dense\n                      hide-details\n                      solo\n                      class=\"cheat-field-filter\"\n                      label=\"Value Filter\">\n                  </v-select>\n                </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                v-model=\"item.value\"\n                label=\"Value\"\n                dense\n                @keydown.self.stop\n                @change=\"onItemChange(item)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'variable',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                title=\"Add variable to Watch\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 	data() {
 		return {
@@ -7021,12 +7149,12 @@ var Wi = S([
 		},
 		async manualRefresh() {
 			var e = this;
-			await nn(e, () => {
+			await rn(e, () => {
 				e.isInitialized = !1, e.tableItems = [];
 			});
 		},
 		tableItemFilter(e, t, n) {
-			return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), en(t, [
+			return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), tn(t, [
 				n.displayName,
 				n.originalName,
 				n.value
@@ -7059,7 +7187,7 @@ var Wi = S([
 	}
 ]), Yi = {
 	name: "SwitchSettingPanel",
-	components: { LockFavoriteControls: un },
+	components: { LockFavoriteControls: dn },
 	template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload switches and translations</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload switches and translations\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"d-flex px-3 pt-3 pb-3\">\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    label=\"Hide Nameless Switches\">\n                </v-checkbox>\n                <v-spacer></v-spacer>\n                <v-tooltip\n                    bottom>\n                    <span>{{ allSwitchOn ? 'Turn off all filtered switches' : 'Turn on all filtered switches' }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            color=\"primary\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            fab\n                            x-small\n                            @click=\"toggleAllSwitches\">\n                            <v-icon v-text=\"allSwitchIcon\"></v-icon>\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-switch\n                v-model=\"item.value\"\n                dense\n                hide-details\n                @click.self.stop\n                @change=\"onItemChange(item)\">\n            </v-switch>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'switch',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                title=\"Add switch to Watch\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 	data() {
 		return {
@@ -7122,7 +7250,7 @@ var Wi = S([
 		},
 		async manualRefresh() {
 			var e = this;
-			await nn(e, () => {
+			await rn(e, () => {
 				e.switchNames = [], e.tableItems = [];
 			});
 		},
@@ -7133,7 +7261,7 @@ var Wi = S([
 			pi("switch", e.id);
 		},
 		tableItemFilter(e, t, n) {
-			return en(t, [
+			return tn(t, [
 				n.name,
 				n.originalName,
 				n.id
@@ -7777,7 +7905,7 @@ var ga = {
 			return ha(this.selectedPoint, this.dimensions);
 		},
 		filteredMaps() {
-			return this.maps.filter((e) => en(this.search, [
+			return this.maps.filter((e) => tn(this.search, [
 				e.id,
 				e.name,
 				e.fullPathJoin
@@ -7811,7 +7939,7 @@ var ga = {
 			this.saving = !1, this.savedPoints = pa.read(), k.success("Map point saved");
 		},
 		initializeVariables() {
-			if (this.maps = an(D().$dataMapInfos, (e) => Mr(e, W.isMapTranslateEnabled())), !this.previewMap) {
+			if (this.maps = on(D().$dataMapInfos, (e) => Mr(e, W.isMapTranslateEnabled())), !this.previewMap) {
 				let e = D(), t = this.maps.find((t) => e.$gameMap && t.id === e.$gameMap.mapId()) || this.maps[0];
 				t && this.selectMap(t);
 			}
@@ -8592,7 +8720,7 @@ var _o = {
 	},
 	methods: {
 		analyzeSelection() {
-			this.selection && this.selection.mapId === this.currentMapId && Nn(this.selection.mapId, this.selection.id);
+			this.selection && this.selection.mapId === this.currentMapId && Pn(this.selection.mapId, this.selection.id);
 		},
 		openActor() {
 			if (this.selection) {
@@ -8601,7 +8729,7 @@ var _o = {
 			}
 		},
 		openActorRecord(e) {
-			this.actorPicker = !1, Mn(e);
+			this.actorPicker = !1, Nn(e);
 		},
 		pointSaved() {
 			this.savingPoint = !1, this._pointsTime = 0, this.message = "Map point saved", this._messageUntil = Date.now() + 2200, this.renderMap();
@@ -9456,7 +9584,7 @@ var Fo = S([
 			this.shortcuts = Po(X.shortcutSettings, X.shortcutConfig);
 		},
 		tableItemFilter(e, t, n) {
-			return en(t, [
+			return tn(t, [
 				n.name,
 				n.desc,
 				n.shortcut.asDisplayString()
@@ -9977,7 +10105,7 @@ var ts = {
 	methods: {
 		async initializeVariables() {
 			var e = this;
-			tn(e, es()), e.checkTranslatorAvailable();
+			nn(e, es()), e.checkTranslatorAvailable();
 		},
 		onChangeEnabled() {
 			W.setEnabled(this.enabled);
@@ -11656,7 +11784,7 @@ var Fs = class {
 		},
 		showOnMap() {
 			let e = D().$gameMap.event(this.selectedEventId), t = this.selectedDataEvent;
-			t && Pn({
+			t && Fn({
 				mapId: this.selectedMapId,
 				eventId: this.selectedEventId,
 				id: this.selectedEventId,
@@ -12297,7 +12425,7 @@ var ic = [
 					n("conditionParam2", r === 2 || r === 3 ? "Maximum ratio (0..1)" : "Interval / second")
 				];
 			}
-			let r = Number(e.code), i = this.type === "traits" ? Sn : Cn, a = (this.type === "traits" ? {
+			let r = Number(e.code), i = this.type === "traits" ? Cn : wn, a = (this.type === "traits" ? {
 				11: "elements",
 				13: "states",
 				14: "states",
@@ -12372,13 +12500,13 @@ var sc = {
 	inject: { cheatRuntime: { default: null } },
 	components: {
 		DatabaseRowsEditor: ac,
-		DatabaseTooltip: Fn,
+		DatabaseTooltip: In,
 		EncounterBrowser: {
 			name: "EncounterBrowser",
 			inject: { cheatRuntime: { default: null } },
 			components: {
 				GameAsset: L,
-				DatabaseTooltip: Fn,
+				DatabaseTooltip: In,
 				VirtualList: R
 			},
 			data() {
@@ -12691,7 +12819,7 @@ var sc = {
 			try {
 				let e = this.cheatRuntime || O();
 				if (!e) throw Error("Game feature runtime is not ready. Reload this panel after the game starts.");
-				this.state = Qs(e.database, this.kind, rc(D())), this.paramNames = On(D()).slice(), this.cacheDescriptions(), this.state.rows.length && $s(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
+				this.state = Qs(e.database, this.kind, rc(D())), this.paramNames = kn(D()).slice(), this.cacheDescriptions(), this.state.rows.length && $s(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
 			} catch (e) {
 				this.error = e.message;
 			}
@@ -12862,7 +12990,7 @@ var Sc = {
 	},
 	methods: {
 		openActor() {
-			this.actorId && Mn(this.actorId);
+			this.actorId && Nn(this.actorId);
 		},
 		async draw() {
 			var e = this;
@@ -13024,79 +13152,303 @@ var Tc = S([{
 			}
 		}
 	}
-}, Oc = {
-	name: "LocksPanel",
-	inject: { cheatRuntime: { default: null } },
-	components: { LockFavoriteControls: un },
+};
+//#endregion
+//#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesPanelState.js
+function Oc(e) {
+	if (!e) return Ac();
+	let t = e.$gameScreen, n = kc(t), r = e.$gameTimer, i = r && Number(r._frames) || 0, a = e.AudioManager;
+	return {
+		gameReady: !!t,
+		pictures: n,
+		pictureSignature: jc(n),
+		timerSeconds: Math.ceil(i / 60),
+		timerWorking: !!(r && r._working),
+		bgm: Mc(a, "_currentBgm"),
+		bgs: Mc(a, "_currentBgs"),
+		me: Mc(a, "_currentMe"),
+		seCount: Nc(a)
+	};
+}
+function kc(e) {
+	if (!e || !Array.isArray(e._pictures)) return [];
+	let t = typeof e.maxPictures == "function" && Number(e.maxPictures()) || 100, n = [];
+	for (let r = 1; r <= t * 2; r += 1) {
+		let i = e._pictures[r];
+		if (!i || !i._name) continue;
+		let a = r > t, o = Number(i._opacity), s = Number(i._scaleX), c = Number(i._scaleY), l = Number(i._origin) || 0;
+		n.push({
+			realId: r,
+			id: a ? r - t : r,
+			battle: a,
+			name: String(i._name),
+			origin: l,
+			originLabel: l === 1 ? "Center" : "Upper left",
+			x: Number(i._x) || 0,
+			y: Number(i._y) || 0,
+			opacity: Number.isFinite(o) ? o : 255,
+			opacityPercent: Math.round((Number.isFinite(o) ? o : 255) / 2.55),
+			scaleX: Number.isFinite(s) ? s : 1,
+			scaleY: Number.isFinite(c) ? c : 1
+		});
+	}
+	return n;
+}
+function Ac() {
+	return {
+		gameReady: !1,
+		pictures: [],
+		pictureSignature: "",
+		timerSeconds: 0,
+		timerWorking: !1,
+		bgm: "",
+		bgs: "",
+		me: "",
+		seCount: 0
+	};
+}
+function jc(e) {
+	return e.map((e) => [
+		e.realId,
+		e.name,
+		e.origin,
+		e.x,
+		e.y,
+		e.opacity,
+		e.scaleX,
+		e.scaleY
+	].join(":")).join("|");
+}
+function Mc(e, t) {
+	let n = e && e[t];
+	return n && n.name ? String(n.name) : "";
+}
+function Nc(e) {
+	return !e || !Array.isArray(e._seBuffers) ? 0 : e._seBuffers.length;
+}
+//#endregion
+//#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesCommands.js
+var Pc = Object.freeze({
+	fade: {
+		method: "clearFade",
+		label: "Fade"
+	},
+	tone: {
+		method: "clearTone",
+		label: "Tone"
+	},
+	flash: {
+		method: "clearFlash",
+		label: "Flash"
+	},
+	shake: {
+		method: "clearShake",
+		label: "Shake"
+	},
+	weather: {
+		method: "clearWeather",
+		label: "Weather"
+	}
+}), Fc = Object.freeze({
+	bgm: {
+		method: "stopBgm",
+		label: "BGM"
+	},
+	bgs: {
+		method: "stopBgs",
+		label: "BGS"
+	},
+	me: {
+		method: "stopMe",
+		label: "ME"
+	},
+	se: {
+		method: "stopSe",
+		label: "Sound effects"
+	}
+});
+function Ic(e, t) {
+	let n = Uc(e), r = Wc(n), i = Number(t);
+	if (!Number.isInteger(i) || i < 1 || i > r * 2) throw Error("Invalid picture id");
+	let a = i > r;
+	return a === Gc(e) && typeof n.erasePicture == "function" ? n.erasePicture(a ? i - r : i) : n._pictures[i] = null, !0;
+}
+function Lc(e) {
+	let t = Hc(e);
+	if (typeof t.clearPictures == "function") return t.clearPictures(), !0;
+	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
+	for (let e = 0; e < t._pictures.length; e += 1) t._pictures[e] = null;
+	return !0;
+}
+function Rc(e, t) {
+	let n = Pc[t];
+	if (!n) throw Error("Unknown screen effect");
+	let r = Hc(e);
+	if (typeof r[n.method] != "function") throw Error(n.label + " cannot be cleared");
+	return r[n.method](), !0;
+}
+function zc(e) {
+	let t = Hc(e), n = 0;
+	for (let e of Object.keys(Pc)) {
+		let r = Pc[e].method;
+		typeof t[r] == "function" && (t[r](), n += 1);
+	}
+	if (n === 0) throw Error("Screen effects are unavailable");
+	return n;
+}
+function Bc(e, t) {
+	let n = e && e.AudioManager;
+	if (!n) throw Error("Audio is unavailable");
+	if (t === "all") {
+		if (typeof n.stopAll == "function") return n.stopAll(), !0;
+		let e = !1;
+		for (let t of Object.keys(Fc)) typeof n[Fc[t].method] == "function" && (n[Fc[t].method](), e = !0);
+		if (!e) throw Error("Audio controls are unavailable");
+		return !0;
+	}
+	let r = Fc[t];
+	if (!r) throw Error("Unknown audio channel");
+	if (typeof n[r.method] != "function") throw Error(r.label + " cannot be stopped");
+	return n[r.method](), !0;
+}
+function Vc(e, t, n) {
+	let r = e && e.$gameTimer;
+	if (!r || typeof r.start != "function") throw Error("Game timer is unavailable");
+	let i = Number(t);
+	if (!Number.isFinite(i) || i < 0 || i > 35791394) throw Error("Timer must be between 0 and 35791394 seconds");
+	let a = Math.floor(i * 60);
+	if (r.start(a), !n) {
+		if (typeof r.stop != "function") throw Error("The timer cannot be stopped");
+		r.stop();
+	}
+	return {
+		frames: a,
+		seconds: Math.ceil(a / 60),
+		working: !!n
+	};
+}
+function Hc(e) {
+	let t = e && e.$gameScreen;
+	if (!t) throw Error("Screen controls are unavailable");
+	return t;
+}
+function Uc(e) {
+	let t = Hc(e);
+	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
+	return t;
+}
+function Wc(e) {
+	if (typeof e.maxPictures == "function") {
+		let t = Number(e.maxPictures());
+		if (Number.isFinite(t) && t > 0) return Math.floor(t);
+	}
+	return 100;
+}
+function Gc(e) {
+	return !!(e && e.$gameParty && typeof e.$gameParty.inBattle == "function" && e.$gameParty.inBattle());
+}
+//#endregion
+//#region cheat-engine/www/cheat/panels/UtilitiesPanel.js
+var Kc = {
+	name: "UtilitiesPanel",
+	template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Utilities</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Live picture, screen, audio and timer controls' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload utilities from the game\"\n            aria-label=\"Reload utilities from the game\"\n            @click=\"refresh\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use these utilities.\n    </v-alert>\n    <v-alert v-if=\"error\" dense text type=\"error\" class=\"mb-3\">{{ error }}</v-alert>\n\n    <section data-feature=\"pictures\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Pictures</div>\n        <p class=\"caption cheat-muted mb-2\">Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.</p>\n        <p v-if=\"!pictures.length\" class=\"caption cheat-muted\">No pictures are showing.</p>\n        <div v-for=\"picture in pictures\" :key=\"picture.realId\" class=\"cheat-row\">\n            <v-icon small class=\"mr-2\">mdi-image</v-icon>\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2 cheat-break-word\">{{ picture.name }}</div>\n                <div class=\"caption cheat-muted\">\n                    {{ picture.battle ? 'Battle' : 'Map' }} #{{ picture.id }} &middot; {{ picture.originLabel }} &middot; {{ picture.x }}, {{ picture.y }} &middot; {{ picture.opacityPercent }}%\n                </div>\n            </div>\n            <v-btn\n                icon\n                x-small\n                title=\"Erase this picture\"\n                :aria-label=\"'Erase ' + picture.name\"\n                @click=\"erase(picture)\">\n                <v-icon small>mdi-delete</v-icon>\n            </v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady || !pictures.length\" @click=\"eraseAll\">\n                <v-icon left small>mdi-delete</v-icon>\n                Erase all pictures\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"screen-effects\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screen effects</div>\n        <p class=\"caption cheat-muted mb-2\">Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.</p>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear fade\" @click=\"clearEffect('fade')\">Fade</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear tone\" @click=\"clearEffect('tone')\">Tone</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear flash\" @click=\"clearEffect('flash')\">Flash</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear shake\" @click=\"clearEffect('shake')\">Shake</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear weather\" @click=\"clearEffect('weather')\">Weather</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear every screen effect\" @click=\"clearEffects\">Clear all</v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"audio\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Audio</div>\n        <p class=\"caption cheat-muted mb-2\">Stop a channel or silence everything that is currently playing.</p>\n        <div v-for=\"channel in audioChannels\" :key=\"channel.id\" class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">{{ channel.label }}</div>\n                <div class=\"caption cheat-muted cheat-break-word\">{{ channel.name || 'Not playing' }}</div>\n            </div>\n            <v-btn small text :disabled=\"!channel.name\" @click=\"stopAudio(channel.id)\">Stop</v-btn>\n        </div>\n        <div class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">Sound effects</div>\n                <div class=\"caption cheat-muted\">{{ seCount }} playing</div>\n            </div>\n            <v-btn small text :disabled=\"!seCount\" @click=\"stopAudio('se')\">Stop</v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"stopAudio('all')\">\n                <v-icon left small>mdi-close</v-icon>\n                Stop all audio\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"timer\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Game Timer</div>\n        <div class=\"caption cheat-muted mb-2\">Current: {{ timerSeconds }} seconds, {{ timerWorking ? 'running' : 'stopped' }}</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                v-model.number=\"seconds\"\n                type=\"number\"\n                min=\"0\"\n                max=\"35791394\"\n                label=\"Seconds\"\n                dense\n                outlined\n                hide-details\n                class=\"cheat-field-max130\"\n                @keydown.stop />\n            <v-checkbox\n                v-model=\"timerRunning\"\n                label=\"Running\"\n                dense\n                hide-details\n                class=\"mt-0\" />\n            <v-btn small text :disabled=\"!gameReady\" @click=\"setTimer\">Set timer</v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
 	data() {
 		return {
-			rows: [],
-			error: "",
+			gameReady: !1,
+			pictures: [],
+			pictureSignature: "",
+			timerSeconds: 0,
+			timerWorking: !1,
+			timerRunning: !0,
 			seconds: 0,
-			working: !1,
-			timer: {
-				frames: 0,
-				working: !1
-			},
-			actorId: null,
-			stateId: null,
-			statePresent: !0,
-			actors: [],
-			states: []
+			bgm: "",
+			bgs: "",
+			me: "",
+			seCount: 0,
+			error: ""
 		};
 	},
+	computed: { audioChannels() {
+		return [
+			{
+				id: "bgm",
+				label: "BGM",
+				name: this.bgm
+			},
+			{
+				id: "bgs",
+				label: "BGS",
+				name: this.bgs
+			},
+			{
+				id: "me",
+				label: "ME",
+				name: this.me
+			}
+		];
+	} },
+	created() {
+		this.refresh(), this.timerRunning = this.timerWorking;
+	},
 	mounted() {
-		this.refresh(), this._timer = setInterval(this.refresh, 1e3);
+		this._timer = setInterval(this.refresh, 1e3);
 	},
 	beforeDestroy() {
 		clearInterval(this._timer);
 	},
-	template: "<v-card flat class=\"pa-1\"><div class=\"subtitle-1\">Locks & Favorites</div><p class=\"caption cheat-muted\">Stored for this game, across save slots. Not included in portable settings backups. Unlock before loading a save if you do not want its values overridden.</p><v-alert v-if=\"error\" type=\"error\" dense>{{error}}</v-alert>\n    <div v-for=\"row in rows\" :key=\"row.label\" class=\"cheat-row\">\n      <div class=\"cheat-row__main\">\n        <div class=\"body-2\">{{row.label}}</div>\n        <div class=\"caption cheat-muted\">{{row.locked ? ('Locked: ' + display(row.value)) : 'Favorite'}} <span v-if=\"!row.enabled\">- Disabled: {{row.reason}}</span><span v-else-if=\"row.locked && !row.active\">- Waiting for active game</span></div>\n      </div>\n      <lock-favorite-controls :target=\"row.target\" :value=\"row.value\" @change=\"refresh\"/>\n      <v-btn icon x-small title=\"Remove lock and favorite\" @click=\"remove(row)\"><v-icon small>mdi-delete</v-icon></v-btn>\n    </div><p v-if=\"!rows.length\" class=\"caption cheat-muted\">Use the star and lock buttons next to editable values.</p>\n    <v-divider class=\"my-3\"/><div data-feature=\"timer\" class=\"subtitle-2\">Game Timer</div><div class=\"caption cheat-muted mb-2\">Current: {{Math.ceil(timer.frames / 60)}} seconds, {{timer.working ? 'running' : 'stopped'}}</div><v-row dense><v-col cols=\"6\"><v-text-field v-model.number=\"seconds\" type=\"number\" min=\"0\" label=\"Seconds\" dense outlined hide-details @keydown.stop/></v-col><v-col cols=\"6\"><v-checkbox v-model=\"working\" label=\"Running\" dense hide-details class=\"mt-1\"/></v-col></v-row><v-btn small text @click=\"setTimer\">Set Timer</v-btn><lock-favorite-controls :target=\"{kind:'timer'}\" :value=\"timer\" @change=\"refresh\"/>\n    <v-divider class=\"my-3\"/><div class=\"subtitle-2\">Status Effect Lock</div><v-row dense><v-col cols=\"6\"><v-select v-model=\"actorId\" :items=\"actors\" item-text=\"name\" item-value=\"id\" label=\"Actor\" dense outlined hide-details/></v-col><v-col cols=\"6\"><v-select v-model=\"stateId\" :items=\"states\" item-text=\"name\" item-value=\"id\" label=\"Status\" dense outlined hide-details/></v-col></v-row><v-checkbox v-model=\"statePresent\" dense hide-details label=\"Keep present (unchecked: keep absent)\"/><lock-favorite-controls v-if=\"actorId && stateId\" :target=\"{kind:'state',actorId:actorId,id:stateId}\" :value=\"statePresent\" @change=\"refresh\"/>\n  </v-card>",
 	methods: {
 		refresh() {
-			this.rows = In(this.cheatRuntime || O());
-			let e = D();
-			if (!e) return;
-			let t = e.$gameTimer;
-			this.timer = {
-				frames: t && Number(t._frames) || 0,
-				working: !!(t && t._working)
-			}, this.actors = (e.$dataActors || []).filter(Boolean).map((e) => ({
-				id: e.id,
-				name: e.name || "#" + e.id
-			})), this.states = (e.$dataStates || []).filter(Boolean).map((e) => ({
-				id: e.id,
-				name: e.name || "#" + e.id
-			}));
+			let e = Oc(D());
+			e.pictureSignature !== this.pictureSignature && (this.pictureSignature = e.pictureSignature, this.pictures = e.pictures), nn(this, {
+				gameReady: e.gameReady,
+				timerSeconds: e.timerSeconds,
+				timerWorking: e.timerWorking,
+				bgm: e.bgm,
+				bgs: e.bgs,
+				me: e.me,
+				seCount: e.seCount
+			});
 		},
-		display(e) {
-			return typeof e == "object" ? JSON.stringify(e) : String(e);
+		run(e) {
+			this.error = "";
+			try {
+				e(D());
+			} catch (e) {
+				this.error = e && e.message ? e.message : String(e);
+			}
+			this.refresh();
 		},
-		remove(e) {
-			let t = (this.cheatRuntime || O()).locks;
-			t.remove(e.target), t.setFavorite(e.target, !1), this.refresh();
+		erase(e) {
+			this.run((t) => Ic(t, e.realId));
+		},
+		eraseAll() {
+			this.run(Lc);
+		},
+		clearEffect(e) {
+			this.run((t) => Rc(t, e));
+		},
+		clearEffects() {
+			this.run(zc);
+		},
+		stopAudio(e) {
+			this.run((t) => Bc(t, e));
 		},
 		setTimer() {
-			try {
-				let e = D();
-				if (!e.$gameTimer) throw Error("Timer is unavailable");
-				let t = Number(this.seconds);
-				if (!Number.isFinite(t) || t < 0 || t > 35791394) throw Error("Invalid timer seconds");
-				e.$gameTimer.start(Math.floor(t * 60)), this.working || e.$gameTimer.stop(), this.refresh();
-			} catch (e) {
-				this.error = e.message;
-			}
+			this.run((e) => {
+				let t = Vc(e, this.seconds, this.timerRunning);
+				this.seconds = t.seconds;
+			});
 		}
 	}
 };
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/options/GameOptionsPanelState.js
-function kc(e = O()) {
+function qc(e = O()) {
 	return e ? e.options.list() : [];
 }
 //#endregion
 //#region cheat-engine/www/cheat/panels/GameOptionsPanel.js
-var Ac = {
+var Jc = {
 	name: "GameOptionsPanel",
 	inject: { cheatRuntime: { default: null } },
 	data() {
@@ -13115,7 +13467,7 @@ var Ac = {
 	template: "<v-card flat class=\"pa-1\"><div class=\"d-flex align-center subtitle-1\">Game Options<v-spacer/><v-btn text x-small @click=\"refresh\">Reload</v-btn></div><p class=\"caption\">Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.</p><v-alert v-if=\"error\" dense type=\"error\">{{error}}</v-alert><v-alert v-if=\"status\" dense type=\"info\">{{status}}</v-alert>\n    <div v-for=\"row in rows\" :key=\"row.symbol\" :data-feature=\"anchor(row.symbol)\" class=\"cheat-game-option\" :class=\"{ 'cheat-game-option--boolean': row.type === 'boolean' }\"><div class=\"d-flex align-center\"><v-checkbox v-if=\"row.type==='boolean'\" :input-value=\"row.value\" :label=\"row.label + (row.custom ? ' (game)' : '')\" :disabled=\"!row.supported\" dense hide-details class=\"mt-0\" @change=\"set(row,$event)\"/><v-text-field v-else-if=\"row.type==='number'\" :value=\"row.value\" :label=\"row.label + (row.custom ? ' (game)' : '')\" type=\"number\" :min=\"row.min\" :max=\"row.max\" :step=\"row.step\" :disabled=\"!row.supported\" dense outlined hide-details @keydown.stop @change=\"set(row,Number($event))\"/><span v-else class=\"body-2\">{{row.label}}</span><v-btn v-if=\"row.included\" text x-small title=\"Keep current value, exclude it from future backups\" @click=\"exclude(row)\">Exclude from Backup</v-btn></div><div v-if=\"!row.supported\" class=\"caption cheat-muted\">{{row.reason}}</div></div>\n    <v-divider class=\"my-3\"/><div data-feature=\"settings-profile\" class=\"subtitle-2\">Portable Settings Backup</div><p class=\"caption\">Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.</p>\n    <v-btn small class=\"mr-1\" @click=\"exportProfile\">Export File</v-btn><v-btn small text @click=\"$refs.file.click()\">Open File</v-btn><input ref=\"file\" type=\"file\" accept=\".json,application/json\" class=\"d-none\" @change=\"readFile\"/>\n    <v-textarea v-model=\"profileText\" label=\"Settings JSON (paste or open a file)\" rows=\"4\" outlined dense class=\"mt-2\" hide-details @keydown.stop/><v-btn small class=\"mt-2\" :disabled=\"!profileText.trim()\" @click=\"previewImport\">Preview Import</v-btn>\n    <v-dialog v-model=\"confirmImport\" max-width=\"480\"><v-card><v-card-title class=\"subtitle-1\">Restore Settings?</v-card-title><v-card-text v-if=\"preview\" class=\"cheat-dialog-scroll\"><div v-for=\"(row,i) in preview.changes\" :key=\"'c'+i\">{{row.label}}: {{row.value}}</div><div v-for=\"(row,i) in preview.ignored\" :key=\"'i'+i\" class=\"cheat-text-warning\">Skipped {{row.symbol}}: {{row.reason}}</div><p class=\"caption cheat-muted mt-2\">Unlisted game settings are left unchanged.</p></v-card-text><v-card-actions><v-btn text @click=\"confirmImport=false\">Cancel</v-btn><v-btn text color=\"primary\" @click=\"importProfile\">Apply</v-btn></v-card-actions></v-card></v-dialog>\n  </v-card>",
 	methods: {
 		refresh() {
-			this.rows = kc(this.cheatRuntime || O());
+			this.rows = qc(this.cheatRuntime || O());
 		},
 		anchor(e) {
 			return e === "alwaysDash" ? "always-dash" : e === "commandRemember" ? "command-remember" : /Volume$/.test(e) ? "volume" : e;
@@ -13169,7 +13521,7 @@ var Ac = {
 			}
 		}
 	}
-}, jc = [
+}, Yc = [
 	[
 		"general",
 		"General",
@@ -13284,16 +13636,16 @@ var Ac = {
 		"message-log-panel"
 	],
 	[
-		"locks",
-		"Locks & Favorites",
-		"locks-panel"
+		"utilities",
+		"Utilities",
+		"utilities-panel"
 	],
 	[
 		"options",
 		"Game Options",
 		"game-options-panel"
 	]
-], Mc = [
+], Xc = [
 	[
 		"floating-minimap",
 		"Floating Minimap",
@@ -13329,6 +13681,12 @@ var Ac = {
 		"Game Speed",
 		"general-panel",
 		"fast forward slow"
+	],
+	[
+		"hold-speed-boost",
+		"Hold Ctrl Speed Boost",
+		"general-panel",
+		"fast forward ctrl hold x2"
 	],
 	[
 		"move-speed",
@@ -13379,20 +13737,38 @@ var Ac = {
 		"profile import export restore"
 	],
 	[
+		"pictures",
+		"Erase Pictures",
+		"utilities-panel",
+		"picture image erase clear"
+	],
+	[
+		"screen-effects",
+		"Clear Screen Effects",
+		"utilities-panel",
+		"fade tone flash shake weather"
+	],
+	[
+		"audio",
+		"Stop Audio",
+		"utilities-panel",
+		"bgm bgs me se music sound"
+	],
+	[
 		"timer",
-		"Timer Lock",
-		"locks-panel",
-		"freeze time countdown"
+		"Game Timer",
+		"utilities-panel",
+		"time countdown clock"
 	]
 ];
-function Nc(e) {
+function Zc(e) {
 	return Object.assign({}, e);
 }
-function Pc(e) {
+function Qc(e) {
 	return String(e || "").toLowerCase().replace(/\+/g, " ").replace(/\s+/g, " ").trim();
 }
-function Fc(e, t) {
-	let n = jc.map((e) => ({
+function $c(e, t) {
+	let n = Yc.map((e) => ({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -13401,7 +13777,7 @@ function Fc(e, t) {
 		description: "Open " + e[1],
 		keywords: e[0] === "map-events" ? "map events npc characters realistic minimap" : ""
 	}));
-	return Mc.forEach((e) => n.push({
+	return Xc.forEach((e) => n.push({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -13421,10 +13797,10 @@ function Fc(e, t) {
 		});
 	}), n;
 }
-function Ic(e, t, n) {
-	let r = Pc(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
-	return (t || Fc()).map((e, t) => {
-		let n = Pc(e.label), a = Pc([
+function el(e, t, n) {
+	let r = Qc(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
+	return (t || $c()).map((e, t) => {
+		let n = Qc(e.label), a = Qc([
 			e.label,
 			e.keywords,
 			e.description,
@@ -13433,14 +13809,14 @@ function Ic(e, t, n) {
 		return {
 			row: e,
 			index: t,
-			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : Pc(e.keywords).includes(r) || Pc(e.shortcut) === r ? 2 : 3 : 0,
+			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : Qc(e.keywords).includes(r) || Qc(e.shortcut) === r ? 2 : 3 : 0,
 			match: i.every((e) => a.includes(e))
 		};
-	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => Nc(e.row));
+	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => Zc(e.row));
 }
 //#endregion
 //#region cheat-engine/www/cheat/components/FeatureFinder.js
-var Lc = {
+var tl = {
 	name: "FeatureFinder",
 	props: {
 		value: Boolean,
@@ -13457,7 +13833,7 @@ var Lc = {
 	},
 	computed: {
 		results() {
-			return Ic(this.search, this.catalog);
+			return el(this.search, this.catalog);
 		},
 		resultSummary() {
 			let e = this.results.length;
@@ -13497,7 +13873,7 @@ var Lc = {
 			].includes(e.key) && (e.preventDefault(), e.stopPropagation(), e.key === "Escape" ? this.$emit("input", !1) : e.key === "Enter" ? this.choose(this.results[this.selectedIndex]) : this.results.length && (this.selectedIndex = (this.selectedIndex + (e.key === "ArrowUp" ? -1 : 1) + this.results.length) % this.results.length));
 		}
 	}
-}, Rc = {
+}, nl = {
 	name: "OverlayResize",
 	props: {
 		width: Number,
@@ -13534,7 +13910,7 @@ var Lc = {
 			}));
 		}
 	}
-}, zc = Object.freeze([
+}, rl = Object.freeze([
 	{
 		label: "Play",
 		items: Object.freeze([
@@ -13648,9 +14024,9 @@ var Lc = {
 			icon: "mdi-keyboard-outline",
 			component: "shortcut-panel"
 		}, {
-			name: "Locks & Favorites",
-			icon: "mdi-star",
-			component: "locks-panel"
+			name: "Utilities",
+			icon: "mdi-eraser",
+			component: "utilities-panel"
 		}])
 	},
 	{
@@ -13683,7 +14059,7 @@ var Lc = {
 		}])
 	}
 ]);
-function Bc(e) {
+function il(e) {
 	let t = S(e), n = {}, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
 	function a(e, t, o) {
 		if (Array.isArray(e)) for (let n of e) a(n, t, o);
@@ -13715,7 +14091,7 @@ function Bc(e) {
 		}
 	});
 }
-function Vc(e, t = []) {
+function al(e, t = []) {
 	let n = {
 		navTreeModel: void 0,
 		openGroups: [...t]
@@ -13775,8 +14151,8 @@ function Vc(e, t = []) {
 		}
 	};
 }
-function Hc(e, t = []) {
-	let n = Bc(e), r = Vc(n, t);
+function ol(e, t = []) {
+	let n = il(e), r = al(n, t);
 	return {
 		model: n,
 		state: r,
@@ -13799,14 +14175,14 @@ function Hc(e, t = []) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/PanelRegistryModule.js
-var Uc = Object.freeze({
+var sl = Object.freeze({
 	"enemy-editor-panel": "enemy",
 	"skill-editor-panel": "skill",
 	"class-editor-panel": "class"
 });
-function Wc(e, t = {}) {
+function cl(e, t = {}) {
 	let n = Object.freeze({
-		...Uc,
+		...sl,
 		...t
 	}), r = Object.freeze({ ...e });
 	return Object.freeze({
@@ -13823,7 +14199,7 @@ function Wc(e, t = {}) {
 			return e || "general-panel";
 		},
 		register(e, t, i) {
-			return Wc({
+			return cl({
 				...r,
 				[e]: t
 			}, i ? {
@@ -13845,7 +14221,7 @@ function Wc(e, t = {}) {
 		}
 	});
 }
-function Gc(e, t) {
+function ll(e, t) {
 	let n = { currentComponentName: t || "general-panel" }, r = /* @__PURE__ */ new Set();
 	function i() {
 		for (let e of r) e(n);
@@ -13881,8 +14257,8 @@ function Gc(e, t) {
 		getAll: () => e.getAll()
 	};
 }
-function Kc(e, t, n) {
-	let r = Wc(e, n), i = Gc(r, t);
+function ul(e, t, n) {
+	let r = cl(e, n), i = ll(r, t);
 	return {
 		registry: r,
 		state: i,
@@ -13900,8 +14276,8 @@ function Kc(e, t, n) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/ProfileSyncModule.js
-var qc = "cheatModal.sidebarVisible", Jc = "cheatModal.windowOpacity", Yc = "cheatModal.themePrimaryColor", Xc = "cheatModal.gameFont", Zc = "cheatModal.themeDarkMode";
-function Qc(e, t) {
+var dl = "cheatModal.sidebarVisible", fl = "cheatModal.windowOpacity", pl = "cheatModal.themePrimaryColor", ml = "cheatModal.gameFont", hl = "cheatModal.themeDarkMode";
+function gl(e, t) {
 	let n = t || (typeof window < "u" ? window.Vue : null);
 	if (!n || typeof n.observable != "function") return e;
 	try {
@@ -13910,19 +14286,19 @@ function Qc(e, t) {
 		return e;
 	}
 }
-function $c(e, t, n = {}) {
-	let { isWindow: r = !1, vue: i } = n, a = Qc({
-		windowOpacity: b(Jc, .9),
-		isSidebarVisible: v(qc, !0),
+function _l(e, t, n = {}) {
+	let { isWindow: r = !1, vue: i } = n, a = gl({
+		windowOpacity: b(fl, .9),
+		isSidebarVisible: v(dl, !0),
 		primaryColor: null,
-		darkMode: v(Zc, !0),
-		gameFont: v(Xc, !1)
+		darkMode: v(hl, !0),
+		gameFont: v(ml, !1)
 	}, i), o = /* @__PURE__ */ new Set(), s = !1;
 	function c() {
 		for (let e of o) e(a);
 	}
 	function l() {
-		let e = g.getItem(Yc), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : C;
+		let e = g.getItem(pl), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : C;
 		return a.primaryColor = t, t;
 	}
 	function u(n) {
@@ -13944,10 +14320,10 @@ function $c(e, t, n = {}) {
 	}
 	function f() {
 		let n = w();
-		me(e, t.closest(".v-application") || t, n), a.windowOpacity = b(Jc, .9), a.isSidebarVisible = v(qc, !0), a.darkMode = v(Zc, !0), a.gameFont = v(Xc, !1), e.theme.dark = a.darkMode, u(l()), c();
+		me(e, t.closest(".v-application") || t, n), a.windowOpacity = b(fl, .9), a.isSidebarVisible = v(dl, !0), a.darkMode = v(hl, !0), a.gameFont = v(ml, !1), e.theme.dark = a.darkMode, u(l()), c();
 	}
 	function p() {
-		a.gameFont = v(Xc, !1);
+		a.gameFont = v(ml, !1);
 		let e = D();
 		e && wc(t, e, a.gameFont), c();
 	}
@@ -13978,19 +14354,19 @@ function $c(e, t, n = {}) {
 		e && e !== window && x(e), s = !1;
 	}
 	function te() {
-		return a.isSidebarVisible = !a.isSidebarVisible, y(qc, a.isSidebarVisible), c(), a.isSidebarVisible;
+		return a.isSidebarVisible = !a.isSidebarVisible, y(dl, a.isSidebarVisible), c(), a.isSidebarVisible;
 	}
 	function ne(e) {
 		a.windowOpacity = Math.max(0, Math.min(1, e)), c();
 	}
 	function re(e) {
-		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, g.setItem(Yc, e), u(e), c());
+		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, g.setItem(pl, e), u(e), c());
 	}
 	function ie(t) {
 		a.darkMode = !!t, e.theme.dark = a.darkMode, u(a.primaryColor || l()), c();
 	}
 	function ae(e) {
-		a.gameFont = !!e, y(Xc, a.gameFont);
+		a.gameFont = !!e, y(ml, a.gameFont);
 		let n = D();
 		n && wc(t, n, a.gameFont), c();
 	}
@@ -14033,10 +14409,10 @@ function $c(e, t, n = {}) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/CheatModal.js
-var el = {
+var vl = {
 	name: "CheatModal",
 	components: {
-		GeneralPanel: dn,
+		GeneralPanel: fn,
 		ActorSettingPanel: Kn,
 		HealthSettingPanel: $n,
 		StatsSettingPanel: ar,
@@ -14057,10 +14433,10 @@ var el = {
 		AppearancePanel: Hs,
 		DatabaseEditorPanel: sc,
 		MessageLogPanel: Dc,
-		LocksPanel: Oc,
-		GameOptionsPanel: Ac,
-		FeatureFinder: Lc,
-		OverlayResize: Rc
+		UtilitiesPanel: Kc,
+		GameOptionsPanel: Jc,
+		FeatureFinder: tl,
+		OverlayResize: nl
 	},
 	template: "\n<v-card\n    :dark=\"$vuetify.theme.dark\"\n    class=\"cheat-shell z-index-cheat-0\"\n    :class=\"{ 'cheat-shell--window': isWindow }\"\n    :style=\"{ position: 'fixed', top: 0, left: 0, opacity: effectiveOpacity, transition: 'opacity 0.2s' }\"\n    :width=\"isWindow ? '100vw' : overlaySize.width\"\n    :height=\"isWindow ? '100vh' : overlaySize.height\"\n    role=\"dialog\"\n    aria-label=\"Cheat engine\"\n    @mouseenter=\"isHovered = true\"\n    @mouseleave=\"isHovered = false\"\n    @wheel.stop\n>\n    <header class=\"cheat-shell__bar\">\n        <button\n            type=\"button\"\n            class=\"cheat-icon-button\"\n            :title=\"isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'\"\n            :aria-label=\"isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'\"\n            :aria-expanded=\"isSidebarVisible ? 'true' : 'false'\"\n            @click=\"toggleSidebar\">\n            <v-icon small>{{ isSidebarVisible ? 'mdi-menu-open' : 'mdi-menu' }}</v-icon>\n        </button>\n        <div class=\"cheat-shell__titles\">\n            <div class=\"cheat-shell__title\">{{ navigation.getActiveLabel() }}</div>\n            <div class=\"cheat-shell__subtitle\">{{ navigation.getActiveGroupLabel() || 'Cheat engine' }}</div>\n        </div>\n        <span class=\"cheat-shell__spacer\"></span>\n        <button\n            type=\"button\"\n            class=\"cheat-bar__action\"\n            title=\"Find a feature\"\n            aria-label=\"Find a feature\"\n            @click=\"openFinder\">\n            <v-icon small>mdi-magnify</v-icon>\n            <span>Find</span>\n            <kbd v-if=\"finderShortcut\" class=\"ml-2\">{{ finderShortcut }}</kbd>\n        </button>\n    </header>\n    <div class=\"cheat-body\">\n        <nav v-if=\"isSidebarVisible\" class=\"cheat-nav\" aria-label=\"Cheat panels\">\n            <div v-for=\"group in navigation.getNavGroups()\" :key=\"group.label\" class=\"cheat-nav__group\">\n                <div class=\"cheat-nav__heading\">{{ group.label }}</div>\n                <template v-for=\"item in group.items\">\n                    <button\n                        v-if=\"!item.children\"\n                        :key=\"item.component\"\n                        type=\"button\"\n                        class=\"cheat-nav__item\"\n                        :class=\"{ 'is-active': navigation.isNavItemActive(item) }\"\n                        :aria-current=\"navigation.isNavItemActive(item) ? 'page' : null\"\n                        @click=\"selectNavItem(item)\">\n                        <v-icon small>{{ item.icon }}</v-icon>\n                        <span>{{ item.name }}</span>\n                    </button>\n                    <div v-else :key=\"item.name\" class=\"cheat-nav__subgroup\">\n                        <button\n                            type=\"button\"\n                            class=\"cheat-nav__item cheat-nav__parent\"\n                            :aria-expanded=\"navigation.isGroupOpen(item) ? 'true' : 'false'\"\n                            @click=\"navigation.toggleGroup(item)\">\n                            <v-icon small>{{ item.icon }}</v-icon>\n                            <span>{{ item.name }}</span>\n                            <v-icon small class=\"cheat-nav__chevron\">mdi-chevron-down</v-icon>\n                        </button>\n                        <div v-show=\"navigation.isGroupOpen(item)\" class=\"cheat-nav__children\">\n                            <button\n                                v-for=\"child in item.children\"\n                                :key=\"child.component\"\n                                type=\"button\"\n                                class=\"cheat-nav__item\"\n                                :class=\"{ 'is-active': navigation.isNavItemActive(child) }\"\n                                :aria-current=\"navigation.isNavItemActive(child) ? 'page' : null\"\n                                @click=\"selectNavItem(child)\">\n                                <v-icon small>{{ child.icon }}</v-icon>\n                                <span>{{ child.name }}</span>\n                            </button>\n                        </div>\n                    </div>\n                </template>\n            </div>\n        </nav>\n        <main class=\"cheat-content\">\n            <component\n                ref=\"panel\"\n                :is=\"panelRegistry.getActiveComponent()\"\n                :key=\"panelRegistry.getActiveKey()\"\n                v-bind=\"panelRegistry.getActiveProps()\"\n            ></component>\n        </main>\n    </div>\n    <feature-finder v-model=\"finderOpen\" :catalog=\"featureCatalog\" @navigate=\"navigateFeature\"></feature-finder>\n    <overlay-resize v-if=\"!isWindow\" :width=\"overlaySize.width\" :height=\"overlaySize.height\" @resize=\"resizeOverlay\"/>\n</v-card>\n    ",
 	model: {
@@ -14114,9 +14490,9 @@ var el = {
 		}
 	},
 	created() {
-		this.navigation = Hc(zc, ["Items", "Settings"]);
+		this.navigation = ol(rl, ["Items", "Settings"]);
 		let e = {
-			GeneralPanel: dn,
+			GeneralPanel: fn,
 			ActorSettingPanel: Kn,
 			HealthSettingPanel: $n,
 			StatsSettingPanel: ar,
@@ -14137,17 +14513,17 @@ var el = {
 			AppearancePanel: Hs,
 			DatabaseEditorPanel: sc,
 			MessageLogPanel: Dc,
-			LocksPanel: Oc,
-			GameOptionsPanel: Ac
+			UtilitiesPanel: Kc,
+			GameOptionsPanel: Jc
 		};
-		this.panelRegistry = Kc(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
+		this.panelRegistry = ul(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
 			this.$forceUpdate();
 		}), this._unsubPanelRegistry = this.panelRegistry.onChange(() => {
 			this.$forceUpdate();
 		});
 	},
 	mounted() {
-		this.profile = $c(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
+		this.profile = _l(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
 			this.$forceUpdate();
 		}), this._layoutChanged = () => {
 			this.overlayWidth = b("cheatModal.width", G.width), this.overlayHeight = b("cheatModal.height", G.height);
@@ -14183,7 +14559,7 @@ var el = {
 			this.overlayWidth = t.width, this.overlayHeight = t.height, e.commit && (g.setItem("cheatModal.width", t.width), g.setItem("cheatModal.height", t.height));
 		},
 		openFinder() {
-			this.featureCatalog = S(Fc(X.shortcutSettings, X.shortcutConfig)), this.finderOpen = !0;
+			this.featureCatalog = S($c(X.shortcutSettings, X.shortcutConfig)), this.finderOpen = !0;
 		},
 		selectNavItem(e) {
 			!e || !e.component || (this.navigation.select(e), this.panelRegistry.setComponent(e.component), this.$emit("change", e.component));
@@ -14205,7 +14581,7 @@ var el = {
 			this.profile.toggleSidebar();
 		}
 	}
-}, tl = {
+}, yl = {
 	name: "AlertSnackbar",
 	template: "\n<v-snackbar\n    app\n    top\n    left\n    v-model=\"showSnackbar\"\n    :timeout=\"timeout\"\n    :class=\"['z-index-cheat-1', 'cheat-snackbar', 'cheat-snackbar--' + level]\">\n    <span \n        v-for=\"(line, idx) in text\"\n        :key=\"idx\"\n        class=\"font-weight-bold caption d-block\">\n        {{ line }}\n    </span>\n    <template v-slot:action=\"{ attrs }\">\n    <v-btn\n        x-small\n        class=\"cheat-snackbar__close\"\n        icon\n        v-bind=\"attrs\"\n        @click=\"showSnackbar = false\">\n        <v-icon small>mdi-close</v-icon>\n    </v-btn>\n    </template>\n</v-snackbar>\n    ",
 	data() {
@@ -14245,7 +14621,7 @@ var el = {
 	methods: { show(e) {
 		this.showSnackbar = !1, this.text = e.text.split("\n"), this.timeout = e.timeout, e.level && (this.level = e.level), this.showSnackbar = !0;
 	} }
-}, nl = {
+}, bl = {
 	name: "ConfirmDialog",
 	template: "\n  <v-dialog v-model=\"showDialog\" v-if=\"options\" :width=\"options.width\">\n    <v-card\n        class=\"pt-4\">\n      <v-card-text\n        class=\"subtitle-1\">\n        <template v-for=\"(msg, idx) in messageArray\">\n          <span :key=\"idx\">{{msg}}</span>\n          <br :key=\"-idx - 1\"/>\n        </template>\n      </v-card-text>\n\n      <v-card-actions>\n        <v-spacer></v-spacer>\n        <v-btn\n          v-for=\"(action, idx) in options.actions\"\n          :key=\"idx\"\n          text\n          class=\"font-weight-bold\"\n          :color=\"action.color\"\n          @click=\"action.action\">\n          <v-icon\n            v-if=\"!action.iconRight\"\n            class=\"mr-1\">\n            {{action.icon}}\n          </v-icon>\n          <span>{{action.label}}</span>\n          <v-icon\n            v-if=\"action.iconRight\"\n            class=\"ml-1\">\n            {{action.icon}}\n          </v-icon>\n        </v-btn>\n      </v-card-actions>\n    </v-card>\n  </v-dialog>\n  ",
 	data: () => ({
@@ -14286,7 +14662,7 @@ var el = {
 			}
 		}
 	}
-}, rl = {
+}, xl = {
 	name: "WatcherOverlay",
 	props: { hideWhileModal: {
 		type: Boolean,
@@ -14315,7 +14691,7 @@ var el = {
 	methods: { refreshRows() {
 		this.overlayEnabled = gi(), this.rows = hi();
 	} }
-}, il = {
+}, Sl = {
 	name: "MinimapOverlay",
 	components: { InteractiveMap: _o },
 	template: "\n<div v-show=\"visible\" :style=\"canvasStyle\" @pointerdown.stop.prevent @mousedown.stop.prevent @mouseup.stop.prevent @touchstart.stop.prevent @touchend.stop.prevent @click.stop @contextmenu.stop.prevent>\n<interactive-map ref=\"view\" compact :active=\"visible\" @tools-open=\"configuring = $event; tick()\"/>\n<button v-if=\"moveMode\" type=\"button\" class=\"minimap-move-handle\" aria-label=\"Move minimap; arrow keys move, Escape finishes\" title=\"Drag to move. Arrow keys move, Escape finishes.\" @pointerdown=\"startMove\" @mousedown.stop.prevent @touchstart.stop @click.stop @keydown=\"moveKey\">Move minimap · Esc to finish</button>\n</div>\n    ",
@@ -14413,7 +14789,7 @@ var el = {
 };
 //#endregion
 //#region cheat-engine/www/cheat/init/customize_functions.js
-function al(e) {
+function Cl(e) {
 	let t = TouchInput;
 	if (r()) {
 		t._onWheel = function() {
@@ -14442,7 +14818,7 @@ function al(e) {
 			n.call(this, t);
 		};
 	}
-	Jt.initialize(), Wo.initialize(), Rt(window, { shortcuts: {
+	Jt.initialize(), Zt.initialize(window), Wo.initialize(), Rt(window, { shortcuts: {
 		read() {
 			let e = {};
 			for (let t of Object.keys(X.shortcutSettings)) e[t] = X.getShortcut(t).asString();
@@ -14457,10 +14833,10 @@ function al(e) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/runtime/CheatVersion.js
-function ol(e) {
+function wl(e) {
 	return (e === "MV" ? "www" : ".") + "/cheat-version-description.json";
 }
-function sl(e, t) {
+function Tl(e, t) {
 	let n = (e) => String(e == null ? "" : e).trim().replace(/^v/i, "").split("."), r = n(e), i = n(t), a = Math.max(r.length, i.length);
 	for (let e = 0; e < a; e += 1) {
 		let t = parseInt(r[e] || "0", 10), n = parseInt(i[e] || "0", 10), a = Number.isFinite(t) ? t : 0, o = Number.isFinite(n) ? n : 0;
@@ -14469,11 +14845,11 @@ function sl(e, t) {
 	}
 	return 0;
 }
-function cl(e) {
+function El(e) {
 	let t = e || {}, n = t.fileSystem;
 	if (!n || typeof n.readFileSync != "function") return null;
 	try {
-		let e = JSON.parse(n.readFileSync(ol(t.rpgMakerName), "utf-8")), r = e && e.version;
+		let e = JSON.parse(n.readFileSync(wl(t.rpgMakerName), "utf-8")), r = e && e.version;
 		return typeof r == "string" && r ? r : null;
 	} catch (e) {
 		return null;
@@ -14481,7 +14857,7 @@ function cl(e) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/FeatureShortcuts.js
-function ll(e, t, n) {
+function Dl(e, t, n) {
 	if (e.target && e.target.closest && e.target.closest(".cheat-shortcut-input")) return !1;
 	let r = E.fromEvent(e);
 	for (let i of ["openFeatureFinder", "openMessageLog"]) {
@@ -14492,14 +14868,14 @@ function ll(e, t, n) {
 }
 //#endregion
 //#region cheat-engine/www/cheat/MainComponent.js
-var ul = {
+var Ol = {
 	name: "MainComponent",
 	components: {
-		CheatModal: el,
-		AlertSnackbar: tl,
-		ConfirmDialog: nl,
-		WatcherOverlay: rl,
-		MinimapOverlay: il
+		CheatModal: vl,
+		AlertSnackbar: yl,
+		ConfirmDialog: bl,
+		WatcherOverlay: xl,
+		MinimapOverlay: Sl
 	},
 	template: "\n<div \n    class=\"pa-2\"\n    ref=\"rootDiv\">\n    <v-fade-transition leave-absolute>\n        <cheat-modal\n            id=\"cheat-modal\"\n            v-model=\"currentComponentName\"\n            v-if=\"show\"\n            >\n        </cheat-modal>\n    </v-fade-transition>\n    <alert-snackbar></alert-snackbar>\n    <confirm-dialog></confirm-dialog>\n    <watcher-overlay :hide-while-modal=\"show\"></watcher-overlay>\n    <minimap-overlay></minimap-overlay>\n</div>",
 	style: "\n    #cheat-modal: {\n        opacity: 0.7;\n    }\n    ",
@@ -14511,7 +14887,7 @@ var ul = {
 		};
 	},
 	created() {
-		al(this), f.log("info", "overlay", "MainComponent created");
+		Cl(this), f.log("info", "overlay", "MainComponent created");
 		try {
 			window.GeneralCheat = A;
 		} catch (e) {}
@@ -14550,7 +14926,7 @@ var ul = {
 	} },
 	methods: {
 		onFeatureKeyDown(e) {
-			ll(e, X, {
+			Dl(e, X, {
 				openFeatureFinder: () => A.openFeatureFinder(),
 				openMessageLog: () => this.openCheatModal("message-log-panel")
 			});
@@ -14637,12 +15013,12 @@ var ul = {
 			if (Utils.isNwjs()) try {
 				let t = (await axios.get("https://api.github.com/repos/Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin/releases/latest")).data, n = e.getCurrentCheatVersion(), r = t && t.tag_name;
 				if (!n || !r) return;
-				sl(n, r) < 0 && k.warn(`New cheat version has been released : ${n} → ${r}`, null, 3e3);
+				Tl(n, r) < 0 && k.warn(`New cheat version has been released : ${n} → ${r}`, null, 3e3);
 			} catch (e) {}
 		},
 		getCurrentCheatVersion() {
 			try {
-				return cl({
+				return El({
 					fileSystem: e("fs"),
 					rpgMakerName: Utils.RPGMAKER_NAME
 				});
@@ -14654,7 +15030,7 @@ var ul = {
 };
 //#endregion
 //#region cheat-engine/www/cheat/init/setup.js
-function dl() {
+function kl() {
 	try {
 		if (typeof window < "u") {
 			window.__cheatStarted = !0, window.__cheatBoot && (window.__cheatBoot.started = !0, window.__cheatBoot.phase = "started");
@@ -14666,7 +15042,7 @@ function dl() {
 		typeof console < "u" && console.log && console.log("[Cheat] cheat UI started");
 	} catch (e) {}
 }
-function fl(e) {
+function Al(e) {
 	var t = "cheat UI failed to mount";
 	try {
 		t = e && (e.stack || e.message) || String(e);
@@ -14678,19 +15054,19 @@ function fl(e) {
 		typeof window < "u" && window.__cheatBoot && (window.__cheatBoot.error = String(t));
 	} catch (e) {}
 }
-function pl() {
+function jl() {
 	p("overlay");
 	try {
 		ye({
 			Vue,
 			Vuetify,
-			components: { MainComponent: ul },
+			components: { MainComponent: Ol },
 			resolveRuntime: () => O()
-		}).$mount("#app"), dl();
+		}).$mount("#app"), kl();
 	} catch (e) {
-		throw fl(e), e;
+		throw Al(e), e;
 	}
 }
-window.__cheatCompactMode || pl();
+window.__cheatCompactMode || jl();
 //#endregion
-export { pl as startOverlay };
+export { jl as startOverlay };

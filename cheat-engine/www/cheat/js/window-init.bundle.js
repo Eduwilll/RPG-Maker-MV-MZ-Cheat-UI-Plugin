@@ -1053,8 +1053,8 @@ var Fe, Ie, Le = t((() => {
 		sizeMode: "default",
 		fontSize: 16
 	};
-})), Re, ze, S, C = t((() => {
-	d(), Re = "cheat-settings/kv-storage.json", ze = class {
+})), Re, S, C, w = t((() => {
+	d(), Re = "cheat-settings/kv-storage.json", S = class {
 		constructor(e) {
 			this.filePath = e || null, this.fileEncoding = "utf-8", this.fileSystem = null, this.path = null;
 		}
@@ -1111,11 +1111,11 @@ var Fe, Ie, Le = t((() => {
 			let r = this.path.dirname(this.filePath);
 			this.fileSystem.existsSync(r) || this.fileSystem.mkdirSync(r, { recursive: !0 }), this.fileSystem.writeFileSync(this.filePath, JSON.stringify(n));
 		}
-	}, S = new ze();
+	}, C = new S();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/runtime/FeatureRuntime.js
-function w(e) {
+function T(e) {
 	let t = e || (typeof window < "u" ? window : null);
 	if (!t) return null;
 	try {
@@ -1124,17 +1124,17 @@ function w(e) {
 		return t;
 	}
 }
-function T(e, t) {
+function E(e, t) {
 	if (t && t.runtime) return t.runtime;
-	let n = w(e);
+	let n = T(e);
 	return n && n.__cheatFeatures ? n.__cheatFeatures : null;
 }
-var E = t((() => {
-	ce(), C();
+var D = t((() => {
+	ce(), w();
 }));
-y(), E();
-var Be = Object.freeze(/* @__PURE__ */ "$gameParty.$gamePlayer.$gameSystem.$gameVariables.$gameSwitches.$gameSelfSwitches.$gameTemp.$gameActors.$gameMap.$gameTroop.$gameMessage.$gameTimer.$gameEnemies.$gameData.SceneManager.DataManager.Utils.ImageManager.SoundManager.TextManager.Graphics.Input.TouchInput.Game_Actor.Game_Enemy.Game_Message.Game_Party.Game_Variables.Game_Switches.Game_Timer.Sprite_Enemy.ConfigManager.Window_Options.Rectangle.Scene_Base.Scene_Map.Scene_Battle.Scene_Title.Scene_Save.Scene_Load.Scene_Debug.BattleManager.$dataActors.$dataClasses.$dataSkills.$dataItems.$dataWeapons.$dataArmors.$dataEnemies.$dataTroops.$dataStates.$dataAnimations.$dataTilesets.$dataCommonEvents.$dataSystem.$dataMapInfos.$dataMap".split("."));
-function Ve(e, t, n) {
+y(), D();
+var ze = Object.freeze(/* @__PURE__ */ "$gameParty.$gamePlayer.$gameSystem.$gameVariables.$gameSwitches.$gameSelfSwitches.$gameTemp.$gameActors.$gameMap.$gameTroop.$gameMessage.$gameScreen.$gameTimer.AudioManager.$gameEnemies.$gameData.SceneManager.DataManager.Utils.ImageManager.SoundManager.TextManager.Graphics.Input.TouchInput.Game_Actor.Game_Enemy.Game_Message.Game_Party.Game_Variables.Game_Switches.Game_Timer.Sprite_Enemy.ConfigManager.Window_Options.Rectangle.Scene_Base.Scene_Map.Scene_Battle.Scene_Title.Scene_Save.Scene_Load.Scene_Debug.BattleManager.$dataActors.$dataClasses.$dataSkills.$dataItems.$dataWeapons.$dataArmors.$dataEnemies.$dataTroops.$dataStates.$dataAnimations.$dataTilesets.$dataCommonEvents.$dataSystem.$dataMapInfos.$dataMap".split("."));
+function Be(e, t, n) {
 	let r = !1, i, a = !1;
 	try {
 		return Object.defineProperty(e, n, {
@@ -1159,60 +1159,60 @@ function Ve(e, t, n) {
 		return t[n] ? (e[n] = t[n], "copy") : "skipped";
 	}
 }
-function He(e, t, n = Be) {
+function Ve(e, t, n = ze) {
 	let r = {
 		live: 0,
 		copy: 0,
 		skipped: 0
 	};
-	for (let i of n) r[Ve(e, t, i)] += 1;
+	for (let i of n) r[Be(e, t, i)] += 1;
 	return r;
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/CheatUiSettings.js
-function Ue(e, t) {
+function He(e, t) {
 	return e === !0 || e === "true" ? !0 : e === !1 || e === "false" ? !1 : t;
 }
-function D(e, t) {
-	return Ue(S.getItem(e), t);
+function O(e, t) {
+	return He(C.getItem(e), t);
+}
+function Ue(e, t) {
+	C.setItem(e, t ? "true" : "false");
 }
 function We(e, t) {
-	S.setItem(e, t ? "true" : "false");
-}
-function Ge(e, t) {
-	let n = S.getItem(e);
+	let n = C.getItem(e);
 	if (n == null) return t;
 	let r = Number(n);
 	return isNaN(r) ? t : r;
 }
-function Ke(e, t) {
-	S.setItem(e, String(t));
+function Ge(e, t) {
+	C.setItem(e, String(t));
 }
-var qe = t((() => {
-	C();
+var Ke = t((() => {
+	w();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/StaticData.js
-function O(e) {
+function k(e) {
 	return !e || typeof e != "object" || Object.isFrozen(e) ? e : (Object.keys(e).forEach(function(t) {
-		O(e[t]);
+		k(e[t]);
 	}), Object.freeze(e));
 }
-var k = t((() => {}));
+var A = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/CheatTheme.js
-function Je() {
+function qe() {
 	try {
-		return S.getItem("cheatModal.themeStyle") === "legacy" ? "legacy" : "current";
+		return C.getItem("cheatModal.themeStyle") === "legacy" ? "legacy" : "current";
 	} catch (e) {
 		return "current";
 	}
 }
-function Ye(e) {
+function Je(e) {
 	return typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e);
 }
-function Xe(e) {
-	if (!Ye(e)) return null;
+function Ye(e) {
+	if (!Je(e)) return null;
 	let t = parseInt(e.slice(1), 16);
 	return {
 		r: t >> 16 & 255,
@@ -1220,87 +1220,87 @@ function Xe(e) {
 		b: t & 255
 	};
 }
-function Ze(e) {
+function Xe(e) {
 	let t = e / 255;
 	return t <= .03928 ? t / 12.92 : ((t + .055) / 1.055) ** 2.4;
 }
-function Qe(e) {
-	return .2126 * Ze(e.r) + .7152 * Ze(e.g) + .0722 * Ze(e.b);
+function Ze(e) {
+	return .2126 * Xe(e.r) + .7152 * Xe(e.g) + .0722 * Xe(e.b);
 }
-function $e(e, t, n) {
+function Qe(e, t, n) {
 	return Math.round(e + (t - e) * n);
 }
-function et(e, t, n) {
+function $e(e, t, n) {
 	return {
-		r: $e(e.r, t.r, n),
-		g: $e(e.g, t.g, n),
-		b: $e(e.b, t.b, n)
+		r: Qe(e.r, t.r, n),
+		g: Qe(e.g, t.g, n),
+		b: Qe(e.b, t.b, n)
 	};
 }
-function tt(e, t) {
+function et(e, t) {
 	return `rgba(${e.r},${e.g},${e.b},${t})`;
 }
-function nt(e, t) {
-	let n = Xe(e);
+function tt(e, t) {
+	let n = Ye(e);
 	if (!n) return null;
-	let r = Qe(n), i = e;
+	let r = Ze(n), i = e;
 	if (t && r < .3) {
-		let e = et(n, {
+		let e = $e(n, {
 			r: 255,
 			g: 255,
 			b: 255
 		}, .45);
 		i = "#" + e.r.toString(16).padStart(2, "0") + e.g.toString(16).padStart(2, "0") + e.b.toString(16).padStart(2, "0");
 	} else if (!t && r > .32) {
-		let e = et(n, {
+		let e = $e(n, {
 			r: 0,
 			g: 0,
 			b: 0
 		}, .3);
 		i = "#" + e.r.toString(16).padStart(2, "0") + e.g.toString(16).padStart(2, "0") + e.b.toString(16).padStart(2, "0");
 	}
-	let a = Xe(i) || n;
+	let a = Ye(i) || n;
 	return {
 		primary: e,
-		primarySoft: tt(n, .16),
+		primarySoft: et(n, .16),
 		focus: i,
-		focusSoft: tt(a, .2)
+		focusSoft: et(a, .2)
 	};
 }
-function rt(e, t) {
-	return e === "legacy" ? Object.assign({}, ft, {
+function nt(e, t) {
+	return e === "legacy" ? Object.assign({}, dt, {
 		accent: t ? "#FF4081" : "#82B1FF",
 		anchor: t ? "#2196F3" : "#1976D2"
-	}) : Object.assign({}, dt);
+	}) : Object.assign({}, ut);
 }
-function it(e, t, n) {
+function rt(e, t, n) {
 	let r = n === "legacy" ? "legacy" : "current";
-	t && t.setAttribute("data-cheat-theme", r), Object.assign(e.theme.themes.dark, rt(r, !0)), Object.assign(e.theme.themes.light, rt(r, !1));
+	t && t.setAttribute("data-cheat-theme", r), Object.assign(e.theme.themes.dark, nt(r, !0)), Object.assign(e.theme.themes.light, nt(r, !1));
 }
-function at() {
+function it() {
 	let e = !0, t = null;
 	try {
-		e = D(ct, !0);
-		let n = S.getItem(lt);
-		Ye(n) ? t = n.toUpperCase() : n == null && (t = st, S.setItem(lt, t));
+		e = O(st, !0);
+		let n = C.getItem(ct);
+		Je(n) ? t = n.toUpperCase() : n == null && (t = ot, C.setItem(ct, t));
 	} catch (e) {}
 	return {
 		dark: e,
 		primary: t || "#1976D2"
 	};
 }
-function ot(e) {
-	let t = e || at(), n = t.primary || "#1976D2", r = Je();
+function at(e) {
+	let t = e || it(), n = t.primary || "#1976D2", r = qe();
 	return {
 		dark: t.dark !== !1,
 		themes: {
-			dark: Object.assign(rt(r, !0), { primary: n }),
-			light: Object.assign(rt(r, !1), { primary: n })
+			dark: Object.assign(nt(r, !0), { primary: n }),
+			light: Object.assign(nt(r, !1), { primary: n })
 		}
 	};
 }
-var st, ct, lt, ut, dt, ft, pt, mt = t((() => {
-	qe(), C(), k(), st = "#1976D2", ct = "cheatModal.themeDarkMode", lt = "cheatModal.themePrimaryColor", ut = "cheatModal.themeStyle", dt = O({
+var ot, st, ct, lt, ut, dt, ft, pt = t((() => {
+	Ke(), w(), A(), ot = "#1976D2", st = "cheatModal.themeDarkMode", ct = "cheatModal.themePrimaryColor", lt = "cheatModal.themeStyle", ut = k({
 		secondary: "#64748b",
 		accent: "#38bdf8",
 		error: "#f87171",
@@ -1308,17 +1308,17 @@ var st, ct, lt, ut, dt, ft, pt, mt = t((() => {
 		success: "#34d399",
 		warning: "#fbbf24",
 		anchor: "#8ab4ff"
-	}), ft = O({
+	}), dt = k({
 		secondary: "#424242",
 		error: "#FF5252",
 		info: "#2196F3",
 		success: "#4CAF50",
 		warning: "#FB8C00",
 		anchor: "#1976D2"
-	}), pt = O([
+	}), ft = k([
 		{
 			text: "Default",
-			value: st,
+			value: ot,
 			isDefault: !0
 		},
 		{
@@ -1369,8 +1369,8 @@ var st, ct, lt, ut, dt, ft, pt, mt = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/CheatApp.js
-mt();
-function ht(e, t) {
+pt();
+function mt(e, t) {
 	return function() {
 		let n = { ...typeof t == "function" ? t.call(this) : t };
 		return Object.prototype.hasOwnProperty.call(n, "cheatRuntime") || Object.defineProperty(n, "cheatRuntime", {
@@ -1379,23 +1379,23 @@ function ht(e, t) {
 		}), n;
 	};
 }
-function gt(e) {
+function ht(e) {
 	let t = e.Vue, n = e.Vuetify, r = e.components || {}, i = e.options || {}, a = {
 		...i,
-		vuetify: new n({ theme: ot() }),
+		vuetify: new n({ theme: at() }),
 		components: {
 			...r,
 			...i.components || {}
 		}
 	};
 	return typeof e.resolveRuntime == "function" && (a.beforeCreate = [].concat(i.beforeCreate || [], function() {
-		this.$options.provide = ht(e.resolveRuntime, this.$options.provide);
+		this.$options.provide = mt(e.resolveRuntime, this.$options.provide);
 	})), new t(a);
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/AlertHelper.js
-var _t = /* @__PURE__ */ n({ Alert: () => A }), A, j = t((() => {
-	A = class {
+var gt = /* @__PURE__ */ n({ Alert: () => j }), j, M = t((() => {
+	j = class {
 		static alertInternal(e, t, n = null, r = 1500) {
 			let i = e === "success" ? "info" : e, a = n ? t + " | cause=" + n : t;
 			v.record(i, "alert", a), alert(n ? `[cheat plugin ${e}] ${t}\n\n[cause] ${n}` : `[cheat plugin ${e}] ${t}`);
@@ -1416,18 +1416,18 @@ var _t = /* @__PURE__ */ n({ Alert: () => A }), A, j = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/movement/MovementCheat.js
-function vt() {
+function _t() {
 	return {
 		getPlayer: () => $gamePlayer,
 		getTouchInput: () => TouchInput,
 		getSceneMap: () => Scene_Map,
 		getGameMap: () => $gameMap,
 		getGameTemp: () => $gameTemp,
-		getAlert: () => A
+		getAlert: () => j
 	};
 }
-function yt(e = {}) {
-	let t = Object.assign(vt(), e), n = !1, r = !1, i = null, a = null;
+function vt(e = {}) {
+	let t = Object.assign(_t(), e), n = !1, r = !1, i = null, a = null;
 	function o(e, n) {
 		let r = t.getAlert();
 		r && typeof r[e] == "function" && r[e](n);
@@ -1541,16 +1541,16 @@ function yt(e = {}) {
 		applyMapTouchPatch: f
 	});
 }
-var bt = t((() => {
-	j();
+var yt = t((() => {
+	M();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/actors/GodModeCheat.js
-function xt() {
+function bt() {
 	return { getGameActor: () => Game_Actor };
 }
-function St(e = {}) {
-	let t = Object.assign(xt(), e), n = /* @__PURE__ */ new WeakMap(), r = [];
+function xt(e = {}) {
+	let t = Object.assign(bt(), e), n = /* @__PURE__ */ new WeakMap(), r = [];
 	function i() {
 		return {
 			godMode: !1,
@@ -1618,10 +1618,10 @@ function St(e = {}) {
 		toggleGodMode: d
 	});
 }
-var Ct = t((() => {}));
+var St = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/persistence/PersistenceCheat.js
-function wt() {
+function Ct() {
 	return {
 		getGameSystemPrototype: () => typeof Game_System > "u" ? null : Game_System.prototype,
 		getWindowMenuCommand: () => typeof Window_MenuCommand > "u" ? null : Window_MenuCommand,
@@ -1630,11 +1630,11 @@ function wt() {
 		getSceneManager: () => typeof SceneManager > "u" ? null : SceneManager,
 		getSceneSave: () => typeof Scene_Save > "u" ? null : Scene_Save,
 		getTextManager: () => typeof TextManager > "u" ? null : TextManager,
-		getAlert: () => A
+		getAlert: () => j
 	};
 }
-function Tt(e = {}) {
-	let t = Object.assign(wt(), e), n = !1, r = null, i = !1;
+function wt(e = {}) {
+	let t = Object.assign(Ct(), e), n = !1, r = null, i = !1;
 	function a(e, n) {
 		let r = t.getAlert();
 		r && typeof r[e] == "function" && r[e](n);
@@ -1699,42 +1699,42 @@ function Tt(e = {}) {
 		isForceSaveEnabled: s
 	});
 }
-var Et = t((() => {
-	j();
-})), Dt, Ot, kt, M, At = t((() => {
-	j(), bt(), Ct(), Et(), Dt = yt(), Ot = St(), kt = Tt(), M = class {
+var Tt = t((() => {
+	M();
+})), Et, Dt, Ot, N, kt = t((() => {
+	M(), yt(), St(), Tt(), Et = vt(), Dt = xt(), Ot = wt(), N = class {
 		static openFeatureFinder() {}
 		static toggleCheatModal(e = null) {}
 		static openCheatModal(e = null) {}
 		static toggleNoClip(e = !1) {
-			Dt.toggleNoClip(e);
+			Et.toggleNoClip(e);
 		}
 		static changeName(e, t) {
 			e && typeof e.setName == "function" && e.setName(t);
 		}
 		static getGodModeOnActorIds() {
-			return Ot.getGodModeOnActorIds();
+			return Dt.getGodModeOnActorIds();
 		}
 		static getGodModeData(e) {
-			return Ot.getGodModeData(e);
+			return Dt.getGodModeData(e);
 		}
 		static godModeOn(e) {
-			Ot.godModeOn(e);
+			Dt.godModeOn(e);
 		}
 		static godModeOff(e) {
-			Ot.godModeOff(e);
+			Dt.godModeOff(e);
 		}
 		static toggleGodMode(e) {
-			Ot.toggleGodMode(e);
+			Dt.toggleGodMode(e);
 		}
 		static isGodMode(e) {
-			return Ot.isGodMode(e);
+			return Dt.isGodMode(e);
 		}
 		static forceEnableSave(e) {
-			kt.forceEnableSave(e);
+			Ot.forceEnableSave(e);
 		}
 		static isForceSaveEnabled() {
-			return kt.isForceSaveEnabled();
+			return Ot.isForceSaveEnabled();
 		}
 		static openConsole() {
 			try {
@@ -1744,34 +1744,34 @@ var Et = t((() => {
 					e && e.Window && e.Window.get().showDevTools();
 				}
 			} catch (e) {
-				console.error("Failed to open console:", e), A.error("Failed to open console. Note: This only works in NW.js (PC vers).");
+				console.error("Failed to open console:", e), j.error("Failed to open console. Note: This only works in NW.js (PC vers).");
 			}
 		}
 		static openDebugMenu() {
 			try {
-				SceneManager._scene instanceof Scene_Map ? (SceneManager.push(Scene_Debug), A.success("Opening Debug Menu (F9)")) : A.error("Open Debug Menu only works on Map screen");
+				SceneManager._scene instanceof Scene_Map ? (SceneManager.push(Scene_Debug), j.success("Opening Debug Menu (F9)")) : j.error("Open Debug Menu only works on Map screen");
 			} catch (e) {
-				console.error("Failed to open Debug Menu:", e), A.error("Debug Menu not available in this game");
+				console.error("Failed to open Debug Menu:", e), j.error("Debug Menu not available in this game");
 			}
 		}
 		static toggleMouseTeleport(e) {
-			Dt.toggleMouseTeleport(e);
+			Et.toggleMouseTeleport(e);
 		}
 		static isMouseTeleportEnabled() {
-			return Dt.isMouseTeleportEnabled();
+			return Et.isMouseTeleportEnabled();
 		}
 		static toggleMouseMove(e) {
-			Dt.toggleMouseMove(e);
+			Et.toggleMouseMove(e);
 		}
 		static isMouseMoveEnabled() {
-			return Dt.isMouseMoveEnabled();
+			return Et.isMouseMoveEnabled();
 		}
 		static isMouseInputPatchEnabled() {
-			return Dt.isMouseInputPatchEnabled();
+			return Et.isMouseInputPatchEnabled();
 		}
 	};
-})), jt, Mt = t((() => {
-	j(), jt = class {
+})), At, jt = t((() => {
+	M(), At = class {
 		static gotoTitle() {
 			SceneManager.goto(Scene_Title);
 		}
@@ -1791,7 +1791,7 @@ var Et = t((() => {
 			return !!(typeof t.isSceneChanging == "function" && t.isSceneChanging() || typeof t.isCurrentSceneBusy == "function" && t.isCurrentSceneBusy());
 		}
 		static warnSceneTransitionLocked(e) {
-			A.warn(e + " is unavailable while a scene transition is running.");
+			j.warn(e + " is unavailable while a scene transition is running.");
 		}
 		static toggleSaveScene() {
 			let e = this.getCurrentScene();
@@ -1802,16 +1802,16 @@ var Et = t((() => {
 			return this.isSceneTransitionLocked() ? (this.warnSceneTransitionLocked("Load screen"), !1) : e ? (e.constructor === Scene_Load ? SceneManager.pop() : e.constructor === Scene_Save ? SceneManager.goto(Scene_Load) : SceneManager.push(Scene_Load), !0) : !1;
 		}
 		static quickSave(e = 1) {
-			$gameSystem.onBeforeSave(), DataManager.saveGame(e), A.success(`Game saved to slot ${e}`);
+			$gameSystem.onBeforeSave(), DataManager.saveGame(e), j.success(`Game saved to slot ${e}`);
 		}
 		static quickLoad(e = 1) {
-			DataManager.loadGame(e), SceneManager.goto(Scene_Map), A.success(`Game loaded from slot ${e}`);
+			DataManager.loadGame(e), SceneManager.goto(Scene_Map), j.success(`Game loaded from slot ${e}`);
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/SpeedCheat.js
-async function Nt(e, t, n) {
+async function Mt(e, t, n) {
 	let r = 0, i = setInterval(() => {
 		try {
 			++r, e();
@@ -1821,11 +1821,11 @@ async function Nt(e, t, n) {
 		clearInterval(i);
 	}, t);
 }
-function Pt() {
-	[P.__readSettings, N.__readSettings].forEach((e) => Nt(e, 500, 100));
+function Nt() {
+	[F.__readSettings, P.__readSettings].forEach((e) => Mt(e, 500, 100));
 }
-var N, P, Ft, It = t((() => {
-	C(), d(), N = class e {
+var P, F, Pt, Ft = t((() => {
+	w(), d(), P = class e {
 		static sceneOptions() {
 			return this._sceneOptions || (this._sceneOptions = {
 				all() {
@@ -1869,18 +1869,18 @@ var N, P, Ft, It = t((() => {
 		}
 		static __writeSettings(t, n) {
 			let r = e.sceneOptions(), i = Object.keys(e.sceneOptions()).find((e) => r[e] === n);
-			new ze(`./${s()}/cheat-settings/gameSpeed.json`).setItem("data", JSON.stringify({
+			new S(`./${s()}/cheat-settings/gameSpeed.json`).setItem("data", JSON.stringify({
 				rate: t,
 				sceneOption: i
 			}));
 		}
 		static __readSettings() {
-			let t = new ze(`./${s()}/cheat-settings/gameSpeed.json`).getItem("data");
+			let t = new S(`./${s()}/cheat-settings/gameSpeed.json`).getItem("data");
 			if (!t) return;
 			let n = JSON.parse(t);
 			e.setGameSpeed(n.rate, e.sceneOptions()[n.sceneOption]);
 		}
-	}, P = class e {
+	}, F = class e {
 		static getPlayer() {
 			return typeof $gamePlayer > "u" || !$gamePlayer || typeof $gamePlayer.setMoveSpeed != "function" ? null : $gamePlayer;
 		}
@@ -1914,18 +1914,18 @@ var N, P, Ft, It = t((() => {
 			} }));
 		}
 		static __writeSettings(e, t) {
-			new ze(`./${s()}/cheat-settings/speed.json`).setItem("data", JSON.stringify({
+			new S(`./${s()}/cheat-settings/speed.json`).setItem("data", JSON.stringify({
 				speed: e,
 				fixed: t
 			}));
 		}
 		static __readSettings() {
-			let t = new ze(`./${s()}/cheat-settings/speed.json`).getItem("data");
+			let t = new S(`./${s()}/cheat-settings/speed.json`).getItem("data");
 			if (!t) return;
 			let n = JSON.parse(t);
 			n.fixed && e.setSpeed(n.speed, n.fixed);
 		}
-	}, P.fixedSpeed = null, P.origin_Game_Player_update = null, Ft = class e {
+	}, F.fixedSpeed = null, F.origin_Game_Player_update = null, Pt = class e {
 		static initialize() {
 			this.skip = !1;
 			let t = Window_Message.prototype.updateShowFast;
@@ -1950,37 +1950,164 @@ var N, P, Ft, It = t((() => {
 		}
 		static startSkip(e) {
 			e === 1 ? this.gameSpeedBackup = null : (this.gameSpeedBackup = {
-				rate: N.getRate(),
-				sceneOption: N.getSceneOption()
-			}, N.setGameSpeed(e, N.sceneOptions().all)), this.skip = !0;
+				rate: P.getRate(),
+				sceneOption: P.getSceneOption()
+			}, P.setGameSpeed(e, P.sceneOptions().all)), this.skip = !0;
 		}
 		static stopSkip() {
-			this.gameSpeedBackup && (N.setGameSpeed(this.gameSpeedBackup.rate, this.gameSpeedBackup.sceneOption), this.gameSpeedBackup = null), this.skip = !1;
+			this.gameSpeedBackup && (P.setGameSpeed(this.gameSpeedBackup.rate, this.gameSpeedBackup.sceneOption), this.gameSpeedBackup = null), this.skip = !1;
 		}
-	}, Pt();
+	}, Nt();
+})), It, Lt = t((() => {
+	w(), d(), Ft(), It = class e {
+		constructor(e, t) {
+			let n = t || {};
+			this.game = e || null, this.delay = Number.isFinite(n.delay) ? Number(n.delay) : 200, this.rate = Number.isFinite(n.rate) ? Number(n.rate) : 2, this.speed = n.speed || P, this.storage = n.storage || null, this.enabled = !0, this._attached = !1, this._ctrlDown = !1, this._suspended = !1, this._active = !1, this._backup = null, this._boostRate = 0, this._boostSceneOption = null, this._timer = null, this._otherKeysDown = /* @__PURE__ */ new Set(), this._onKeyDown = this._handleKeyDown.bind(this), this._onKeyUp = this._handleKeyUp.bind(this), this._onBlur = this._handleBlur.bind(this);
+		}
+		static initialize(t, n) {
+			let r = t || (typeof window < "u" ? window : null);
+			if (!r) return null;
+			if (r.__cheatHoldSpeedBoost) return r.__cheatHoldSpeedBoost;
+			let i = new e(r, n);
+			return r.__cheatHoldSpeedBoost = i, i.attach(), i.readSettingsWithRetry(), i;
+		}
+		static isEnabled(e) {
+			let t = e || (typeof window < "u" ? window : null), n = t && t.__cheatHoldSpeedBoost;
+			return !n || n.isEnabled();
+		}
+		static setEnabled(t, n) {
+			let r = n || (typeof window < "u" ? window : null);
+			if (!r) return !!t;
+			let i = r.__cheatHoldSpeedBoost || e.initialize(r);
+			return i ? i.setEnabled(t) : !!t;
+		}
+		attach() {
+			this._attached || !this.game || typeof this.game.addEventListener != "function" || (this.game.addEventListener("keydown", this._onKeyDown, !0), this.game.addEventListener("keyup", this._onKeyUp, !0), this.game.addEventListener("blur", this._onBlur), this._attached = !0);
+		}
+		detach() {
+			!this._attached || !this.game || (this.game.removeEventListener("keydown", this._onKeyDown, !0), this.game.removeEventListener("keyup", this._onKeyUp, !0), this.game.removeEventListener("blur", this._onBlur), this._attached = !1, this._cancelPress());
+		}
+		isEnabled() {
+			return this.enabled;
+		}
+		setEnabled(e) {
+			return this.enabled = !!e, this.enabled || this._cancelPress(), this.writeSettings(), this.enabled;
+		}
+		readSettings() {
+			let e = (this.storage || this._createStorage()).getItem("data");
+			if (!e) return this.enabled;
+			let t = JSON.parse(e);
+			return t && typeof t.enabled == "boolean" && (this.enabled = t.enabled), this.enabled || this._cancelPress(), this.enabled;
+		}
+		readSettingsWithRetry(e) {
+			let t = typeof e == "number" ? e : 0;
+			try {
+				this.readSettings();
+			} catch (e) {
+				if (t >= 20) {
+					console.warn("[HoldSpeedBoost] Failed to read settings", e);
+					return;
+				}
+				let n = this;
+				setTimeout(function() {
+					n.readSettingsWithRetry(t + 1);
+				}, 500);
+			}
+		}
+		writeSettings() {
+			try {
+				(this.storage || this._createStorage()).setItem("data", JSON.stringify({ enabled: this.enabled }));
+			} catch (e) {
+				console.warn("[HoldSpeedBoost] Failed to write settings", e);
+			}
+		}
+		_handleKeyDown(e) {
+			if (!e) return;
+			let t = Number(e.keyCode);
+			if (t === 17) {
+				if (e.location === 2 || e.repeat || this._ctrlDown) return;
+				this._ctrlDown = !0, this._suspended = this._otherKeysDown.size > 0, this._schedule();
+				return;
+			}
+			t > 0 && this._otherKeysDown.add(t), this._ctrlDown && (this._suspended = !0, this._cancelPending(), this._active && this._deactivate());
+		}
+		_handleKeyUp(e) {
+			if (!e) return;
+			let t = Number(e.keyCode);
+			if (t === 17) {
+				if (e.location === 2 || !this._ctrlDown) return;
+				this._ctrlDown = !1, this._suspended = !1, this._cancelPending(), this._active && this._deactivate();
+				return;
+			}
+			t > 0 && this._otherKeysDown.delete(t);
+		}
+		_handleBlur() {
+			this._ctrlDown = !1, this._suspended = !1, this._otherKeysDown.clear(), this._cancelPending(), this._active && this._deactivate();
+		}
+		_schedule() {
+			if (this._cancelPending(), !this.enabled || !this._ctrlDown || this._suspended || this._active) return;
+			if (this._otherKeysDown.size > 0) {
+				this._suspended = !0;
+				return;
+			}
+			let e = this;
+			this._timer = setTimeout(function() {
+				e._timer = null, !(!e.enabled || !e._ctrlDown || e._suspended || e._active) && e._activate();
+			}, this.delay);
+		}
+		_cancelPending() {
+			this._timer !== null && (clearTimeout(this._timer), this._timer = null);
+		}
+		_cancelPress() {
+			this._ctrlDown = !1, this._suspended = !1, this._otherKeysDown.clear(), this._cancelPending(), this._active && this._deactivate();
+		}
+		_activate() {
+			try {
+				let e = {
+					rate: this.speed.getRate(),
+					sceneOption: this.speed.getSceneOption()
+				}, t = Number(e.rate), n = Math.max(this.rate, Number.isFinite(t) ? t : 1);
+				this._backup = e, this._boostRate = n, this._boostSceneOption = this.speed.sceneOptions().all, this._active = !0, this.speed.setGameSpeed(n, this._boostSceneOption);
+			} catch (e) {
+				this._backup = null, this._boostRate = 0, this._boostSceneOption = null, this._active = !1, console.warn("[HoldSpeedBoost] Could not apply the speed boost", e);
+			}
+		}
+		_deactivate() {
+			let e = this._backup;
+			if (this._backup = null, this._active = !1, e) try {
+				if (this.speed.getRate() !== this._boostRate || this.speed.getSceneOption() !== this._boostSceneOption) return;
+				this.speed.setGameSpeed(e.rate, e.sceneOption);
+			} catch (e) {
+				console.warn("[HoldSpeedBoost] Could not restore game speed", e);
+			}
+		}
+		_createStorage() {
+			return new S("./" + s() + "/cheat-settings/hold-speed-boost.json");
+		}
+	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/PanelGameState.js
-function Lt(e) {
+function Rt(e) {
 	return $gameParty.members().find((t) => t._actorId === e) || null;
 }
-function Rt(e) {
+function zt(e) {
 	let t = [], n = e, r = Array.isArray(n._paramPlus) ? n._paramPlus.length : 0;
 	for (let e = 0; e < r; e++) t.push(n.param(e));
 	return t;
 }
-function zt(e) {
+function Bt(e) {
 	return String(e || "").trim().toLowerCase();
 }
-function Bt(e, t) {
-	let n = zt(e);
+function Vt(e, t) {
+	let n = Bt(e);
 	return !n || t.some((e) => String(e || "").toLowerCase().includes(n));
 }
-function F(e, t = {}) {
+function I(e, t = {}) {
 	let { fallback: n = 0, integer: r = !1, min: i = -Infinity, max: a = Infinity } = t, o = Number(e);
 	return Number.isFinite(o) || (o = n), r && (o = Math.trunc(o)), o < i && (o = i), o > a && (o = a), o;
 }
-function Vt(e, t) {
+function Ht(e, t) {
 	if (!e || !t) return 0;
 	let n = 0;
 	for (let r of Object.keys(t)) {
@@ -1989,21 +2116,21 @@ function Vt(e, t) {
 	}
 	return n;
 }
-function I(e, t) {
+function L(e, t) {
 	let n = t();
 	return e && typeof e.initializeVariables == "function" && e.initializeVariables(), n;
 }
-async function Ht(e, t) {
+async function Ut(e, t) {
 	typeof t == "function" && t(), e && typeof e.initializeVariables == "function" && await e.initializeVariables();
 }
-function Ut(e) {
+function Wt(e) {
 	return JSON.parse(JSON.stringify(e));
 }
-function Wt(e, t) {
+function Gt(e, t) {
 	if (!e) return [];
 	let n = e.filter(Boolean), r = e.map((e) => e ? t(e.name || "") : "");
 	return n.map((t) => {
-		let n = Gt(e, t.id).map((e) => r[e] || "");
+		let n = Kt(e, t.id).map((e) => r[e] || "");
 		return {
 			id: t.id,
 			name: r[t.id] || "",
@@ -2012,7 +2139,7 @@ function Wt(e, t) {
 		};
 	});
 }
-function Gt(e, t) {
+function Kt(e, t) {
 	let n = [], r = /* @__PURE__ */ new Set(), i = t;
 	for (; i && !r.has(i);) {
 		let t = e[i];
@@ -2021,35 +2148,36 @@ function Gt(e, t) {
 	}
 	return n.reverse();
 }
-var L = t((() => {}));
+var R = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/general/GeneralPanelState.js
-function Kt() {
+function qt() {
 	return typeof $gameParty > "u" || !$gameParty ? 0 : Number($gameParty._gold || 0);
 }
-function qt() {
+function Jt() {
 	return typeof $gamePlayer < "u" && !!$gamePlayer && typeof $gamePlayer.moveSpeed == "function" && typeof $gameParty < "u" && !!$gameParty;
 }
-function Jt() {
-	let e = typeof $gamePlayer > "u" ? null : $gamePlayer, t = N.getSceneOption(), n = t === N.sceneOptions().all;
+function Yt() {
+	let e = typeof $gamePlayer > "u" ? null : $gamePlayer, t = P.getSceneOption(), n = t === P.sceneOptions().all;
 	return {
-		gameReady: qt(),
+		gameReady: Jt(),
 		noClip: !!(e && e._through),
-		gold: Kt(),
-		moveSpeed: P.isFixed() ? P.fixedSpeed : e && typeof e.moveSpeed == "function" ? e.moveSpeed() : 4,
-		fixSpeed: P.isFixed(),
-		forceSave: M.isForceSaveEnabled(),
-		mouseMove: M.isMouseMoveEnabled(),
-		mouseTeleport: M.isMouseTeleportEnabled(),
-		gameSpeed: N.getRate(),
+		gold: qt(),
+		moveSpeed: F.isFixed() ? F.fixedSpeed : e && typeof e.moveSpeed == "function" ? e.moveSpeed() : 4,
+		fixSpeed: F.isFixed(),
+		forceSave: N.isForceSaveEnabled(),
+		mouseMove: N.isMouseMoveEnabled(),
+		mouseTeleport: N.isMouseTeleportEnabled(),
+		gameSpeed: P.getRate(),
 		applyAllForGameSpeed: n,
-		applyBattleForGameSpeed: n || t === N.sceneOptions().battle
+		applyBattleForGameSpeed: n || t === P.sceneOptions().battle,
+		holdSpeedBoost: It.isEnabled(T())
 	};
 }
-var Yt = t((() => {
-	At(), It();
-})), Xt, Zt = t((() => {
-	Xt = {
+var Xt = t((() => {
+	kt(), Ft(), Lt();
+})), Zt, Qt = t((() => {
+	D(), Zt = {
 		name: "LockFavoriteControls",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -2076,19 +2204,19 @@ var Yt = t((() => {
 		template: "<span class=\"d-inline-flex align-center cheat-lock-controls\"><v-btn icon x-small :color=\"favorite ? 'warning' : undefined\" :title=\"favorite ? 'Remove favorite' : 'Favorite (keep at top)'\" :aria-label=\"favorite ? 'Remove favorite' : 'Add to favorites'\" :aria-pressed=\"favorite ? 'true' : 'false'\" @click.stop=\"toggleFavorite\"><v-icon small>{{ favorite ? 'mdi-star' : 'mdi-star-outline' }}</v-icon></v-btn><v-btn icon x-small :color=\"locked ? 'error' : undefined\" :title=\"locked ? 'Unlock value' : 'Lock this value'\" :aria-label=\"locked ? 'Unlock value' : 'Lock this value'\" :aria-pressed=\"locked ? 'true' : 'false'\" @click.stop=\"toggleLock\"><v-icon small>{{ locked ? 'mdi-lock' : 'mdi-lock-open-outline' }}</v-icon></v-btn><v-tooltip v-if=\"error\" bottom><template v-slot:activator=\"{on}\"><v-icon small color=\"error\" v-on=\"on\">mdi-alert-circle</v-icon></template><span>{{error}}</span></v-tooltip><v-dialog v-model=\"confirmDeath\" max-width=\"360\"><v-card><v-card-title class=\"pb-0\">Lock the death state?</v-card-title><v-card-text class=\"pt-3\">Locking the death state can keep an actor dead or prevent normal recovery. Continue?</v-card-text><v-card-actions><v-btn text @click=\"confirmDeath=false\">Cancel</v-btn><v-btn text color=\"error\" @click=\"applyLock\">Lock</v-btn></v-card-actions></v-card></v-dialog></span>",
 		methods: {
 			refresh() {
-				let e = this.cheatRuntime || T();
+				let e = this.cheatRuntime || E();
 				e && this.target && (this.locked = e.locks.isLocked(this.target), this.favorite = e.locks.isFavorite(this.target));
 			},
 			toggleFavorite() {
 				try {
-					(this.cheatRuntime || T()).locks.setFavorite(this.target, !this.favorite), this.changed();
+					(this.cheatRuntime || E()).locks.setFavorite(this.target, !this.favorite), this.changed();
 				} catch (e) {
 					this.error = e.message;
 				}
 			},
 			toggleLock() {
 				try {
-					let e = this.cheatRuntime || T(), t = w(), n = this.target.kind === "state" && t.$gameActors ? t.$gameActors.actor(this.target.actorId) : null;
+					let e = this.cheatRuntime || E(), t = T(), n = this.target.kind === "state" && t.$gameActors ? t.$gameActors.actor(this.target.actorId) : null;
 					this.locked ? (e.locks.remove(this.target), this.changed()) : n && n.deathStateId && this.target.id === n.deathStateId() ? this.confirmDeath = !0 : this.applyLock();
 				} catch (e) {
 					this.error = e.message;
@@ -2097,7 +2225,7 @@ var Yt = t((() => {
 			applyLock() {
 				this.confirmDeath = !1;
 				try {
-					let e = (this.cheatRuntime || T()).locks.set(this.target, this.value);
+					let e = (this.cheatRuntime || E()).locks.set(this.target, this.value);
 					this.error = e.warning || "", this.changed();
 				} catch (e) {
 					this.error = e.message;
@@ -2108,11 +2236,11 @@ var Yt = t((() => {
 			}
 		}
 	};
-})), Qt, $t = t((() => {
-	At(), Mt(), It(), L(), Yt(), Zt(), Qt = {
+})), $t, en = t((() => {
+	kt(), jt(), Ft(), Lt(), D(), R(), Xt(), Qt(), $t = {
 		name: "GeneralPanel",
-		components: { LockFavoriteControls: Xt },
-		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Gameplay</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Changes apply to the running game immediately' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload values from game data\"\n            aria-label=\"Reload values from game data\"\n            @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use gameplay controls. Other cheat panels remain available.\n    </v-alert>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Toggles</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"no-clip\"\n                v-model=\"noClip\"\n                :disabled=\"!gameReady\"\n                label=\"No clip\"\n                hide-details\n                dense\n                @change=\"onNoClipChange\" />\n            <v-checkbox\n                v-model=\"forceSave\"\n                :disabled=\"!gameReady\"\n                label=\"Force save\"\n                hide-details\n                dense\n                @change=\"onForceSaveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-controls\"\n                v-model=\"mouseMove\"\n                :disabled=\"!gameReady\"\n                label=\"Mouse controls\"\n                hide-details\n                dense\n                @change=\"onMouseMoveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-teleport\"\n                v-model=\"mouseTeleport\"\n                :disabled=\"!gameReady\"\n                label=\"Click to teleport\"\n                hide-details\n                dense\n                @change=\"onMouseTeleportChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Gold</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                data-feature=\"gold\"\n                v-model=\"gold\"\n                :disabled=\"!gameReady\"\n                label=\"Party gold\"\n                outlined\n                dense\n                hide-details\n                class=\"cheat-field-gold\"\n                @keydown.self.stop\n                @change=\"onGoldChange\"\n                @focus=\"$event.target.select()\" />\n            <lock-favorite-controls v-if=\"gameReady\" :target=\"{kind:'gold'}\" :value=\"Number(gold)\" @change=\"initializeVariables\"/>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Speeds</div>\n\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">Move speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease move speed\" @click=\"addSpeed(-stepSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ speed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase move speed\" @click=\"addSpeed(stepSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"move-speed\"\n            v-model=\"speed\"\n            :disabled=\"!gameReady\"\n            :min=\"minSpeed\"\n            :max=\"maxSpeed\"\n            :step=\"stepSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onSpeedChange\" />\n        <v-checkbox\n            v-model=\"fixSpeed\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Keep move speed fixed\"\n            @change=\"onSpeedChange\" />\n\n        <div class=\"cheat-slider__head cheat-slider__head--spaced\">\n            <span class=\"cheat-slider__label\">Game speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease game speed\" @click=\"addGameSpeed(-stepGameSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">x{{ gameSpeed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase game speed\" @click=\"addGameSpeed(stepGameSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n                <button type=\"button\" class=\"cheat-stepper cheat-stepper--reset\" aria-label=\"Reset game speed to normal\" title=\"Reset to normal speed\" @click=\"setGameSpeed(1)\">\n                    <v-icon small>mdi-restore</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"game-speed\"\n            v-model=\"gameSpeed\"\n            :disabled=\"!gameReady\"\n            :min=\"minGameSpeed\"\n            :max=\"maxGameSpeed\"\n            :step=\"stepGameSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onGameSpeedChange\" />\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-checkbox\n                v-model=\"applyAllForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"All scenes\"\n                @change=\"onApplyAllForGameSpeedChange\" />\n            <v-checkbox\n                v-model=\"applyBattleForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"Battle scenes\"\n                @change=\"onApplyBattleForGameSpeedChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screens</div>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"toggleSaveScene\">Open Save</v-btn>\n            <v-btn small outlined @click=\"toggleLoadScene\">Open Load</v-btn>\n            <v-btn small outlined @click=\"gotoTitle\">To Title</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Developer</div>\n        <div class=\"cheat-actions\">\n            <v-btn\n                small\n                outlined\n                :disabled=\"!gameReady\"\n                title=\"Open RPG Maker Debug Menu (F9)\"\n                @click=\"openDebugMenu\">\n                Debug Menu\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                outlined\n                title=\"Open NW.js Developer Console\"\n                @click=\"openConsole\">\n                Open Console\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                color=\"primary\"\n                title=\"Pop out Cheat Engine to a separate window\"\n                @click=\"openCheatWindow\">\n                Pop Out\n            </v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
+		components: { LockFavoriteControls: Zt },
+		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Gameplay</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Changes apply to the running game immediately' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload values from game data\"\n            aria-label=\"Reload values from game data\"\n            @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use gameplay controls. Other cheat panels remain available.\n    </v-alert>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Toggles</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"no-clip\"\n                v-model=\"noClip\"\n                :disabled=\"!gameReady\"\n                label=\"No clip\"\n                hide-details\n                dense\n                @change=\"onNoClipChange\" />\n            <v-checkbox\n                v-model=\"forceSave\"\n                :disabled=\"!gameReady\"\n                label=\"Force save\"\n                hide-details\n                dense\n                @change=\"onForceSaveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-controls\"\n                v-model=\"mouseMove\"\n                :disabled=\"!gameReady\"\n                label=\"Mouse controls\"\n                hide-details\n                dense\n                @change=\"onMouseMoveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-teleport\"\n                v-model=\"mouseTeleport\"\n                :disabled=\"!gameReady\"\n                label=\"Click to teleport\"\n                hide-details\n                dense\n                @change=\"onMouseTeleportChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Gold</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                data-feature=\"gold\"\n                v-model=\"gold\"\n                :disabled=\"!gameReady\"\n                label=\"Party gold\"\n                outlined\n                dense\n                hide-details\n                class=\"cheat-field-gold\"\n                @keydown.self.stop\n                @change=\"onGoldChange\"\n                @focus=\"$event.target.select()\" />\n            <lock-favorite-controls v-if=\"gameReady\" :target=\"{kind:'gold'}\" :value=\"Number(gold)\" @change=\"initializeVariables\"/>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Speeds</div>\n\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">Move speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease move speed\" @click=\"addSpeed(-stepSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ speed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase move speed\" @click=\"addSpeed(stepSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"move-speed\"\n            v-model=\"speed\"\n            :disabled=\"!gameReady\"\n            :min=\"minSpeed\"\n            :max=\"maxSpeed\"\n            :step=\"stepSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onSpeedChange\" />\n        <v-checkbox\n            v-model=\"fixSpeed\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Keep move speed fixed\"\n            @change=\"onSpeedChange\" />\n\n        <div class=\"cheat-slider__head cheat-slider__head--spaced\">\n            <span class=\"cheat-slider__label\">Game speed</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Decrease game speed\" @click=\"addGameSpeed(-stepGameSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">x{{ gameSpeed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" aria-label=\"Increase game speed\" @click=\"addGameSpeed(stepGameSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n                <button type=\"button\" class=\"cheat-stepper cheat-stepper--reset\" aria-label=\"Reset game speed to normal\" title=\"Reset to normal speed\" @click=\"setGameSpeed(1)\">\n                    <v-icon small>mdi-restore</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"game-speed\"\n            v-model=\"gameSpeed\"\n            :disabled=\"!gameReady\"\n            :min=\"minGameSpeed\"\n            :max=\"maxGameSpeed\"\n            :step=\"stepGameSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onGameSpeedChange\" />\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-checkbox\n                v-model=\"applyAllForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"All scenes\"\n                @change=\"onApplyAllForGameSpeedChange\" />\n            <v-checkbox\n                v-model=\"applyBattleForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                label=\"Battle scenes\"\n                @change=\"onApplyBattleForGameSpeedChange\" />\n        </div>\n        <v-checkbox\n            data-feature=\"hold-speed-boost\"\n            v-model=\"holdSpeedBoost\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            label=\"Hold left Ctrl for x2 speed\"\n            @change=\"onHoldSpeedBoostChange\" />\n        <div class=\"caption cheat-muted\">Releasing Ctrl restores the previous game speed. Other keys cancel the boost.</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screens</div>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"toggleSaveScene\">Open Save</v-btn>\n            <v-btn small outlined @click=\"toggleLoadScene\">Open Load</v-btn>\n            <v-btn small outlined @click=\"gotoTitle\">To Title</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Developer</div>\n        <div class=\"cheat-actions\">\n            <v-btn\n                small\n                outlined\n                :disabled=\"!gameReady\"\n                title=\"Open RPG Maker Debug Menu (F9)\"\n                @click=\"openDebugMenu\">\n                Debug Menu\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                outlined\n                title=\"Open NW.js Developer Console\"\n                @click=\"openConsole\">\n                Open Console\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                color=\"primary\"\n                title=\"Pop out Cheat Engine to a separate window\"\n                @click=\"openCheatWindow\">\n                Pop Out\n            </v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
 		data() {
 			return {
 				gameReady: !1,
@@ -2130,6 +2258,7 @@ var Yt = t((() => {
 				stepGameSpeed: .1,
 				applyAllForGameSpeed: !1,
 				applyBattleForGameSpeed: !1,
+				holdSpeedBoost: !0,
 				forceSave: !1,
 				mouseMove: !1,
 				mouseTeleport: !1,
@@ -2141,7 +2270,7 @@ var Yt = t((() => {
 		},
 		mounted() {
 			this._sessionCheck = setInterval(() => {
-				qt() !== this.gameReady && this.initializeVariables();
+				Jt() !== this.gameReady && this.initializeVariables();
 			}, 500), window.addEventListener("cheat-move-speed-change", this.initializeVariables), window.addEventListener("cheat-game-speed-change", this.initializeVariables);
 		},
 		beforeDestroy() {
@@ -2149,64 +2278,67 @@ var Yt = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				let { moveSpeed: e, ...t } = Jt();
-				Vt(this, {
+				let { moveSpeed: e, ...t } = Yt();
+				Ht(this, {
 					...t,
 					speed: e
 				});
 			},
 			runGameMutation(e) {
-				if (!qt()) {
+				if (!Jt()) {
 					this.initializeVariables();
 					return;
 				}
-				return I(this, e);
+				return L(this, e);
 			},
 			onNoClipChange() {
 				this.runGameMutation(() => {
-					M.toggleNoClip();
+					N.toggleNoClip();
 				});
 			},
 			onSpeedChange() {
 				this.runGameMutation(() => {
-					P.setSpeed(this.speed, this.fixSpeed), P.__writeSettings(this.speed, this.fixSpeed);
+					F.setSpeed(this.speed, this.fixSpeed), F.__writeSettings(this.speed, this.fixSpeed);
 				});
 			},
 			addSpeed(e) {
 				this.speed = Math.min(Math.max(this.speed + e, this.minSpeed), this.maxSpeed), this.onSpeedChange();
 			},
 			onGoldChange() {
-				if (!qt()) {
+				if (!Jt()) {
 					this.initializeVariables();
 					return;
 				}
-				this.gold = F(this.gold, {
-					fallback: Kt(),
+				this.gold = I(this.gold, {
+					fallback: qt(),
 					integer: !0,
 					min: 0
 				});
-				let e = Kt(), t = this.gold - e;
-				t < 0 ? $gameParty.loseGold(-t) : t > 0 && $gameParty.gainGold(t), I(this, () => {
-					this.gold = Kt();
+				let e = qt(), t = this.gold - e;
+				t < 0 ? $gameParty.loseGold(-t) : t > 0 && $gameParty.gainGold(t), L(this, () => {
+					this.gold = qt();
 				});
 			},
 			gotoTitle() {
-				jt.gotoTitle();
+				At.gotoTitle();
 			},
 			toggleSaveScene() {
-				this.runGameMutation(() => jt.toggleSaveScene());
+				this.runGameMutation(() => At.toggleSaveScene());
 			},
 			toggleLoadScene() {
-				jt.toggleLoadScene();
+				At.toggleLoadScene();
 			},
 			onGameSpeedChange() {
 				let e = null;
-				this.applyAllForGameSpeed ? e = N.sceneOptions().all : this.applyBattleForGameSpeed && (e = N.sceneOptions().battle), this.runGameMutation(() => {
-					N.setGameSpeed(this.gameSpeed, e), N.__writeSettings(this.gameSpeed, e);
+				this.applyAllForGameSpeed ? e = P.sceneOptions().all : this.applyBattleForGameSpeed && (e = P.sceneOptions().battle), this.runGameMutation(() => {
+					P.setGameSpeed(this.gameSpeed, e), P.__writeSettings(this.gameSpeed, e);
 				});
 			},
 			addGameSpeed(e) {
 				this.gameSpeed = Math.min(Math.max(this.gameSpeed + e, this.minGameSpeed), this.maxGameSpeed), this.onGameSpeedChange();
+			},
+			onHoldSpeedBoostChange() {
+				this.holdSpeedBoost = It.setEnabled(this.holdSpeedBoost, T());
 			},
 			setGameSpeed(e) {
 				this.gameSpeed = 1, this.onGameSpeedChange();
@@ -2220,60 +2352,60 @@ var Yt = t((() => {
 			},
 			onForceSaveChange() {
 				this.runGameMutation(() => {
-					M.forceEnableSave(this.forceSave);
+					N.forceEnableSave(this.forceSave);
 				});
 			},
 			openConsole() {
-				M.openConsole();
+				N.openConsole();
 			},
 			onMouseTeleportChange() {
 				this.runGameMutation(() => {
-					M.toggleMouseTeleport(this.mouseTeleport), this.mouseMove = M.isMouseMoveEnabled();
+					N.toggleMouseTeleport(this.mouseTeleport), this.mouseMove = N.isMouseMoveEnabled();
 				});
 			},
 			onMouseMoveChange() {
 				this.runGameMutation(() => {
-					M.toggleMouseMove(this.mouseMove), this.mouseTeleport = M.isMouseTeleportEnabled();
+					N.toggleMouseMove(this.mouseMove), this.mouseTeleport = N.isMouseTeleportEnabled();
 				});
 			},
 			openDebugMenu() {
-				this.runGameMutation(() => M.openDebugMenu());
+				this.runGameMutation(() => N.openDebugMenu());
 			},
 			openCheatWindow() {
-				M.openCheatWindow();
+				N.openCheatWindow();
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/actors/ActorPanelState.js
-function en(e) {
+function tn(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function tn(e) {
+function nn(e) {
 	try {
 		if (typeof $gameActors < "u" && $gameActors) return $gameActors.actor(e);
 	} catch (e) {}
 	return null;
 }
-function nn(e) {
-	var t = en("$dataSkills")[e];
+function rn(e) {
+	var t = tn("$dataSkills")[e];
 	return t && t.name ? t.name : "Skill " + e;
 }
-function rn(e) {
-	var t = en("$dataStates")[e];
+function an(e) {
+	var t = tn("$dataStates")[e];
 	return t && t.name ? t.name : "State " + e;
 }
-function an(e) {
-	var t = en("$dataClasses")[e];
+function on(e) {
+	var t = tn("$dataClasses")[e];
 	return t && t.name ? t.name : "Class " + e;
 }
-function on(e) {
-	var t = tn(e);
+function sn(e) {
+	var t = nn(e);
 	if (!t) return null;
 	var n = t, r = "";
 	try {
@@ -2300,7 +2432,7 @@ function on(e) {
 			var u = c[l];
 			u && typeof u.id == "number" && s.push({
 				id: u.id,
-				name: u.name || nn(u.id)
+				name: u.name || rn(u.id)
 			});
 		}
 	} catch (e) {
@@ -2312,7 +2444,7 @@ function on(e) {
 			var m = f[p];
 			m && typeof m.id == "number" && d.push({
 				id: m.id,
-				name: m.name || rn(m.id)
+				name: m.name || an(m.id)
 			});
 		}
 	} catch (e) {
@@ -2342,16 +2474,16 @@ function on(e) {
 		tp: _,
 		mhp: v,
 		mmp: y,
-		param: Rt(t),
-		godMode: M.isGodMode(t),
+		param: zt(t),
+		godMode: N.isGodMode(t),
 		learnedSkills: s,
 		activeStates: d
 	};
 }
-function R(e) {
-	return tn(e);
+function z(e) {
+	return nn(e);
 }
-function sn() {
+function cn() {
 	var e = {}, t = {}, n = 0;
 	try {
 		for (var r = $gameParty.allMembers() || [], i = 0; i < r.length; i++) e[r[i].actorId()] = !0;
@@ -2369,10 +2501,10 @@ function sn() {
 	} catch (e) {
 		n = 0;
 	}
-	for (var c = [], l = en("$dataActors"), u = 1; u < l.length; u++) {
+	for (var c = [], l = tn("$dataActors"), u = 1; u < l.length; u++) {
 		var d = l[u];
 		if (!(!d || !d.name)) {
-			var f = tn(u), p = {
+			var f = nn(u), p = {
 				id: u,
 				name: d.name,
 				nickname: "",
@@ -2405,8 +2537,8 @@ function sn() {
 				} catch (e) {
 					p.classId = 0;
 				}
-				p.className = an(p.classId);
-			} else d.classId && (p.classId = d.classId, p.className = an(d.classId));
+				p.className = on(p.classId);
+			} else d.classId && (p.classId = d.classId, p.className = on(d.classId));
 			c.push(p);
 		}
 	}
@@ -2425,21 +2557,21 @@ function sn() {
 			"LUK"
 		];
 	}
-	for (var g = [], _ = en("$dataClasses"), v = 1; v < _.length; v++) {
+	for (var g = [], _ = tn("$dataClasses"), v = 1; v < _.length; v++) {
 		var y = _[v];
 		y && y.name && g.push({
 			id: y.id || v,
 			name: y.name
 		});
 	}
-	for (var b = [], ee = en("$dataSkills"), te = 1; te < ee.length; te++) {
+	for (var b = [], ee = tn("$dataSkills"), te = 1; te < ee.length; te++) {
 		var ne = ee[te];
 		ne && ne.name && b.push({
 			id: ne.id || te,
 			name: ne.name
 		});
 	}
-	for (var re = [], ie = en("$dataStates"), ae = 1; ae < ie.length; ae++) {
+	for (var re = [], ie = tn("$dataStates"), ae = 1; ae < ie.length; ae++) {
 		var x = ie[ae];
 		x && x.name && re.push({
 			id: x.id || ae,
@@ -2454,25 +2586,25 @@ function sn() {
 		allStates: re
 	};
 }
-function cn(e, t) {
-	var n = tn(e);
-	n && M.changeName(n, t);
-}
 function ln(e, t) {
-	var n = tn(e);
+	var n = nn(e);
+	n && N.changeName(n, t);
+}
+function un(e, t) {
+	var n = nn(e);
 	if (n) try {
 		n.setNickname(t);
 	} catch (e) {}
 }
-var un = t((() => {
-	At(), L();
+var dn = t((() => {
+	kt(), R();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/DatabaseDetails.js
-function dn(e) {
-	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || vn;
+function fn(e) {
+	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || yn;
 }
-function fn(e, t) {
+function pn(e, t) {
 	let n = e.$dataSystem || {}, r = "#" + t.dataId, i = {
 		13: "$dataStates",
 		14: "$dataStates",
@@ -2481,9 +2613,9 @@ function fn(e, t) {
 		44: "$dataSkills"
 	}[t.code];
 	if (i) r = e[i] && e[i][t.dataId] ? e[i][t.dataId].name : r;
-	else if ([12, 21].includes(t.code)) r = dn(e)[t.dataId] || r;
-	else if (t.code === 22) r = yn[t.dataId] || r;
-	else if (t.code === 23) r = bn[t.dataId] || r;
+	else if ([12, 21].includes(t.code)) r = fn(e)[t.dataId] || r;
+	else if (t.code === 22) r = bn[t.dataId] || r;
+	else if (t.code === 23) r = xn[t.dataId] || r;
 	else {
 		let e = {
 			11: "elements",
@@ -2507,20 +2639,20 @@ function fn(e, t) {
 		32,
 		61
 	].includes(t.code);
-	return (gn[t.code] || "Trait " + t.code) + ": " + r + " = " + (a ? xn(t.value) : t.value);
+	return (_n[t.code] || "Trait " + t.code) + ": " + r + " = " + (a ? Sn(t.value) : t.value);
 }
-function pn(e, t) {
+function mn(e, t) {
 	let n = "";
-	return n = [11, 12].includes(t.code) ? xn(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? "Normal attack states" : "#" + t.dataId) + " " + xn(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
+	return n = [11, 12].includes(t.code) ? Sn(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? "Normal attack states" : "#" + t.dataId) + " " + Sn(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
 		31,
 		32,
 		33,
 		34,
 		42
-	].includes(t.code) ? (dn(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (_n[t.code] || "Effect " + t.code) + ": " + n;
+	].includes(t.code) ? (fn(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (vn[t.code] || "Effect " + t.code) + ": " + n;
 }
-function mn(e, t, n) {
-	let r = Object.prototype.hasOwnProperty.call(hn, t) ? e[hn[t]] : null, i = r && r[n];
+function hn(e, t, n) {
+	let r = Object.prototype.hasOwnProperty.call(gn, t) ? e[gn[t]] : null, i = r && r[n];
 	if (!i) return null;
 	let a = [], o = (e, t) => {
 		t.length && a.push({
@@ -2533,13 +2665,13 @@ function mn(e, t, n) {
 		"weapon",
 		"armor"
 	].includes(t) && typeof i.price == "number" && o("Price", [i.price + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")]), Array.isArray(i.params) && o("Parameters", i.params.map((t, n) => {
-		let r = dn(e)[n] || vn[n];
+		let r = fn(e)[n] || yn[n];
 		return Array.isArray(t) ? r + ": Lv1 " + t[1] + " / Lv" + (t.length - 1) + " " + t[t.length - 1] : r + ": " + t;
 	})), t === "skill" && (o("Skill", ["MP " + (i.mpCost || 0) + " / TP " + (i.tpCost || 0), "Success " + i.successRate + "% / Repeats " + (i.repeats || 1)]), i.damage && i.damage.type && o("Damage", [
 		"Type " + i.damage.type + " / Element " + (e.$dataSystem && e.$dataSystem.elements && e.$dataSystem.elements[i.damage.elementId] || i.damage.elementId),
 		"Formula: " + i.damage.formula,
 		"Variance " + i.damage.variance + "%"
-	])), i.expParams && o("EXP Curve", ["Base " + i.expParams[0] + ", Extra " + i.expParams[1] + ", Acceleration " + i.expParams[2] + "/" + i.expParams[3]]), i.learnings && o("Level-up Skills", i.learnings.map((t) => "Lv" + t.level + ": " + (e.$dataSkills && e.$dataSkills[t.skillId] ? e.$dataSkills[t.skillId].name : "#" + t.skillId))), i.traits && o("Traits", i.traits.map((t) => fn(e, t))), i.effects && o("Effects", i.effects.map((t) => pn(e, t))), t === "enemy" && (o("Base Rewards", ["EXP " + (i.exp || 0), "Gold " + (i.gold || 0)]), o("Base Drops", (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
+	])), i.expParams && o("EXP Curve", ["Base " + i.expParams[0] + ", Extra " + i.expParams[1] + ", Acceleration " + i.expParams[2] + "/" + i.expParams[3]]), i.learnings && o("Level-up Skills", i.learnings.map((t) => "Lv" + t.level + ": " + (e.$dataSkills && e.$dataSkills[t.skillId] ? e.$dataSkills[t.skillId].name : "#" + t.skillId))), i.traits && o("Traits", i.traits.map((t) => pn(e, t))), i.effects && o("Effects", i.effects.map((t) => mn(e, t))), t === "enemy" && (o("Base Rewards", ["EXP " + (i.exp || 0), "Gold " + (i.gold || 0)]), o("Base Drops", (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
 		let n = {
 			1: e.$dataItems,
 			2: e.$dataWeapons,
@@ -2554,8 +2686,8 @@ function mn(e, t, n) {
 		sections: a
 	};
 }
-var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
-	hn = {
+var gn, _n, vn, yn, bn, xn, Sn, Cn = t((() => {
+	gn = {
 		item: "$dataItems",
 		weapon: "$dataWeapons",
 		armor: "$dataArmors",
@@ -2563,7 +2695,7 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		class: "$dataClasses",
 		state: "$dataStates",
 		enemy: "$dataEnemies"
-	}, gn = {
+	}, _n = {
 		11: "Element Rate",
 		12: "Debuff Rate",
 		13: "State Rate",
@@ -2588,7 +2720,7 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		62: "Special Flag",
 		63: "Collapse Type",
 		64: "Party Ability"
-	}, _n = {
+	}, vn = {
 		11: "Recover HP",
 		12: "Recover MP",
 		13: "Gain TP",
@@ -2602,7 +2734,7 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		42: "Grow Parameter",
 		43: "Learn Skill",
 		44: "Common Event"
-	}, vn = [
+	}, yn = [
 		"Max HP",
 		"Max MP",
 		"Attack",
@@ -2611,7 +2743,7 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		"Magic Defense",
 		"Agility",
 		"Luck"
-	], yn = [
+	], bn = [
 		"Hit",
 		"Evasion",
 		"Critical",
@@ -2622,7 +2754,7 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		"HP Regen",
 		"MP Regen",
 		"TP Regen"
-	], bn = [
+	], xn = [
 		"Target Rate",
 		"Guard",
 		"Recovery",
@@ -2633,27 +2765,27 @@ var hn, gn, _n, vn, yn, bn, xn, Sn = t((() => {
 		"Magic Damage",
 		"Floor Damage",
 		"EXP Rate"
-	], xn = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
+	], Sn = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/RecordNavigation.js
-function Cn(e, t) {
+function wn(e, t) {
 	let n = t || window;
 	!Number.isInteger(Number(e)) || Number(e) < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-actor", { detail: Number(e) }));
 }
-function wn(e, t, n) {
+function Tn(e, t, n) {
 	let r = n || window;
 	[e, t].every((e) => Number.isInteger(e) && e > 0) && r.dispatchEvent(new r.CustomEvent("cheat-navigate-event", { detail: {
 		mapId: e,
 		eventId: t
 	} }));
 }
-function Tn(e, t) {
+function En(e, t) {
 	let n = t || window;
 	!e || !Number.isInteger(e.mapId) || e.mapId < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-map", { detail: e }));
 }
-var En = t((() => {})), z, B = t((() => {
-	E(), En(), z = {
+var Dn = t((() => {})), B, V = t((() => {
+	D(), Dn(), B = {
 		name: "GameAsset",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -2675,7 +2807,7 @@ var En = t((() => {})), z, B = t((() => {
 		},
 		computed: {
 			asset() {
-				let e = this.cheatRuntime || T();
+				let e = this.cheatRuntime || E();
 				return this.descriptor || e && e.assets.describe(this.kind, this.recordId);
 			},
 			actorId() {
@@ -2699,23 +2831,23 @@ var En = t((() => {})), z, B = t((() => {
 		},
 		methods: {
 			openActor(e) {
-				this.actorId && (e && e.stopPropagation(), Cn(this.actorId));
+				this.actorId && (e && e.stopPropagation(), wn(this.actorId));
 			},
 			async draw() {
 				var e = this;
 				let t = {};
 				if (e._request = t, e.ready = !1, !e._visible) return;
-				let n = e.cheatRuntime || T();
+				let n = e.cheatRuntime || E();
 				if (!n || !e.$refs.image) return;
 				let r = () => e._request === t, i = await n.assets.paint(e.$refs.image, e.asset, r);
 				!i && e.asset && e.asset.actorId && r() && (i = await n.assets.paint(e.$refs.image, n.assets.describe("actorSprite", e.asset.actorId), r)), r() && (e.ready = i);
 			}
 		}
 	};
-})), Dn, On = t((() => {
-	E(), Sn(), B(), Dn = {
+})), On, kn = t((() => {
+	D(), Cn(), V(), On = {
 		name: "DatabaseTooltip",
-		components: { GameAsset: z },
+		components: { GameAsset: B },
 		props: {
 			kind: String,
 			recordId: Number,
@@ -2729,7 +2861,7 @@ var En = t((() => {})), z, B = t((() => {
 		},
 		watch: { open(e) {
 			if (e) try {
-				this.details = mn(w(), this.kind, this.recordId);
+				this.details = hn(T(), this.kind, this.recordId);
 			} catch (e) {
 				this.details = null;
 			}
@@ -2739,13 +2871,10 @@ var En = t((() => {})), z, B = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/locks/LockPanelState.js
-function kn(e = T()) {
-	return e ? e.locks.list() : [];
-}
-function An(e, t, n = T()) {
+function An(e, t, n = E()) {
 	return n ? n.locks.sortFavorites(e, t) : e;
 }
-function jn(e, t, n, r, i = T()) {
+function jn(e, t, n, r, i = E()) {
 	let a = e.slice();
 	return t && t.length && a.sort((e, r) => {
 		for (let i = 0; i < t.length; i++) {
@@ -2759,7 +2888,7 @@ function jn(e, t, n, r, i = T()) {
 	}), An(a, r, i);
 }
 var Mn = t((() => {
-	E();
+	D();
 })), Nn, Pn = t((() => {
 	Nn = {
 		name: "VirtualList",
@@ -2973,7 +3102,7 @@ function Ln(e, t, n, r) {
 	return e.$gameSwitches.setValue(t, n), !!e.$gameSwitches.value(t);
 }
 var Rn = t((() => {})), zn, Bn = t((() => {
-	E(), Rn(), En(), zn = {
+	D(), Rn(), Dn(), zn = {
 		name: "SkillSwitchInspector",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -3015,7 +3144,7 @@ var Rn = t((() => {})), zn, Bn = t((() => {
 			refresh() {
 				this._generation++, this.pending = null, this.error = "", this.scanning = !1, this.finished = !1, this.stopped = !1, this.progress = 0, this.failed = 0;
 				try {
-					let e = w();
+					let e = T();
 					this.skillName = String(e.$dataSkills[this.skillId].name || "Skill " + this.skillId), this._trace = In(e, this.skillId), this.rows = this._trace.result(), this.limited = this._trace.isLimited();
 				} catch (e) {
 					this.rows = [], this._trace = null, this.error = e.message;
@@ -3027,7 +3156,7 @@ var Rn = t((() => {})), zn, Bn = t((() => {
 			async scanAllMaps() {
 				var e = this;
 				if (e.scanning || !e._trace) return;
-				let t = w(), n = e.cheatRuntime || T(), r = e._trace;
+				let t = T(), n = e.cheatRuntime || E(), r = e._trace;
 				if (!n || !n.previews) {
 					e.error = "Map loader is not available.";
 					return;
@@ -3049,7 +3178,7 @@ var Rn = t((() => {})), zn, Bn = t((() => {
 				a === e._generation && (e.scanning = !1, e.finished = !0);
 			},
 			reviewChange(e) {
-				this._pendingSwitches = w().$gameSwitches, this.pending = {
+				this._pendingSwitches = T().$gameSwitches, this.pending = {
 					id: e.id,
 					name: e.name,
 					value: !e.value,
@@ -3063,8 +3192,8 @@ var Rn = t((() => {})), zn, Bn = t((() => {
 				if (this.pending = null, e) {
 					try {
 						if (e.skillId !== this.skillId || e.actorId !== this.actorId) throw Error("The selected skill or actor changed. Review again.");
-						if (w().$gameSwitches !== this._pendingSwitches) throw Error("The game session changed. Review again.");
-						Ln(w(), e.id, e.value, e.expected), this.error = "";
+						if (T().$gameSwitches !== this._pendingSwitches) throw Error("The game session changed. Review again.");
+						Ln(T(), e.id, e.value, e.expected), this.error = "";
 					} catch (e) {
 						this.error = e.message;
 					}
@@ -3072,15 +3201,15 @@ var Rn = t((() => {})), zn, Bn = t((() => {
 				}
 			},
 			inspect(e) {
-				wn(e.mapId, e.eventId);
+				Tn(e.mapId, e.eventId);
 			}
 		}
 	};
 })), Vn, Hn = t((() => {
-	On(), Pn(), Bn(), Vn = {
+	kn(), Pn(), Bn(), Vn = {
 		name: "ActorSkillsEditor",
 		components: {
-			DatabaseTooltip: Dn,
+			DatabaseTooltip: On,
 			VirtualList: Nn,
 			SkillSwitchInspector: zn
 		},
@@ -3155,13 +3284,13 @@ function Gn(e) {
 	}));
 }
 var Kn = t((() => {})), qn, Jn = t((() => {
-	At(), L(), un(), On(), Zt(), Mn(), B(), Pn(), Hn(), E(), Kn(), En(), qn = {
+	kt(), R(), dn(), kn(), Qt(), Mn(), V(), Pn(), Hn(), D(), Kn(), Dn(), qn = {
 		name: "ActorSettingPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			DatabaseTooltip: Dn,
-			LockFavoriteControls: Xt,
-			GameAsset: z,
+			DatabaseTooltip: On,
+			LockFavoriteControls: Zt,
+			GameAsset: B,
 			VirtualList: Nn,
 			ActorSkillsEditor: Vn
 		},
@@ -3209,7 +3338,7 @@ var Kn = t((() => {})), qn, Jn = t((() => {
 			},
 			selectedMapActor() {
 				let e = this.actors.find((e) => e.id === this.selectedActorId);
-				return !e || !e.isInParty ? null : Un(w()).find((e) => e.actorId === this.selectedActorId) || null;
+				return !e || !e.isInParty ? null : Un(T()).find((e) => e.actorId === this.selectedActorId) || null;
 			},
 			selectedInParty() {
 				let e = this.actors.find((e) => e.id === this.selectedActorId);
@@ -3248,123 +3377,123 @@ var Kn = t((() => {})), qn, Jn = t((() => {
 		},
 		methods: {
 			showOnMap() {
-				let e = w(), t = Un(e).find((e) => e.actorId === this.selectedActorId);
-				t && Tn(Object.assign({ mapId: e.$gameMap.mapId() }, t));
+				let e = T(), t = Un(e).find((e) => e.actorId === this.selectedActorId);
+				t && En(Object.assign({ mapId: e.$gameMap.mapId() }, t));
 			},
 			changeParty() {
 				this.partyConfirmation = !1;
 				try {
-					(this.cheatRuntime || T()).actors.setPartyMember(this.selectedActorId, !this.selectedInParty), this.partyError = "", this.initializeVariables();
+					(this.cheatRuntime || E()).actors.setPartyMember(this.selectedActorId, !this.selectedInParty), this.partyError = "", this.initializeVariables();
 				} catch (e) {
 					this.partyError = e.message;
 				}
 			},
 			initializeVariables() {
-				var e = this.selectedActorId, t = sn();
-				if (Vt(this, t), this.actors.length > 0) {
+				var e = this.selectedActorId, t = cn();
+				if (Ht(this, t), this.actors.length > 0) {
 					for (var n = !1, r = 0; r < this.actors.length; r++) if (this.actors[r].id === e) {
 						n = !0;
 						break;
 					}
-					this.selectedActorId = n ? e : this.actors[0].id, this.detail = on(this.selectedActorId);
+					this.selectedActorId = n ? e : this.actors[0].id, this.detail = sn(this.selectedActorId);
 				} else this.selectedActorId = null, this.detail = null;
 			},
 			selectActor(e) {
-				this.selectedActorId = e, this.detail = on(e), this.stateToAdd = null;
+				this.selectedActorId = e, this.detail = sn(e), this.stateToAdd = null;
 			},
 			liveActor() {
-				return R(this.selectedActorId);
+				return z(this.selectedActorId);
 			},
 			onNameChange() {
 				var e = String(this.detail && this.detail.name || "").trim();
-				e && cn(this.selectedActorId, e), I(this, function() {});
+				e && ln(this.selectedActorId, e), L(this, function() {});
 			},
 			onNicknameChange() {
-				ln(this.selectedActorId, String(this.detail && this.detail.nickname || "")), I(this, function() {});
+				un(this.selectedActorId, String(this.detail && this.detail.nickname || "")), L(this, function() {});
 			},
 			onLevelChange() {
-				var e = this.liveActor(), t = e ? e.level : 1, n = F(this.detail.level, {
+				var e = this.liveActor(), t = e ? e.level : 1, n = I(this.detail.level, {
 					fallback: t,
 					integer: !0,
 					min: 1,
 					max: 99
 				});
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.changeLevel(n, !1);
 				}.bind(this));
 			},
 			onExpChange() {
-				var e = this.liveActor(), t = e ? e.currentExp() : 0, n = F(this.detail.exp, {
+				var e = this.liveActor(), t = e ? e.currentExp() : 0, n = I(this.detail.exp, {
 					fallback: t,
 					integer: !0,
 					min: 0
 				});
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.changeExp(n, !1);
 				}.bind(this));
 			},
 			onClassChange() {
 				var e = Number(this.detail.classId);
-				I(this, function() {
-					var t = R(this.selectedActorId);
+				L(this, function() {
+					var t = z(this.selectedActorId);
 					t && e > 0 && t.changeClass(e, !0);
 				}.bind(this));
 			},
 			onGodModeChange() {
-				I(this, function() {
-					var e = R(this.selectedActorId);
-					e && M.toggleGodMode(e);
+				L(this, function() {
+					var e = z(this.selectedActorId);
+					e && N.toggleGodMode(e);
 				}.bind(this));
 			},
 			onHpChange() {
-				var e = this.liveActor(), t = e ? e.hp : 0, n = F(this.detail.hp, {
+				var e = this.liveActor(), t = e ? e.hp : 0, n = I(this.detail.hp, {
 					fallback: t,
 					integer: !0,
 					min: 0
 				});
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.setHp && e.setHp(n);
 				}.bind(this));
 			},
 			onMpChange() {
-				var e = this.liveActor(), t = e ? e.mp : 0, n = F(this.detail.mp, {
+				var e = this.liveActor(), t = e ? e.mp : 0, n = I(this.detail.mp, {
 					fallback: t,
 					integer: !0,
 					min: 0
 				});
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.setMp && e.setMp(n);
 				}.bind(this));
 			},
 			onTpChange() {
-				var e = this.liveActor(), t = e ? e.tp : 0, n = F(this.detail.tp, {
+				var e = this.liveActor(), t = e ? e.tp : 0, n = I(this.detail.tp, {
 					fallback: t,
 					integer: !0,
 					min: 0,
 					max: 100
 				});
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.setTp && e.setTp(n);
 				}.bind(this));
 			},
 			onRecoverAll() {
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.recoverAll && e.recoverAll();
 				}.bind(this));
 			},
 			onParamChange(e) {
-				var t = this.liveActor(), n = t ? t.param(e) : 0, r = F(this.detail.param[e], {
+				var t = this.liveActor(), n = t ? t.param(e) : 0, r = I(this.detail.param[e], {
 					fallback: n,
 					integer: !0
 				});
-				I(this, function() {
-					var t = R(this.selectedActorId);
+				L(this, function() {
+					var t = z(this.selectedActorId);
 					if (t) {
 						var n = r - t.param(e);
 						t.addParam(e, n);
@@ -3373,33 +3502,33 @@ var Kn = t((() => {})), qn, Jn = t((() => {
 			},
 			onLearnSkill(e) {
 				var t = Number(e);
-				t && I(this, function() {
-					var e = R(this.selectedActorId);
+				t && L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.learnSkill && e.learnSkill(t);
 				}.bind(this));
 			},
 			onForgetSkill(e) {
-				I(this, function() {
-					var t = R(this.selectedActorId);
+				L(this, function() {
+					var t = z(this.selectedActorId);
 					t && t.forgetSkill && t.forgetSkill(e);
 				}.bind(this));
 			},
 			onAddState() {
 				var e = Number(this.stateToAdd);
-				e && I(this, function() {
-					var t = R(this.selectedActorId);
+				e && L(this, function() {
+					var t = z(this.selectedActorId);
 					t && t.addState && t.addState(e);
 				}.bind(this));
 			},
 			onRemoveState(e) {
-				I(this, function() {
-					var t = R(this.selectedActorId);
+				L(this, function() {
+					var t = z(this.selectedActorId);
 					t && t.removeState && t.removeState(e);
 				}.bind(this));
 			},
 			onClearStates() {
-				I(this, function() {
-					var e = R(this.selectedActorId);
+				L(this, function() {
+					var e = z(this.selectedActorId);
 					e && e.clearStates && e.clearStates();
 				}.bind(this));
 			}
@@ -3409,10 +3538,10 @@ var Kn = t((() => {})), qn, Jn = t((() => {
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/health/HealthSettingTabState.js
 function Yn(e) {
-	return Ut(e);
+	return Wt(e);
 }
 var Xn, Zn = t((() => {
-	L(), k(), Xn = O([
+	R(), A(), Xn = k([
 		{
 			text: "Name",
 			value: "name"
@@ -3427,9 +3556,9 @@ var Xn, Zn = t((() => {
 		}
 	]);
 })), Qn, $n = t((() => {
-	Zn(), B(), Qn = {
+	Zn(), V(), Qn = {
 		name: "HealthSettingTab",
-		components: { GameAsset: z },
+		components: { GameAsset: B },
 		template: "\n<div>\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        hide-default-footer\n        :headers=\"tableHeaders\"\n        :items=\"editingItems\">\n        <template\n            v-slot:item.name=\"{ item }\">\n            <game-asset v-if=\"item.actorId || item.enemyId\" :kind=\"item.actorId ? 'actor' : 'enemy'\" :record-id=\"item.actorId || item.enemyId\" :label=\"item.name\" :size=\"32\"/><span class=\"caption\">{{item.name}}</span>\n        </template>\n        <template\n            v-slot:item.hp=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex x-small-field caption cheat-field-w50\"\n                hide-details\n                solo\n                v-model=\"item.hp.hp\"\n                label=\"Curr Hp\"\n                dense\n                @keydown.self.stop\n                @change=\"onDataChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n            <span class=\"caption\">/ {{item.hp.mhp}}</span>\n        </template>\n        <template\n            v-slot:item.mp=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex x-small-field caption cheat-field-w50\"\n                hide-details\n                solo\n                v-model=\"item.mp.mp\"\n                label=\"Curr Mp\"\n                dense\n                @keydown.self.stop\n                @change=\"onDataChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n            <span class=\"caption\">/ {{item.mp.mmp}}</span>\n        </template>\n    </v-data-table>\n</div>\n    ",
 		data() {
 			return {
@@ -3451,51 +3580,51 @@ var Xn, Zn = t((() => {
 			this.$emit("change", this.editingItems);
 		} }
 	};
-})), V, er = t((() => {
-	j(), V = class e {
+})), H, er = t((() => {
+	M(), H = class e {
 		static recover(e) {
 			e.setHp(e.mhp), e.setMp(e.mmp), e.setTp(e.maxTp());
 		}
 		static recoverAllEnemy() {
 			for (let e of $gameTroop.members()) this.recover(e);
-			A.success("Recovery all enemies");
+			j.success("Recovery all enemies");
 		}
 		static recoverAllParty() {
 			for (let e of $gameParty.members()) this.recover(e);
-			A.success("Recovery all party members");
+			j.success("Recovery all party members");
 		}
 		static fillTpAllEnemy() {
 			for (let e of $gameTroop.members()) {
 				let t = e;
 				t.setTp(t.maxTp());
 			}
-			A.success("Fill TP all enemies");
+			j.success("Fill TP all enemies");
 		}
 		static fillTpAllParty() {
 			for (let e of $gameParty.members()) {
 				let t = e;
 				t.setTp(t.maxTp());
 			}
-			A.success("Fill TP all party members");
+			j.success("Fill TP all party members");
 		}
 		static clearStates(e) {
 			e.clearStates();
 		}
 		static clearStatesAllEnemy() {
 			for (let e of $gameTroop.members()) this.clearStates(e);
-			A.success("Clear states all enemies");
+			j.success("Clear states all enemies");
 		}
 		static clearStatesAllParty() {
 			for (let e of $gameParty.members()) this.clearStates(e);
-			A.success("Clear states all party members");
+			j.success("Clear states all party members");
 		}
 		static changeAllEnemyHealth(e) {
 			for (let t of $gameTroop.members()) t.setHp(e);
-			A.success(`HP ${e} for all enemies`);
+			j.success(`HP ${e} for all enemies`);
 		}
 		static changeAllPartyHealth(e) {
 			for (let t of $gameParty.members()) t.setHp(e);
-			A.success(`HP ${e} for all party members`);
+			j.success(`HP ${e} for all party members`);
 		}
 		static canExecuteBattleEndProcess() {
 			let e = SceneManager._scene, t = BattleManager;
@@ -3508,22 +3637,22 @@ var Xn, Zn = t((() => {
 			return this.canExecuteBattleEndProcess() ? ($gameTroop.members().forEach((e) => {
 				let t = e;
 				t.addNewState(t.deathStateId());
-			}), BattleManager.processVictory(), A.success("Forced victory from battle!"), !0) : !1;
+			}), BattleManager.processVictory(), j.success("Forced victory from battle!"), !0) : !1;
 		}
 		static defeat() {
 			return this.canExecuteBattleEndProcess() ? ($gameParty.members().forEach((e) => {
 				let t = e;
 				t.addNewState(t.deathStateId());
-			}), BattleManager.processDefeat(), A.success("Forced defeat from battle..."), !0) : !1;
+			}), BattleManager.processDefeat(), j.success("Forced defeat from battle..."), !0) : !1;
 		}
 		static escape() {
-			return this.canExecuteBattleEndProcess() ? ($gameParty.performEscape(), SoundManager.playEscape(), BattleManager._escaped = !0, BattleManager.processEscape(), A.success("Forced escape from battle"), !0) : !1;
+			return this.canExecuteBattleEndProcess() ? ($gameParty.performEscape(), SoundManager.playEscape(), BattleManager._escaped = !0, BattleManager.processEscape(), j.success("Forced escape from battle"), !0) : !1;
 		}
 		static abort() {
-			return this.canExecuteBattleEndProcess() ? ($gameParty.performEscape(), SoundManager.playEscape(), BattleManager._escaped = !0, BattleManager.processAbort(), A.success("Forced abort battle"), !0) : !1;
+			return this.canExecuteBattleEndProcess() ? ($gameParty.performEscape(), SoundManager.playEscape(), BattleManager._escaped = !0, BattleManager.processAbort(), j.success("Forced abort battle"), !0) : !1;
 		}
 		static toggleOneHitKill(e) {
-			e === void 0 && (e = !this.isOneHitKillEnabled()), this.oneHitKill = !!e, this.__applyOneHitKillPatch(), A[this.oneHitKill ? "success" : "info"](`One-Hit Kill: ${this.oneHitKill ? "Enabled" : "Disabled"}`);
+			e === void 0 && (e = !this.isOneHitKillEnabled()), this.oneHitKill = !!e, this.__applyOneHitKillPatch(), j[this.oneHitKill ? "success" : "info"](`One-Hit Kill: ${this.oneHitKill ? "Enabled" : "Disabled"}`);
 		}
 		static isOneHitKillEnabled() {
 			return !!this.oneHitKill;
@@ -3541,9 +3670,9 @@ var Xn, Zn = t((() => {
 			}
 		}
 		static toggleDisableRandomEncounter() {
-			this.isDisableRandomEncounter() ? (this.canEncounter_bkup && ($gamePlayer.canEncounter = this.canEncounter_bkup), A.info("Disable Random Encounter: Disabled")) : (this.canEncounter_bkup = $gamePlayer.canEncounter, $gamePlayer.canEncounter = function() {
+			this.isDisableRandomEncounter() ? (this.canEncounter_bkup && ($gamePlayer.canEncounter = this.canEncounter_bkup), j.info("Disable Random Encounter: Disabled")) : (this.canEncounter_bkup = $gamePlayer.canEncounter, $gamePlayer.canEncounter = function() {
 				return !1;
-			}, A.success("Disable Random Encounter: Enabled")), this.disableRandomEncounter = !this.isDisableRandomEncounter();
+			}, j.success("Disable Random Encounter: Enabled")), this.disableRandomEncounter = !this.isDisableRandomEncounter();
 		}
 		static isDisableRandomEncounter() {
 			return !!this.disableRandomEncounter && this.disableRandomEncounter;
@@ -3573,8 +3702,8 @@ function nr() {
 	return {
 		enemy: $gameTroop.members().map((e, t) => tr(e, t)),
 		party: $gameParty.members().map((e) => tr(e, e.actorId())),
-		oneHitKill: V.isOneHitKillEnabled(),
-		disableRandomEncounter: V.isDisableRandomEncounter()
+		oneHitKill: H.isOneHitKillEnabled(),
+		disableRandomEncounter: H.isDisableRandomEncounter()
 	};
 }
 function rr(e, t) {
@@ -3583,7 +3712,7 @@ function rr(e, t) {
 var ir = t((() => {
 	er();
 })), ar, or = t((() => {
-	$n(), er(), L(), ir(), ar = {
+	$n(), er(), R(), ir(), ar = {
 		name: "HealthSettingPanel",
 		components: { HealthSettingTab: Qn },
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">HP / MP / Battle</div>\n        </div>\n        <v-btn small text title=\"Reload from game data\" aria-label=\"Reload from game data\" @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>Refresh\n        </v-btn>\n    </div>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Battle</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"random-encounters\"\n                v-model=\"disableRandomEncounter\"\n                hide-details\n                dense\n                x-small\n                class=\"my-0 py-0\"\n                @change=\"onDisableRandomEncounterChange\">\n                <template v-slot:label>\n                    <span class=\"caption\">Disable Random Encounter</span>\n                </template>\n            </v-checkbox>\n            <v-checkbox\n                data-feature=\"one-hit-kill\"\n                v-model=\"oneHitKill\"\n                hide-details\n                dense\n                x-small\n                class=\"my-0 py-0\"\n                @change=\"onOneHitKillChange\">\n                <template v-slot:label>\n                    <span class=\"caption\">One-Hit Kill</span>\n                </template>\n            </v-checkbox>\n        </div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"encounterBattle\">Encounter</v-btn>\n            <v-btn small @click.prevent=\"victory\">Victory</v-btn>\n            <v-btn small @click.prevent=\"defeat\">Defeat</v-btn>\n            <v-btn small @click.prevent=\"escape\">Escape</v-btn>\n            <v-btn small @click.prevent=\"abort\">Abort</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Enemy</div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"changeAllEnemyHealth(0)\">Set 0</v-btn>\n            <v-btn small @click.prevent=\"changeAllEnemyHealth(1)\">Set 1</v-btn>\n            <v-btn small @click.prevent=\"recoverAllEnemy\">Recovery</v-btn>\n            <v-btn small @click.prevent=\"fillTpAllEnemy\">Fill TP</v-btn>\n            <v-btn small @click.prevent=\"clearStatesAllEnemy\">Clear States</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Party</div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"changeAllPartyHealth(0)\">Set 0</v-btn>\n            <v-btn small @click.prevent=\"changeAllPartyHealth(1)\">Set 1</v-btn>\n            <v-btn small @click.prevent=\"recoverAllParty\">Recovery</v-btn>\n            <v-btn small @click.prevent=\"fillTpAllParty\">Fill TP</v-btn>\n            <v-btn small @click.prevent=\"clearStatesAllParty\">Clear States</v-btn>\n        </div>\n    </section>\n\n    <template v-if=\"enemy && enemy.length > 0\">\n        <section class=\"cheat-section\">\n            <div class=\"cheat-section__title\">Enemy Details</div>\n            <health-setting-tab\n                :items=\"enemy\"\n                @change=\"onDetailChange($event, 'enemy')\">\n            </health-setting-tab>\n        </section>\n    </template>\n\n    <template v-if=\"party && party.length > 0\">\n        <section class=\"cheat-section\">\n            <div class=\"cheat-section__title\">Party Details</div>\n            <health-setting-tab\n                :items=\"party\"\n                @change=\"onDetailChange($event, 'party')\">\n            </health-setting-tab>\n        </section>\n    </template>\n</v-card>\n    ",
@@ -3600,61 +3729,61 @@ var ir = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				Vt(this, nr());
+				Ht(this, nr());
 			},
 			recoverAllEnemy() {
-				I(this, () => V.recoverAllEnemy());
+				L(this, () => H.recoverAllEnemy());
 			},
 			recoverAllParty() {
-				I(this, () => V.recoverAllParty());
+				L(this, () => H.recoverAllParty());
 			},
 			fillTpAllEnemy() {
-				I(this, () => V.fillTpAllEnemy());
+				L(this, () => H.fillTpAllEnemy());
 			},
 			fillTpAllParty() {
-				I(this, () => V.fillTpAllParty());
+				L(this, () => H.fillTpAllParty());
 			},
 			clearStatesAllEnemy() {
-				I(this, () => V.clearStatesAllEnemy());
+				L(this, () => H.clearStatesAllEnemy());
 			},
 			clearStatesAllParty() {
-				I(this, () => V.clearStatesAllParty());
+				L(this, () => H.clearStatesAllParty());
 			},
 			changeAllEnemyHealth(e) {
-				I(this, () => V.changeAllEnemyHealth(e));
+				L(this, () => H.changeAllEnemyHealth(e));
 			},
 			changeAllPartyHealth(e) {
-				I(this, () => V.changeAllPartyHealth(e));
+				L(this, () => H.changeAllPartyHealth(e));
 			},
 			encounterBattle() {
-				V.encounterBattle();
+				H.encounterBattle();
 			},
 			victory() {
-				V.victory();
+				H.victory();
 			},
 			defeat() {
-				V.defeat();
+				H.defeat();
 			},
 			escape() {
-				V.escape();
+				H.escape();
 			},
 			abort() {
-				V.abort();
+				H.abort();
 			},
 			onDisableRandomEncounterChange() {
-				I(this, () => V.toggleDisableRandomEncounter());
+				L(this, () => H.toggleDisableRandomEncounter());
 			},
 			onOneHitKillChange() {
-				I(this, () => V.toggleOneHitKill(this.oneHitKill));
+				L(this, () => H.toggleOneHitKill(this.oneHitKill));
 			},
 			onDetailChange(e, t) {
-				I(this, () => {
+				L(this, () => {
 					for (let n of e) {
 						let e = rr(t, n.id);
-						e && (e.setHp(F(n.hp.hp, {
+						e && (e.setHp(I(n.hp.hp, {
 							fallback: e.hp,
 							integer: !0
-						})), e.setMp(F(n.mp.mp, {
+						})), e.setMp(I(n.mp.mp, {
 							fallback: e.mp,
 							integer: !0
 						})));
@@ -3664,9 +3793,9 @@ var ir = t((() => {
 		}
 	};
 })), sr, cr = t((() => {
-	B(), E(), sr = {
+	V(), D(), sr = {
 		name: "PartyRecruitment",
-		components: { GameAsset: z },
+		components: { GameAsset: B },
 		template: "\n<div class=\"stats-party-recruitment\" data-testid=\"stats-party-recruitment\">\n    <v-menu\n        v-model=\"menuOpen\"\n        offset-y\n        left\n        nudge-bottom=\"4\"\n        max-height=\"320\"\n        :close-on-content-click=\"false\">\n        <template v-slot:activator=\"{ on, attrs }\">\n            <v-btn\n                icon\n                small\n                class=\"stats-party-recruitment__add\"\n                aria-label=\"Add party member\"\n                title=\"Add party member\"\n                data-testid=\"stats-recruitment-add\"\n                v-bind=\"attrs\"\n                v-on=\"on\"\n                @click=\"refreshCandidates\">\n                <v-icon small>mdi-plus</v-icon>\n            </v-btn>\n        </template>\n        <v-list dense class=\"stats-party-recruitment__menu\">\n            <v-list-item\n                v-for=\"candidate in candidates\"\n                :key=\"candidate.id\"\n                :data-testid=\"'stats-recruitment-option-' + candidate.id\"\n                @click=\"selectCandidate(candidate.id)\">\n                <game-asset kind=\"actor\" :record-id=\"candidate.id\" :label=\"candidate.name\" :size=\"28\" :navigate=\"false\" class=\"mr-2\"/>\n                <v-list-item-content>\n                    <v-list-item-title>{{ candidate.name }}</v-list-item-title>\n                    <v-list-item-subtitle>Actor #{{ candidate.id }}</v-list-item-subtitle>\n                </v-list-item-content>\n            </v-list-item>\n            <v-list-item v-if=\"!candidates.length\" disabled>\n                <v-list-item-content>\n                    <v-list-item-title>All actors are already in the party</v-list-item-title>\n                </v-list-item-content>\n            </v-list-item>\n        </v-list>\n    </v-menu>\n    <v-snackbar v-model=\"errorVisible\" :timeout=\"6000\" color=\"error\">\n        {{ partyError }}\n    </v-snackbar>\n    <v-dialog v-model=\"partyConfirmation\" max-width=\"440\">\n        <v-card>\n            <v-card-title>Confirm recruitment</v-card-title>\n            <v-card-text>Recruit {{ pendingActorName }}? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.</v-card-text>\n            <v-card-actions>\n                <v-spacer/>\n                <v-btn text @click=\"cancelRecruitment\">Cancel</v-btn>\n                <v-btn text color=\"warning\" data-testid=\"stats-recruitment-confirm\" @click=\"confirmRecruitment\">Confirm recruitment</v-btn>\n            </v-card-actions>\n        </v-card>\n    </v-dialog>\n</div>",
 		data() {
 			return {
@@ -3685,7 +3814,7 @@ var ir = t((() => {
 		},
 		methods: {
 			refreshCandidates() {
-				let e = w(), t = e && e.$gameParty, n = e && e.$dataActors, r = [];
+				let e = T(), t = e && e.$gameParty, n = e && e.$dataActors, r = [];
 				if (t && Array.isArray(t._actors) && Array.isArray(n)) for (let e = 1; e < n.length; e++) {
 					let i = n[e];
 					i && t._actors.indexOf(e) < 0 && r.push({
@@ -3711,7 +3840,7 @@ var ir = t((() => {
 				let e = this.pendingActorId;
 				this.cancelRecruitment();
 				try {
-					let t = this.cheatRuntime || T();
+					let t = this.cheatRuntime || E();
 					if (!t || !t.actors) throw Error("Party editing is unavailable. Open a game first.");
 					t.actors.setPartyMember(e, !0);
 				} catch (e) {
@@ -3729,10 +3858,10 @@ function lr(e) {
 	return {
 		id: e.actorId(),
 		name: e.name(),
-		godMode: M.isGodMode(e),
+		godMode: N.isGodMode(e),
 		level: e.level,
 		exp: e.currentExp(),
-		param: Rt(e)
+		param: zt(e)
 	};
 }
 function ur() {
@@ -3743,18 +3872,18 @@ function ur() {
 }
 function dr(e, t) {
 	let n = $gameActors.actor(e);
-	M.changeName(n, t);
+	N.changeName(n, t);
 }
 function fr(e) {
 	return e;
 }
 var pr = t((() => {
-	At(), L();
+	kt(), R();
 })), mr, hr = t((() => {
-	At(), B(), cr(), En(), L(), pr(), mr = {
+	kt(), V(), cr(), Dn(), R(), pr(), mr = {
 		name: "StatsSettingPanel",
 		components: {
-			GameAsset: z,
+			GameAsset: B,
 			PartyRecruitment: sr
 		},
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <div class=\"stats-actor-tabs\">\n        <v-tabs\n            v-model=\"selectedTab\"\n            class=\"stats-actor-tabs__strip\"\n            show-arrows>\n            <v-tab\n                v-for=\"(actor, actorIdx) in actors\"\n                :key=\"actor.id\">\n                <div\n                    v-if=\"editingNameActorId !== actor.id\"\n                    class=\"d-flex align-center\">\n                    <game-asset kind=\"actor\" :record-id=\"actor.id\" :label=\"actor.name\" :size=\"32\" class=\"mr-1\"/><span>{{actor.name}}</span>\n                    <v-icon\n                        x-small\n                        class=\"ml-2\"\n                        title=\"Edit name\"\n                        @click.stop.prevent=\"startNameEdit(actor, actorIdx)\">\n                        mdi-pencil\n                    </v-icon>\n                </div>\n                <v-text-field\n                    v-else\n                    ref=\"nameEditField\"\n                    v-model=\"nameEditDraft\"\n                    class=\"stats-actor-name-field\"\n                    solo\n                    dense\n                    flat\n                    hide-details\n                    single-line\n                    @click.stop\n                    @mousedown.stop\n                    @keydown.stop\n                    @keyup.enter.stop=\"finishNameEdit(actor)\"\n                    @keyup.esc.stop=\"cancelNameEdit\"\n                    @blur=\"finishNameEdit(actor)\">\n                </v-text-field>\n            </v-tab>\n        </v-tabs>\n        <party-recruitment @change=\"onPartyRecruitmentChange\"/>\n    </div>\n    <v-tabs-items\n        v-model=\"selectedTab\">\n        <v-tab-item\n            v-for=\"actor in actors\"\n            :key=\"actor.id\">\n            <v-card\n                flat\n                class=\"ma-0\">\n                <v-card-actions\n                    class=\"pa-0 \">\n                    <v-btn x-small text @click=\"manageActor(actor.id)\">Party / Skills / Status</v-btn>\n                    \n                    <v-spacer></v-spacer>\n                    <v-tooltip\n                        bottom>\n                        <span>Reload from game data</span>\n                        <template v-slot:activator=\"{ on, attrs }\">\n                            <v-btn\n                                small\n                                fab\n                                v-bind=\"attrs\"\n                                v-on=\"on\"\n                                @click=\"initializeVariables\">\n                                <v-icon>mdi-refresh</v-icon>\n                            </v-btn>\n                        </template>\n                    </v-tooltip>\n                </v-card-actions>\n\n                <div class=\"cheat-filter-bar\">\n                      <v-checkbox\n                          v-model=\"actor.godMode\"\n                          label=\"God Mode\"\n                          @change=\"onGodModeChange(actor)\">\n                      </v-checkbox>\n                    </div>    \n                    \n                <v-card-subtitle class=\"pa-0\">Level / EXP</v-card-subtitle>\n                <v-row class=\"mt-0\">\n                    <v-col>\n                        <v-text-field\n                            label=\"Lv\"\n                            v-model=\"actor.level\"\n                            type=\"number\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onLevelChange(actor)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                    <v-col>\n                        <v-text-field\n                            label=\"EXP\"\n                            v-model=\"actor.exp\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onExpChange(actor)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                </v-row>\n                \n                <v-card-subtitle class=\"pa-0 mt-4\">Stats</v-card-subtitle>\n                <v-row class=\"mt-0\">\n                    <v-col\n                        v-for=\"(_, paramIdx) in actor.param.length\"\n                        :key=\"paramIdx\"\n                        cols=\"6\"\n                        md=\"6\">\n                        <v-text-field\n                            :label=\"paramNames[paramIdx]\"\n                            v-model=\"actor.param[paramIdx]\"\n                            type=\"number\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onParamChange(actor, paramIdx)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                </v-row>\n            </v-card>\n        </v-tab-item>\n    </v-tabs-items>\n</v-card>\n    ",
@@ -3778,10 +3907,10 @@ var pr = t((() => {
 				});
 			},
 			manageActor(e) {
-				Cn(e);
+				wn(e);
 			},
 			initializeVariables() {
-				Vt(this, ur());
+				Ht(this, ur());
 			},
 			startNameEdit(e, t) {
 				this.selectedTab = t, this.editingNameActorId = e.id, this.nameEditDraft = e.name, this.$nextTick(() => {
@@ -3798,28 +3927,28 @@ var pr = t((() => {
 				this.editingNameActorId = null, this.nameEditDraft = "";
 			},
 			onLevelChange(e) {
-				let t = Lt(e.id);
-				I(this, () => {
-					t && t.changeLevel(F(e.level, {
+				let t = Rt(e.id);
+				L(this, () => {
+					t && t.changeLevel(I(e.level, {
 						fallback: t.level,
 						integer: !0
 					}), !1);
 				});
 			},
 			onExpChange(e) {
-				let t = Lt(e.id);
-				I(this, () => {
-					t && t.changeExp(F(e.exp, {
+				let t = Rt(e.id);
+				L(this, () => {
+					t && t.changeExp(I(e.exp, {
 						fallback: t.currentExp(),
 						integer: !0
 					}), !1);
 				});
 			},
 			onParamChange(e, t) {
-				let n = Lt(e.id);
-				I(this, () => {
+				let n = Rt(e.id);
+				L(this, () => {
 					if (n) {
-						let r = F(e.param[t], {
+						let r = I(e.param[t], {
 							fallback: n.param(t),
 							integer: !0
 						}) - n.param(t);
@@ -3828,22 +3957,22 @@ var pr = t((() => {
 				});
 			},
 			onGodModeChange(e) {
-				let t = Lt(e.id);
-				I(this, () => {
-					t && M.toggleGodMode(t);
+				let t = Rt(e.id);
+				L(this, () => {
+					t && N.toggleGodMode(t);
 				});
 			}
 		}
 	};
-})), H, gr, _r, vr, yr, br, xr = t((() => {
-	H = "${TEXT}", gr = {
+})), U, gr, _r, vr, yr, br, xr = t((() => {
+	U = "${TEXT}", gr = {
 		ezTransWeb: {
 			id: "ezTransWeb",
 			name: "ezTransWeb (JP → KR)",
 			helpUrl: "https://github.com/HelloKS/ezTransWeb",
 			data: {
 				method: "get",
-				urlPattern: `http://localhost:5000/translate?text=${H}`
+				urlPattern: `http://localhost:5000/translate?text=${U}`
 			}
 		},
 		ezTransServer: {
@@ -3853,7 +3982,7 @@ var pr = t((() => {
 			data: {
 				method: "post",
 				urlPattern: "http://localhost:8000",
-				body: H
+				body: U
 			}
 		},
 		lingva: {
@@ -3863,7 +3992,7 @@ var pr = t((() => {
 			data: {
 				id: "lingva",
 				method: "get",
-				urlPattern: `https://lingva.ml/api/v1/auto/en/${H}`,
+				urlPattern: `https://lingva.ml/api/v1/auto/en/${U}`,
 				isLingva: !0,
 				sourceLang: "auto"
 			}
@@ -3875,7 +4004,7 @@ var pr = t((() => {
 			data: {
 				id: "lingvaJa",
 				method: "get",
-				urlPattern: `https://lingva.ml/api/v1/ja/en/${H}`,
+				urlPattern: `https://lingva.ml/api/v1/ja/en/${U}`,
 				isLingva: !0,
 				sourceLang: "ja"
 			}
@@ -3887,7 +4016,7 @@ var pr = t((() => {
 			data: {
 				id: "lingvaLocal",
 				method: "get",
-				urlPattern: `http://localhost:3000/api/v1/ja/en/${H}`,
+				urlPattern: `http://localhost:3000/api/v1/ja/en/${U}`,
 				isLingva: !0,
 				sourceLang: "ja",
 				isLocal: !0
@@ -3900,7 +4029,7 @@ var pr = t((() => {
 			data: {
 				id: "lingvaLocalAuto",
 				method: "get",
-				urlPattern: `http://localhost:3000/api/v1/auto/en/${H}`,
+				urlPattern: `http://localhost:3000/api/v1/auto/en/${U}`,
 				isLingva: !0,
 				sourceLang: "auto",
 				isLocal: !0,
@@ -3914,7 +4043,7 @@ var pr = t((() => {
 			data: {
 				id: "lingvaLocalBalanced",
 				method: "get",
-				urlPattern: `http://localhost:3000/api/v1/ja/en/${H}`,
+				urlPattern: `http://localhost:3000/api/v1/ja/en/${U}`,
 				isLingva: !0,
 				sourceLang: "ja",
 				isLocal: !0,
@@ -3928,7 +4057,7 @@ var pr = t((() => {
 			data: {
 				id: "lingvaLocalBalancedAuto",
 				method: "get",
-				urlPattern: `http://localhost:3000/api/v1/auto/en/${H}`,
+				urlPattern: `http://localhost:3000/api/v1/auto/en/${U}`,
 				isLingva: !0,
 				sourceLang: "auto",
 				isLocal: !0,
@@ -4068,8 +4197,8 @@ var pr = t((() => {
 		},
 		excludeFromBatch: ["ezTransWeb", "ezTransServer"]
 	};
-})), U, Sr = t((() => {
-	U = {
+})), W, Sr = t((() => {
+	W = {
 		isTranslating: !1,
 		progress: 0,
 		text: "",
@@ -4084,10 +4213,10 @@ var pr = t((() => {
 			this.callbacks = this.callbacks.filter((t) => t !== e);
 		}
 	};
-})), Cr, wr, W, G, Tr = t((() => {
-	C(), d(), Cr = class {
+})), Cr, wr, G, K, Tr = t((() => {
+	w(), d(), Cr = class {
 		constructor() {
-			this.storage = new ze(`./${s()}/cheat-settings/translation-bank.json`), this.cache = this.loadCache(), this._dirty = !1, this._saveTimer = null;
+			this.storage = new S(`./${s()}/cheat-settings/translation-bank.json`), this.cache = this.loadCache(), this._dirty = !1, this._saveTimer = null;
 		}
 		loadCache() {
 			try {
@@ -4194,7 +4323,7 @@ var pr = t((() => {
 			for (let [e, t] of Object.entries(this.requestsPerNode)) console.log(`    ${e}: ${t} requests`);
 			console.log(`${"=".repeat(60)}\n`);
 		}
-	}, W = new Cr(), G = new wr();
+	}, G = new Cr(), K = new wr();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationBatching.js
@@ -4243,7 +4372,7 @@ async function kr(e, t) {
 			let n = e[t.originalIndex];
 			if (t.batchIndex >= 0 && t.batchIndex < i.length) {
 				let e = i[t.batchIndex].trim();
-				o[t.originalIndex] = e, W.set(n, e);
+				o[t.originalIndex] = e, G.set(n, e);
 			} else o[t.originalIndex] = e[t.originalIndex] || "";
 		}), o;
 	} catch (n) {
@@ -4262,16 +4391,16 @@ async function Ar(e, t, n) {
 	let r = Or(e, t), i = br.delimiter;
 	for (let e of r) {
 		let t = e.filter((e) => e && e.trim()), n = t.join(i).length;
-		G.recordBatch(t.length, n);
+		K.recordBatch(t.length, n);
 	}
-	G.totalStrings = e.length, console.log(`[Translator] ${r.length} batches × ${t} — ${e.length} strings`);
+	K.totalStrings = e.length, console.log(`[Translator] ${r.length} batches × ${t} — ${e.length} strings`);
 	let a = Array(r.length), o = yr[t] || 5, s = 0, c = 0, l = e.length, u = -1, d = async () => {
 		for (; s < r.length;) {
 			let e = s++, t = r[e];
 			try {
 				a[e] = await n(t), c += t.length;
 				let r = Math.min(Math.round(c / l * 100), 99);
-				r >= u + 2 && (u = r, U.update(!0, r, `Translating... (${c}/${l})`));
+				r >= u + 2 && (u = r, W.update(!0, r, `Translating... (${c}/${l})`));
 			} catch (n) {
 				a[e] = t;
 			}
@@ -4286,12 +4415,12 @@ var jr = t((() => {
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationBasicRequest.js
 async function Mr(e, t) {
-	let n = encodeURI(t), r = e.urlPattern.replace(H, n), i;
+	let n = encodeURI(t), r = e.urlPattern.replace(U, n), i;
 	try {
 		if (e.method === "get") i = (await axios.get(r)).data;
 		else if (e.method === "post") {
 			let n = e.body ? e.body : "";
-			i = (await axios.post(r, n.replace(H, t))).data;
+			i = (await axios.post(r, n.replace(U, t))).data;
 		} else return t;
 	} catch (e) {
 		return console.warn("Translation request failed:", e.message), t;
@@ -4478,16 +4607,16 @@ async function Br(e, t, n) {
 				timeout: 3e4,
 				headers: { Accept: "application/json" }
 			});
-			if (G.recordRequest(s, Date.now() - l), e.data && e.data.translation && e.data.translation !== t) return {
+			if (K.recordRequest(s, Date.now() - l), e.data && e.data.translation && e.data.translation !== t) return {
 				translated: e.data.translation,
 				rrIndex: a
 			};
 			break;
 		} catch (i) {
 			let c = Date.now() - l;
-			G.recordRequest(s, c);
+			K.recordRequest(s, c);
 			let u = i.message || "", d = u.includes("timeout"), f = u.includes("429");
-			if (f ? G.recordError("429") : u.includes("431") || u.includes("414") ? G.recordError("431") : u.includes("404") ? G.recordError("404") : u.includes("500") ? G.recordError("500") : d ? G.recordError("timeout") : G.recordError("other"), f && n < o - 1) {
+			if (f ? K.recordError("429") : u.includes("431") || u.includes("414") ? K.recordError("431") : u.includes("404") ? K.recordError("404") : u.includes("500") ? K.recordError("500") : d ? K.recordError("timeout") : K.recordError("other"), f && n < o - 1) {
 				let e = Math.min(5e3 * 2 ** n, 3e4);
 				await new Promise((t) => setTimeout(t, e));
 				continue;
@@ -4549,15 +4678,15 @@ async function Wr(e, t, n) {
 			timeout: 6e4,
 			headers: l
 		});
-		if (G.recordRequest(r, Date.now() - d), e.data && e.data.choices && e.data.choices[0]) {
+		if (K.recordRequest(r, Date.now() - d), e.data && e.data.choices && e.data.choices[0]) {
 			let t = e.data.choices[0].message.content.trim();
 			if (t && t !== n) return t;
 		}
 	} catch (e) {
 		let t = Date.now() - d;
-		G.recordRequest(r, t);
+		K.recordRequest(r, t);
 		let n = e.message || "";
-		if (n.includes("429") ? G.recordError("429") : n.includes("401") || n.includes("403") ? G.recordError("other") : n.includes("timeout") ? G.recordError("timeout") : G.recordError("other"), n.includes("429")) {
+		if (n.includes("429") ? K.recordError("429") : n.includes("401") || n.includes("403") ? K.recordError("other") : n.includes("timeout") ? K.recordError("timeout") : K.recordError("other"), n.includes("429")) {
 			await new Promise((e) => setTimeout(e, 3e3));
 			try {
 				let e = await axios.post(r, u, {
@@ -4599,7 +4728,7 @@ var qr = t((() => {}));
 async function Jr(e, t, n, r, i, a, o) {
 	let s = 0;
 	for (let [c, l] of e.entries()) {
-		if (U.update(!0, Math.round(s / t * 100), `${c} (${s}/${t})`), r || !i) {
+		if (W.update(!0, Math.round(s / t * 100), `${c} (${s}/${t})`), r || !i) {
 			for (let e = 0; e < l.length; e++) await a(l[e]), s++;
 			continue;
 		}
@@ -4611,10 +4740,10 @@ async function Jr(e, t, n, r, i, a, o) {
 }
 var Yr = t((() => {
 	Sr();
-})), Xr, K, Zr = t((() => {
-	C(), d(), xr(), Xr = class {
+})), Xr, q, Zr = t((() => {
+	w(), d(), xr(), Xr = class {
 		constructor() {
-			this.kvStorage = new ze(`./${s()}/cheat-settings/translate.json`), this.data = null, this.__readSettings();
+			this.kvStorage = new S(`./${s()}/cheat-settings/translate.json`), this.data = null, this.__readSettings();
 		}
 		__readSettings() {
 			let e = this.kvStorage.getItem("data");
@@ -4624,7 +4753,7 @@ var Yr = t((() => {
 					endPointSelection: "lingva",
 					customEndPointData: {
 						method: "get",
-						urlPattern: `http://localhost:5000/translate?text=${H}`,
+						urlPattern: `http://localhost:5000/translate?text=${U}`,
 						body: ""
 					},
 					targets: {
@@ -4765,9 +4894,9 @@ var Yr = t((() => {
 		isDialogueTranslateEnabled() {
 			return this.isEnabled() && this.getTargets().dialogues;
 		}
-	}, K = new Xr();
-})), Qr, $r, q = t((() => {
-	j(), xr(), jr(), Nr(), zr(), Ur(), Gr(), qr(), Yr(), Sr(), Zr(), Tr(), Qr = class {
+	}, q = new Xr();
+})), Qr, $r, J = t((() => {
+	M(), xr(), jr(), Nr(), zr(), Ur(), Gr(), qr(), Yr(), Sr(), Zr(), Tr(), Qr = class {
 		constructor(e) {
 			this.settings = e;
 		}
@@ -4799,10 +4928,10 @@ var Yr = t((() => {
 		async translate(e) {
 			var t = this;
 			try {
-				let n = W.get(e);
+				let n = G.get(e);
 				if (n) return n.translated;
 				let r = await t.__translate(e);
-				return r && r !== e && W.set(e, r), r;
+				return r && r !== e && G.set(e, r), r;
 			} catch (t) {
 				return e;
 			}
@@ -4839,30 +4968,30 @@ var Yr = t((() => {
 		}
 		async translateAllGlobals() {
 			var e = this;
-			let t = e.settings.getTargets(), n = e.settings.getEndPointData(), r = n.id === "ezTransWeb" || n.id === "ezTransServer", i = e.settings.getBulkTranslateChunkSize(), a = localStorage.getItem("useBatchTranslation") !== "false", { uncachedSets: o, finalPool: s, totalUncached: c } = Kr(await Rr(t, U), W);
+			let t = e.settings.getTargets(), n = e.settings.getEndPointData(), r = n.id === "ezTransWeb" || n.id === "ezTransServer", i = e.settings.getBulkTranslateChunkSize(), a = localStorage.getItem("useBatchTranslation") !== "false", { uncachedSets: o, finalPool: s, totalUncached: c } = Kr(await Rr(t, W), G);
 			if (c === 0) {
-				U.update(!1, 100, "All Cached"), A.success("All text already translated! Applying to game..."), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => U.update(!1, 0, ""), 2e3);
+				W.update(!1, 100, "All Cached"), j.success("All text already translated! Applying to game..."), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => W.update(!1, 0, ""), 2e3);
 				return;
 			}
 			console.log(`[Translator] Total unique strings to translate: ${c}`), o.forEach((e, t) => {
 				console.log(`  ${t}: ${e.length} strings`);
-			}), U.update(!0, 0, `Translating Pool (0/${c})`), G.reset(), G.totalStrings = c;
+			}), W.update(!0, 0, `Translating Pool (0/${c})`), K.reset(), K.totalStrings = c;
 			try {
 				n.isLingva ? await e.translateBulk(s) : await Jr(o, c, i, r, a, async (t) => e.translate(t), async (t) => e.translateBulk(t));
 			} catch (e) {
 				console.error("[Translator] Global translation failed", e);
 			}
-			G.printReport(), W.flushCache(), U.update(!1, 100, "Complete - Applying to game..."), A.success(`Translation Complete! Translated ${c} unique strings.`), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => U.update(!1, 0, ""), 3e3);
+			K.printReport(), G.flushCache(), W.update(!1, 100, "Complete - Applying to game..."), j.success(`Translation Complete! Translated ${c} unique strings.`), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => W.update(!1, 0, ""), 3e3);
 		}
-	}, $r = new Qr(K), setTimeout(() => {
-		W.clearOldEntries();
+	}, $r = new Qr(q), setTimeout(() => {
+		G.clearOldEntries();
 	}, 1e3);
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/PanelTranslation.js
 function ei(e) {
 	if (!e || !e.trim()) return e || "";
-	let t = W.get(e);
+	let t = G.get(e);
 	return t ? t.translated : e;
 }
 function ti(e, t) {
@@ -4886,7 +5015,7 @@ function ii(e) {
 	e._translateListener && (window.removeEventListener("cheat-translate-finish", e._translateListener), e._translateListener = null);
 }
 var ai = t((() => {
-	q();
+	J();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/inventory/InventoryPanelState.js
@@ -5044,17 +5173,17 @@ function wi(e) {
 var Ti = t((() => {
 	Si();
 })), Ei, Di, Oi = t((() => {
-	L(), Ti(), qe(), Zt(), On(), Mn(), Ei = "itemTable.hideNamelessItems", Di = {
+	R(), Ti(), Ke(), Qt(), kn(), Mn(), Ei = "itemTable.hideNamelessItems", Di = {
 		name: "ItemTableTab",
 		components: {
-			LockFavoriteControls: Xt,
-			DatabaseTooltip: Dn
+			LockFavoriteControls: Zt,
+			DatabaseTooltip: On
 		},
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"visibleTableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortTableItems\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload from game data</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload from game data\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"initializeVariables\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"cheat-filter-bar\" role=\"group\" aria-label=\"Table display options\">\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    label=\"Hide Nameless Items\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-model=\"onlyOwnedItems\"\n                    dense\n                    hide-details\n                    label=\"Only Owned Items\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasPriceColumn\"\n                    v-model=\"showPriceColumn\"\n                    dense\n                    hide-details\n                    label=\"Show Price\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasDetailColumn\"\n                    v-model=\"showDetailColumn\"\n                    dense\n                    hide-details\n                    :label=\"detailColumnToggleLabel\">\n                </v-checkbox>\n            </div>\n        </template>\n        <template\n            v-slot:item.name=\"{ item }\">\n            <div class=\"cheat-cell-clamp cheat-cell-clamp--sm\">\n                <database-tooltip :kind=\"item._itemKind\" :record-id=\"item._itemId\" :label=\"item.name\"/>\n            </div>\n        </template>\n        <template\n            v-slot:item.desc=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--lg\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.desc }}\n                    </div>\n                </template>\n                <span>{{ item.desc }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.effects=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.effects }}\n                    </div>\n                </template>\n                <span>{{ item.effects }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.params=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.params }}\n                    </div>\n                </template>\n                <span>{{ item.params }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:item._itemKind,id:item._itemId}\" :value=\"item.amount\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.amount=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                :value=\"item.amount\"\n                label=\"Amount\"\n                dense\n                @keydown.self.stop\n                @click.native.stop\n                @change=\"onItemChange(item, $event)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
 				search: "",
-				excludeNameless: D(Ei, !0),
+				excludeNameless: O(Ei, !0),
 				onlyOwnedItems: !1,
 				showPriceColumn: !1,
 				showDetailColumn: !1,
@@ -5106,12 +5235,12 @@ var Ti = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				Vt(this, Ci(this.headers, this.items, this.asTableData));
+				Ht(this, Ci(this.headers, this.items, this.asTableData));
 			},
 			onItemChange(e, t) {
 				let n = wi(e);
 				if (!n) return;
-				t !== void 0 && (e.amount = F(t, {
+				t !== void 0 && (e.amount = I(t, {
 					fallback: e.amount,
 					integer: !0,
 					min: 0
@@ -5120,10 +5249,10 @@ var Ti = t((() => {
 				r !== 0 && $gameParty.gainItem(n, r), e.amount = $gameParty.numItems(n);
 			},
 			onTableFilterChange() {
-				We(Ei, this.excludeNameless);
+				Ue(Ei, this.excludeNameless);
 			},
 			tableItemFilter(e, t, n) {
-				return Bt(t, this.searchableAttrs.map((e) => n[e]));
+				return Vt(t, this.searchableAttrs.map((e) => n[e]));
 			},
 			sortTableItems(e, t, n) {
 				return !Array.isArray(t) || !t.length ? An(e, (e) => ({
@@ -5158,7 +5287,7 @@ var Ti = t((() => {
 		}
 	};
 })), ki, Ai, ji = t((() => {
-	Oi(), q(), ai(), Si(), k(), ki = O([
+	Oi(), J(), ai(), Si(), A(), ki = k([
 		{
 			text: "Name",
 			value: "name"
@@ -5182,7 +5311,7 @@ var Ti = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), ri(this, () => K.isItemTranslateEnabled());
+			this.initializeVariables(), ri(this, () => q.isItemTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -5192,12 +5321,12 @@ var Ti = t((() => {
 				this.items = oi($dataItems, "item");
 			},
 			convertToTableData(e) {
-				return si(e, !!K.getTargets().items);
+				return si(e, !!q.getTargets().items);
 			}
 		}
 	};
 })), Mi, Ni, Pi = t((() => {
-	Oi(), q(), ai(), Si(), k(), Mi = O([
+	Oi(), J(), ai(), Si(), A(), Mi = k([
 		{
 			text: "Name",
 			value: "name"
@@ -5221,7 +5350,7 @@ var Ti = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), ri(this, () => K.isWeaponTranslateEnabled());
+			this.initializeVariables(), ri(this, () => q.isWeaponTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -5231,12 +5360,12 @@ var Ti = t((() => {
 				this.items = oi($dataWeapons, "weapon");
 			},
 			convertToTableData(e) {
-				return si(e, !!K.getTargets().weapons);
+				return si(e, !!q.getTargets().weapons);
 			}
 		}
 	};
 })), Fi, Ii, Li = t((() => {
-	Oi(), q(), ai(), Si(), k(), Fi = O([
+	Oi(), J(), ai(), Si(), A(), Fi = k([
 		{
 			text: "Name",
 			value: "name"
@@ -5260,7 +5389,7 @@ var Ti = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), ri(this, () => K.isArmorTranslateEnabled());
+			this.initializeVariables(), ri(this, () => q.isArmorTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -5270,7 +5399,7 @@ var Ti = t((() => {
 				this.items = oi($dataArmors, "armor");
 			},
 			convertToTableData(e) {
-				return si(e, !!K.getTargets().armors);
+				return si(e, !!q.getTargets().armors);
 			}
 		}
 	};
@@ -5483,9 +5612,9 @@ function ha(e) {
 	return n;
 }
 var ga, _a, va, ya = t((() => {
-	d(), C(), ga = "cheat.variableSwitchWatcher.items", _a = "cheat.variableSwitchWatcher.overlayEnabled", va = new ze(`./${s()}/cheat-settings/watcher.json`);
+	d(), w(), ga = "cheat.variableSwitchWatcher.items", _a = "cheat.variableSwitchWatcher.overlayEnabled", va = new S(`./${s()}/cheat-settings/watcher.json`);
 })), ba, xa, Sa, Ca = t((() => {
-	q(), L(), ai(), ya(), Zt(), Mn(), k(), ba = O([
+	J(), R(), ai(), ya(), Qt(), Mn(), A(), ba = k([
 		{
 			text: "All Values",
 			value: "all"
@@ -5510,7 +5639,7 @@ var ga, _a, va, ya = t((() => {
 			text: "Text / Other",
 			value: "other"
 		}
-	]), xa = O([
+	]), xa = k([
 		{
 			text: "",
 			value: "controls",
@@ -5533,7 +5662,7 @@ var ga, _a, va, ya = t((() => {
 		}
 	]), Sa = {
 		name: "VariableSettingPanel",
-		components: { LockFavoriteControls: Xt },
+		components: { LockFavoriteControls: Zt },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload variables and translations</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload variables and translations\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n              <div class=\"d-flex px-3 pt-3 pb-3\">\n                  <v-checkbox\n                      v-model=\"excludeNameless\"\n                      dense\n                      hide-details\n                      label=\"Hide Nameless Variables\">\n                  </v-checkbox>\n                  <v-spacer></v-spacer>\n                  <v-select\n                      v-model=\"valueFilter\"\n                      :items=\"valueFilterOptions\"\n                      dense\n                      hide-details\n                      solo\n                      class=\"cheat-field-filter\"\n                      label=\"Value Filter\">\n                  </v-select>\n                </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                v-model=\"item.value\"\n                label=\"Value\"\n                dense\n                @keydown.self.stop\n                @change=\"onItemChange(item)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'variable',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                title=\"Add variable to Watch\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -5548,7 +5677,7 @@ var ga, _a, va, ya = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), ri(this, () => K.isVariableTranslateEnabled());
+			this.initializeVariables(), ri(this, () => q.isVariableTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -5574,7 +5703,7 @@ var ga, _a, va, ya = t((() => {
 						console.warn("No variables found in game data"), e.tableItems = [];
 						return;
 					}
-					let t = K.isVariableTranslateEnabled();
+					let t = q.isVariableTranslateEnabled();
 					e.tableItems = e.originalVariableNames.map((e, n) => {
 						let r = !!(e && e.trim()), i = r ? e : `Variable ${n}`, a = 0;
 						try {
@@ -5614,12 +5743,12 @@ var ga, _a, va, ya = t((() => {
 			},
 			async manualRefresh() {
 				var e = this;
-				await Ht(e, () => {
+				await Ut(e, () => {
 					e.isInitialized = !1, e.tableItems = [];
 				});
 			},
 			tableItemFilter(e, t, n) {
-				return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), Bt(t, [
+				return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), Vt(t, [
 					n.displayName,
 					n.originalName,
 					n.value
@@ -5633,7 +5762,7 @@ var ga, _a, va, ya = t((() => {
 		static close() {}
 	};
 })), Ea, Da, Oa = t((() => {
-	Ta(), q(), L(), ai(), ya(), Zt(), Mn(), k(), Ea = O([
+	Ta(), J(), R(), ai(), ya(), Qt(), Mn(), A(), Ea = k([
 		{
 			text: "",
 			value: "controls",
@@ -5656,7 +5785,7 @@ var ga, _a, va, ya = t((() => {
 		}
 	]), Da = {
 		name: "SwitchSettingPanel",
-		components: { LockFavoriteControls: Xt },
+		components: { LockFavoriteControls: Zt },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    label=\"Search...\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>Reload switches and translations</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            aria-label=\"Reload switches and translations\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            Reload\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"d-flex px-3 pt-3 pb-3\">\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    label=\"Hide Nameless Switches\">\n                </v-checkbox>\n                <v-spacer></v-spacer>\n                <v-tooltip\n                    bottom>\n                    <span>{{ allSwitchOn ? 'Turn off all filtered switches' : 'Turn on all filtered switches' }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            color=\"primary\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            fab\n                            x-small\n                            @click=\"toggleAllSwitches\">\n                            <v-icon v-text=\"allSwitchIcon\"></v-icon>\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-switch\n                v-model=\"item.value\"\n                dense\n                hide-details\n                @click.self.stop\n                @change=\"onItemChange(item)\">\n            </v-switch>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'switch',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                title=\"Add switch to Watch\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -5668,7 +5797,7 @@ var ga, _a, va, ya = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), ri(this, () => K.isSwitchTranslateEnabled());
+			this.initializeVariables(), ri(this, () => q.isSwitchTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -5714,12 +5843,12 @@ var ga, _a, va, ya = t((() => {
 				});
 			},
 			getSwitchDisplayName(e, t, n) {
-				let r = K.isSwitchTranslateEnabled();
+				let r = q.isSwitchTranslateEnabled();
 				return ti(n ? e : `Switch ${t}`, r);
 			},
 			async manualRefresh() {
 				var e = this;
-				await Ht(e, () => {
+				await Ut(e, () => {
 					e.switchNames = [], e.tableItems = [];
 				});
 			},
@@ -5730,7 +5859,7 @@ var ga, _a, va, ya = t((() => {
 				Bi("switch", e.id);
 			},
 			tableItemFilter(e, t, n) {
-				return Bt(t, [
+				return Vt(t, [
 					n.name,
 					n.originalName,
 					n.id
@@ -5891,10 +6020,10 @@ var La, Ra, za = t((() => {
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/LayoutGeometry.js
 function Ba(e, t, n, r) {
-	let i = Math.max(1, Number(n) || J.width), a = Math.max(1, Number(r) || J.height);
+	let i = Math.max(1, Number(n) || Y.width), a = Math.max(1, Number(r) || Y.height);
 	return {
-		width: Math.round(Math.min(i, Math.max(Math.min(320, i), Number(e) || J.width))),
-		height: Math.round(Math.min(a, Math.max(Math.min(240, a), Number(t) || J.height)))
+		width: Math.round(Math.min(i, Math.max(Math.min(320, i), Number(e) || Y.width))),
+		height: Math.round(Math.min(a, Math.max(Math.min(240, a), Number(t) || Y.height)))
 	};
 }
 function Va(e, t, n) {
@@ -5922,8 +6051,8 @@ function Va(e, t, n) {
 	};
 	return r.addEventListener("pointermove", l, !0), r.addEventListener("pointerup", p, !0), r.addEventListener("pointercancel", p, !0), r.addEventListener("visibilitychange", f, !0), a.addEventListener && a.addEventListener("lostpointercapture", p, !0), i && i.addEventListener("blur", d, !0), u;
 }
-var J, Ha = t((() => {
-	J = Object.freeze({
+var Y, Ha = t((() => {
+	Y = Object.freeze({
 		width: 880,
 		height: 660
 	});
@@ -6029,7 +6158,7 @@ function Ja(e, t, n, r, i = 1) {
 var Ya = t((() => {
 	qa();
 })), Xa, Za = t((() => {
-	E(), Ma(), za(), Ha(), Ya(), Xa = {
+	D(), Ma(), za(), Ha(), Ya(), Xa = {
 		name: "MapPreview",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -6084,7 +6213,7 @@ var Ya = t((() => {
 				let n = {};
 				e._request = n, e._map = null, e._view = null, e.zoom = 1, e._center = null, e.ready = !1, e.failed = !1, e.width = 0, e.height = 0, e.status = "Loading destination...", e.$refs.preview && e.$refs.preview.getContext("2d").clearRect(0, 0, 480, 300);
 				try {
-					let r = e.cheatRuntime || T();
+					let r = e.cheatRuntime || E();
 					t && r.previews.clear && r.previews.clear(e.mapId);
 					let i = await r.previews.load(e.mapId);
 					if (e._request !== n) return;
@@ -6099,7 +6228,7 @@ var Ya = t((() => {
 			},
 			paint() {
 				if (!this._map || !this.$refs.preview) return;
-				let e = (this.cheatRuntime || T()).previews, t = e.render(this._map, this.mapId), n = e.status();
+				let e = (this.cheatRuntime || E()).previews, t = e.render(this._map, this.mapId), n = e.status();
 				this.status = t ? "Destination preview." : String(n.detail || "Loading map artwork...").replace(/; radar shown[^.]*/g, ""), this.ready = !!t, this.failed = !t && [
 					"tiles-unavailable",
 					"map-too-large",
@@ -6193,11 +6322,11 @@ var Ya = t((() => {
 		}
 	};
 })), Qa, $a = t((() => {
-	C(), qa(), Qa = Ga(S, () => {
+	w(), qa(), Qa = Ga(C, () => {
 		window.dispatchEvent(new CustomEvent("cheat-locations-change"));
 	});
 })), eo, to = t((() => {
-	$a(), qa(), E(), eo = {
+	$a(), qa(), D(), eo = {
 		name: "SaveMapPoint",
 		props: { point: Object },
 		data() {
@@ -6235,7 +6364,7 @@ var Ya = t((() => {
 					let n = Object.assign({}, e.point, {
 						name: String(e.name || "").trim() || "Saved point",
 						flags: e.flags.slice()
-					}), r = w(), i = r.$gameMap && r.$gameMap.mapId() === n.mapId && r.$dataMap ? r.$dataMap : await T().previews.load(n.mapId);
+					}), r = T(), i = r.$gameMap && r.$gameMap.mapId() === n.mapId && r.$dataMap ? r.$dataMap : await E().previews.load(n.mapId);
 					if (e._saveRequest !== t) return;
 					let a = Qa.add(n, i);
 					e.$emit("saved", a);
@@ -6254,7 +6383,7 @@ function no(e, t) {
 	return !!(e && t && e.mapId === t.mapId && Number.isInteger(e.x) && Number.isInteger(e.y) && e.x >= 0 && e.y >= 0 && e.x < t.width && e.y < t.height);
 }
 var ro = t((() => {})), io, ao = t((() => {
-	Za(), to(), Pn(), $a(), qa(), ro(), E(), j(), q(), ai(), io = {
+	Za(), to(), Pn(), $a(), qa(), ro(), D(), M(), J(), ai(), io = {
 		name: "SaveRecallPanel",
 		components: {
 			MapPreview: Xa,
@@ -6282,8 +6411,8 @@ var ro = t((() => {})), io, ao = t((() => {
 		},
 		computed: {
 			rows() {
-				let e = w();
-				return this.locations.map((t) => Object.assign({}, t, { mapName: ti((e.$dataMapInfos[t.mapId] || {}).name || "Map " + t.mapId, K.isMapTranslateEnabled()) }));
+				let e = T();
+				return this.locations.map((t) => Object.assign({}, t, { mapName: ti((e.$dataMapInfos[t.mapId] || {}).name || "Map " + t.mapId, q.isMapTranslateEnabled()) }));
 			},
 			filteredRows() {
 				let e = String(this.search || "").toLowerCase().trim();
@@ -6300,7 +6429,7 @@ var ro = t((() => {})), io, ao = t((() => {
 		methods: {
 			tagStyle: Ua,
 			refresh() {
-				let e = w(), t = e.$gamePlayer, n = e.$gameMap, r = t && n && n.mapId() ? {
+				let e = T(), t = e.$gamePlayer, n = e.$gameMap, r = t && n && n.mapId() ? {
 					mapId: n.mapId(),
 					x: t.x,
 					y: t.y
@@ -6326,26 +6455,26 @@ var ro = t((() => {})), io, ao = t((() => {
 				this.draft = Object.assign({}, this.selected), this.saving = !0;
 			},
 			onSaved(e) {
-				this.saving = !1, this.refresh(), this.select(e), A.success("Location saved");
+				this.saving = !1, this.refresh(), this.select(e), j.success("Location saved");
 			},
 			remove(e) {
 				Qa.remove(e), this.selected && this.selected.id === e && (this.selected = null), this.refresh();
 			},
 			async teleport(e) {
 				try {
-					let t = await T().previews.load(e.mapId);
+					let t = await E().previews.load(e.mapId);
 					if (!no(e, Object.assign({ mapId: e.mapId }, t))) throw Error("Saved point is outside this map.");
-					let n = w().$gamePlayer;
+					let n = T().$gamePlayer;
 					if (!n) throw Error("Start or load a game before teleporting.");
-					n.reserveTransfer(e.mapId, e.x, e.y, n.direction(), 0), A.success("Teleporting to saved point");
+					n.reserveTransfer(e.mapId, e.x, e.y, n.direction(), 0), j.success("Teleporting to saved point");
 				} catch (e) {
-					A.error(e.message);
+					j.error(e.message);
 				}
 			}
 		}
 	};
 })), oo, so = t((() => {
-	Za(), to(), Pn(), q(), j(), $a(), E(), L(), ai(), ro(), oo = {
+	Za(), to(), Pn(), J(), M(), $a(), D(), R(), ai(), ro(), oo = {
 		name: "TeleportPanel",
 		components: {
 			MapPreview: Xa,
@@ -6368,7 +6497,7 @@ var ro = t((() => {})), io, ao = t((() => {
 		},
 		template: "<section class=\"destination-workspace\" aria-label=\"Teleport destination\">\n    <aside class=\"destination-rail\">\n      <div class=\"workspace-rail-heading\"><strong>Maps</strong><span>{{maps.length}}</span><button type=\"button\" class=\"workspace-icon\" title=\"Reload maps and translations\" aria-label=\"Reload maps and translations\" @click=\"manualRefresh\"><v-icon small>mdi-refresh</v-icon></button></div>\n      <v-text-field v-model=\"search\" label=\"Find a map\" dense outlined hide-details clearable @keydown.stop/>\n      <virtual-list v-if=\"filteredMaps.length\" :items=\"filteredMaps\" :item-size=\"56\" :height=\"330\"><template v-slot:default=\"{item}\"><button type=\"button\" class=\"workspace-choice destination-map-choice\" :class=\"{'is-selected':previewMap && previewMap.id===item.id}\" :aria-pressed=\"String(!!previewMap && previewMap.id===item.id)\" @click=\"selectMap(item)\" :title=\"item.fullPathJoin\"><strong>{{item.name || 'Map '+item.id}}</strong><small>#{{item.id}}<template v-if=\"showPaths\"> · {{item.fullPathJoin}}</template></small></button></template></virtual-list>\n      <p v-if=\"!filteredMaps.length\" class=\"workspace-empty\">No maps match your search.</p>\n      <v-checkbox v-model=\"showPaths\" label=\"Show map paths\" dense hide-details class=\"workspace-toggle\"/>\n    </aside>\n    <main class=\"destination-inspector\">\n      <template v-if=\"previewMap\">\n        <header class=\"workspace-inspector-heading\"><div><span class=\"workspace-eyebrow\">Destination · Map #{{previewMap.id}}</span><h3 :title=\"previewMap.name\">{{previewMap.name}}</h3></div><span class=\"workspace-status\">{{dimensions ? 'Choose a point' : 'Loading'}}</span></header>\n        <map-preview ref=\"mapPreview\" :map-id=\"previewMap.id\" :x=\"Number(inputX)\" :y=\"Number(inputY)\" :points=\"savedPoints\" interactive @select=\"choosePoint\" @loaded=\"onPreviewLoaded\"/>\n        <div class=\"destination-point-bar\">\n          <div class=\"teleport-coordinates\"><v-text-field v-model=\"inputX\" label=\"X\" type=\"number\" min=\"0\" :max=\"dimensions ? dimensions.width-1 : undefined\" class=\"cheat-field-w80\" dense outlined hide-details @input=\"pointTouched=true\" @keydown.self.stop @focus=\"$event.target.select()\"/><v-text-field v-model=\"inputY\" label=\"Y\" type=\"number\" min=\"0\" :max=\"dimensions ? dimensions.height-1 : undefined\" class=\"cheat-field-w80\" dense outlined hide-details @input=\"pointTouched=true\" @keydown.self.stop @focus=\"$event.target.select()\"/></div>\n          <button type=\"button\" class=\"workspace-text-action\" :disabled=\"!dimensions\" @click=\"selectMapCenter\"><v-icon small>mdi-crosshairs-gps</v-icon>Map center</button>\n        </div>\n        <div class=\"workspace-validation\" :class=\"{'workspace-validation--error':dimensions && !validDestination}\" role=\"status\">{{dimensions && !validDestination ? 'Choose whole-number X/Y coordinates inside this map.' : 'Select a tile on the map. Nothing moves until you teleport.'}}</div>\n        <footer class=\"destination-actions\"><v-btn small color=\"primary\" :disabled=\"!validDestination\" @click=\"teleportLocation(previewMap.id,Number(inputX),Number(inputY))\"><v-icon small left>mdi-map-marker</v-icon>Teleport here</v-btn><v-btn small outlined :disabled=\"!validDestination\" @click=\"saving=true\"><v-icon small left>mdi-map-marker-plus</v-icon>Save point</v-btn></footer>\n      </template><div v-else class=\"workspace-empty\"><v-icon>mdi-map-outline</v-icon><h3>Choose a map</h3><p>Select a map from the list to explore its destination.</p></div>\n    </main>\n    <v-dialog v-model=\"saving\" max-width=\"460\"><v-card><v-card-title class=\"subtitle-1\">Save destination</v-card-title><v-card-text><save-map-point v-if=\"saving\" :point=\"selectedPoint\" @saved=\"onPointSaved\" @cancel=\"saving=false\"/></v-card-text></v-card></v-dialog>\n  </section>",
 		created() {
-			this.initializeVariables(), this.savedPoints = Qa.read(), ri(this, () => K.isMapTranslateEnabled());
+			this.initializeVariables(), this.savedPoints = Qa.read(), ri(this, () => q.isMapTranslateEnabled());
 		},
 		beforeDestroy() {
 			ii(this);
@@ -6385,7 +6514,7 @@ var ro = t((() => {})), io, ao = t((() => {
 				return no(this.selectedPoint, this.dimensions);
 			},
 			filteredMaps() {
-				return this.maps.filter((e) => Bt(this.search, [
+				return this.maps.filter((e) => Vt(this.search, [
 					e.id,
 					e.name,
 					e.fullPathJoin
@@ -6405,7 +6534,7 @@ var ro = t((() => {})), io, ao = t((() => {
 			},
 			onPreviewLoaded(e) {
 				if (!(!this.previewMap || e.mapId !== this.previewMap.id) && (this.dimensions = e, !this.pointTouched)) {
-					let t = w(), n = t.$gameMap && t.$gameMap.mapId() === e.mapId && t.$gamePlayer;
+					let t = T(), n = t.$gameMap && t.$gameMap.mapId() === e.mapId && t.$gamePlayer;
 					this.inputX = String(n ? n.x : Math.floor(e.width / 2)), this.inputY = String(n ? n.y : Math.floor(e.height / 2));
 				}
 			},
@@ -6416,11 +6545,11 @@ var ro = t((() => {})), io, ao = t((() => {
 				}), this.$refs.mapPreview && this.$nextTick(() => this.$refs.mapPreview.focusPoint()));
 			},
 			onPointSaved() {
-				this.saving = !1, this.savedPoints = Qa.read(), A.success("Map point saved");
+				this.saving = !1, this.savedPoints = Qa.read(), j.success("Map point saved");
 			},
 			initializeVariables() {
-				if (this.maps = Wt(w().$dataMapInfos, (e) => ti(e, K.isMapTranslateEnabled())), !this.previewMap) {
-					let e = w(), t = this.maps.find((t) => e.$gameMap && t.id === e.$gameMap.mapId()) || this.maps[0];
+				if (this.maps = Gt(T().$dataMapInfos, (e) => ti(e, q.isMapTranslateEnabled())), !this.previewMap) {
+					let e = T(), t = this.maps.find((t) => e.$gameMap && t.id === e.$gameMap.mapId()) || this.maps[0];
 					t && this.selectMap(t);
 				}
 			},
@@ -6428,8 +6557,8 @@ var ro = t((() => {})), io, ao = t((() => {
 				this.initializeVariables(), this.savedPoints = Qa.read(), this.$refs.mapPreview && this.$refs.mapPreview.load();
 			},
 			loadMapData(e) {
-				let t = w();
-				return t.$gameMap && t.$gameMap.mapId() === e && t.$dataMap ? Promise.resolve(t.$dataMap) : T().previews.load(e);
+				let t = T();
+				return t.$gameMap && t.$gameMap.mapId() === e && t.$dataMap ? Promise.resolve(t.$dataMap) : E().previews.load(e);
 			},
 			async teleportLocation(e, t, n) {
 				var r = this;
@@ -6440,11 +6569,11 @@ var ro = t((() => {})), io, ao = t((() => {
 						x: t,
 						y: n
 					}, Object.assign({ mapId: e }, i))) throw Error("Choose a point inside the map.");
-					let a = w().$gamePlayer;
+					let a = T().$gamePlayer;
 					if (!a) throw Error("Start or load a game before teleporting.");
-					a.reserveTransfer(e, t, n, a.direction(), 0), A.success(`Teleporting to (${t}, ${n})`);
+					a.reserveTransfer(e, t, n, a.direction(), 0), j.success(`Teleporting to (${t}, ${n})`);
 				} catch (e) {
-					A.error(e.message);
+					j.error(e.message);
 				}
 			},
 			async teleportMapCenter(e) {
@@ -6453,7 +6582,7 @@ var ro = t((() => {})), io, ao = t((() => {
 					let n = await t.loadMapData(e);
 					await t.teleportLocation(e, Math.floor(n.width / 2), Math.floor(n.height / 2));
 				} catch (e) {
-					A.error(e.message);
+					j.error(e.message);
 				}
 			}
 		}
@@ -6461,17 +6590,17 @@ var ro = t((() => {})), io, ao = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapLayersState.js
-function co(e = T()) {
+function co(e = E()) {
 	return e && e.mapLayers ? e.mapLayers.read() : Object.assign({}, je);
 }
-function lo(e, t, n = T()) {
+function lo(e, t, n = E()) {
 	n && n.mapLayers && n.mapLayers.write(e, t);
 }
-function uo(e = T()) {
+function uo(e = E()) {
 	e && e.mapLayers && e.mapLayers.reset();
 }
 var fo = t((() => {
-	Me(), E();
+	Me(), D();
 })), po, mo = t((() => {
 	fo(), po = {
 		name: "MapLayers",
@@ -6553,24 +6682,24 @@ var fo = t((() => {
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/minimap/MinimapPanelState.js
 function ho() {
-	let e = w();
-	if (!e) return Bo;
+	let e = T();
+	if (!e) return Vo;
 	try {
 		return e.__cheatMinimapSettings || Object.defineProperty(e, "__cheatMinimapSettings", {
 			value: {
-				storage: S,
+				storage: C,
 				snapshot: null
 			},
 			configurable: !0
 		}), e.__cheatMinimapSettings;
 	} catch (t) {
-		return Vo.has(e) || Vo.set(e, {
-			storage: S,
+		return Ho.has(e) || Ho.set(e, {
+			storage: C,
 			snapshot: null
-		}), Vo.get(e);
+		}), Ho.get(e);
 	}
 }
-function Y(e, t, n) {
+function X(e, t, n) {
 	let r;
 	try {
 		r = e.storage.getItem(t);
@@ -6585,74 +6714,74 @@ function Y(e, t, n) {
 	}
 	return r ? String(r) : n;
 }
-function X(e, t) {
+function go(e, t) {
 	let n = ho();
 	n.storage.setItem(e, t), n.snapshot = null;
 }
-function go() {
+function _o() {
 	let e = ho();
 	return e.snapshot || (e.snapshot = {
-		enabled: Y(e, Oo, !1),
-		moveMode: Y(e, ko, !1),
-		position: Y(e, Ao, "top-right"),
-		customX: Y(e, jo, 8),
-		customY: Y(e, Mo, 8),
-		size: Y(e, No, 176),
-		zoom: Y(e, Po, 1),
-		mode: Y(e, Fo, "follow"),
-		opacity: Y(e, Io, .85),
-		showEvents: Y(e, Lo, !0)
+		enabled: X(e, ko, !1),
+		moveMode: X(e, Ao, !1),
+		position: X(e, jo, "top-right"),
+		customX: X(e, Mo, 8),
+		customY: X(e, No, 8),
+		size: X(e, Po, 176),
+		zoom: X(e, Fo, 1),
+		mode: X(e, Io, "follow"),
+		opacity: X(e, Lo, .85),
+		showEvents: X(e, Ro, !0)
 	}), Object.assign({}, e.snapshot);
 }
-function _o(e) {
-	X(Oo, e ? "true" : "false");
-}
 function vo(e) {
-	X(ko, e ? "true" : "false");
+	go(ko, e ? "true" : "false");
 }
-function yo() {
-	var e = !go().enabled;
-	return _o(e), e;
+function yo(e) {
+	go(Ao, e ? "true" : "false");
 }
-function bo(e) {
-	X(Ao, String(e));
+function bo() {
+	var e = !_o().enabled;
+	return vo(e), e;
 }
 function xo(e) {
-	X(jo, String(e));
+	go(jo, String(e));
 }
 function So(e) {
-	X(Mo, String(e));
+	go(Mo, String(e));
 }
 function Co(e) {
-	X(No, String(e));
+	go(No, String(e));
 }
 function wo(e) {
-	X(Po, String(e));
+	go(Po, String(e));
 }
 function To(e) {
-	X(Fo, String(e));
+	go(Fo, String(e));
 }
 function Eo(e) {
-	X(Io, String(e));
+	go(Io, String(e));
 }
 function Do(e) {
-	X(Lo, e ? "true" : "false");
+	go(Lo, String(e));
 }
-var Oo, ko, Ao, jo, Mo, No, Po, Fo, Io, Lo, Ro, zo, Bo, Vo, Ho = t((() => {
-	C(), E(), k(), Oo = "minimap.enabled", ko = "minimap.moveMode", Ao = "minimap.position", jo = "minimap.customX", Mo = "minimap.customY", No = "minimap.size", Po = "minimap.zoom", Fo = "minimap.mode", Io = "minimap.opacity", Lo = "minimap.showEvents", Ro = O([
+function Oo(e) {
+	go(Ro, e ? "true" : "false");
+}
+var ko, Ao, jo, Mo, No, Po, Fo, Io, Lo, Ro, zo, Bo, Vo, Ho, Uo = t((() => {
+	w(), D(), A(), ko = "minimap.enabled", Ao = "minimap.moveMode", jo = "minimap.position", Mo = "minimap.customX", No = "minimap.customY", Po = "minimap.size", Fo = "minimap.zoom", Io = "minimap.mode", Lo = "minimap.opacity", Ro = "minimap.showEvents", zo = k([
 		"top-right",
 		"top-left",
 		"bottom-right",
 		"bottom-left",
 		"custom"
-	]), zo = O(["follow", "full"]), Bo = {
-		storage: S,
+	]), Bo = k(["follow", "full"]), Vo = {
+		storage: C,
 		snapshot: null
-	}, Vo = /* @__PURE__ */ new WeakMap();
+	}, Ho = /* @__PURE__ */ new WeakMap();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapCharacters.js
-function Uo(e, t) {
+function Wo(e, t) {
 	let n = /* @__PURE__ */ new Map(), r, i = /* @__PURE__ */ new Map();
 	function a(t, n) {
 		if (!n.characterName && !n.tileId) return null;
@@ -6726,17 +6855,17 @@ function Uo(e, t) {
 		}
 	};
 }
-function Wo(e = T()) {
-	let t = w();
-	return t ? (t.__cheatMapCharacters || (t.__cheatMapCharacters = Uo(t, e && e.assets || be(t))), t.__cheatMapCharacters) : null;
+function Go(e = E()) {
+	let t = T();
+	return t ? (t.__cheatMapCharacters || (t.__cheatMapCharacters = Wo(t, e && e.assets || be(t))), t.__cheatMapCharacters) : null;
 }
-var Go = t((() => {
-	Ee(), E();
+var Ko = t((() => {
+	Ee(), D();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapMarkers.js
-function Ko(e, t) {
-	let n = e.$dataMap, r = e.$dataCommonEvents, i = e.SceneManager && e.SceneManager._scene, a = t._mapId, o = Qo.get(e);
+function qo(e, t) {
+	let n = e.$dataMap, r = e.$dataCommonEvents, i = e.SceneManager && e.SceneManager._scene, a = t._mapId, o = $o.get(e);
 	return (!o || o.map !== t || o.mapId !== a || o.dataMap !== n || o.commonEvents !== r || o.scene !== i) && (o = {
 		map: t,
 		mapId: a,
@@ -6744,20 +6873,20 @@ function Ko(e, t) {
 		commonEvents: r,
 		scene: i,
 		pages: /* @__PURE__ */ new WeakMap()
-	}, Qo.set(e, o)), o.pages;
+	}, $o.set(e, o)), o.pages;
 }
-function qo(e, t, n, r) {
-	if (!n || typeof n != "object") return Jo(e, n, r);
+function Jo(e, t, n, r) {
+	if (!n || typeof n != "object") return Yo(e, n, r);
 	let i = t.get(n);
 	if (i && i.list === n.list && i.characterName === r) return i.category;
-	let a = Jo(e, n, r);
+	let a = Yo(e, n, r);
 	return t.set(n, {
 		list: n.list,
 		characterName: r,
 		category: a
 	}), a;
 }
-function Jo(e, t, n) {
+function Yo(e, t, n) {
 	let r = [t && t.list || []], i = /* @__PURE__ */ new Set(), a = !1, o = 2048;
 	for (let t = 0; t < r.length && o > 0; t++) {
 		let n = r[t];
@@ -6775,14 +6904,14 @@ function Jo(e, t, n) {
 	}
 	return a ? "treasure" : n ? "npc" : "event";
 }
-function Yo(e) {
+function Xo(e) {
 	let t = e && e.$gameMap;
-	if (!t) return e && typeof e == "object" && Qo.delete(e), [];
-	let n = Ko(e, t);
+	if (!t) return e && typeof e == "object" && $o.delete(e), [];
+	let n = qo(e, t);
 	return (typeof t.events == "function" ? t.events() : t._events || []).reduce((t, r) => {
 		if (!r || r._erased || r._pageIndex === -1) return t;
 		try {
-			let i = Number(r._eventId || r.eventId && r.eventId()) || 0, a = e.$dataMap && e.$dataMap.events && e.$dataMap.events[i], o = typeof r.page == "function" ? r.page() : a && a.pages && a.pages[r._pageIndex || 0], s = o && o.image, c = String(a && a.name || "Event " + i), l = String(typeof r.characterName == "function" ? r.characterName() : r._characterName === void 0 ? s && s.characterName || "" : r._characterName), u = qo(e, n, o, l), d = Number.isFinite(r._realX) ? r._realX : r.x === void 0 ? r._x : r.x, f = Number.isFinite(r._realY) ? r._realY : r.y === void 0 ? r._y : r.y;
+			let i = Number(r._eventId || r.eventId && r.eventId()) || 0, a = e.$dataMap && e.$dataMap.events && e.$dataMap.events[i], o = typeof r.page == "function" ? r.page() : a && a.pages && a.pages[r._pageIndex || 0], s = o && o.image, c = String(a && a.name || "Event " + i), l = String(typeof r.characterName == "function" ? r.characterName() : r._characterName === void 0 ? s && s.characterName || "" : r._characterName), u = Jo(e, n, o, l), d = Number.isFinite(r._realX) ? r._realX : r.x === void 0 ? r._x : r.x, f = Number.isFinite(r._realY) ? r._realY : r.y === void 0 ? r._y : r.y;
 			if (!Number.isFinite(d) || !Number.isFinite(f)) return t;
 			let p = Wn(e, r, a);
 			t.push({
@@ -6791,7 +6920,7 @@ function Yo(e) {
 				x: d,
 				y: f,
 				kind: u,
-				color: Zo[u],
+				color: Qo[u],
 				erased: !1,
 				characterName: l,
 				tileId: Number(typeof r.tileId == "function" ? r.tileId() : r._tileId || s && s.tileId) || 0,
@@ -6809,7 +6938,7 @@ function Yo(e) {
 		return t;
 	}, []);
 }
-function Xo(e, t) {
+function Zo(e, t) {
 	if (e.kind === "actor") return t.player !== !1;
 	if (e.kind === "saved") return t.saved !== !1;
 	let n = {
@@ -6820,65 +6949,65 @@ function Xo(e, t) {
 	}[e.kind] || "events";
 	return !e.erased && !e.transparent && e.opacity !== 0 && t[n] !== !1;
 }
-var Zo, Qo, $o = t((() => {
-	Kn(), Zo = {
+var Qo, $o, es = t((() => {
+	Kn(), Qo = {
 		npc: "#ffd700",
 		enemy: "#ff8c00",
 		treasure: "#0066ff",
 		event: "#ffd700"
-	}, Qo = /* @__PURE__ */ new WeakMap();
+	}, $o = /* @__PURE__ */ new WeakMap();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/minimap/MinimapRenderer.js
-function es() {
-	let e = w();
+function ts() {
+	let e = T();
 	return e ? (e.__cheatMapArtwork || (e.__cheatMapArtwork = ke(e)), e.__cheatMapArtwork) : null;
 }
-function ts() {
-	let e = es();
+function ns() {
+	let e = ts();
 	return e ? e.status() : {
 		stage: "idle",
 		detail: "Game unavailable",
 		cacheKey: ""
 	};
 }
-function ns() {
-	let e = es();
+function rs() {
+	let e = ts();
 	return e && e.render(void 0, void 0, co());
 }
-function rs() {
-	let e = es();
+function is() {
+	let e = ts();
 	e && e.clear();
 }
-function is() {
+function as() {
 	let e = {
 		onMap: !1,
 		playerX: 0,
 		playerY: 0,
 		direction: 2,
 		events: []
-	}, t = w();
+	}, t = T();
 	try {
 		if (!t.Scene_Map || !(t.SceneManager._scene instanceof t.Scene_Map)) return e;
 		e.onMap = !0;
 		let n = t.$gamePlayer;
-		e.playerX = Number.isFinite(n._realX) ? n._realX : n.x, e.playerY = Number.isFinite(n._realY) ? n._realY : n.y, e.direction = typeof n.direction == "function" ? n.direction() : n._direction || 2, e.events = Yo(t);
+		e.playerX = Number.isFinite(n._realX) ? n._realX : n.x, e.playerY = Number.isFinite(n._realY) ? n._realY : n.y, e.direction = typeof n.direction == "function" ? n.direction() : n._direction || 2, e.events = Xo(t);
 	} catch (e) {}
 	return e;
 }
-var as = t((() => {
-	E(), Ae(), fo(), Go(), $o();
-})), os, ss = t((() => {
-	L(), Ho(), as(), mo(), os = {
+var os = t((() => {
+	D(), Ae(), fo(), Ko(), es();
+})), ss, cs = t((() => {
+	R(), Uo(), os(), mo(), ss = {
 		name: "MinimapPanel",
 		props: { embedded: Boolean },
 		components: { MapLayers: po },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-card-subtitle class=\"pa-1\">Realistic Minimap</v-card-subtitle>\n    <map-layers v-if=\"!embedded\"/>\n    <v-row dense class=\"ma-0\">\n        <v-col cols=\"12\"><v-switch v-model=\"settings.moveMode\" label=\"Move minimap (drag handle or arrow keys)\" dense hide-details @change=\"onMoveModeChange\"/><v-btn x-small text @click=\"resetPosition\">Reset position</v-btn><div class=\"caption\">Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.</div></v-col>\n        <v-col cols=\"12\">\n            <v-switch\n                v-model=\"settings.enabled\"\n                label=\"Show minimap\"\n                dense hide-details class=\"my-0\"\n                @change=\"onEnabledChange\"></v-switch>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-switch\n                v-model=\"settings.showEvents\"\n                label=\"Show characters and event markers\"\n                dense hide-details class=\"my-0\"\n                @change=\"onShowEventsChange\"></v-switch>\n        </v-col>\n        <v-col cols=\"12\" md=\"6\">\n            <v-select\n                label=\"Position\"\n                v-model=\"settings.position\"\n                :items=\"positions\"\n                outlined dense hide-details\n                @change=\"onPositionChange\"></v-select>\n        </v-col>\n        <v-col cols=\"12\" md=\"6\">\n            <v-select\n                label=\"Mode\"\n                v-model=\"settings.mode\"\n                :items=\"modes\"\n                outlined dense hide-details\n                @change=\"onModeChange\"></v-select>\n        </v-col>\n        <v-col cols=\"6\" v-if=\"settings.position === 'custom'\">\n            <v-text-field\n                label=\"X (px)\"\n                v-model=\"settings.customX\"\n                outlined dense hide-details\n                @keydown.self.stop\n                @change=\"onCustomXChange\"\n                @focus=\"$event.target.select()\"></v-text-field>\n        </v-col>\n        <v-col cols=\"6\" v-if=\"settings.position === 'custom'\">\n            <v-text-field\n                label=\"Y (px)\"\n                v-model=\"settings.customY\"\n                outlined dense hide-details\n                @keydown.self.stop\n                @change=\"onCustomYChange\"\n                @focus=\"$event.target.select()\"></v-text-field>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.size\"\n                label=\"Size\"\n                min=\"96\"\n                max=\"320\"\n                step=\"8\"\n                thumb-label=\"always\"\n                @change=\"onSizeChange\">\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.zoom\"\n                label=\"Zoom\"\n                min=\"0.5\"\n                max=\"4\"\n                step=\"0.25\"\n                thumb-label=\"always\"\n                @change=\"onZoomChange\">\n                <template v-slot:thumb-label=\"{ value }\">\n                    {{ Math.round(value * 100) }}%\n                </template>\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.opacity\"\n                label=\"Opacity\"\n                min=\"0.2\"\n                max=\"1.0\"\n                step=\"0.05\"\n                thumb-label=\"always\"\n                @change=\"onOpacityChange\">\n                <template v-slot:thumb-label=\"{ value }\">\n                    {{ Math.round(value * 100) }}%\n                </template>\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <p class=\"caption cheat-muted mb-0\">Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.</p>\n            <p class=\"caption mb-0\">Status: {{ statusText }}</p>\n        </v-col>\n    </v-row>\n</v-card>\n    ",
 		data() {
 			return {
-				settings: go(),
-				positions: Ro,
-				modes: zo,
+				settings: _o(),
+				positions: zo,
+				modes: Bo,
 				statusText: "unknown"
 			};
 		},
@@ -6896,86 +7025,86 @@ var as = t((() => {
 		},
 		methods: {
 			onMoveModeChange() {
-				vo(this.settings.moveMode);
+				yo(this.settings.moveMode);
 			},
 			resetPosition() {
-				bo("top-right"), xo(8), So(8), vo(!1), this.initializeVariables();
+				xo("top-right"), So(8), Co(8), yo(!1), this.initializeVariables();
 			},
 			initializeVariables() {
-				this.settings = go(), this.refreshStatus();
+				this.settings = _o(), this.refreshStatus();
 			},
 			refreshStatus() {
-				this.settings.moveMode = go().moveMode;
+				this.settings.moveMode = _o().moveMode;
 				try {
-					var e = ts();
+					var e = ns();
 					this.statusText = e.stage + (e.detail ? " - " + e.detail : "");
 				} catch (e) {
 					this.statusText = "unavailable";
 				}
 			},
 			onEnabledChange() {
-				_o(this.settings.enabled), I(this, function() {});
+				vo(this.settings.enabled), L(this, function() {});
 			},
 			onShowEventsChange() {
-				Do(this.settings.showEvents), I(this, function() {});
+				Oo(this.settings.showEvents), L(this, function() {});
 			},
 			onPositionChange() {
-				bo(this.settings.position), I(this, function() {});
+				xo(this.settings.position), L(this, function() {});
 			},
 			onModeChange() {
-				To(this.settings.mode), I(this, function() {});
+				Eo(this.settings.mode), L(this, function() {});
 			},
 			onCustomXChange() {
-				var e = F(this.settings.customX, {
+				var e = I(this.settings.customX, {
 					fallback: 8,
 					integer: !0,
 					min: 0
 				});
-				this.settings.customX = e, xo(e);
+				this.settings.customX = e, So(e);
 			},
 			onCustomYChange() {
-				var e = F(this.settings.customY, {
+				var e = I(this.settings.customY, {
 					fallback: 8,
 					integer: !0,
 					min: 0
 				});
-				this.settings.customY = e, So(e);
+				this.settings.customY = e, Co(e);
 			},
 			onSizeChange() {
-				var e = F(this.settings.size, {
+				var e = I(this.settings.size, {
 					fallback: 176,
 					integer: !0,
 					min: 96,
 					max: 320
 				});
-				this.settings.size = e, Co(e);
+				this.settings.size = e, wo(e);
 			},
 			onZoomChange() {
-				var e = F(this.settings.zoom, {
+				var e = I(this.settings.zoom, {
 					fallback: 1,
 					min: .5,
 					max: 4
 				});
-				this.settings.zoom = e, wo(e);
+				this.settings.zoom = e, To(e);
 			},
 			onOpacityChange() {
-				var e = F(this.settings.opacity, {
+				var e = I(this.settings.opacity, {
 					fallback: .85,
 					min: .2,
 					max: 1
 				});
-				this.settings.opacity = e, Eo(e);
+				this.settings.opacity = e, Do(e);
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapScene.js
-function cs(e, t, n, r, i) {
-	let a = ds[r.kind] || ds.event, o = 8 * i;
+function ls(e, t, n, r, i) {
+	let a = fs[r.kind] || fs.event, o = 8 * i;
 	e.save(), e.translate(t, n), e.beginPath(), e.moveTo(0, o + 5), e.lineTo(-o * .8, o * .6), e.quadraticCurveTo(-o * 1.5, -o, 0, -o), e.quadraticCurveTo(o * 1.5, -o, o * .8, o * .6), e.closePath(), e.fillStyle = a.color, e.strokeStyle = "#0f172a", e.lineWidth = 2, e.fill(), e.stroke(), e.fillStyle = "#0f172a", e.font = "bold " + Math.round(10 * i) + "px sans-serif", e.textAlign = "center", e.textBaseline = "middle", e.fillText(a.glyph, 0, 0), e.restore();
 }
-function ls(e, t, n, r, i, a, o) {
+function us(e, t, n, r, i, a, o) {
 	let s = 9 * i;
 	e.save(), e.translate(t, n);
 	let c = o ? 0 : (Math.sin((a || 0) / 350) + 1) / 2;
@@ -6986,7 +7115,7 @@ function ls(e, t, n, r, i, a, o) {
 		8: 0
 	}[r] || 0), e.beginPath(), e.moveTo(0, -s), e.lineTo(s * .72, s * .8), e.lineTo(0, s * .38), e.lineTo(-s * .72, s * .8), e.closePath(), e.fillStyle = "#38bdf8", e.strokeStyle = "#ffffff", e.lineWidth = 2, e.fill(), e.stroke(), e.restore();
 }
-function us(e) {
+function ds(e) {
 	let t = e.ownerDocument.createElement("canvas"), n, r, i = "";
 	function a(a, o) {
 		let s = o.camera, c = o.layers, l = o.game, u = e.getContext("2d");
@@ -7033,9 +7162,9 @@ function us(e) {
 			n = a, r = l.$dataMap, i = d;
 		}
 		u.clearRect(0, 0, s.width, s.height), u.drawImage(t, 0, 0);
-		let f = c.sprites ? Wo() : null;
+		let f = c.sprites ? Go() : null;
 		f && f.beginFrame(), (o.markers || []).forEach((e) => {
-			if (!Xo(e, c) || e.isPlayer) return;
+			if (!Zo(e, c) || e.isPlayer) return;
 			let t = s.ox + (e.x + .5) * s.unit, n = s.oy + (e.y + .5) * s.unit;
 			if (t < -40 || n < -64 || t > s.width + 40 || n > s.height + 64) return;
 			let r = !1;
@@ -7044,7 +7173,7 @@ function us(e) {
 				ox: s.ox,
 				oy: s.oy,
 				scale: c.markerScale
-			})), r || cs(u, t, n, e, c.markerScale || 1), c.labels) {
+			})), r || ls(u, t, n, e, c.markerScale || 1), c.labels) {
 				let r = (e.name || "Event") + (e.kind === "saved" ? "" : " #" + (e.actorId || e.id));
 				u.font = "11px sans-serif", u.textAlign = "left", u.textBaseline = "bottom";
 				let i = Math.min(220, u.measureText(r).width + 10);
@@ -7054,7 +7183,7 @@ function us(e) {
 		let p = o.selection;
 		p && (u.strokeStyle = "#ffffff", u.lineWidth = 2, u.strokeRect(s.ox + p.x * s.unit, s.oy + p.y * s.unit, s.unit, s.unit));
 		let m = o.player;
-		c.player && m && ls(u, s.ox + (m.x + .5) * s.unit, s.oy + (m.y + .5) * s.unit, m.direction, c.markerScale || 1, o.time, o.reducedMotion);
+		c.player && m && us(u, s.ox + (m.x + .5) * s.unit, s.oy + (m.y + .5) * s.unit, m.direction, c.markerScale || 1, o.time, o.reducedMotion);
 	}
 	return {
 		draw: a,
@@ -7063,8 +7192,8 @@ function us(e) {
 		}
 	};
 }
-var ds, fs = t((() => {
-	Go(), $o(), k(), Ya(), ds = O({
+var fs, ps = t((() => {
+	Ko(), es(), A(), Ya(), fs = k({
 		actor: {
 			label: "Party member",
 			color: "#34d399",
@@ -7099,7 +7228,7 @@ var ds, fs = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapFrames.js
-function ps(e, t) {
+function ms(e, t) {
 	let n = !1, r, i = (a) => {
 		n || (r = e.requestAnimationFrame(i), (!e.document || !e.document.hidden) && t(a));
 	};
@@ -7107,13 +7236,13 @@ function ps(e, t) {
 		n = !0, e.cancelAnimationFrame(r);
 	};
 }
-var ms = t((() => {}));
+var hs = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapSelection.js
-function hs(e, t, n, r, i = 0) {
+function gs(e, t, n, r, i = 0) {
 	let a = Math.max(.65, i > 0 ? 10 * (n.markerScale || 1) / i : 0), o = null, s = Infinity;
 	t.forEach((t) => {
-		if (!Xo(t, n)) return;
+		if (!Zo(t, n)) return;
 		let r = t.x + .5 - e.x, c = t.y + .5 - e.y, l = t.kind === "saved" && i > 0 ? c - 12 * (n.markerScale || 1) / i : c, u = Math.min(r * r + c * c, r * r + l * l);
 		u <= a * a && u < s && (o = t, s = u);
 	});
@@ -7127,21 +7256,21 @@ function hs(e, t, n, r, i = 0) {
 	};
 	return o && o.actorId && (c.actorId = o.actorId), o && o.kind === "saved" && (c.flags = o.flags || []), c;
 }
-function gs(e, t) {
+function _s(e, t) {
 	if (!e || !t || !e.Scene_Map || !(e.SceneManager && e.SceneManager._scene instanceof e.Scene_Map)) return !1;
 	let n = e.$gamePlayer, r = e.$dataMap;
 	if (!n || !r || !e.$gameMap || e.$gameMap.mapId() !== t.mapId) return !1;
 	let i = t.x, a = t.y;
 	return !Number.isInteger(i) || !Number.isInteger(a) || i < 0 || a < 0 || i >= r.width || a >= r.height ? !1 : (n.setPosition(i, a), n.center && n.center(i, a), n.makeEncounterCount && n.makeEncounterCount(), !0);
 }
-var _s = t((() => {
-	$o();
+var vs = t((() => {
+	es();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/components/InteractiveMap.js
-function vs() {
+function ys() {
 	try {
-		let e = JSON.parse(S.getItem("map.interactiveView") || "null");
+		let e = JSON.parse(C.getItem("map.interactiveView") || "null");
 		return {
 			zoom: e && Number.isFinite(e.zoom) ? Math.max(1, Math.min(64, e.zoom)) : 1,
 			follow: !e || e.follow !== !1,
@@ -7155,14 +7284,14 @@ function vs() {
 		};
 	}
 }
-var ys, bs = t((() => {
-	mo(), to(), $a(), Kn(), B(), En(), ss(), E(), C(), fo(), $o(), as(), za(), fs(), ms(), _s(), Ha(), Ho(), ys = {
+var bs, xs = t((() => {
+	mo(), to(), $a(), Kn(), V(), Dn(), cs(), D(), w(), fo(), es(), os(), za(), ps(), hs(), vs(), Ha(), Uo(), bs = {
 		name: "InteractiveMap",
 		components: {
 			MapLayers: po,
-			MinimapPanel: os,
+			MinimapPanel: ss,
 			SaveMapPoint: eo,
-			GameAsset: z
+			GameAsset: B
 		},
 		props: {
 			compact: Boolean,
@@ -7172,7 +7301,7 @@ var ys, bs = t((() => {
 			}
 		},
 		data() {
-			let e = vs();
+			let e = ys();
 			return {
 				zoom: e.zoom,
 				follow: e.follow,
@@ -7196,7 +7325,7 @@ var ys, bs = t((() => {
 				height: 380,
 				playerLabel: "",
 				message: "",
-				markerStyles: ds,
+				markerStyles: fs,
 				legend: !1
 			};
 		},
@@ -7216,7 +7345,7 @@ var ys, bs = t((() => {
 		} },
 		template: "\n<section class=\"interactive-map\" :class=\"{ 'interactive-map--compact': compact, 'interactive-map--locked': !interactionEnabled }\" :style=\"{height: compact ? '100%' : surfaceHeight + 'px'}\"\n @keydown.stop @keyup.stop @mousedown.stop @mouseup.stop @touchstart.stop @touchend.stop @click.stop @contextmenu.prevent.stop>\n  <canvas ref=\"mapCanvas\" class=\"interactive-map__canvas\" :width=\"width\" :height=\"height\" tabindex=\"0\" aria-label=\"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.\"\n   :style=\"{pointerEvents: interactionEnabled ? 'auto' : 'none'}\" @pointerdown.stop.prevent=\"startPan\" @wheel.stop.prevent=\"wheelZoom\" @click=\"onCanvasClick\" @mousemove=\"onCanvasMouseMove\" @mouseleave=\"hoverInfo = ''\" @keydown.prevent=\"mapKey\"/>\n  <div class=\"interactive-map__heading\"><v-icon small>mdi-map-outline</v-icon><span>{{mapName}}</span><span class=\"interactive-map__live\" v-if=\"onMap\">LIVE</span></div>\n  <div class=\"interactive-map__tools\" role=\"toolbar\" aria-label=\"Map controls\" @pointerdown.stop>\n    <button v-if=\"compact\" type=\"button\" class=\"map-tool\" :class=\"{'is-active': interactionEnabled}\" :aria-pressed=\"String(interactionEnabled)\" aria-label=\"Interact with minimap\" title=\"Enable pan and selection; off lets clicks reach the game\" @click=\"interactionEnabled = !interactionEnabled\"><v-icon small>mdi-cursor-default-outline</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'find'}\" aria-label=\"Find map event\" title=\"Find NPC, enemy, item or event\" @click=\"openDrawer('find')\"><v-icon small>mdi-magnify</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'layers'}\" aria-label=\"Map layers\" title=\"Layers and markers\" @click=\"openDrawer('layers')\"><v-icon small>mdi-layers-outline</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'display'}\" aria-label=\"Map settings\" title=\"Map and minimap settings\" @click=\"openDrawer('display')\"><v-icon small>mdi-tune</v-icon></button>\n  </div>\n  <div class=\"interactive-map__navigation\" role=\"toolbar\" aria-label=\"Map navigation\" @pointerdown.stop>\n    <button type=\"button\" class=\"map-tool\" aria-label=\"Zoom in\" title=\"Zoom in (+)\" @click=\"zoomBy(1.3)\"><v-icon small>mdi-plus</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" aria-label=\"Zoom out\" title=\"Zoom out (-)\" @click=\"zoomBy(1/1.3)\"><v-icon small>mdi-minus</v-icon></button>\n    <span class=\"map-tool__divider\"></span>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': follow}\" :aria-pressed=\"String(follow)\" aria-label=\"Follow player\" title=\"Follow player (F)\" @click=\"followPlayer\"><v-icon small>mdi-navigation</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" aria-label=\"Fit whole map\" title=\"Fit whole map (0)\" @click=\"fitMap\"><v-icon small>mdi-fit-to-screen-outline</v-icon></button>\n  </div>\n  <aside v-if=\"drawer\" class=\"interactive-map__drawer\" :aria-label=\"drawer === 'layers' ? 'Map layers' : drawer === 'find' ? 'Find on map' : 'Map settings'\" @pointerdown.stop @wheel.stop>\n    <header><strong>{{drawer === 'layers' ? 'Layers & markers' : drawer === 'find' ? 'Find on map' : drawer === 'floating' ? 'Floating minimap settings' : 'Map settings'}}</strong><button type=\"button\" class=\"map-tool\" aria-label=\"Close map settings\" @click=\"drawer = ''\"><v-icon small>mdi-close</v-icon></button></header>\n    <map-layers v-if=\"drawer === 'layers'\" inline @change=\"renderMap\"/>\n    <div v-else-if=\"drawer === 'find'\" class=\"map-settings\">\n      <v-text-field v-model=\"search\" label=\"Name or event ID\" dense outlined hide-details @input=\"updateSearch\"/>\n      <button v-for=\"row in searchRows\" :key=\"row.id\" type=\"button\" class=\"map-result\" @click=\"selectEvent(row)\"><span class=\"map-result__kind\" :style=\"{color: markerStyles[row.kind].color}\">{{markerStyles[row.kind].label}}</span><strong>{{row.name}}</strong><small>#{{row.id}} · {{Math.floor(row.x)}}, {{Math.floor(row.y)}}</small></button>\n      <p v-if=\"!searchRows.length\" class=\"caption\">No visible events match. Hidden layers are excluded.</p>\n    </div>\n    <minimap-panel v-else-if=\"drawer === 'floating'\" embedded/>\n    <div v-else class=\"map-settings\">\n      <v-select v-model=\"renderMode\" :items=\"[{text:'Game artwork',value:'realistic'},{text:'Radar / passability',value:'radar'}]\" label=\"Map display\" outlined dense hide-details @change=\"saveView\"/>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"drawer = 'floating'\" data-feature=\"floating-minimap\"><v-icon small>mdi-picture-in-picture-bottom-right-outline</v-icon> Floating minimap settings <v-icon small>mdi-chevron-right</v-icon></button>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"legend = !legend\"><v-icon small>mdi-map-legend</v-icon> {{legend ? 'Hide' : 'Show'}} marker legend</button>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"refreshArtwork\"><v-icon small>mdi-refresh</v-icon> Refresh artwork</button>\n      <p class=\"caption\">Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.</p>\n      <p class=\"caption\" role=\"status\">{{renderStatus}}</p>\n    </div>\n  </aside>\n  <div v-if=\"legend && !drawer\" class=\"interactive-map__legend\"><span v-for=\"(style,kind) in markerStyles\" :key=\"kind\"><i :style=\"{background:style.color}\"></i>{{style.label}}</span></div>\n  <div v-if=\"selection && !drawer\" class=\"interactive-map__selection\" @pointerdown.stop>\n    <div class=\"interactive-map__selection-header\"><div><span class=\"map-result__kind\">{{selection.kind === 'location' ? 'Location' : markerStyles[selection.kind].label}}</span><strong>{{selection.name}}</strong><small>X {{selection.x}} · Y {{selection.y}}<template v-if=\"selection.id\"> · #{{selection.id}}</template></small></div><button type=\"button\" class=\"map-tool\" aria-label=\"Clear map selection\" @click=\"selection = null\"><v-icon small>mdi-close</v-icon></button></div>\n    <div class=\"interactive-map__selection-actions\" role=\"toolbar\" aria-label=\"Selected map character actions\">\n    <button type=\"button\" class=\"map-teleport\" @click=\"teleportSelection\" aria-label=\"Teleport to selected location\"><v-icon small>mdi-map-marker</v-icon> Teleport</button>\n    <button v-if=\"selection.actorId || (selection.id && selection.kind !== 'saved')\" type=\"button\" class=\"map-teleport\" @click=\"openActor\"><v-icon small>mdi-account</v-icon> {{selection.actorId ? 'Open actor' : 'Actors...'}}</button>\n    <button v-if=\"selection.id && selection.kind !== 'actor' && selection.kind !== 'saved'\" type=\"button\" class=\"map-teleport\" @click=\"analyzeSelection\"><v-icon small>mdi-magnify-scan</v-icon> Analyze</button>\n    <button type=\"button\" class=\"map-teleport\" @click=\"savingPoint = !savingPoint\"><v-icon small>mdi-map-marker-plus</v-icon> Save point</button>\n    </div>\n  </div>\n  <v-dialog v-model=\"actorPicker\" max-width=\"440\" scrollable><v-card><v-card-title class=\"subtitle-1\">All actors</v-card-title><v-card-text class=\"map-actor-picker\"><p class=\"caption\">Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.</p><v-text-field v-model=\"actorSearch\" label=\"Search actors by name or ID\" dense outlined hide-details @keydown.stop/><v-list dense class=\"map-actor-picker__list\"><v-list-item v-for=\"actor in filteredActors\" :key=\"actor.id\" @click=\"openActorRecord(actor.id)\"><game-asset kind=\"actor\" :record-id=\"actor.id\" :label=\"actor.name\" :size=\"28\" :navigate=\"false\" class=\"mr-2\"/><v-list-item-content><v-list-item-title>{{actor.name}}</v-list-item-title></v-list-item-content><v-list-item-action>#{{actor.id}}</v-list-item-action></v-list-item><div v-if=\"!filteredActors.length\" class=\"caption pa-2\">No actor records match.</div></v-list></v-card-text><v-card-actions><v-btn text @click=\"actorPicker=false\">Close</v-btn></v-card-actions></v-card></v-dialog>\n  <div class=\"interactive-map__status\" aria-live=\"off\"><span>{{onMap ? (hoverInfo || playerLabel) : 'No active map'}}</span><span v-if=\"!compact\">{{Math.round(zoom*100)}}%</span></div>\n  <div v-if=\"selection && savingPoint && !drawer\" class=\"interactive-map__point-form\" @pointerdown.stop @wheel.stop><save-map-point :point=\"selection\" @saved=\"pointSaved\" @cancel=\"savingPoint=false\"/></div>\n  <div v-if=\"message\" class=\"interactive-map__message\" role=\"status\">{{message}}</div>\n</section>",
 		mounted() {
-			this._scene = us(this.$refs.mapCanvas), this._game = w(), this._reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)"), this._resize = () => this.measure(), window.addEventListener("resize", this._resize), window.addEventListener("cheat-layout-change", this._resize), window.ResizeObserver && (this._observer = new window.ResizeObserver(this._resize), this._observer.observe(this.$el.parentElement)), this.measure(), this.renderMap(), this._stopFrames = ps(window, (e) => {
+			this._scene = ds(this.$refs.mapCanvas), this._game = T(), this._reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)"), this._resize = () => this.measure(), window.addEventListener("resize", this._resize), window.addEventListener("cheat-layout-change", this._resize), window.ResizeObserver && (this._observer = new window.ResizeObserver(this._resize), this._observer.observe(this.$el.parentElement)), this.measure(), this.renderMap(), this._stopFrames = ms(window, (e) => {
 				this.active && (!this._observer && (!this._measureTime || e - this._measureTime > 250) && (this._measureTime = e, this.measure()), this.renderMap(e));
 			});
 		},
@@ -7225,7 +7354,7 @@ var ys, bs = t((() => {
 		},
 		methods: {
 			analyzeSelection() {
-				this.selection && this.selection.mapId === this.currentMapId && wn(this.selection.mapId, this.selection.id);
+				this.selection && this.selection.mapId === this.currentMapId && Tn(this.selection.mapId, this.selection.id);
 			},
 			openActor() {
 				if (this.selection) {
@@ -7234,7 +7363,7 @@ var ys, bs = t((() => {
 				}
 			},
 			openActorRecord(e) {
-				this.actorPicker = !1, Cn(e);
+				this.actorPicker = !1, wn(e);
 			},
 			pointSaved() {
 				this.savingPoint = !1, this._pointsTime = 0, this.message = "Map point saved", this._messageUntil = Date.now() + 2200, this.renderMap();
@@ -7262,7 +7391,7 @@ var ys, bs = t((() => {
 			},
 			saveView() {
 				if (!this.compact) try {
-					S.setItem("map.interactiveView", JSON.stringify({
+					C.setItem("map.interactiveView", JSON.stringify({
 						zoom: this.zoom,
 						follow: this.follow,
 						mode: this.renderMode
@@ -7271,7 +7400,7 @@ var ys, bs = t((() => {
 			},
 			renderMap(e) {
 				if (!this._scene || !this._game || !this.$el.getClientRects().length) return;
-				let t = is();
+				let t = as();
 				if (this._frame = t, !t.onMap) {
 					this.onMap = !1;
 					return;
@@ -7280,7 +7409,7 @@ var ys, bs = t((() => {
 				if (!r) return;
 				let i = n.$gameMap.mapId(), a = this.currentMapId !== i || this._mapIdentity !== r;
 				a && (this.currentMapId = i, this._mapIdentity = r, this._mapGeneration = (this._mapGeneration || 0) + 1, this._center = null, this.selection = null, this.savingPoint = !1, this.searchRows = [], this._scene.invalidate());
-				let o = this.compact ? go() : null, s = o ? o.mode === "follow" : this.follow, c = o ? o.zoom * (s ? Math.max(1, r.width / 35, r.height / 35) : 1) : this.zoom;
+				let o = this.compact ? _o() : null, s = o ? o.mode === "follow" : this.follow, c = o ? o.zoom * (s ? Math.max(1, r.width / 35, r.height / 35) : 1) : this.zoom;
 				this.compact && (this.follow = s);
 				let l = s || !this._center ? {
 					x: t.playerX + .5,
@@ -7297,7 +7426,7 @@ var ys, bs = t((() => {
 				});
 				let u = co();
 				this._visibleEvents = o && !o.showEvents ? [] : t.events, (!this._pointsTime || Date.now() - this._pointsTime > 1e3) && (this._savedPoints = Qa.read(), this._pointsTime = Date.now()), this._selectionMarkers = Un(n).concat(this._visibleEvents, (this._savedPoints || []).filter((e) => e.mapId === i).map((e) => Object.assign({}, e, { kind: "saved" })));
-				let d = u.background && this.renderMode === "realistic" ? ns() : null;
+				let d = u.background && this.renderMode === "realistic" ? rs() : null;
 				this._scene.draw(d, {
 					game: n,
 					camera: this._camera,
@@ -7312,10 +7441,10 @@ var ys, bs = t((() => {
 					selection: this.selection,
 					time: e || 0,
 					reducedMotion: !!(this._reducedMotion && this._reducedMotion.matches)
-				}), (a || !this._metaTime || Date.now() - this._metaTime > 100) && (this._metaTime = Date.now(), this.onMap = !0, this.mapName = String(n.$dataMapInfos && n.$dataMapInfos[i] && n.$dataMapInfos[i].name || "Map " + i), this.playerLabel = "You · X " + Math.floor(t.playerX) + " · Y " + Math.floor(t.playerY), this.renderStatus = u.background ? this.renderMode === "radar" ? "Passability radar" : d ? "Live map artwork" : ts().detail || "Loading artwork; radar shown" : "Map background hidden", this.message && Date.now() > this._messageUntil && (this.message = ""));
+				}), (a || !this._metaTime || Date.now() - this._metaTime > 100) && (this._metaTime = Date.now(), this.onMap = !0, this.mapName = String(n.$dataMapInfos && n.$dataMapInfos[i] && n.$dataMapInfos[i].name || "Map " + i), this.playerLabel = "You · X " + Math.floor(t.playerX) + " · Y " + Math.floor(t.playerY), this.renderStatus = u.background ? this.renderMode === "radar" ? "Passability radar" : d ? "Live map artwork" : ns().detail || "Loading artwork; radar shown" : "Map background hidden", this.message && Date.now() > this._messageUntil && (this.message = ""));
 			},
 			refreshArtwork() {
-				rs(), this._scene && this._scene.invalidate(), this.renderMap();
+				is(), this._scene && this._scene.invalidate(), this.renderMap();
 			},
 			openDrawer(e) {
 				this.drawer = this.drawer === e ? "" : e, e === "find" && this.updateSearch();
@@ -7325,7 +7454,7 @@ var ys, bs = t((() => {
 			},
 			updateSearch() {
 				let e = this._frame, t = this.search.toLowerCase().trim(), n = co();
-				this.searchRows = e ? (this._visibleEvents || []).filter((e) => Xo(e, n) && (!t || (e.name + " #" + e.id).toLowerCase().includes(t))).slice(0, 40).map((e) => Object.assign({}, e, {
+				this.searchRows = e ? (this._visibleEvents || []).filter((e) => Zo(e, n) && (!t || (e.name + " #" + e.id).toLowerCase().includes(t))).slice(0, 40).map((e) => Object.assign({}, e, {
 					mapId: this.currentMapId,
 					mapRevision: this._mapGeneration
 				})) : [];
@@ -7336,14 +7465,14 @@ var ys, bs = t((() => {
 					this.searchRows = [];
 					return;
 				}
-				let t = co(), n = is(), r = n.onMap && n.events.find((n) => n.id === e.id && Xo(n, t));
-				!r || this.compact && !go().showEvents || (this.selection = hs({
+				let t = co(), n = as(), r = n.onMap && n.events.find((n) => n.id === e.id && Zo(n, t));
+				!r || this.compact && !_o().showEvents || (this.selection = gs({
 					x: r.x + .5,
 					y: r.y + .5
 				}, [r], t, this.currentMapId), this.follow = !1, this._center = {
 					x: r.x + .5,
 					y: r.y + .5
-				}, this.compact && (wo(Math.max(2, this._camera ? this._camera.zoom : 1)), To("full")), this.zoom = Math.max(this.zoom, 2), this.drawer = "", this.saveView(), this.renderMap());
+				}, this.compact && (To(Math.max(2, this._camera ? this._camera.zoom : 1)), Eo("full")), this.zoom = Math.max(this.zoom, 2), this.drawer = "", this.saveView(), this.renderMap());
 			},
 			point(e) {
 				let t = this.$refs.mapCanvas.getBoundingClientRect();
@@ -7360,10 +7489,10 @@ var ys, bs = t((() => {
 			onCanvasClick(e) {
 				if (!this.interactionEnabled || !this._camera || Date.now() < this._suppressClickUntil) return;
 				let t = this.point(e), n = Pa(this._camera, t.x, t.y);
-				n && (this.selection = hs(n, this._selectionMarkers || [], co(), this.currentMapId, this._camera.unit)), this.drawer = "";
+				n && (this.selection = gs(n, this._selectionMarkers || [], co(), this.currentMapId, this._camera.unit)), this.drawer = "";
 			},
 			teleportSelection() {
-				let e = gs(this._game, this.selection);
+				let e = _s(this._game, this.selection);
 				this.message = e ? "Teleported to X " + this.selection.x + ", Y " + this.selection.y : "Location unavailable; select a location on the current map.", this._messageUntil = Date.now() + 2200, this.renderMap();
 			},
 			startPan(e) {
@@ -7372,7 +7501,7 @@ var ys, bs = t((() => {
 				let t = this._camera, n = !1;
 				this._stopPan = Va(e, (e, r) => {
 					if (Math.abs(e) + Math.abs(r) < 4 && !n) return;
-					!n && this.compact && (To("full"), wo(t.zoom)), n = !0, this.follow = !1;
+					!n && this.compact && (Eo("full"), To(t.zoom)), n = !0, this.follow = !1;
 					let i = Fa(t, e, r);
 					this._center = {
 						x: i.x,
@@ -7386,7 +7515,7 @@ var ys, bs = t((() => {
 				this.follow = !1, this.zoom = e.zoom, this._center = {
 					x: e.x,
 					y: e.y
-				}, this.compact && (To("full"), wo(e.zoom)), this.saveView(), this.renderMap();
+				}, this.compact && (Eo("full"), To(e.zoom)), this.saveView(), this.renderMap();
 			},
 			zoomBy(e, t) {
 				this._camera && this.applyCamera(Ia(this._camera, e, t));
@@ -7398,15 +7527,15 @@ var ys, bs = t((() => {
 				this.zoom = 1, this.follow = !1, this._camera && (this._center = {
 					x: this._camera.mapWidth / 2,
 					y: this._camera.mapHeight / 2
-				}), this.compact && (To("full"), wo(1)), this.saveView(), this.renderMap();
+				}), this.compact && (Eo("full"), To(1)), this.saveView(), this.renderMap();
 			},
 			followPlayer() {
 				if (this.follow = !0, this.compact) {
-					if (this._camera && go().mode !== "follow") {
+					if (this._camera && _o().mode !== "follow") {
 						let e = Math.max(1, this._camera.mapWidth / 35, this._camera.mapHeight / 35);
-						wo(Math.max(1, this._camera.zoom / e));
+						To(Math.max(1, this._camera.zoom / e));
 					}
-					To("follow");
+					Eo("follow");
 				} else this._camera && (this.zoom = Math.max(this.zoom, this._camera.mapWidth / 25, this._camera.mapHeight / 25));
 				this.saveView(), this.renderMap();
 			},
@@ -7420,10 +7549,10 @@ var ys, bs = t((() => {
 			}
 		}
 	};
-})), xs, Ss = t((() => {
-	bs(), xs = {
+})), Ss, Cs = t((() => {
+	xs(), Ss = {
 		name: "MapEventPanel",
-		components: { InteractiveMap: ys },
+		components: { InteractiveMap: bs },
 		template: "<interactive-map ref=\"view\"/>",
 		methods: {
 			focusPoint(e) {
@@ -7434,8 +7563,8 @@ var ys, bs = t((() => {
 			}
 		}
 	};
-})), Cs, ws = t((() => {
-	oe(), Cs = {
+})), ws, Ts = t((() => {
+	oe(), ws = {
 		name: "ShortcutPanel",
 		template: "\n<v-text-field\n    class=\"cheat-shortcut-input\"\n    v-model=\"showingText\"\n    :label=\"label\"\n    :solo=\"solo\"\n    :outlined=\"outlined\"\n    :background-color=\"backgroundColor\"\n    dense\n    hide-details\n    @keydown.self.stop.prevent=\"onShortcutInput\"\n    @focus=\"$event.target.select()\">\n    <template v-slot:append>\n        <v-btn \n            v-if=\"deletable\"\n            :disabled=\"shortcut.isEmpty()\"\n            small\n            :style=\"deleteBtnStyle\"\n            icon\n            @click=\"onDeleteClick\">\n            <v-icon small>mdi-close-circle</v-icon>\n        </v-btn>\n    </template>\n</v-text-field>\n    ",
 		data() {
@@ -7494,8 +7623,8 @@ var ys, bs = t((() => {
 			}
 		}
 	};
-})), Ts, Es = t((() => {
-	oe(), Ts = class e {
+})), Es, Ds = t((() => {
+	oe(), Es = class e {
 		constructor() {
 			this.actionTable = Array(16 * 257);
 		}
@@ -7542,15 +7671,15 @@ var ys, bs = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/Tools.js
-function Ds(e) {
+function Os(e) {
 	let t = {};
-	for (let n in e) typeof e[n] == "object" && e[n] !== null ? t[n] = Ds(e[n]) : t[n] = e[n];
+	for (let n in e) typeof e[n] == "object" && e[n] !== null ? t[n] = Os(e[n]) : t[n] = e[n];
 	return t;
 }
-var Os = t((() => {}));
+var ks = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutConfig.js
-function ks(e, t, n) {
+function As(e, t, n) {
 	try {
 		e = Number(e);
 	} catch (e) {
@@ -7558,18 +7687,18 @@ function ks(e, t, n) {
 	}
 	return isNaN(e) || !Number.isInteger(e) ? "Value must be a number" : e < t || n < e ? `Value must be between [${t}, ${n}]` : !1;
 }
-function As(e) {
-	let t = Ds(e);
+function js(e) {
+	let t = Os(e);
 	for (let n of Object.keys(e)) t[n].shortcut = x.fromString(e[n].shortcut);
 	return t;
 }
-function js(e) {
-	let t = Ds(e);
+function Ms(e) {
+	let t = Os(e);
 	for (let n of Object.keys(e)) t[n].shortcut = e[n].shortcut.asString();
 	return t;
 }
-var Ms, Ns, Ps, Fs = t((() => {
-	oe(), Os(), It(), Ho(), Mt(), er(), At(), d(), Ms = {
+var Ns, Ps, Fs, Is = t((() => {
+	oe(), ks(), Ft(), Uo(), jt(), er(), kt(), d(), Ns = {
 		openFeatureFinder: { shortcut: "ctrl p" },
 		openMessageLog: { shortcut: "ctrl h" },
 		toggleCheatModal: { shortcut: "ctrl c" },
@@ -7612,19 +7741,19 @@ var Ms, Ns, Ps, Fs = t((() => {
 			param: { accelerate: 1 }
 		},
 		openDevTool: { shortcut: "f12" }
-	}, Ns = {
+	}, Ps = {
 		openFeatureFinder: {
 			name: "Find a feature",
 			desc: "Search panels, settings and shortcuts",
 			enterAction() {
-				M.openFeatureFinder();
+				N.openFeatureFinder();
 			}
 		},
 		openMessageLog: {
 			name: "Open message log",
 			desc: "Read and search captured dialogue",
 			enterAction() {
-				M.openCheatModal("message-log-panel");
+				N.openCheatModal("message-log-panel");
 			}
 		},
 		toggleCheatModal: {
@@ -7632,28 +7761,28 @@ var Ms, Ns, Ps, Fs = t((() => {
 			desc: "Key mapping required",
 			necessary: !0,
 			enterAction(e) {
-				M.toggleCheatModal();
+				N.toggleCheatModal();
 			}
 		},
 		toggleCheatModalToSaveLocationComponent: {
 			name: "Toggle \"Save Locations\" tab",
 			desc: "",
 			enterAction(e) {
-				M.toggleCheatModal("save-recall-panel");
+				N.toggleCheatModal("save-recall-panel");
 			}
 		},
 		toggleCheatModalToMapEventComponent: {
 			name: "Toggle \"Map Events\" tab",
 			desc: "",
 			enterAction(e) {
-				M.toggleCheatModal("map-event-panel");
+				N.toggleCheatModal("map-event-panel");
 			}
 		},
 		toggleMinimap: {
 			name: "Toggle minimap",
 			desc: "Show/hide the realistic minimap overlay",
 			enterAction(e) {
-				yo();
+				bo();
 			}
 		},
 		quickSave: {
@@ -7663,14 +7792,14 @@ var Ms, Ns, Ps, Fs = t((() => {
 				name: "Slot",
 				desc: "Slot for saved",
 				isInvalidValue(e) {
-					return ks(e, 1, DataManager.maxSavefiles());
+					return As(e, 1, DataManager.maxSavefiles());
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				jt.quickSave(e.slot);
+				At.quickSave(e.slot);
 			}
 		},
 		quickLoad: {
@@ -7680,98 +7809,98 @@ var Ms, Ns, Ps, Fs = t((() => {
 				name: "Slot",
 				desc: "Slot for loaded",
 				isInvalidValue(e) {
-					return ks(e, 1, DataManager.maxSavefiles());
+					return As(e, 1, DataManager.maxSavefiles());
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				jt.quickLoad(e.slot);
+				At.quickLoad(e.slot);
 			}
 		},
 		openSaveScene: {
 			name: "Open save scene",
 			desc: "",
 			enterAction(e) {
-				jt.toggleSaveScene();
+				At.toggleSaveScene();
 			}
 		},
 		openLoadScene: {
 			name: "Open load scene",
 			desc: "",
 			enterAction(e) {
-				jt.toggleLoadScene();
+				At.toggleLoadScene();
 			}
 		},
 		gotoTitle: {
 			name: "Go to title",
 			desc: "",
 			enterAction(e) {
-				jt.gotoTitle();
+				At.gotoTitle();
 			}
 		},
 		forceVictory: {
 			name: "Force victory from battle",
 			desc: "",
 			enterAction(e) {
-				V.victory();
+				H.victory();
 			}
 		},
 		forceDefeat: {
 			name: "Force defeat from battle",
 			desc: "",
 			enterAction(e) {
-				V.defeat();
+				H.defeat();
 			}
 		},
 		forceEscape: {
 			name: "Force escape from battle",
 			desc: "",
 			enterAction(e) {
-				V.escape();
+				H.escape();
 			}
 		},
 		toggleNoClip: {
 			name: "Toggle no clip",
 			desc: "",
 			enterAction(e) {
-				M.toggleNoClip(!0);
+				N.toggleNoClip(!0);
 			}
 		},
 		toggleMouseTeleport: {
 			name: "Toggle mouse teleport",
 			desc: "Teleport to mouse location on click when enabled",
 			enterAction(e) {
-				M.toggleMouseTeleport();
+				N.toggleMouseTeleport();
 			}
 		},
 		enemyWound: {
 			name: "Set enemies HP to 1",
 			desc: "",
 			enterAction(e) {
-				V.changeAllEnemyHealth(1);
+				H.changeAllEnemyHealth(1);
 			}
 		},
 		enemyRecovery: {
 			name: "Recover all enemies",
 			desc: "Fill HP/MP to max",
 			enterAction(e) {
-				V.recoverAllEnemy();
+				H.recoverAllEnemy();
 			}
 		},
 		partyWound: {
 			name: "Set party HP to 1",
 			desc: "",
 			enterAction(e) {
-				V.changeAllPartyHealth(1);
+				H.changeAllPartyHealth(1);
 			}
 		},
 		partyRecovery: {
 			name: "Recover all party",
 			desc: "Fill HP/MP to max",
 			enterAction(e) {
-				V.recoverAllParty();
+				H.recoverAllParty();
 			}
 		},
 		...[
@@ -7788,7 +7917,7 @@ var Ms, Ns, Ps, Fs = t((() => {
 			name: `Set speed to ${t}`,
 			desc: `Set move speed to ${t}`,
 			enterAction() {
-				P.removeFixSpeedInterval(), P.setSpeed(t);
+				F.removeFixSpeedInterval(), F.setSpeed(t);
 			}
 		}, e), {}),
 		skipMessage: {
@@ -7799,17 +7928,17 @@ var Ms, Ns, Ps, Fs = t((() => {
 				name: "Accelerate game speed",
 				desc: "Accelerate game speed while skipping message",
 				isInvalidValue(e) {
-					return ks(e, 1, 50);
+					return As(e, 1, 50);
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				Ft.startSkip(e.accelerate);
+				Pt.startSkip(e.accelerate);
 			},
 			leaveAction(e) {
-				Ft.stopSkip();
+				Pt.stopSkip();
 			}
 		},
 		openDevTool: {
@@ -7819,7 +7948,7 @@ var Ms, Ns, Ps, Fs = t((() => {
 				a() && r("nw.gui").Window.get().showDevTools();
 			}
 		}
-	}, Ps = class {
+	}, Fs = class {
 		constructor(e, t) {
 			this.id = e;
 			for (let e of [
@@ -7853,10 +7982,10 @@ var Ms, Ns, Ps, Fs = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutMigration.js
-function Is(e, t) {
+function Ls(e, t) {
 	let n = !1, r = null, i = new Set(Object.values(e).map((e) => e.shortcut.asString()));
 	for (let a of Object.values(t)) if (!Object.hasOwnProperty.call(e, a.id)) {
-		r || (r = As(Ms));
+		r || (r = js(Ns));
 		let t = r[a.id];
 		!t.shortcut.isEmpty() && i.has(t.shortcut.asString()) && (console.warn(`key conflicts while migrating : ${a.name} - ${t.shortcut.asString()}`), t.shortcut = x.createEmpty()), i.add(t.shortcut.asString()), e[a.id] = r[a.id], n = !0;
 	}
@@ -7865,10 +7994,10 @@ function Is(e, t) {
 		shortcutSettings: e
 	};
 }
-var Ls = t((() => {
-	oe(), Fs();
-})), Rs, zs = t((() => {
-	j(), d(), Rs = class {
+var Rs = t((() => {
+	oe(), Is();
+})), zs, Bs = t((() => {
+	M(), d(), zs = class {
 		constructor(e, t) {
 			this.settingsFile = e, this.defaultSettings = t;
 		}
@@ -7882,7 +8011,7 @@ var Ls = t((() => {
 					try {
 						return this.writeRawSettings(this.defaultSettings), JSON.parse(e.readFileSync(this.settingsFile, "utf-8"));
 					} catch (e) {
-						return A.warn("Can't initialize shortcut settings file. Use internal data instead.\n(You can use cheat plugin anyway)", t), this.defaultSettings;
+						return j.warn("Can't initialize shortcut settings file. Use internal data instead.\n(You can use cheat plugin anyway)", t), this.defaultSettings;
 					}
 				}
 			}
@@ -7904,28 +8033,28 @@ var Ls = t((() => {
 			} catch (e) {}
 		}
 	};
-})), Bs = /* @__PURE__ */ n({
+})), Vs = /* @__PURE__ */ n({
 	GLOBAL_SHORTCUT: () => Z,
-	ShortcutConfig: () => Ps,
-	defaultShortcutSettings: () => Ms,
-	isInValueInRange: () => ks,
-	parseKeyObjectToString: () => js,
-	parseStringToKeyObject: () => As,
-	shortcutConfig: () => Ns
-}), Vs, Hs, Z, Us = t((() => {
-	j(), oe(), Es(), Ls(), zs(), d(), Fs(), Vs = class {
+	ShortcutConfig: () => Fs,
+	defaultShortcutSettings: () => Ns,
+	isInValueInRange: () => As,
+	parseKeyObjectToString: () => Ms,
+	parseStringToKeyObject: () => js,
+	shortcutConfig: () => Ps
+}), Hs, Us, Z, Ws = t((() => {
+	M(), oe(), Ds(), Rs(), Bs(), d(), Is(), Hs = class {
 		constructor() {
 			this.initialize();
 		}
 		initialize() {
-			console.log("__global shortcut initialized"), this.shortcutSettingsFile = `./${s()}/cheat-settings/shortcuts.json`, this.storage = new Rs(this.shortcutSettingsFile, Ms), this.shortcutSettings = {}, this.readShortcutSettings(), this.shortcutConfig = {}, this.initializeShortcutConfig(), this.migrateShortcutSettings(), this.shortcutMap = new Ts(), this.initializeShortcutMap();
+			console.log("__global shortcut initialized"), this.shortcutSettingsFile = `./${s()}/cheat-settings/shortcuts.json`, this.storage = new zs(this.shortcutSettingsFile, Ns), this.shortcutSettings = {}, this.readShortcutSettings(), this.shortcutConfig = {}, this.initializeShortcutConfig(), this.migrateShortcutSettings(), this.shortcutMap = new Es(), this.initializeShortcutMap();
 		}
 		initializeShortcutConfig() {
 			this.shortcutConfig = {};
-			for (let e of Object.keys(Ns)) this.shortcutConfig[e] = new Ps(e, Ns[e]);
+			for (let e of Object.keys(Ps)) this.shortcutConfig[e] = new Fs(e, Ps[e]);
 		}
 		migrateShortcutSettings() {
-			let e = Is(this.shortcutSettings, this.shortcutConfig);
+			let e = Ls(this.shortcutSettings, this.shortcutConfig);
 			this.shortcutSettings = e.shortcutSettings, e.migrated && (console.warn("__settings migrated"), this.writeShortcutSettings());
 		}
 		initializeShortcutMap() {
@@ -7950,13 +8079,13 @@ var Ls = t((() => {
 			let e = this.readRawShortcutSettings();
 			this.shortcutSettings = {};
 			try {
-				this.shortcutSettings = As(e);
+				this.shortcutSettings = js(e);
 			} catch (e) {
-				A.warn("Can't parse shortcut settings. Use default settings instead.\n(You can use cheat plugin anyway)", e);
+				j.warn("Can't parse shortcut settings. Use default settings instead.\n(You can use cheat plugin anyway)", e);
 				try {
-					this.shortcutSettings = As(Ms);
+					this.shortcutSettings = js(Ns);
 				} catch (e) {
-					A.error("Can't parse shortcut settings. Cheat plugin will not work properly", e);
+					j.error("Can't parse shortcut settings. Cheat plugin will not work properly", e);
 				}
 			}
 		}
@@ -7964,7 +8093,7 @@ var Ls = t((() => {
 			this.storage.writeRawSettings(e);
 		}
 		writeShortcutSettings() {
-			this.writeRawShortcutSettings(js(this.shortcutSettings));
+			this.writeRawShortcutSettings(Ms(this.shortcutSettings));
 		}
 		restoreDefaultSettings() {
 			this.storage.restoreDefaults(), this.initialize();
@@ -7999,11 +8128,11 @@ var Ls = t((() => {
 			if (i) throw Error(i);
 			this.getSettings(e).param[t] = r.convertValue(n), this.writeShortcutSettings();
 		}
-	}, Hs = typeof window < "u" ? window : null, Z = Hs && Hs.__cheatOpener && Hs.__cheatOpener.__cheatShortcutManager || new Vs(), Hs && (Hs.__cheatShortcutManager = Z);
+	}, Us = typeof window < "u" ? window : null, Z = Us && Us.__cheatOpener && Us.__cheatOpener.__cheatShortcutManager || new Hs(), Us && (Us.__cheatShortcutManager = Z);
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutPanelState.js
-function Ws(e) {
+function Gs(e) {
 	let t = {};
 	if (!e) return t;
 	for (let n of Object.keys(e)) t[n] = {
@@ -8012,7 +8141,7 @@ function Ws(e) {
 	};
 	return t;
 }
-function Gs(e, t, n) {
+function Ks(e, t, n) {
 	return {
 		id: e,
 		name: n.name || "",
@@ -8021,16 +8150,16 @@ function Gs(e, t, n) {
 		combiningKeyAlone: !!n.combiningKeyAlone,
 		paramDesc: n.param || {},
 		shortcut: x.fromKey(t.shortcut),
-		param: Ws(t.param)
+		param: Gs(t.param)
 	};
 }
-function Ks(e, t) {
-	return Object.keys(t).map((n) => Gs(n, e[n], t[n]));
+function qs(e, t) {
+	return Object.keys(t).map((n) => Ks(n, e[n], t[n]));
 }
-var qs = t((() => {
+var Js = t((() => {
 	oe();
-})), Js, Ys, Xs = t((() => {
-	ws(), Us(), oe(), j(), L(), qs(), k(), Js = O([
+})), Ys, Xs, Zs = t((() => {
+	Ts(), Ws(), oe(), M(), R(), Js(), A(), Ys = k([
 		{
 			text: "Name",
 			value: "name"
@@ -8047,9 +8176,9 @@ var qs = t((() => {
 			text: "Param",
 			value: "param"
 		}
-	]), Ys = {
+	]), Xs = {
 		name: "ShortcutPanel",
-		components: { KeyInputField: Cs },
+		components: { KeyInputField: ws },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-row>\n        <v-col\n            cols=\"12\"\n            md=\"8\">\n            <v-text-field\n                label=\"Search...\"\n                solo\n                v-model=\"search\"\n                dense\n                hide-details\n                @keydown.self.stop\n                @input=\"onSearchChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </v-col>\n        <v-col\n            cols=\"12\"\n            md=\"4\">\n            <key-input-field\n                v-model=\"shortcutSearch\"\n                label=\"Shortcut\"\n                solo\n                dense\n                hide-details\n                combining-key-alone\n                @change=\"onShortcutSearchChange\">\n            </key-input-field>\n        </v-col>\n    </v-row>\n    <v-card-text\n        class=\"pa-0 d-flex justify-space-between align-center\">\n        <v-checkbox\n            class=\"d-inline-flex\"\n            v-model=\"hideDesc\"\n            label=\"Hide Description Field\">\n        </v-checkbox>\n        <v-tooltip\n            bottom>\n            <span>Restore to default settings</span>\n            <template v-slot:activator=\"{ on, attrs }\">\n                <v-btn\n                    color=\"success\"\n                    v-bind=\"attrs\"\n                    v-on=\"on\"\n                    x-small\n                    fab\n                    @click=\"restoreToDefault\">\n                    <v-icon small>mdi-restore</v-icon>\n                </v-btn>\n            </template>\n        </v-tooltip>\n    </v-card-text>\n    <v-data-table\n        class=\"mt-2\"\n        dense\n        single-expand\n        :headers=\"filteredHeaders\"\n        :expanded.sync=\"tableExpanded\"\n        :items=\"filteredShortcuts\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :page.sync=\"tablePage\"\n        :items-per-page=\"10\">\n        <template\n            v-slot:item.shortcut=\"{ item }\">\n            <div :data-feature=\"'shortcut-' + item.id\">\n            <key-input-field\n                class=\"cheat-field-w170\"\n                v-model=\"item.shortcut\"\n                :deletable=\"!item.necessary\"\n                label=\"No Shortcut\"\n                solo\n                dense\n                :combining-key-alone=\"item.combiningKeyAlone\"\n                hide-details\n                @change=\"onShortcutChange($event, item)\">\n            </key-input-field>\n            </div>\n        </template>\n        <template\n            v-slot:item.param=\"{ item, index }\">\n            <v-btn\n                v-if=\"Object.keys(item.paramDesc).length > 0\"\n                color=\"secondary\"\n                x-small\n                fab\n                @click=\"changeExpanded(item)\">\n                <v-icon small>mdi-cog</v-icon>\n            </v-btn>\n        </template>\n        <template v-slot:expanded-item=\"{ headers, item }\">\n            <td :colspan=\"headers.length\" class=\"ma-0 pa-0\">\n                <v-card \n                    flat\n                    class=\"ma-0 py-2 px-0\"\n                    v-if=\"Object.keys(item.paramDesc).length > 0\">\n                    <v-card-subtitle\n                        class=\"py-0 mb-1\">\n                        Parameters\n                    </v-card-subtitle>\n                    <v-card-text\n                        class=\"py-0 my-0 mb-1\"\n                        v-for=\"paramKey in Object.keys(item.paramDesc)\"\n                        :key=\"paramKey\">\n                        <v-row\n                            class=\"ma-0 pa-0\">\n                            <v-col\n                                class=\"pa-0\"\n                                cols=\"12\"\n                                md=\"3\">\n                                <v-text-field\n                                    v-model=\"item.param[paramKey].value\"\n                                    outlined\n                                    dense\n                                    hide-details\n                                    @keydown.self.stop\n                                    @change=\"onParameterChange($event, item, paramKey)\"\n                                    :label=\"item.paramDesc[paramKey].name\"\n                                    @focus=\"$event.target.select()\">\n                                </v-text-field>\n                            </v-col>\n                            <v-col\n                                class=\"pa-0 d-inline-flex align-center\"\n                                cols=\"12\"\n                                md=\"9\">\n                                <span class=\"ml-3\">: {{item.paramDesc[paramKey].desc}}</span>\n                            </v-col>\n                        </v-row>\n                    </v-card-text>\n                </v-card>\n            </td>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -8059,7 +8188,7 @@ var qs = t((() => {
 				hideDesc: !0,
 				search: "",
 				shortcutSearch: x.createEmpty(),
-				tableHeaders: Js
+				tableHeaders: Ys
 			};
 		},
 		created() {
@@ -8094,7 +8223,7 @@ var qs = t((() => {
 				try {
 					Z.setShortcut(t.id, e);
 				} catch (e) {
-					A.error(e.message);
+					j.error(e.message);
 				}
 				t.shortcut = x.fromKey(Z.getShortcut(t.id));
 			},
@@ -8102,15 +8231,15 @@ var qs = t((() => {
 				try {
 					Z.setParam(t.id, n, e);
 				} catch (e) {
-					A.error(e.message);
+					j.error(e.message);
 				}
 				t.param[n].value = Z.getParam(t.id, n);
 			},
 			initializeVariables() {
-				this.shortcuts = Ks(Z.shortcutSettings, Z.shortcutConfig);
+				this.shortcuts = qs(Z.shortcutSettings, Z.shortcutConfig);
 			},
 			tableItemFilter(e, t, n) {
-				return Bt(t, [
+				return Vt(t, [
 					n.name,
 					n.desc,
 					n.shortcut.asDisplayString()
@@ -8121,37 +8250,37 @@ var qs = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationData.js
-function Zs(e, t, n) {
+function Qs(e, t, n) {
 	if (!n[t] || !e) return 0;
 	let r = 0;
 	for (let t of e) if (t) {
 		if (t.name && typeof t.name == "string" && t.name.trim()) {
-			let e = W.get(t.name);
+			let e = G.get(t.name);
 			e && (t._originalName || (t._originalName = t.name), t.name = e.translated, r++);
 		}
 		if (t.description && typeof t.description == "string" && t.description.trim()) {
-			let e = W.get(t.description);
+			let e = G.get(t.description);
 			e && (t._originalDescription || (t._originalDescription = t.description), t.description = e.translated, r++);
 		}
 		if (t.nickname && typeof t.nickname == "string" && t.nickname.trim()) {
-			let e = W.get(t.nickname);
+			let e = G.get(t.nickname);
 			e && (t._originalNickname || (t._originalNickname = t.nickname), t.nickname = e.translated, r++);
 		}
 		if (t.profile && typeof t.profile == "string" && t.profile.trim()) {
-			let e = W.get(t.profile);
+			let e = G.get(t.profile);
 			e && (t._originalProfile || (t._originalProfile = t.profile), t.profile = e.translated, r++);
 		}
 		for (let e = 1; e <= 4; e++) {
 			let n = `message${e}`;
 			if (t[n] && typeof t[n] == "string" && t[n].trim()) {
-				let e = W.get(t[n]);
+				let e = G.get(t[n]);
 				e && (t[`_original_${n}`] || (t[`_original_${n}`] = t[n]), t[n] = e.translated, r++);
 			}
 		}
 	}
 	return r;
 }
-function Qs() {
+function $s() {
 	let e = 0, t = window.$dataSystem;
 	if (!t) return e;
 	if (t.terms && t.terms.basic) {
@@ -8159,7 +8288,7 @@ function Qs() {
 		for (let n = 0; n < t.terms.basic.length; n++) {
 			let r = t.terms.basic[n];
 			if (r && typeof r == "string" && r.trim()) {
-				let i = W.get(r);
+				let i = G.get(r);
 				i && (t.terms.basic[n] = i.translated, e++);
 			}
 		}
@@ -8169,7 +8298,7 @@ function Qs() {
 		for (let n = 0; n < t.terms.commands.length; n++) {
 			let r = t.terms.commands[n];
 			if (r && typeof r == "string" && r.trim()) {
-				let i = W.get(r);
+				let i = G.get(r);
 				i && (t.terms.commands[n] = i.translated, e++);
 			}
 		}
@@ -8179,7 +8308,7 @@ function Qs() {
 		for (let n = 0; n < t.terms.params.length; n++) {
 			let r = t.terms.params[n];
 			if (r && typeof r == "string" && r.trim()) {
-				let i = W.get(r);
+				let i = G.get(r);
 				i && (t.terms.params[n] = i.translated, e++);
 			}
 		}
@@ -8189,13 +8318,13 @@ function Qs() {
 		for (let n in t.terms.messages) {
 			let r = t.terms.messages[n];
 			if (r && typeof r == "string" && r.trim()) {
-				let i = W.get(r);
+				let i = G.get(r);
 				i && (t.terms.messages[n] = i.translated, e++);
 			}
 		}
 	}
 	if (t.gameTitle) {
-		let n = W.get(t.gameTitle);
+		let n = G.get(t.gameTitle);
 		n && (t._originalGameTitle || (t._originalGameTitle = t.gameTitle), t.gameTitle = n.translated, e++);
 	}
 	for (let n of [
@@ -8208,40 +8337,40 @@ function Qs() {
 		for (let r = 0; r < t[n].length; r++) {
 			let i = t[n][r];
 			if (i && typeof i == "string" && i.trim()) {
-				let a = W.get(i);
+				let a = G.get(i);
 				a && (t[n][r] = a.translated, e++);
 			}
 		}
 	}
 	return e;
 }
-function $s() {
-	if (!K.isEnabled()) return 0;
-	let e = K.getTargets(), t = 0;
-	if (window.$dataItems && (t += Zs(window.$dataItems, "items", e)), window.$dataWeapons && (t += Zs(window.$dataWeapons, "weapons", e)), window.$dataArmors && (t += Zs(window.$dataArmors, "armors", e)), window.$dataSkills && (t += Zs(window.$dataSkills, "skills", e)), window.$dataStates && (t += Zs(window.$dataStates, "states", e)), window.$dataClasses && (t += Zs(window.$dataClasses, "classes", e)), window.$dataEnemies && (t += Zs(window.$dataEnemies, "enemies", e)), window.$dataActors && e.actors && (t += Zs(window.$dataActors, "actors", e)), window.$dataMapInfos && e.maps) for (let e of window.$dataMapInfos) {
+function ec() {
+	if (!q.isEnabled()) return 0;
+	let e = q.getTargets(), t = 0;
+	if (window.$dataItems && (t += Qs(window.$dataItems, "items", e)), window.$dataWeapons && (t += Qs(window.$dataWeapons, "weapons", e)), window.$dataArmors && (t += Qs(window.$dataArmors, "armors", e)), window.$dataSkills && (t += Qs(window.$dataSkills, "skills", e)), window.$dataStates && (t += Qs(window.$dataStates, "states", e)), window.$dataClasses && (t += Qs(window.$dataClasses, "classes", e)), window.$dataEnemies && (t += Qs(window.$dataEnemies, "enemies", e)), window.$dataActors && e.actors && (t += Qs(window.$dataActors, "actors", e)), window.$dataMapInfos && e.maps) for (let e of window.$dataMapInfos) {
 		if (!e || !e.name) continue;
-		let n = W.get(e.name);
+		let n = G.get(e.name);
 		n && (e._originalName || (e._originalName = e.name), e.name = n.translated, t++);
 	}
-	if (window.$dataSystem && e.system && (t += Qs()), window.$dataSystem) {
+	if (window.$dataSystem && e.system && (t += $s()), window.$dataSystem) {
 		if (e.variables && window.$dataSystem.variables) for (let e = 0; e < window.$dataSystem.variables.length; e++) {
 			let n = window.$dataSystem.variables[e];
 			if (n && typeof n == "string" && n.trim()) {
-				let r = W.get(n);
+				let r = G.get(n);
 				r && (window.$dataSystem._originalVariables || (window.$dataSystem._originalVariables = window.$dataSystem.variables.slice()), window.$dataSystem.variables[e] = r.translated, t++);
 			}
 		}
 		if (e.switches && window.$dataSystem.switches) for (let e = 0; e < window.$dataSystem.switches.length; e++) {
 			let n = window.$dataSystem.switches[e];
 			if (n && typeof n == "string" && n.trim()) {
-				let r = W.get(n);
+				let r = G.get(n);
 				r && (window.$dataSystem._originalSwitches || (window.$dataSystem._originalSwitches = window.$dataSystem.switches.slice()), window.$dataSystem.switches[e] = r.translated, t++);
 			}
 		}
 	}
 	return window.dispatchEvent(new CustomEvent("cheat-data-patched", { detail: { patchCount: t } })), t;
 }
-function ec(e) {
+function tc(e) {
 	if (e) {
 		for (let t of e) if (t) {
 			t._originalName && (t.name = t._originalName, delete t._originalName), t._originalDescription && (t.description = t._originalDescription, delete t._originalDescription), t._originalNickname && (t.nickname = t._originalNickname, delete t._originalNickname), t._originalProfile && (t.profile = t._originalProfile, delete t._originalProfile);
@@ -8252,8 +8381,8 @@ function ec(e) {
 		}
 	}
 }
-function tc() {
-	if (ec(window.$dataItems), ec(window.$dataWeapons), ec(window.$dataArmors), ec(window.$dataSkills), ec(window.$dataStates), ec(window.$dataClasses), ec(window.$dataEnemies), ec(window.$dataActors), window.$dataMapInfos) for (let e of window.$dataMapInfos) e && e._originalName && (e.name = e._originalName, delete e._originalName);
+function nc() {
+	if (tc(window.$dataItems), tc(window.$dataWeapons), tc(window.$dataArmors), tc(window.$dataSkills), tc(window.$dataStates), tc(window.$dataClasses), tc(window.$dataEnemies), tc(window.$dataActors), window.$dataMapInfos) for (let e of window.$dataMapInfos) e && e._originalName && (e.name = e._originalName, delete e._originalName);
 	if (window.$dataSystem) {
 		let e = window.$dataSystem;
 		e._originalTermsBasic && (e.terms.basic = e._originalTermsBasic, delete e._originalTermsBasic), e._originalTermsCommands && (e.terms.commands = e._originalTermsCommands, delete e._originalTermsCommands), e._originalTermsParams && (e.terms.params = e._originalTermsParams, delete e._originalTermsParams), e._originalTermsMessages && (e.terms.messages = e._originalTermsMessages, delete e._originalTermsMessages), e._originalGameTitle && (e.gameTitle = e._originalGameTitle, delete e._originalGameTitle), e._originalVariables && (e.variables = e._originalVariables, delete e._originalVariables), e._originalSwitches && (e.switches = e._originalSwitches, delete e._originalSwitches);
@@ -8265,12 +8394,12 @@ function tc() {
 		]) e[`_original_${t}`] && (e[t] = e[`_original_${t}`], delete e[`_original_${t}`]);
 	}
 }
-var nc = t((() => {
-	q();
+var rc = t((() => {
+	J();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationLists.js
-function rc(e, t) {
+function ic(e, t) {
 	if (e) {
 		for (let n of e) if (n.name && typeof n.name == "string" && n.name.trim()) {
 			let e = t.get(n.name);
@@ -8278,21 +8407,21 @@ function rc(e, t) {
 		}
 	}
 }
-var ic = t((() => {}));
+var ac = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationText.js
-function ac(e) {
+function oc(e) {
 	return !e || typeof e != "string" ? e : e.replace(/\\C\[\d+\]/gi, "").replace(/\\I\[\d+\]/gi, "").replace(/\\V\[\d+\]/gi, "").replace(/\\N\[\d+\]/gi, "").replace(/\\P\[\d+\]/gi, "").replace(/\\G/gi, "").replace(/\\{/g, "").replace(/\\}/g, "").replace(/\\!/g, "").replace(/\\\./g, "").replace(/\\\|/g, "").replace(/\\>/g, "").replace(/\\</g, "").replace(/\\\^/g, "").replace(/\x1b[A-Za-z]\[\d+\]/g, "").replace(/\x1b[A-Za-z]/g, "").trim();
 }
-function oc(e, t) {
+function sc(e, t) {
 	if (!e || typeof e != "string" || !e.trim()) return e;
-	let n = ac(e), r = t.get(n);
+	let n = oc(e), r = t.get(n);
 	if (r) return r.translated;
 	let i = t.get(e);
 	return i ? i.translated : e;
 }
-var sc = t((() => {})), cc, lc, uc = t((() => {
-	q(), nc(), ic(), sc(), cc = class {
+var cc = t((() => {})), lc, uc, dc = t((() => {
+	J(), rc(), ac(), cc(), lc = class {
 		constructor() {
 			this._initialized = !1, this._dataPatched = !1, this._originalData = /* @__PURE__ */ new Map();
 		}
@@ -8302,22 +8431,22 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 			}), console.log("[InGameTranslator] All hooks installed."));
 		}
 		applyTranslationsToGameData() {
-			if (!K.isEnabled()) return;
-			let e = $s();
+			if (!q.isEnabled()) return;
+			let e = ec();
 			this._dataPatched = !0, console.log(`[InGameTranslator] Patched ${e} game data strings`);
 		}
 		revertGameData() {
-			tc(), this._dataPatched = !1, console.log("[InGameTranslator] Game data reverted to original text");
+			nc(), this._dataPatched = !1, console.log("[InGameTranslator] Game data reverted to original text");
 		}
 		_hookWindowMessage() {
 			let e = Window_Message.prototype.startMessage;
 			Window_Message.prototype.startMessage = function() {
 				let t = $gameMessage;
-				if (K.isEnabled()) {
+				if (q.isEnabled()) {
 					let e = t._texts;
-					for (let t = 0; t < e.length; t++) e[t] && typeof e[t] == "string" && e[t].trim() && (e[t] = oc(e[t], W));
+					for (let t = 0; t < e.length; t++) e[t] && typeof e[t] == "string" && e[t].trim() && (e[t] = sc(e[t], G));
 					if (t._speakerName) {
-						let e = W.get(t._speakerName);
+						let e = G.get(t._speakerName);
 						e && (t._speakerName = e.translated);
 					}
 				}
@@ -8327,8 +8456,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 		_hookDrawText() {
 			let e = Window_Base.prototype.drawText;
 			Window_Base.prototype.drawText = function(t, n, r, i, a) {
-				if (K.isEnabled() && typeof t == "string" && t.trim()) {
-					let e = W.get(t);
+				if (q.isEnabled() && typeof t == "string" && t.trim()) {
+					let e = G.get(t);
 					e && (t = e.translated);
 				}
 				e.call(this, t, n, r, i, a);
@@ -8337,14 +8466,14 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 		_hookDrawTextEx() {
 			let e = Window_Base.prototype.drawTextEx;
 			Window_Base.prototype.drawTextEx = function(t, n, r, i) {
-				return K.isEnabled() && typeof t == "string" && t.trim() && (t = oc(t, W)), e.call(this, t, n, r, i);
+				return q.isEnabled() && typeof t == "string" && t.trim() && (t = sc(t, G)), e.call(this, t, n, r, i);
 			};
 		}
 		_hookDrawItemName() {
 			let e = Window_Base.prototype.drawItemName;
 			Window_Base.prototype.drawItemName = function(t, n, r, i) {
-				if (K.isEnabled() && t && t.name) {
-					let a = W.get(t.name);
+				if (q.isEnabled() && t && t.name) {
+					let a = G.get(t.name);
 					if (a && !t._originalName) {
 						let o = t.name;
 						t.name = a.translated, e.call(this, t, n, r, i), t.name = o;
@@ -8357,15 +8486,15 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 		_hookChoiceList() {
 			let e = Window_ChoiceList.prototype.makeCommandList;
 			Window_ChoiceList.prototype.makeCommandList = function() {
-				e.call(this), K.isEnabled() && this._list && rc(this._list, W);
+				e.call(this), q.isEnabled() && this._list && ic(this._list, G);
 			};
 		}
 		_hookActorEnemyNames() {
 			let e = Game_Actor.prototype.name;
 			Game_Actor.prototype.name = function() {
 				let t = e.call(this);
-				if (K.isEnabled() && t) {
-					let e = W.get(t);
+				if (q.isEnabled() && t) {
+					let e = G.get(t);
 					if (e) return e.translated;
 				}
 				return t;
@@ -8373,8 +8502,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 			let t = Game_Actor.prototype.nickname;
 			t && (Game_Actor.prototype.nickname = function() {
 				let e = t.call(this);
-				if (K.isEnabled() && e) {
-					let t = W.get(e);
+				if (q.isEnabled() && e) {
+					let t = G.get(e);
 					if (t) return t.translated;
 				}
 				return e;
@@ -8382,8 +8511,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 			let n = Game_Actor.prototype.profile;
 			n && (Game_Actor.prototype.profile = function() {
 				let e = n.call(this);
-				if (K.isEnabled() && e) {
-					let t = W.get(e);
+				if (q.isEnabled() && e) {
+					let t = G.get(e);
 					if (t) return t.translated;
 				}
 				return e;
@@ -8391,8 +8520,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 			let r = Game_Enemy.prototype.name;
 			r && (Game_Enemy.prototype.name = function() {
 				let e = r.call(this);
-				if (K.isEnabled() && e) {
-					let t = W.get(e);
+				if (q.isEnabled() && e) {
+					let t = G.get(e);
 					if (t) return t.translated;
 				}
 				return e;
@@ -8401,8 +8530,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 		_hookBattleLog() {
 			let e = Window_BattleLog.prototype.addText;
 			Window_BattleLog.prototype.addText = function(t) {
-				if (K.isEnabled() && typeof t == "string" && t.trim()) {
-					let e = W.get(t);
+				if (q.isEnabled() && typeof t == "string" && t.trim()) {
+					let e = G.get(t);
 					e && (t = e.translated);
 				}
 				e.call(this, t);
@@ -8412,10 +8541,10 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 			let e = Window_ScrollText.prototype.startMessage;
 			e && (Window_ScrollText.prototype.startMessage = function() {
 				let t = $gameMessage;
-				if (K.isEnabled()) {
+				if (q.isEnabled()) {
 					let e = t._texts;
 					for (let t = 0; t < e.length; t++) if (e[t] && typeof e[t] == "string" && e[t].trim()) {
-						let n = W.get(e[t]);
+						let n = G.get(e[t]);
 						n && (e[t] = n.translated);
 					}
 				}
@@ -8433,8 +8562,8 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 				let e = Game_Map.prototype.displayName;
 				Game_Map.prototype.displayName = function() {
 					let t = e.call(this);
-					if (K.isEnabled() && t) {
-						let e = W.get(t);
+					if (q.isEnabled() && t) {
+						let e = G.get(t);
 						if (e) return e.translated;
 					}
 					return t;
@@ -8446,7 +8575,7 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 				if (e === void 0) return;
 				let n = e.prototype.makeCommandList;
 				n && (e.prototype.makeCommandList = function() {
-					n.call(this), K.isEnabled() && this._list && rc(this._list, W);
+					n.call(this), q.isEnabled() && this._list && ic(this._list, G);
 				});
 			};
 			try {
@@ -8483,12 +8612,12 @@ var sc = t((() => {})), cc, lc, uc = t((() => {
 		isDataPatched() {
 			return this._dataPatched;
 		}
-	}, lc = new cc();
+	}, uc = new lc();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/translation-settings/TranslateSettingsPanelState.js
-function dc() {
-	let e = W.getStats(), t = {
+function fc() {
+	let e = G.getStats(), t = {
 		totalEntries: e.totalEntries,
 		ageText: "No data"
 	};
@@ -8498,7 +8627,7 @@ function dc() {
 	}
 	return t;
 }
-function fc(e, t) {
+function pc(e, t) {
 	let n = Number(e), r = vr[t] || 50;
 	return n <= 0 ? {
 		message: "Chunk size must be greater than 0",
@@ -8514,7 +8643,7 @@ function fc(e, t) {
 		class: "caption font-weight-bold cheat-text-success"
 	};
 }
-function pc() {
+function mc() {
 	let e = Object.values(gr).map((e) => ({
 		id: e.id,
 		name: e.name
@@ -8524,48 +8653,48 @@ function pc() {
 		name: "Custom"
 	}), e;
 }
-function mc(e) {
+function hc(e) {
 	return e === "custom";
 }
-function hc(e) {
+function gc(e) {
 	let t = gr[e];
 	return !!(t && t.data && t.data.isLLM);
 }
-function gc(e) {
+function _c(e) {
 	return gr[e];
 }
-function _c(e) {
-	return mc(e) || !_r[e] ? null : `Recommended chunk size for ${gc(e).name} : ${_r[e]}`;
-}
 function vc(e) {
+	return hc(e) || !_r[e] ? null : `Recommended chunk size for ${_c(e).name} : ${_r[e]}`;
+}
+function yc(e) {
 	return e === "ezTransWeb" || e === "ezTransServer";
 }
-function yc() {
-	let e = K.getEndPointSelection();
+function bc() {
+	let e = q.getEndPointSelection();
 	return {
-		enabled: K.isEnabled(),
-		targets: K.getTargets(),
+		enabled: q.isEnabled(),
+		targets: q.getTargets(),
 		endPointSelection: e,
-		customEndPointData: K.getCustomEndPointData(),
-		llmConfig: K.getLLMConfig(),
-		bulkTranslateChunkSize: K.getBulkTranslateChunkSize(),
+		customEndPointData: q.getCustomEndPointData(),
+		llmConfig: q.getLLMConfig(),
+		bulkTranslateChunkSize: q.getBulkTranslateChunkSize(),
 		useBatchTranslation: localStorage.getItem("useBatchTranslation") !== "false",
-		bankStats: dc(),
-		chunkSizeWarning: fc(K.getBulkTranslateChunkSize(), e),
-		isDataPatched: lc.isDataPatched(),
-		inGamePatchCount: lc.patchCount || 0
+		bankStats: fc(),
+		chunkSizeWarning: pc(q.getBulkTranslateChunkSize(), e),
+		isDataPatched: uc.isDataPatched(),
+		inGamePatchCount: uc.patchCount || 0
 	};
 }
-var bc, xc = t((() => {
-	q(), uc(), k(), bc = O([{
+var xc, Sc = t((() => {
+	J(), dc(), A(), xc = k([{
 		name: "GET",
 		value: "get"
 	}, {
 		name: "POST",
 		value: "post"
 	}]);
-})), Sc, Cc = t((() => {
-	q(), Us(), j(), uc(), xc(), L(), Sc = {
+})), Cc, wc = t((() => {
+	J(), Ws(), M(), dc(), Sc(), R(), Cc = {
 		name: "TranslateSettingsPanel",
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Usage</v-card-subtitle>\n    <v-card-text class=\"pb-0\">\n        <span\n            v-if=\"selectedDefaultEndPoint\">\n            <a \n                v-if=\"selectedDefaultEndPoint.helpUrl\" \n                :href=\"selectedDefaultEndPoint.helpUrl\" \n                target=\"_blank\">\n                {{selectedDefaultEndPoint.name}}\n            </a>\n            <span v-else>{{selectedDefaultEndPoint.name}}</span>\n            must be running before translation.\n        </span>\n        <span\n            v-if=\"isCustomEndPoint\">\n            Custom translation server must be running before translation.\n        </span>\n    </v-card-text>\n    <v-card-text class=\"py-0\" :class=\"translatorStatusColor\">\n        {{translatorStatusMessage}}\n    </v-card-text>\n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">Translate</v-card-subtitle>\n    <v-card-text class=\"py-0\">\n        <v-switch\n            v-model=\"enabled\"\n            label=\"Enable\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeEnabled\">\n        </v-switch>\n    </v-card-text>\n    \n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">End Point</v-card-subtitle>\n    <v-card-text class=\"py-0\">\n        <v-radio-group \n            hide-details\n            v-model=\"endPointSelection\" \n            @change=\"onChangeEndPoint\"\n            :disabled=\"!enabled\">\n            <v-radio\n                v-for=\"item in endPointList\"\n                :key=\"item.id\"\n                :label=\"item.name\"\n                :value=\"item.id\">\n            </v-radio>\n        </v-radio-group>\n    </v-card-text>\n    \n    <v-card-text \n        class=\"py-0 mt-1 mb-0\" \n        v-if=\"selectedDefaultEndPoint && selectedDefaultEndPoint.helpUrl\">\n        <a :href=\"selectedDefaultEndPoint.helpUrl\" target=\"_blank\">How to set up \"{{selectedDefaultEndPoint.name}}\"</a>\n    </v-card-text>\n    \n    <v-card-text \n        class=\"py-0 mt-4 mb-0\"\n        v-if=\"isCustomEndPoint\">\n        <v-row>\n            <v-col\n                cols=\"12\"\n                md=\"3\">\n                <v-select\n                    v-model=\"customEndPointData.method\"\n                    dense\n                    hide-details\n                    :items=\"restApiMethods\"\n                    item-value=\"value\"\n                    item-text=\"name\"\n                    label=\"Method\"\n                    solo\n                    :disabled=\"!enabled\"\n                    @change=\"onChangeCustomEndPointMethod\">\n                    <template v-slot:selection=\"{ item }\">\n                        <span class=\"body-2\">{{item.name}}</span>\n                    </template>\n                </v-select>\n            </v-col>\n            <v-col\n                cols=\"12\"\n                md=\"9\">\n                <v-text-field\n                    class=\"body-2\"\n                    v-model=\"customEndPointData.urlPattern\"\n                    dense\n                    hide-details\n                    label=\"URL Pattern\"\n                    solo\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeCustomEndPointUrlPattern\">\n                </v-text-field>\n            </v-col>\n        </v-row>\n        \n        <v-textarea\n            class=\"mt-2\"\n            v-model=\"customEndPointData.body\"\n            solo\n            dense\n            hide-details\n            row-height=\"1\"\n            auto-grow\n            label=\"Body\"\n            :disabled=\"!enabled\"\n            @keydown.self.stop\n            @change=\"onChangeCustomEndPointBody\">\n        </v-textarea>\n    </v-card-text>\n    \n    <!-- LLM Configuration Panel -->\n    <v-card-text \n        class=\"py-0 mt-4 mb-0\"\n        v-if=\"isLLMEndPoint\">\n        <v-card-subtitle class=\"pa-0 mb-2 font-weight-bold\">🤖 LLM Configuration</v-card-subtitle>\n        \n        <v-text-field\n            class=\"body-2 mb-2\"\n            v-model=\"llmConfig.model\"\n            dense\n            hide-details\n            label=\"Model Name\"\n            hint=\"e.g. qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash, deepseek-chat\"\n            persistent-hint\n            solo\n            :disabled=\"!enabled\"\n            @keydown.self.stop\n            @change=\"onChangeLLMConfig\">\n        </v-text-field>\n\n        <v-text-field\n            class=\"body-2 mb-2\"\n            v-if=\"selectedDefaultEndPoint && selectedDefaultEndPoint.data.requiresApiKey || llmConfig.apiKey\"\n            v-model=\"llmConfig.apiKey\"\n            dense\n            hide-details\n            label=\"API Key\"\n            type=\"password\"\n            solo\n            :disabled=\"!enabled\"\n            @keydown.self.stop\n            @change=\"onChangeLLMConfig\">\n        </v-text-field>\n\n        <v-text-field\n            class=\"body-2 mb-2\"\n            v-if=\"endPointSelection === 'llmCustom'\"\n            v-model=\"llmConfig.apiUrl\"\n            dense\n            hide-details\n            label=\"API URL (OpenAI-compatible endpoint)\"\n            hint=\"e.g. http://localhost:11434/v1/chat/completions\"\n            persistent-hint\n            solo\n            :disabled=\"!enabled\"\n            @keydown.self.stop\n            @change=\"onChangeLLMConfig\">\n        </v-text-field>\n\n        <v-card-text class=\"pa-0 mt-1 caption cheat-muted\">\n            <strong>Recommended models:</strong> qwen3:8b, gemma3:12b (Ollama) · gpt-4o-mini (OpenAI) · gemini-2.0-flash (Google) · deepseek-chat (DeepSeek)\n        </v-card-text>\n    </v-card-text>\n    \n    \n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">Bulk translate</v-card-subtitle>\n    <v-card-text class=\"py-0 mt-1\">\n        <v-text-field\n            class=\"body-2\"\n            v-model=\"bulkTranslateChunkSize\"\n            dense\n            hide-details\n            label=\"Chunk size\"\n            solo\n            :disabled=\"!enabled\"\n            @keydown.self.stop\n            @change=\"onChnageBulkTranslateChunkSize\">\n        </v-text-field>\n        <span class=\"caption cheat-muted\">Number of items to combine into single API requests using delimiters.</span><br/>\n        <span class=\"caption cheat-muted\">Higher values = fewer API calls but longer requests.</span><br/>\n        <span v-if=\"recommendChunkSizeDesc\" class=\"caption font-weight-bold cheat-text-success\">{{recommendChunkSizeDesc}}</span><br/>\n        <span v-if=\"chunkSizeWarning.message\" :class=\"chunkSizeWarning.class\">{{chunkSizeWarning.message}}</span>\n\n        <v-switch\n            v-model=\"useBatchTranslation\"\n            label=\"Use Batch Translation (Combine multiple texts per request)\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            class=\"mt-3\"\n            @change=\"onChangeBatchTranslation\">\n        </v-switch>\n        <span class=\"caption cheat-muted\">\n            Batch mode combines multiple texts with delimiters, dramatically reducing API calls.<br/>\n            Example: 200 variables → 4-8 API calls instead of 200 individual calls.<br/>\n            <span v-if=\"isJpToKrEndpoint\" class=\"cheat-text-warning font-weight-bold\">\n                ⚠️ JP→KR endpoints use original method (batch mode disabled for compatibility)\n            </span>\n        </span>\n    </v-card-text>\n\n    \n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">Targets</v-card-subtitle>\n    <v-card-text class=\"py-0\">\n        <v-switch\n            class=\"mb-1 mt-4\"\n            v-model=\"targets.items\"\n            label=\"Translate Items\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        \n        <v-switch\n            class=\"my-1\"\n            v-model=\"targets.weapons\"\n            label=\"Translate Weapons\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        \n        <v-switch\n            class=\"my-1\"\n            v-model=\"targets.armors\"\n            label=\"Translate Armors\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        \n        <v-switch\n            class=\"mb-1 mt-4\"\n            v-model=\"targets.variables\"\n            label=\"Translate Variables\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        \n        <v-switch\n            v-model=\"targets.switches\"\n            class=\"my-1\"\n            label=\"Translate Switches\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        \n        <v-switch\n            v-model=\"targets.maps\"\n            class=\"my-1\"\n            label=\"Translate Maps\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-divider class=\"my-2\"></v-divider>\n\n        <v-switch\n            v-model=\"targets.skills\"\n            class=\"my-1\"\n            label=\"Translate Skills\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-switch\n            v-model=\"targets.states\"\n            class=\"my-1\"\n            label=\"Translate States\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-switch\n            v-model=\"targets.classes\"\n            class=\"my-1\"\n            label=\"Translate Classes\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-switch\n            v-model=\"targets.enemies\"\n            class=\"my-1\"\n            label=\"Translate Enemies\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-divider class=\"my-2\"></v-divider>\n        <span class=\"caption font-weight-bold cheat-text-primary\">🌐 Full Game Translation</span>\n\n        <v-switch\n            v-model=\"targets.actors\"\n            class=\"my-1\"\n            label=\"Translate Actors (Names, Nicknames, Profiles)\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-switch\n            v-model=\"targets.system\"\n            class=\"my-1\"\n            label=\"Translate System Terms (Menus, Battle Messages, Parameters)\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n\n        <v-switch\n            v-model=\"targets.dialogues\"\n            class=\"my-1\"\n            label=\"Translate ALL Dialogues (Event Text, Choices, Common Events)\"\n            :disabled=\"!enabled\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeTargetsValue\">\n        </v-switch>\n        <span class=\"caption cheat-muted\">\n            Scans ALL map files and extracts every dialogue, choice, scroll text,<br/>\n            battle event text, and common event text for translation.\n        </span>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">In-Game Translation Status</v-card-subtitle>\n    <v-card-text class=\"py-0\">\n        <v-row class=\"mt-1\">\n            <v-col cols=\"12\">\n                <v-chip small outlined :color=\"isDataPatched ? 'success' : 'secondary'\" class=\"mr-2\">\n                    <v-icon small left>{{isDataPatched ? 'mdi-check-circle' : 'mdi-close-circle'}}</v-icon>\n                    Game Data: {{isDataPatched ? 'Translated' : 'Original'}}\n                </v-chip>\n                <v-chip small outlined color=\"info\">\n                    <v-icon small left>mdi-translate</v-icon>\n                    {{inGamePatchCount}} strings patched\n                </v-chip>\n            </v-col>\n        </v-row>\n        <v-btn\n            small\n            color=\"success\"\n            class=\"mt-2\"\n            @click=\"reapplyInGameTranslation\"\n            :disabled=\"!enabled || bankStats.totalEntries === 0\">\n            <v-icon small left>mdi-refresh</v-icon>\n            Re-apply Translation to Game Data\n        </v-btn>\n        <v-btn\n            small\n            color=\"warning\"\n            class=\"mt-2 ml-2\"\n            @click=\"revertInGameTranslation\"\n            :disabled=\"!isDataPatched\">\n            <v-icon small left>mdi-undo</v-icon>\n            Revert to Original\n        </v-btn>\n        <br/>\n        <span class=\"caption cheat-muted\">\n            After running \"Start Translation\", the plugin automatically applies<br/>\n            translations to ALL in-game text (menus, dialogues, battles, shops).<br/>\n            Use \"Re-apply\" if the game reloads data. Use \"Revert\" to restore Japanese.\n        </span>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 mt-4 font-weight-bold\">Translation Bank</v-card-subtitle>\n    <v-card-text class=\"py-0\">\n        <v-row>\n            <v-col cols=\"12\" md=\"6\">\n                <v-chip small outlined color=\"success\" class=\"mr-2\">\n                    <v-icon small left>mdi-database</v-icon>\n                    {{bankStats.totalEntries}} cached\n                </v-chip>\n                <v-chip small outlined color=\"info\">\n                    <v-icon small left>mdi-clock</v-icon>\n                    {{bankStats.ageText}}\n                </v-chip>\n            </v-col>\n            <v-col cols=\"12\" md=\"6\">\n                <v-btn\n                    small\n                    color=\"warning\"\n                    @click=\"clearTranslationBank\"\n                    :disabled=\"!enabled\">\n                    <v-icon small left>mdi-delete</v-icon>\n                    Clear Bank\n                </v-btn>\n                <v-btn\n                    small\n                    color=\"info\"\n                    class=\"ml-2\"\n                    @click=\"exportTranslationBank\"\n                    :disabled=\"!enabled\">\n                    <v-icon small left>mdi-export</v-icon>\n                    Export\n                </v-btn>\n            </v-col>\n        </v-row>\n        <span class=\"caption cheat-muted\">\n            Translation bank stores successful translations for instant reuse.<br/>\n            Cached translations load instantly without API calls.\n        </span>\n\n        <v-divider class=\"my-4\"></v-divider>\n        <div class=\"d-flex align-center mt-2\">\n            <v-btn\n                color=\"success\"\n                class=\"flex-grow-1\"\n                @click=\"startGlobalTranslation\"\n                :disabled=\"!enabled || isTranslatingGlobals\">\n                <v-icon left>mdi-translate</v-icon>\n                Start {{ isTranslatingGlobals ? 'Translating' : 'Translation' }}\n            </v-btn>\n\n            <v-chip\n                v-if=\"isTranslatingGlobals\"\n                small\n                outlined\n                color=\"warning\"\n                class=\"ml-3 px-3 py-4 font-weight-bold cheat-chip--tall\">\n                <v-icon small left>mdi-translate</v-icon>\n                {{globalTranslationText}}... {{Math.round(globalTranslationProgress)}}%\n            </v-chip>\n        </div>\n\n        <v-btn\n            color=\"primary\"\n            class=\"mt-2\"\n            block\n            outlined\n            @click=\"testTranslationEndpoint\"\n            :loading=\"isTestingTranslation\">\n            <v-icon left>mdi-flask</v-icon>\n            Test Translation Connection\n        </v-btn>\n    </v-card-text>\n</v-card>\n    ",
 		data() {
@@ -8576,7 +8705,7 @@ var bc, xc = t((() => {
 				enabled: !1,
 				targets: {},
 				endPointSelection: "",
-				restApiMethods: bc,
+				restApiMethods: xc,
 				customEndPointData: {},
 				llmConfig: {
 					apiKey: "",
@@ -8605,12 +8734,12 @@ var bc, xc = t((() => {
 		created() {
 			this.initializeVariables(), this._progressTracker = (e) => {
 				this.isTranslatingGlobals = e.isTranslating, this.globalTranslationProgress = e.progress, this.globalTranslationText = e.text;
-			}, U.subscribe(this._progressTracker), this._dataPatchListener = (e) => {
-				this.isDataPatched = lc.isDataPatched(), this.inGamePatchCount = e.detail ? e.detail.patchCount : 0;
+			}, W.subscribe(this._progressTracker), this._dataPatchListener = (e) => {
+				this.isDataPatched = uc.isDataPatched(), this.inGamePatchCount = e.detail ? e.detail.patchCount : 0;
 			}, window.addEventListener("cheat-data-patched", this._dataPatchListener);
 		},
 		beforeDestroy() {
-			this._progressTracker && U.unsubscribe(this._progressTracker), this._dataPatchListener && window.removeEventListener("cheat-data-patched", this._dataPatchListener);
+			this._progressTracker && W.unsubscribe(this._progressTracker), this._dataPatchListener && window.removeEventListener("cheat-data-patched", this._dataPatchListener);
 		},
 		computed: {
 			translatorStatusMessage() {
@@ -8620,34 +8749,34 @@ var bc, xc = t((() => {
 				return this.translatorChecking ? "cheat-text-warning" : this.translatorRunning ? "cheat-text-success" : "cheat-text-error";
 			},
 			endPointList() {
-				return pc();
+				return mc();
 			},
 			isCustomEndPoint() {
-				return mc(this.endPointSelection);
-			},
-			isLLMEndPoint() {
 				return hc(this.endPointSelection);
 			},
-			selectedDefaultEndPoint() {
+			isLLMEndPoint() {
 				return gc(this.endPointSelection);
 			},
-			recommendChunkSizeDesc() {
+			selectedDefaultEndPoint() {
 				return _c(this.endPointSelection);
 			},
-			isJpToKrEndpoint() {
+			recommendChunkSizeDesc() {
 				return vc(this.endPointSelection);
+			},
+			isJpToKrEndpoint() {
+				return yc(this.endPointSelection);
 			}
 		},
 		methods: {
 			async initializeVariables() {
 				var e = this;
-				Vt(e, yc()), e.checkTranslatorAvailable();
+				Ht(e, bc()), e.checkTranslatorAvailable();
 			},
 			onChangeEnabled() {
-				K.setEnabled(this.enabled);
+				q.setEnabled(this.enabled);
 			},
 			onChangeTargetsValue() {
-				K.setTargets(this.targets);
+				q.setTargets(this.targets);
 			},
 			async checkTranslatorAvailable() {
 				var e = this;
@@ -8657,77 +8786,77 @@ var bc, xc = t((() => {
 				e.translatorStatusChangedTime < t && (e.translatorStatusChangedTime = t, e.translatorChecking = !1, e.translatorRunning = n);
 			},
 			onChangeEndPoint() {
-				K.setEndPointSelection(this.endPointSelection), this.checkTranslatorAvailable();
+				q.setEndPointSelection(this.endPointSelection), this.checkTranslatorAvailable();
 			},
 			onChangeCustomEndPointMethod() {
-				K.setCustomEndPointMethod(this.customEndPointData.method), this.checkTranslatorAvailable();
+				q.setCustomEndPointMethod(this.customEndPointData.method), this.checkTranslatorAvailable();
 			},
 			onChangeCustomEndPointUrlPattern() {
-				K.setCustomEndPointUrlPattern(this.customEndPointData.urlPattern), this.checkTranslatorAvailable();
+				q.setCustomEndPointUrlPattern(this.customEndPointData.urlPattern), this.checkTranslatorAvailable();
 			},
 			onChangeCustomEndPointBody() {
-				K.setCustomEndPointBody(this.customEndPointData.body), this.checkTranslatorAvailable();
+				q.setCustomEndPointBody(this.customEndPointData.body), this.checkTranslatorAvailable();
 			},
 			onChangeLLMConfig() {
-				K.setLLMConfig(this.llmConfig);
+				q.setLLMConfig(this.llmConfig);
 			},
 			checkChunkSize() {
-				this.chunkSizeWarning = fc(this.bulkTranslateChunkSize, this.endPointSelection);
+				this.chunkSizeWarning = pc(this.bulkTranslateChunkSize, this.endPointSelection);
 			},
 			onChnageBulkTranslateChunkSize() {
-				let e = ks(this.bulkTranslateChunkSize, 1, 2e3);
+				let e = As(this.bulkTranslateChunkSize, 1, 2e3);
 				if (e) {
-					A.error(e), this.bulkTranslateChunkSize = 500;
+					j.error(e), this.bulkTranslateChunkSize = 500;
 					return;
 				}
-				this.checkChunkSize(), K.setBulkTranslateChunkSize(Number(this.bulkTranslateChunkSize));
+				this.checkChunkSize(), q.setBulkTranslateChunkSize(Number(this.bulkTranslateChunkSize));
 			},
 			onChangeBatchTranslation() {
 				localStorage.setItem("useBatchTranslation", this.useBatchTranslation.toString()), console.log(`Batch translation ${this.useBatchTranslation ? "enabled" : "disabled"}`);
 			},
 			updateBankStats() {
-				this.bankStats = dc();
+				this.bankStats = fc();
 			},
 			clearTranslationBank() {
-				confirm("Clear all cached translations? This cannot be undone.") && (W.cache = {}, W.saveCache(), this.updateBankStats(), A.success("Translation bank cleared"));
+				confirm("Clear all cached translations? This cannot be undone.") && (G.cache = {}, G.saveCache(), this.updateBankStats(), j.success("Translation bank cleared"));
 			},
 			exportTranslationBank() {
 				try {
-					let e = W.export(), t = new Blob([e], { type: "application/json" }), n = URL.createObjectURL(t), r = document.createElement("a");
-					r.href = n, r.download = `translation-bank-${(/* @__PURE__ */ new Date()).toISOString().split("T")[0]}.json`, document.body.appendChild(r), r.click(), document.body.removeChild(r), URL.revokeObjectURL(n), A.success("Translation bank exported");
+					let e = G.export(), t = new Blob([e], { type: "application/json" }), n = URL.createObjectURL(t), r = document.createElement("a");
+					r.href = n, r.download = `translation-bank-${(/* @__PURE__ */ new Date()).toISOString().split("T")[0]}.json`, document.body.appendChild(r), r.click(), document.body.removeChild(r), URL.revokeObjectURL(n), j.success("Translation bank exported");
 				} catch (e) {
-					A.error("Failed to export translation bank"), console.error("Export error:", e);
+					j.error("Failed to export translation bank"), console.error("Export error:", e);
 				}
 			},
 			async testTranslationEndpoint() {
 				var e = this;
 				e.isTestingTranslation = !0;
 				try {
-					A.success("Testing translation... Please wait.");
+					j.success("Testing translation... Please wait.");
 					let e = await $r.__translate("テスト");
-					e && e !== "テスト" ? A.success("Success! Translated \"テスト\" to \"" + e + "\"") : A.error("Failed: End point returned original text or empty. Check F8 console.");
+					e && e !== "テスト" ? j.success("Success! Translated \"テスト\" to \"" + e + "\"") : j.error("Failed: End point returned original text or empty. Check F8 console.");
 				} catch (e) {
-					A.error("Connection error: " + e.message), console.error("Test Translation Error:", e);
+					j.error("Connection error: " + e.message), console.error("Test Translation Error:", e);
 				} finally {
 					e.isTestingTranslation = !1;
 				}
 			},
 			async startGlobalTranslation() {
 				var e = this;
-				e.enabled && (console.log("Starting global pre-translation module"), await $r.translateAllGlobals(), e.updateBankStats(), e.isDataPatched = lc.isDataPatched());
+				e.enabled && (console.log("Starting global pre-translation module"), await $r.translateAllGlobals(), e.updateBankStats(), e.isDataPatched = uc.isDataPatched());
 			},
 			reapplyInGameTranslation() {
-				lc.applyTranslationsToGameData(), this.isDataPatched = lc.isDataPatched(), A.success("In-game translation re-applied!");
+				uc.applyTranslationsToGameData(), this.isDataPatched = uc.isDataPatched(), j.success("In-game translation re-applied!");
 			},
 			revertInGameTranslation() {
-				lc.revertGameData(), this.isDataPatched = !1, this.inGamePatchCount = 0, A.success("Game text reverted to original!");
+				uc.revertGameData(), this.isDataPatched = !1, this.inGamePatchCount = 0, j.success("Game text reverted to original!");
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/about/AboutPanelState.js
-function wc() {
+function Tc() {
 	if (!a()) return null;
 	try {
 		let e = r("fs").readFileSync(l(), "utf-8");
@@ -8736,7 +8865,7 @@ function wc() {
 		return null;
 	}
 }
-function Tc(e) {
+function Ec(e) {
 	if (!a()) return "Browser localStorage";
 	try {
 		return r("path").resolve(e);
@@ -8744,35 +8873,35 @@ function Tc(e) {
 		return e;
 	}
 }
-function Ec(e) {
+function Dc(e) {
 	try {
 		return typeof process != "object" || !process || !process.versions ? "Unavailable" : process.versions[e] || "Unavailable";
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function Dc() {
+function Oc() {
 	try {
 		return typeof process != "object" || !process || !process.execPath ? "Unavailable" : process.execPath;
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function Oc() {
+function kc() {
 	try {
 		return typeof process != "object" || !process || typeof process.cwd != "function" ? "Unavailable" : process.cwd();
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function kc() {
+function Ac() {
 	try {
 		return typeof $dataSystem > "u" || !$dataSystem ? "Unavailable" : $dataSystem.gameTitle || "Untitled Game";
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function Ac() {
+function jc() {
 	try {
 		let e = SceneManager._scene;
 		return !e || !e.constructor ? "Unavailable" : e.constructor.name || "Unknown Scene";
@@ -8780,7 +8909,7 @@ function Ac() {
 		return "Unavailable";
 	}
 }
-function jc() {
+function Mc() {
 	try {
 		if (typeof $gameMap > "u" || !$gameMap) return {
 			id: null,
@@ -8807,63 +8936,63 @@ function jc() {
 		};
 	}
 }
-function Mc() {
+function Nc() {
 	try {
 		return typeof Utils.isOptionValid == "function" && Utils.isOptionValid("test");
 	} catch (e) {
 		return !1;
 	}
 }
-function Nc(e) {
+function Pc(e) {
 	return e === "custom" ? "Custom" : e && Object.prototype.hasOwnProperty.call(gr, e) ? gr[e].name : e || "Unavailable";
 }
-function Pc() {
+function Fc() {
 	try {
-		let e = K.getTargets();
+		let e = q.getTargets();
 		return Object.keys(e).filter((t) => e[t]);
 	} catch (e) {
 		return [];
 	}
 }
-function Fc() {
+function Ic() {
 	try {
 		return String(window.location.pathname || "").toLowerCase().indexOf("window.html") >= 0 ? "Separate Window" : "Overlay";
 	} catch (e) {
 		return "Unknown";
 	}
 }
-function Ic() {
-	let e = jc(), t = W.getStats(), n = K.getEndPointSelection(), r = Pc();
+function Lc() {
+	let e = Mc(), t = G.getStats(), n = q.getEndPointSelection(), r = Fc();
 	return {
-		cheatVersion: wc() || "Unknown",
-		gameTitle: kc(),
+		cheatVersion: Tc() || "Unknown",
+		gameTitle: Ac(),
 		engineName: o() ? "MV" : "MZ",
-		viewMode: Fc(),
+		viewMode: Ic(),
 		runtimeMode: a() ? "NW.js Desktop" : "Browser",
-		currentScene: Ac(),
+		currentScene: jc(),
 		currentMapText: e.text,
 		currentMapId: e.id,
 		currentMapName: e.name,
-		isPlaytest: Mc(),
+		isPlaytest: Nc(),
 		language: navigator.language || "Unavailable",
 		userAgent: navigator.userAgent || "Unavailable",
-		nwjsVersion: Ec("node-webkit"),
-		chromiumVersion: Ec("chromium"),
-		nodeVersion: Ec("node"),
-		executablePath: Dc(),
-		workingDirectory: Oc(),
+		nwjsVersion: Dc("node-webkit"),
+		chromiumVersion: Dc("chromium"),
+		nodeVersion: Dc("node"),
+		executablePath: Oc(),
+		workingDirectory: kc(),
 		cheatRootDir: c(),
 		gameRootDir: s(),
 		gameDataDir: u(),
-		cheatVersionPath: Tc(l()),
-		settingsDir: Tc(Rc.settingsDir),
-		translateSettingsPath: Tc(Rc.translateSettings),
-		translationBankPath: Tc(Rc.translationBank),
-		shortcutSettingsPath: Tc(Rc.shortcuts),
-		translationEnabled: K.isEnabled(),
+		cheatVersionPath: Ec(l()),
+		settingsDir: Ec(zc.settingsDir),
+		translateSettingsPath: Ec(zc.translateSettings),
+		translationBankPath: Ec(zc.translationBank),
+		shortcutSettingsPath: Ec(zc.shortcuts),
+		translationEnabled: q.isEnabled(),
 		translationEndpointSelection: n,
-		translationEndpointName: Nc(n),
-		translationChunkSize: K.getBulkTranslateChunkSize(),
+		translationEndpointName: Pc(n),
+		translationChunkSize: q.getBulkTranslateChunkSize(),
 		translationBankEntries: t.totalEntries,
 		enabledTranslationTargets: r,
 		diagnosticsLogPath: v.getLogFilePath(),
@@ -8873,7 +9002,7 @@ function Ic() {
 		recentDiagnosticsText: v.getRecentLogText(20)
 	};
 }
-function Lc(e) {
+function Rc(e) {
 	return [
 		"[Cheat]",
 		"Version: " + e.cheatVersion,
@@ -8916,19 +9045,19 @@ function Lc(e) {
 		"Shortcuts: " + e.shortcutSettingsPath
 	].join("\n");
 }
-var Rc, zc = t((() => {
-	q(), d(), y(), Rc = {
+var zc, Bc = t((() => {
+	J(), d(), y(), zc = {
 		settingsDir: `./${s()}/cheat-settings`,
 		translateSettings: `./${s()}/cheat-settings/translate.json`,
 		translationBank: `./${s()}/cheat-settings/translation-bank.json`,
 		shortcuts: `./${s()}/cheat-settings/shortcuts.json`
 	};
-})), Bc, Vc = t((() => {
-	j(), zc(), Bc = {
+})), Vc, Hc = t((() => {
+	M(), Bc(), Vc = {
 		name: "AboutPanel",
 		template: "\n<v-card flat class=\"cheat-panel about-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">About</div>\n            <div class=\"cheat-panel__meta\">Runtime and game diagnostics</div>\n        </div>\n        <v-btn small text title=\"Refresh environment info\" aria-label=\"Refresh environment info\" @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>Refresh\n        </v-btn>\n    </div>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Overview</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-chip small outlined color=\"success\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-information-outline</v-icon>\n            Cheat {{ info.cheatVersion }}\n        </v-chip>\n        <v-chip small outlined color=\"info\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-controller-classic-outline</v-icon>\n            {{ info.engineName }}\n        </v-chip>\n        <v-chip small outlined color=\"primary\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-monitor-dashboard</v-icon>\n            {{ info.viewMode }}\n        </v-chip>\n        <v-chip small outlined color=\"accent\" class=\"mb-2\">\n            <v-icon small left>mdi-translate</v-icon>\n            {{ info.translationEndpointName }}\n        </v-chip>\n    </v-card-text>\n\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-btn small color=\"primary\" @click=\"copySummary\">\n            <v-icon small left>mdi-content-copy</v-icon>\n            Copy Summary\n        </v-btn>\n        <v-btn small color=\"secondary\" class=\"ml-2\" @click=\"copyDiagnostics\">\n            <v-icon small left>mdi-file-document-outline</v-icon>\n            Copy Diagnostics\n        </v-btn>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Cheat</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in cheatRows\" :key=\"'cheat-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Game</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in gameRows\" :key=\"'game-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Runtime</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in runtimeRows\" :key=\"'runtime-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Translation</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in translationRows\" :key=\"'translation-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Diagnostics</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in diagnosticsRows\" :key=\"'diagnostics-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Paths</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in pathRows\" :key=\"'path-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{row.label}}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Summary</v-card-subtitle>\n    <v-card-text class=\"pt-0\">\n        <v-textarea\n            :value=\"summaryText\"\n            readonly\n            auto-grow\n            solo\n            dense\n            hide-details>\n        </v-textarea>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">Recent Diagnostics</v-card-subtitle>\n    <v-card-text class=\"pt-0\">\n        <v-textarea\n            :value=\"diagnosticsText\"\n            readonly\n            auto-grow\n            solo\n            dense\n            hide-details>\n        </v-textarea>\n    </v-card-text>\n</v-card>\n    ",
 		data() {
-			return { info: Ic() };
+			return { info: Lc() };
 		},
 		created() {
 			this.initializeVariables();
@@ -9091,7 +9220,7 @@ var Rc, zc = t((() => {
 				];
 			},
 			summaryText() {
-				return Lc(this.info);
+				return Rc(this.info);
 			},
 			diagnosticsText() {
 				return this.info.recentDiagnosticsText || "No diagnostics recorded yet.";
@@ -9099,7 +9228,7 @@ var Rc, zc = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				this.info = Ic();
+				this.info = Lc();
 			},
 			copySummary() {
 				this.copyText(this.summaryText, "About summary copied");
@@ -9110,7 +9239,7 @@ var Rc, zc = t((() => {
 			copyText(e, t) {
 				if (navigator.clipboard && typeof navigator.clipboard.writeText == "function") {
 					navigator.clipboard.writeText(e).then(() => {
-						A.success(t);
+						j.success(t);
 					}).catch(() => {
 						this.copySummaryLegacy(e, t);
 					});
@@ -9122,16 +9251,16 @@ var Rc, zc = t((() => {
 				let n = document.createElement("textarea");
 				n.value = e, n.setAttribute("readonly", "readonly"), n.style.position = "fixed", n.style.left = "-9999px", document.body.appendChild(n), n.focus(), n.select();
 				try {
-					document.execCommand("copy"), A.success(t);
+					document.execCommand("copy"), j.success(t);
 				} catch (e) {
-					A.error("Failed to copy text");
+					j.error("Failed to copy text");
 				}
 				document.body.removeChild(n);
 			}
 		}
 	};
-})), Hc, Uc = t((() => {
-	d(), Hc = class {
+})), Uc, Wc = t((() => {
+	d(), Uc = class {
 		constructor() {
 			this._commonEvents = /* @__PURE__ */ new Map(), this._mapEvents = /* @__PURE__ */ new Map(), this._battleTroops = /* @__PURE__ */ new Map(), this._loadedMaps = /* @__PURE__ */ new Set(), this._mapInfos = /* @__PURE__ */ new Map(), this._currentMapId = 0;
 		}
@@ -9251,7 +9380,7 @@ var Rc, zc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/event-analyzer/EventExplorerState.js
-function Wc(e) {
+function Gc(e) {
 	let t = e && e.$gameMap, n = e && e.$gamePlayer, r = e && e.$dataMap;
 	return !t || !n || !r || !Array.isArray(r.events) ? [] : r.events.filter(Boolean).map((e) => {
 		let r = t.event ? t.event(e.id) : null, i = r && Number.isFinite(r.x) ? r.x : e.x, a = r && Number.isFinite(r.y) ? r.y : e.y;
@@ -9266,7 +9395,7 @@ function Wc(e) {
 		};
 	}).sort((e, t) => e.distance - t.distance || e.id - t.id);
 }
-function Gc(e) {
+function Kc(e) {
 	try {
 		let t = e.$gameMap, n = e.$gamePlayer, r = n.direction(), i = t.eventsXy(t.roundXWithDirection(n.x, r), t.roundYWithDirection(n.y, r)), a = i && i[0];
 		return a ? Number(a._eventId || a.eventId()) : 0;
@@ -9274,11 +9403,11 @@ function Gc(e) {
 		return 0;
 	}
 }
-function Kc(e, t) {
+function qc(e, t) {
 	let n = e || {}, r = [];
 	return n.turnEnding && r.push("At the end of a turn"), n.turnValid && r.push(n.turnB ? "Turn " + n.turnA + ", then every " + n.turnB + " turns" : "Turn " + n.turnA), n.enemyValid && r.push("Enemy slot " + (n.enemyIndex + 1) + " HP is " + n.enemyHp + "% or lower"), n.actorValid && r.push("Actor #" + n.actorId + " HP is " + n.actorHp + "% or lower"), n.switchValid && r.push("Switch #" + n.switchId + ": " + (t && t.switches && t.switches[n.switchId] || "") + " must be ON"), r;
 }
-function qc(e, t, n) {
+function Jc(e, t, n) {
 	if (!e) return [];
 	if (t === "common") return [{
 		list: e.list || [],
@@ -9295,8 +9424,8 @@ function qc(e, t, n) {
 		switch1Id: i.switchId
 	}) })];
 }
-var Jc = t((() => {})), Yc, Xc = t((() => {
-	Jc(), E(), Pn(), Yc = {
+var Yc = t((() => {})), Xc, Zc = t((() => {
+	Yc(), D(), Pn(), Xc = {
 		name: "EventContext",
 		components: { VirtualList: Nn },
 		props: {
@@ -9334,7 +9463,7 @@ var Jc = t((() => {})), Yc, Xc = t((() => {
 		},
 		methods: {
 			refresh() {
-				let e = w(), t = Wc(e), n = Gc(e), r = {
+				let e = T(), t = Gc(e), n = Kc(e), r = {
 					facingEvent: t.find((e) => e.id === n) || null,
 					currentMapId: e.$gameMap ? e.$gameMap.mapId() : 0,
 					mapEventCount: t.length,
@@ -9351,8 +9480,8 @@ var Jc = t((() => {})), Yc, Xc = t((() => {
 			}
 		}
 	};
-})), Zc, Qc = t((() => {
-	ya(), Zc = {
+})), Qc, $c = t((() => {
+	ya(), Qc = {
 		name: "EventReferenceTable",
 		props: {
 			rows: Array,
@@ -9392,13 +9521,13 @@ var Jc = t((() => {})), Yc, Xc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/event-analyzer/EventAnalyzerCommands.js
-function $c(e) {
-	return sl[e] || cl;
-}
 function el(e) {
-	return il[e] || `Command ${e}`;
+	return cl[e] || ll;
 }
-function tl(e, t) {
+function tl(e) {
+	return al[e] || `Command ${e}`;
+}
+function nl(e, t) {
 	let n = Number(e[0]), r = (e) => t && t.switches && t.switches[e] || `Switch ${e}`, i = (e) => t && t.variables && t.variables[e] || `Variable ${e}`;
 	try {
 		switch (n) {
@@ -9450,12 +9579,12 @@ function tl(e, t) {
 		return `Condition type ${n}`;
 	}
 }
-function nl(e, t) {
+function rl(e, t) {
 	if (!e) return [];
 	let n = [], r = (e) => t && t.switches && t.switches[e] || `Switch ${e}`;
 	return e.switch1Valid && n.push(`Switch [${e.switch1Id}: ${r(e.switch1Id)}] = ON`), e.switch2Valid && n.push(`Switch [${e.switch2Id}: ${r(e.switch2Id)}] = ON`), e.variableValid && n.push(`Variable [${e.variableId}: ${((e) => t && t.variables && t.variables[e] || `Variable ${e}`)(e.variableId)}] >= ${e.variableValue}`), e.selfSwitchValid && n.push(`Self Switch [${e.selfSwitchCh}] = ON`), e.itemValid && n.push(`Item [${e.itemId}] in inventory`), e.actorValid && n.push(`Actor [${e.actorId}] in party`), n;
 }
-function rl(e, t, n) {
+function il(e, t, n) {
 	let r = e.parameters || [], i = (e) => n && n.switches && n.switches[e] || `Switch ${e}`, a = (e) => n && n.variables && n.variables[e] || `Variable ${e}`;
 	try {
 		switch (e.code) {
@@ -9527,14 +9656,14 @@ function rl(e, t, n) {
 			case 354: return "Return to Title Screen";
 			case 355: return `Script: ${String(r[0] || "").substring(0, 60)}`;
 			case 356: return `Plugin Command: ${String(r[0] || "").substring(0, 60)}`;
-			default: return el(e.code);
+			default: return tl(e.code);
 		}
 	} catch (t) {
-		return el(e.code);
+		return tl(e.code);
 	}
 }
-var il, al, ol, sl, cl, ll = t((() => {
-	il = {
+var al, ol, sl, cl, ll, ul = t((() => {
+	al = {
 		0: "End",
 		101: "Show Text",
 		102: "Show Choices",
@@ -9657,18 +9786,18 @@ var il, al, ol, sl, cl, ll = t((() => {
 		412: "End Branch",
 		413: "End Loop",
 		505: "Movement Route Step"
-	}, al = /* @__PURE__ */ new Set([
+	}, ol = /* @__PURE__ */ new Set([
 		401,
 		405,
 		408,
 		505
-	]), ol = /* @__PURE__ */ new Set([
+	]), sl = /* @__PURE__ */ new Set([
 		411,
 		412,
 		413,
 		404,
 		403
-	]), sl = {
+	]), cl = {
 		101: "mdi-message-text-outline",
 		102: "mdi-format-list-bulleted",
 		105: "mdi-message-text",
@@ -9716,9 +9845,9 @@ var il, al, ol, sl, cl, ll = t((() => {
 		354: "mdi-home",
 		355: "mdi-code-tags",
 		356: "mdi-puzzle"
-	}, cl = "mdi-chevron-right";
-})), ul, dl = t((() => {
-	ll(), ul = class {
+	}, ll = "mdi-chevron-right";
+})), dl, fl = t((() => {
+	ul(), dl = class {
 		constructor(e, t, n) {
 			this.commands = Array.isArray(e) ? e : [], this.db = t, this.dataSystem = n, this.i = 0;
 		}
@@ -9745,8 +9874,8 @@ var il, al, ol, sl, cl, ll = t((() => {
 			if (this.i >= this.commands.length) return null;
 			let e = this.commands[this.i];
 			if (!e || e.code === 0) return null;
-			if (al.has(e.code)) return this.i++, null;
-			if (ol.has(e.code)) return null;
+			if (ol.has(e.code)) return this.i++, null;
+			if (sl.has(e.code)) return null;
 			switch (e.code) {
 				case 111: return this._parseConditionalBranch();
 				case 112: return this._parseLoop();
@@ -9763,7 +9892,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 						commandIndex: t,
 						params: e.parameters || [],
 						indent: e.indent,
-						label: rl(e, this.db, this.dataSystem)
+						label: il(e, this.db, this.dataSystem)
 					};
 				}
 			}
@@ -9821,11 +9950,11 @@ var il, al, ol, sl, cl, ll = t((() => {
 				params: i,
 				textLines: a,
 				indent: r.indent,
-				label: rl(o, this.db, this.dataSystem)
+				label: il(o, this.db, this.dataSystem)
 			};
 		}
 		_parseConditionalBranch() {
-			let e = this.i, t = this.commands[this.i], n = t.indent, r = tl(t.parameters || [], this.dataSystem);
+			let e = this.i, t = this.commands[this.i], n = t.indent, r = nl(t.parameters || [], this.dataSystem);
 			this.i++;
 			let i = this._parseBlock(n), a = [];
 			return this.i < this.commands.length && this.commands[this.i].code === 411 && this.commands[this.i].indent === n && (this.i++, a = this._parseBlock(n)), this.i < this.commands.length && this.commands[this.i].code === 412 && this.commands[this.i].indent === n && this.i++, {
@@ -9889,8 +10018,8 @@ var il, al, ol, sl, cl, ll = t((() => {
 			};
 		}
 	};
-})), fl, pl = t((() => {
-	dl(), fl = class {
+})), pl, ml = t((() => {
+	fl(), pl = class {
 		constructor(e, t) {
 			this.db = e, this.dataSystem = t;
 		}
@@ -9942,7 +10071,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 			};
 		}
 		_traceList(e, t, n) {
-			let r = new ul(e, this.db, this.dataSystem).parse();
+			let r = new dl(e, this.db, this.dataSystem).parse();
 			return this._resolveNodes(r, t, n);
 		}
 		_resolveNodes(e, t, n) {
@@ -10038,8 +10167,8 @@ var il, al, ol, sl, cl, ll = t((() => {
 			};
 		}
 	};
-})), Q, ml, hl, gl = t((() => {
-	Uc(), Xc(), Qc(), Pn(), Jc(), ya(), E(), En(), pl(), ll(), Q = {
+})), Q, hl, gl, _l = t((() => {
+	Wc(), Zc(), $c(), Pn(), Yc(), ya(), D(), Dn(), ml(), ul(), Q = {
 		"event-ref": {
 			icon: "mdi-link-variant",
 			color: "info"
@@ -10088,15 +10217,15 @@ var il, al, ol, sl, cl, ll = t((() => {
 			icon: null,
 			color: "secondary"
 		}
-	}, ml = [
+	}, hl = [
 		"None",
 		"Autorun",
 		"Parallel"
-	], hl = {
+	], gl = {
 		name: "EventAnalyzerPanel",
 		components: {
-			EventContext: Yc,
-			EventReferenceTable: Zc,
+			EventContext: Xc,
+			EventReferenceTable: Qc,
 			VirtualList: Nn
 		},
 		template: "\n<section class=\"event-workspace\" aria-label=\"Event explorer\">\n  <aside class=\"event-finder\">\n    <div class=\"workspace-rail-heading\"><strong>Find an event</strong><button type=\"button\" class=\"workspace-icon\" title=\"Refresh game data\" aria-label=\"Reload game data\" @click=\"reload\"><v-icon small>mdi-refresh</v-icon></button></div>\n    <div class=\"workspace-segments\" role=\"group\" aria-label=\"Event source\">\n      <button v-for=\"mode in [{id:'facing',label:'Facing'},{id:'nearby',label:'Nearby'},{id:'browse',label:'Browse'}]\" :key=\"mode.id\" type=\"button\" :class=\"{'is-selected':entryMode===mode.id}\" :aria-pressed=\"String(entryMode===mode.id)\" @click=\"setEntryMode(mode.id)\">{{mode.label}}</button>\n    </div>\n    <event-context v-if=\"entryMode!=='browse'\" :mode=\"entryMode\" :selected-event-id=\"selectedEventId\" :selected-map-id=\"selectedMapId\" @nearby=\"setEntryMode('nearby')\" @inspect=\"selectEvent($event.mapId,$event.eventId)\"/>\n    <div v-else class=\"event-browser\">\n      <v-select v-model=\"rootType\" :items=\"[{text:'Map events',value:'map'},{text:'Common events',value:'common'},{text:'Battle events',value:'battle'}]\" label=\"Event type\" dense outlined hide-details @keydown.stop/>\n      <v-autocomplete v-if=\"rootType==='map'\" v-model=\"selectedMapId\" :items=\"availableMaps\" item-text=\"name\" item-value=\"id\" label=\"Map\" dense outlined hide-details @change=\"onMapChange\" @keydown.stop/>\n      <v-text-field v-model=\"eventSearch\" label=\"Name or event ID\" dense outlined hide-details clearable @keydown.stop/>\n      <div v-if=\"loadingMaps\" class=\"workspace-rail-note\" role=\"status\">Loading events...</div>\n      <virtual-list :items=\"browseRows\" :item-size=\"56\" :height=\"250\"><template v-slot:default=\"{item}\"><button type=\"button\" class=\"workspace-choice event-choice\" :class=\"{'is-selected':selectedRecordId===item.id}\" @click=\"chooseBrowseRecord(item)\"><strong>{{item.name}}</strong><small>#{{item.id}}</small></button></template></virtual-list>\n      <p v-if=\"!loadingMaps && !browseRows.length\" class=\"workspace-empty\">No events match this source.</p>\n      <details class=\"workspace-advanced\"><summary>Data tools</summary><p class=\"caption\">Other maps load when you select them.</p><v-btn x-small outlined :loading=\"loadingMaps\" @click=\"loadAllMaps\">Preload all maps</v-btn><span v-if=\"loadProgress.total\" class=\"workspace-rail-note\">{{loadProgress.loaded}} / {{loadProgress.total}}</span></details>\n    </div>\n  </aside>\n  <main class=\"event-inspector\">\n    <v-alert v-if=\"traceError\" type=\"error\" dense>{{traceError}}</v-alert>\n    <template v-if=\"hasSelection\">\n      <header class=\"workspace-inspector-heading\"><div><span class=\"workspace-eyebrow\">{{rootType==='map'?'Map event':rootType==='common'?'Common event':'Battle event'}} #{{selectedRecordId}}</span><h3>{{selectedTitle}}</h3></div><button v-if=\"rootType==='map' && selectedIsLive\" type=\"button\" class=\"workspace-icon\" title=\"Show event on map\" aria-label=\"Show event on map\" @click=\"showOnMap\"><v-icon small>mdi-map-outline</v-icon></button></header>\n      <div class=\"event-page-bar\"><span>{{rootType==='map'?'Map '+selectedMapId:rootType==='common'?'Reusable event':'Troop event'}}</span><v-select v-if=\"rootType==='map' && mapPageItems.length>1\" v-model=\"selectedPageIndex\" :items=\"mapPageItems\" item-text=\"label\" item-value=\"value\" label=\"Event page\" dense outlined hide-details @keydown.stop/><v-select v-else-if=\"rootType==='battle' && battlePageItems.length>1\" v-model=\"selectedBattlePageIndex\" :items=\"battlePageItems\" item-text=\"label\" item-value=\"value\" label=\"Battle page\" dense outlined hide-details @keydown.stop/><span v-else-if=\"rootType!=='common'\">Page 1</span></div>\n      <div class=\"inspector-views\" role=\"group\" aria-label=\"Event detail view\">\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='overview'}\" :aria-pressed=\"String(detailTab==='overview')\" @click=\"openDetail('overview')\">Details</button>\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='references'}\" :aria-pressed=\"String(detailTab==='references')\" @click=\"openDetail('references')\">Switches &amp; variables</button>\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='tree'}\" :aria-pressed=\"String(detailTab==='tree')\" @click=\"openDetail('tree')\">Commands</button>\n      </div>\n      <section v-if=\"detailTab==='overview'\" class=\"event-overview\">\n        <div class=\"event-facts\"><div><span>Starts by</span><strong>{{selectedTrigger}}</strong></div><div><span>Commands</span><strong>{{selectedCommandCount}}</strong></div></div>\n        <h4>What makes this event available?</h4>\n        <ul v-if=\"selectedConditions.length\" class=\"event-conditions\"><li v-for=\"(line,i) in selectedConditions\" :key=\"i\">{{line}}</li></ul>\n        <p v-else class=\"workspace-secondary\">No page conditions. This page does not require a switch or variable to be enabled.</p>\n        <button type=\"button\" class=\"workspace-next-action\" @click=\"openDetail('references')\"><span><strong>Inspect its switches and variables</strong><small>See current values and change them here.</small></span><v-icon small>mdi-chevron-right</v-icon></button>\n        <p class=\"workspace-safe-note\"><v-icon x-small>mdi-eye-outline</v-icon>Inspecting does not run this event.</p>\n      </section>\n      <section v-if=\"detailTab==='references'\" class=\"event-values\">\n        <p class=\"workspace-secondary\">{{rootType==='map'?'References from all pages of this event.':'References on the selected event page.'}} Edits change the live game values.</p>\n        <event-reference-table compact :rows=\"referenceRows\" @change=\"refreshReferences\"/>\n      </section>\n      <section v-show=\"detailTab==='tree'\" class=\"event-commands\">\n        <div class=\"event-command-tools\"><span>{{nodeCount}} commands and branches</span><v-btn x-small text :loading=\"tracing\" @click=\"trace\">Refresh</v-btn><v-btn x-small text :disabled=\"!treeItems.length\" @click=\"expandAll\">Expand</v-btn><v-btn x-small text :disabled=\"!treeItems.length\" @click=\"collapseAll\">Collapse</v-btn></div>\n                <v-treeview\n            v-if=\"treeItems.length > 0\"\n            :items=\"treeItems\"\n            :open.sync=\"openItems\"\n            item-key=\"id\"\n            item-text=\"name\"\n            dense\n            class=\"event-analyzer-tree pa-0\">\n\n            <template v-slot:prepend=\"{ item }\">\n                <v-icon\n                    :color=\"item.color\"\n                    small\n                    class=\"mr-1\">\n                    {{ item.icon }}\n                </v-icon>\n            </template>\n\n            <template v-slot:label=\"{ item }\">\n                <div class=\"d-flex align-center\">\n                    <span\n                        :class=\"[\n                            'caption',\n                            item.kind === 'cycle-ref'    ? 'cheat-text-warning font-weight-bold' :\n                            item.kind === 'event-ref'    ? 'cheat-text-info' :\n                            item.kind === 'event-end'    ? 'cheat-muted font-italic' :\n                            item.kind === 'battle-ref'   ? 'cheat-text-primary' :\n                            item.kind === 'branch'       ? 'cheat-text-warning' :\n                            item.kind === 'branch-true'  ? 'cheat-text-success' :\n                            item.kind === 'branch-false' ? 'cheat-text-error' :\n                            item.kind === 'choices'      ? 'cheat-text-accent' :\n                            item.kind === 'loop'         ? 'cheat-text-info' :\n                            ''\n                        ]\">\n                        {{ item.name }}\n                    </span>\n                    \n                    <!-- Run button -->\n                    <v-btn\n                        v-if=\"executionUnlocked && item.eventKey && item.commandIndex !== undefined\"\n                        x-small text class=\"ml-2 pa-0 cheat-text-success event-analyzer__run\"\n                        @click.stop=\"confirmExecution(item)\">\n                        <v-icon x-small color=\"success\" left>mdi-play</v-icon>\n                        <span class=\"caption\">Run</span>\n                    </v-btn>\n\n                    <!-- Jump-to button for battle refs -->\n                    <v-btn\n                        v-if=\"item.kind === 'battle-ref' && item.troopId\"\n                        x-small text class=\"ml-1 pa-0 event-analyzer__run\"\n                        @click.stop=\"jumpToBattleEvent(item.troopId)\">\n                        <v-icon x-small>mdi-arrow-right-circle-outline</v-icon>\n                        <span class=\"caption\">Jump →</span>\n                    </v-btn>\n                </div>\n            </template>\n\n        </v-treeview>\n        <p v-if=\"!tracing && !treeItems.length\" class=\"workspace-secondary\">No commands on this page.</p>\n        <details class=\"workspace-advanced\"><summary>Advanced: run game commands</summary><p class=\"caption\">Running commands can change progress or start a battle. Reading the tree is safe.</p><v-checkbox v-model=\"executionUnlocked\" label=\"Show Run actions\" dense hide-details/></details>\n      </section>\n    </template>\n    <div v-else class=\"workspace-empty event-inspector-empty\" role=\"status\"><v-icon large>mdi-magnify-scan</v-icon><h3>{{selectingEvent?'Loading event...':'Choose an event to understand it'}}</h3><p v-if=\"!selectingEvent\">Face an object in the game, choose a nearby event, or browse another map.</p><v-btn v-if=\"!selectingEvent\" small outlined @click=\"setEntryMode('nearby')\">Explore nearby events</v-btn></div>\n  </main>\n  <v-dialog :value=\"!!pendingRun\" @input=\"pendingRun=null\" max-width=\"420\"><v-card><v-card-title class=\"subtitle-1\">Run game commands?</v-card-title><v-card-text>This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.</v-card-text><v-card-actions><v-btn text @click=\"pendingRun=null\">Cancel</v-btn><v-btn text color=\"warning\" @click=\"runConfirmed\">Run commands</v-btn></v-card-actions></v-card></v-dialog>\n</section>\n  ",
@@ -10133,19 +10262,19 @@ var il, al, ol, sl, cl, ll = t((() => {
 			};
 		},
 		created() {
-			this._treeId = 0, this.db = new Hc(), this.db.loadFromGlobals(), this.dbVersion++;
+			this._treeId = 0, this.db = new Uc(), this.db.loadFromGlobals(), this.dbVersion++;
 			let e = this.db.getCurrentMapId();
-			this.liveMapId = e, this._liveMapData = w().$dataMap, e && (this.selectedMapId = e);
+			this.liveMapId = e, this._liveMapData = T().$dataMap, e && (this.selectedMapId = e);
 			let t = this.db.getAllCommonEvents();
 			t.length > 0 && (this.selectedCeId = t[0].id);
 			let n = this.db.getAllBattleTroops();
 			n.length > 0 && (this.selectedTroopId = n[0].id);
-			let r = Gc(w());
+			let r = Kc(T());
 			r && this.selectEvent(e, r);
 		},
 		mounted() {
 			this._referenceTimer = setInterval(() => {
-				let e = w(), t = e.$gameMap ? e.$gameMap.mapId() : 0;
+				let e = T(), t = e.$gameMap ? e.$gameMap.mapId() : 0;
 				(t !== this.liveMapId || this._liveMapData !== e.$dataMap) && (this.liveMapId = t, this._liveMapData = e.$dataMap, this.db.loadFromGlobals(), this.dbVersion++), this.detailTab === "references" && (!this.$el.contains(document.activeElement) || !document.activeElement.matches("input,textarea,[contenteditable]")) && this.refreshReferences();
 			}, 750);
 		},
@@ -10221,10 +10350,10 @@ var il, al, ol, sl, cl, ll = t((() => {
 				}
 				if (this.rootType === "battle") {
 					let e = this.selectedTroop, t = e && e.pages[this.selectedBattlePageIndex];
-					return Kc(t && t.conditions, w().$dataSystem);
+					return qc(t && t.conditions, T().$dataSystem);
 				}
 				let e = this.selectedDataEvent, t = e && e.pages[this.selectedPageIndex];
-				return t ? nl(t.conditions, w().$dataSystem) : [];
+				return t ? rl(t.conditions, T().$dataSystem) : [];
 			},
 			selectedCommandCount() {
 				if (this.rootType === "common") return this.selectedCommon ? this.selectedCommon.list.length : 0;
@@ -10272,7 +10401,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 				return this.rootType === "map" ? this.selectedMapId > 0 && this.selectedEventId > 0 && this.mapIsLoaded : this.rootType === "common" ? this.selectedCeId > 0 : this.rootType === "battle" && this.selectedTroopId > 0;
 			},
 			pageConditionLines() {
-				return !this.traceTree || !this.traceTree.conditions ? [] : nl(this.traceTree.conditions, window.$dataSystem);
+				return !this.traceTree || !this.traceTree.conditions ? [] : rl(this.traceTree.conditions, window.$dataSystem);
 			},
 			nodeCount() {
 				return this._countNodes(this.treeItems);
@@ -10287,9 +10416,9 @@ var il, al, ol, sl, cl, ll = t((() => {
 		methods: {
 			setEntryMode(e) {
 				if (this.entryMode = e, e === "browse") return;
-				let t = w(), n = t.$gameMap ? t.$gameMap.mapId() : 0;
+				let t = T(), n = t.$gameMap ? t.$gameMap.mapId() : 0;
 				if (e === "facing") {
-					let e = Gc(t);
+					let e = Kc(t);
 					if (e) {
 						this.selectEvent(n, e);
 						return;
@@ -10314,7 +10443,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 				try {
 					if (n.db.loadFromGlobals(), await n.db.loadMap(e), n._selectionRequest !== r || n.selectedMapId !== e || n.rootType !== "map") return;
 					n.dbVersion++, n.selectedEventId = t;
-					let i = w(), a = i.$gameMap && i.$gameMap.mapId() === e && i.$gameMap.event(t);
+					let i = T(), a = i.$gameMap && i.$gameMap.mapId() === e && i.$gameMap.event(t);
 					n.selectedPageIndex = a && a._pageIndex >= 0 ? a._pageIndex : 0, n.detailTab = "overview", n.refreshReferences();
 				} catch (e) {
 					n._selectionRequest === r && (n.traceError = String(e));
@@ -10326,7 +10455,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 				let e = this.selectedDataEvent;
 				if (this.rootType === "map") this.referenceRows = e ? oa(e, "Selected event (all pages)", null, this.selectedMapId) : [];
 				else {
-					let e = this.rootType === "common" ? this.selectedCommon : this.selectedTroop, t = qc(e, this.rootType, this.selectedBattlePageIndex);
+					let e = this.rootType === "common" ? this.selectedCommon : this.selectedTroop, t = Jc(e, this.rootType, this.selectedBattlePageIndex);
 					this.referenceRows = e && t[0] ? oa({
 						id: 0,
 						name: e.name,
@@ -10335,8 +10464,8 @@ var il, al, ol, sl, cl, ll = t((() => {
 				}
 			},
 			showOnMap() {
-				let e = w().$gameMap.event(this.selectedEventId), t = this.selectedDataEvent;
-				t && Tn({
+				let e = T().$gameMap.event(this.selectedEventId), t = this.selectedDataEvent;
+				t && En({
 					mapId: this.selectedMapId,
 					eventId: this.selectedEventId,
 					id: this.selectedEventId,
@@ -10351,7 +10480,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 				if (!(!e.db || !e.canTrace)) {
 					e.tracing = !0, e.traceTree = null, e.traceError = null, e.treeItems = [], e.openItems = [], e._treeId = 0;
 					try {
-						let t = new fl(e.db, window.$dataSystem), n = null;
+						let t = new pl(e.db, window.$dataSystem), n = null;
 						e.rootType === "map" ? n = t.traceMapEvent(e.selectedMapId, e.selectedEventId, e.selectedPageIndex) : e.rootType === "common" ? n = t.traceCommonEvent(e.selectedCeId) : e.rootType === "battle" && (n = t.traceBattleEvent(e.selectedTroopId, e.selectedBattlePageIndex)), n ? (e.traceTree = n, e.treeItems = e._toTreeItems(n.nodes), e.openItems = e.treeItems.map((e) => e.id)) : e.traceError = "Could not trace — event or page not found. Try loading the map first.";
 					} catch (t) {
 						console.error("[EventAnalyzer] Trace error", t), e.traceError = String(t);
@@ -10405,7 +10534,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 			},
 			executeFromNode(e) {
 				if (!this.db || !e.eventKey || e.commandIndex === void 0) return;
-				let t = w();
+				let t = T();
 				if (e.eventKey.startsWith("map:") && (!t.$gameMap || Number(e.eventKey.split(":")[1]) !== t.$gameMap.mapId())) {
 					this.traceError = "This event belongs to another map. Travel there before running its commands.";
 					return;
@@ -10442,7 +10571,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 			},
 			onEventChange() {
 				this._selectionRequest = null;
-				let e = w(), t = e.$gameMap && e.$gameMap.mapId() === this.selectedMapId && e.$gameMap.event(this.selectedEventId);
+				let e = T(), t = e.$gameMap && e.$gameMap.mapId() === this.selectedMapId && e.$gameMap.event(this.selectedEventId);
 				this.selectedPageIndex = t && t._pageIndex >= 0 ? t._pageIndex : 0, this.refreshReferences();
 			},
 			onTroopChange() {
@@ -10479,7 +10608,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 							kind: "command",
 							eventKey: e.eventKey,
 							commandIndex: e.commandIndex,
-							icon: $c(e.code),
+							icon: el(e.code),
 							color: n.color,
 							children: []
 						};
@@ -10635,7 +10764,7 @@ var il, al, ol, sl, cl, ll = t((() => {
 				return t.switch1Valid && n.push(`S${t.switch1Id}`), t.switch2Valid && n.push(`S${t.switch2Id}`), t.variableValid && n.push(`V${t.variableId}>=${t.variableValue}`), t.selfSwitchValid && n.push(`SS${t.selfSwitchCh}`), n.length > 0 ? ` (${n.join(", ")})` : "";
 			},
 			formatTrigger(e) {
-				return ml[e] || String(e);
+				return hl[e] || String(e);
 			},
 			getSwitchName(e) {
 				let t = window.$dataSystem;
@@ -10643,28 +10772,28 @@ var il, al, ol, sl, cl, ll = t((() => {
 			}
 		}
 	};
-})), _l, vl, yl, bl, xl = t((() => {
-	Ha(), qe(), C(), E(), mt(), k(), _l = "cheatModal.windowOpacity", vl = ct, yl = O([{
+})), vl, yl, bl, xl, Sl = t((() => {
+	Ha(), Ke(), w(), D(), pt(), A(), vl = "cheatModal.windowOpacity", yl = st, bl = k([{
 		text: "Current",
 		value: "current"
 	}, {
 		text: "Legacy",
 		value: "legacy"
-	}]), bl = {
+	}]), xl = {
 		name: "AppearancePanel",
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Appearance</div>\n            <div class=\"cheat-panel__meta\">Window size, opacity and color theme</div>\n        </div>\n    </div>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Window</div>\n        <div class=\"cheat-grid cheat-grid--two\">\n            <v-text-field\n                v-model=\"overlayWidth\"\n                type=\"number\"\n                label=\"Width (px)\"\n                dense\n                outlined\n                hide-details\n                @keydown.stop\n                @change=\"onLayoutChange\" />\n            <v-text-field\n                v-model=\"overlayHeight\"\n                type=\"number\"\n                label=\"Height (px)\"\n                dense\n                outlined\n                hide-details\n                @keydown.stop\n                @change=\"onLayoutChange\" />\n        </div>\n        <div class=\"cheat-inline cheat-inline--top\">\n            <v-btn small outlined @click=\"resetOverlaySize\">Reset to 880 x 660</v-btn>\n            <span class=\"caption\">Size is clamped to the game window.</span>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">Window opacity</span>\n            <span class=\"cheat-value\">{{ Math.round(windowOpacity * 100) }}%</span>\n        </div>\n        <v-slider\n            data-feature=\"window-opacity\"\n            v-model=\"windowOpacity\"\n            :min=\"0.1\"\n            :max=\"1\"\n            :step=\"0.05\"\n            color=\"primary\"\n            hide-details\n            @change=\"onOpacityChange\" />\n        <div class=\"caption\">The overlay becomes fully opaque while the pointer is over it.</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Accent color</div>\n        <div class=\"cheat-swatches\" role=\"radiogroup\" aria-label=\"Accent colors\">\n            <button\n                v-for=\"option in colorOptions\"\n                :key=\"option.value\"\n                type=\"button\"\n                role=\"radio\"\n                class=\"cheat-swatch\"\n                :class=\"{ 'is-selected': primaryColor === option.value, 'cheat-swatch--default': option.isDefault }\"\n                :style=\"{ backgroundColor: option.value }\"\n                :aria-label=\"option.text\"\n                :aria-checked=\"primaryColor === option.value ? 'true' : 'false'\"\n                :title=\"option.text\"\n                @click=\"selectColor(option.value)\"><span v-if=\"option.isDefault\">Default</span></button>\n        </div>\n        <div class=\"caption mt-1\">Used for selection, focus rings and primary actions.</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Theme</div>\n        \n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-select\n            v-model=\"themeStyle\"\n            :items=\"themeStyles\"\n            label=\"Color theme\"\n            class=\"mb-2\"\n            dense\n            outlined\n            hide-details\n            @change=\"onStyleChange\" />\n            <v-btn\n                icon\n                dense\n                outlined\n                :title=\"isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'\"\n                :aria-label=\"isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'\"\n                @click=\"toggleTheme\">\n                <v-icon>{{ isDarkMode ? 'mdi-weather-sunny' : 'mdi-weather-night' }}</v-icon>\n            </v-btn>\n        </div>\n          <v-checkbox\n                  v-model=\"useGameFont\"\n                  label=\"Game font\"\n                  class=\"cheat-checkbox\"\n                  hide-details\n                  dense\n                  @change=\"onLayoutChange\" />\n        <div class=\"caption\">The game font falls back to a readable system font when unavailable.</div>\n    </section>\n</v-card>\n    ",
 		data() {
-			let e = at().primary;
+			let e = it().primary;
 			return {
-				useGameFont: D("cheatModal.gameFont", !1),
-				overlayWidth: Ge("cheatModal.width", J.width),
-				overlayHeight: Ge("cheatModal.height", J.height),
-				windowOpacity: Ge(_l, .9),
-				isDarkMode: D(vl, !0),
+				useGameFont: O("cheatModal.gameFont", !1),
+				overlayWidth: We("cheatModal.width", Y.width),
+				overlayHeight: We("cheatModal.height", Y.height),
+				windowOpacity: We(vl, .9),
+				isDarkMode: O(yl, !0),
 				primaryColor: e,
-				colorOptions: pt,
-				themeStyle: Je(),
-				themeStyles: yl
+				colorOptions: ft,
+				themeStyle: qe(),
+				themeStyles: bl
 			};
 		},
 		mounted() {
@@ -10672,37 +10801,37 @@ var il, al, ol, sl, cl, ll = t((() => {
 		},
 		methods: {
 			onLayoutChange() {
-				We("cheatModal.gameFont", this.useGameFont), Ke("cheatModal.width", Math.max(320, Math.min(4096, Number(this.overlayWidth) || J.width))), Ke("cheatModal.height", Math.max(240, Math.min(2160, Number(this.overlayHeight) || J.height))), window.dispatchEvent(new CustomEvent("cheat-layout-change"));
-				let e = w();
+				Ue("cheatModal.gameFont", this.useGameFont), Ge("cheatModal.width", Math.max(320, Math.min(4096, Number(this.overlayWidth) || Y.width))), Ge("cheatModal.height", Math.max(240, Math.min(2160, Number(this.overlayHeight) || Y.height))), window.dispatchEvent(new CustomEvent("cheat-layout-change"));
+				let e = T();
 				e && e !== window && e.dispatchEvent(new e.CustomEvent("cheat-layout-change"));
 			},
 			resetOverlaySize() {
-				this.overlayWidth = J.width, this.overlayHeight = J.height, this.onLayoutChange();
+				this.overlayWidth = Y.width, this.overlayHeight = Y.height, this.onLayoutChange();
 			},
 			selectColor(e) {
 				this.primaryColor = e, this.onColorChange();
 			},
 			onOpacityChange(e) {
-				Ke(_l, e), window.dispatchEvent(new CustomEvent("cheat-appearance-change", { detail: { windowOpacity: e } }));
+				Ge(vl, e), window.dispatchEvent(new CustomEvent("cheat-appearance-change", { detail: { windowOpacity: e } }));
 			},
 			toggleTheme() {
 				this.isDarkMode = !this.isDarkMode, this.onThemeChange();
 			},
 			onThemeChange() {
-				We(vl, this.isDarkMode), this.applyTheme();
+				Ue(yl, this.isDarkMode), this.applyTheme();
 			},
 			onStyleChange() {
-				S.setItem(ut, this.themeStyle), this.applyTheme();
+				C.setItem(lt, this.themeStyle), this.applyTheme();
 			},
 			onColorChange() {
-				S.setItem(lt, this.primaryColor), this.applyTheme();
+				C.setItem(ct, this.primaryColor), this.applyTheme();
 			},
 			applyTheme() {
 				this.$vuetify.theme.dark = this.isDarkMode, this.$vuetify.theme.themes.dark.primary = this.primaryColor, this.$vuetify.theme.themes.light.primary = this.primaryColor, window.dispatchEvent(new CustomEvent("cheat-theme-change", { detail: {
 					isDarkMode: this.isDarkMode,
 					primaryColor: this.primaryColor
 				} })), window.dispatchEvent(new CustomEvent("cheat-profile-change"));
-				let e = w();
+				let e = T();
 				e && e !== window && e.dispatchEvent(new e.CustomEvent("cheat-profile-change"));
 			}
 		}
@@ -10710,46 +10839,46 @@ var il, al, ol, sl, cl, ll = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/database/DatabaseEditorState.js
-function Sl(e) {
+function Cl(e) {
 	return JSON.parse(JSON.stringify(e));
 }
-function Cl(e, t, n, r, i) {
+function wl(e, t, n, r, i) {
 	if (typeof e != "number" && typeof e != "string" || String(e).trim() === "") throw Error(t + ": enter a number.");
 	let a = Number(e);
 	if (!Number.isFinite(a) || a < n || a > r || i && Math.floor(a) !== a) throw Error(t + ": invalid number or range.");
 	return a;
 }
 function $(e, t, n, r) {
-	return Cl(e, t, n === void 0 ? 0 : n, r === void 0 ? 99999999 : r, !0);
+	return wl(e, t, n === void 0 ? 0 : n, r === void 0 ? 99999999 : r, !0);
 }
-function wl(e, t, n) {
+function Tl(e, t, n) {
 	if (!Array.isArray(e) || n !== void 0 && e.length !== n) throw Error(t + ": invalid array shape.");
 	return e;
 }
-function Tl(e, t) {
+function El(e, t) {
 	if (!e || typeof e != "object" || Array.isArray(e)) throw Error(t + ": invalid row.");
 	return Object.assign({}, e);
 }
-function El(e, t, n, r) {
+function Dl(e, t, n, r) {
 	let i = $(e, t, +!r);
 	if (i === 0 && r) return i;
 	if (n && !n.some((e) => e.id === i)) throw Error(t + ": database reference not found.");
 	return i;
 }
-function Dl(e, t, n, r) {
-	e.dataId = El(e.dataId, "dataId (" + n + ")", t[n], r);
+function Ol(e, t, n, r) {
+	e.dataId = Dl(e.dataId, "dataId (" + n + ")", t[n], r);
 }
-function Ol(e, t, n) {
-	return wl(t, e).map((t, r) => {
-		let i = e + " row " + (r + 1), a = Tl(t, i);
+function kl(e, t, n) {
+	return Tl(t, e).map((t, r) => {
+		let i = e + " row " + (r + 1), a = El(t, i);
 		if (e === "actions") {
-			a.skillId = El(a.skillId, i + " skill", n.skills), a.rating = $(a.rating, i + " rating", 1, 9), a.conditionType = $(a.conditionType, i + " condition", 0, 6);
+			a.skillId = Dl(a.skillId, i + " skill", n.skills), a.rating = $(a.rating, i + " rating", 1, 9), a.conditionType = $(a.conditionType, i + " condition", 0, 6);
 			let e = a.conditionType === 2 || a.conditionType === 3;
-			if (a.conditionParam1 = Cl(a.conditionParam1, i + " condition lower / first", 0, e ? 1 : 99999999, !e), a.conditionParam2 = Cl(a.conditionParam2, i + " condition upper / interval", 0, e ? 1 : 99999999, !e), e && a.conditionParam1 > a.conditionParam2) throw Error(i + " condition: lower must not exceed upper.");
-			a.conditionType === 4 && (a.conditionParam1 = El(a.conditionParam1, i + " condition state", n.states)), a.conditionType === 5 && (a.conditionParam1 = $(a.conditionParam1, i + " condition party level", 1)), a.conditionType === 6 && (a.conditionParam1 = El(a.conditionParam1, i + " condition switch", n.switches));
-		} else if (e === "learnings") a.level = $(a.level, i + " level", 1, 1e3), a.skillId = El(a.skillId, i + " skill", n.skills);
+			if (a.conditionParam1 = wl(a.conditionParam1, i + " condition lower / first", 0, e ? 1 : 99999999, !e), a.conditionParam2 = wl(a.conditionParam2, i + " condition upper / interval", 0, e ? 1 : 99999999, !e), e && a.conditionParam1 > a.conditionParam2) throw Error(i + " condition: lower must not exceed upper.");
+			a.conditionType === 4 && (a.conditionParam1 = Dl(a.conditionParam1, i + " condition state", n.states)), a.conditionType === 5 && (a.conditionParam1 = $(a.conditionParam1, i + " condition party level", 1)), a.conditionType === 6 && (a.conditionParam1 = Dl(a.conditionParam1, i + " condition switch", n.switches));
+		} else if (e === "learnings") a.level = $(a.level, i + " level", 1, 1e3), a.skillId = Dl(a.skillId, i + " skill", n.skills);
 		else if (a.code = $(a.code, i + " code"), a.dataId = $(a.dataId, i + " dataId"), e === "traits") {
-			a.value = Cl(a.value, i + " value", -99999999, 99999999, !1);
+			a.value = wl(a.value, i + " value", -99999999, 99999999, !1);
 			let e = {
 				11: "elements",
 				13: "states",
@@ -10765,8 +10894,8 @@ function Ol(e, t, n) {
 				53: "equipTypes",
 				54: "equipTypes"
 			};
-			e[a.code] && Dl(a, n, e[a.code], !1), [12, 21].indexOf(a.code) >= 0 && (a.dataId = $(a.dataId, i + " parameter", 0, 7)), [22, 23].indexOf(a.code) >= 0 && (a.dataId = $(a.dataId, i + " parameter", 0, 9));
-		} else a.value1 = Cl(a.value1, i + " value1", -99999999, 99999999, !1), a.value2 = Cl(a.value2, i + " value2", -99999999, 99999999, !1), [21, 22].indexOf(a.code) >= 0 && Dl(a, n, "states", a.code === 21), a.code === 43 && Dl(a, n, "skills", !1), a.code === 44 && Dl(a, n, "commonEvents", !1), [
+			e[a.code] && Ol(a, n, e[a.code], !1), [12, 21].indexOf(a.code) >= 0 && (a.dataId = $(a.dataId, i + " parameter", 0, 7)), [22, 23].indexOf(a.code) >= 0 && (a.dataId = $(a.dataId, i + " parameter", 0, 9));
+		} else a.value1 = wl(a.value1, i + " value1", -99999999, 99999999, !1), a.value2 = wl(a.value2, i + " value2", -99999999, 99999999, !1), [21, 22].indexOf(a.code) >= 0 && Ol(a, n, "states", a.code === 21), a.code === 43 && Ol(a, n, "skills", !1), a.code === 44 && Ol(a, n, "commonEvents", !1), [
 			31,
 			32,
 			33,
@@ -10776,10 +10905,10 @@ function Ol(e, t, n) {
 		return a;
 	});
 }
-function kl(e, t, n, r) {
-	if (!Il[e]) throw Error("Unsupported database kind.");
+function Al(e, t, n, r) {
+	if (!Ll[e]) throw Error("Unsupported database kind.");
 	let i = {}, a = r || {};
-	return Il[e].forEach((r) => {
+	return Ll[e].forEach((r) => {
 		if (!Object.prototype.hasOwnProperty.call(n, r) || JSON.stringify(t[r]) === JSON.stringify(n[r])) return;
 		let o = t[r];
 		if ([
@@ -10787,11 +10916,11 @@ function kl(e, t, n, r) {
 			"effects",
 			"actions",
 			"learnings"
-		].indexOf(r) >= 0) o = Ol(r, o, a);
-		else if (r === "params") o = wl(o, "params", 8).map((t, r) => e === "class" ? wl(t, "params curve " + r, n.params[r].length).map((e, t) => $(e, "params " + r + " level " + t)) : $(t, "params " + r));
-		else if (r === "expParams") o = wl(o, r, 4).map((e, t) => $(e, r + " " + t));
+		].indexOf(r) >= 0) o = kl(r, o, a);
+		else if (r === "params") o = Tl(o, "params", 8).map((t, r) => e === "class" ? Tl(t, "params curve " + r, n.params[r].length).map((e, t) => $(e, "params " + r + " level " + t)) : $(t, "params " + r));
+		else if (r === "expParams") o = Tl(o, r, 4).map((e, t) => $(e, r + " " + t));
 		else if (r === "damage") {
-			if (o = Tl(o, r), o.type = $(o.type, "damage type", 0, 6), o.elementId = $(o.elementId, "damage element", -1), o.elementId > 0 && (o.elementId = El(o.elementId, "damage element", a.elements)), o.variance = $(o.variance, "damage variance", 0, 100), typeof o.formula != "string" || typeof o.critical != "boolean") throw Error("damage formula must be text and critical must be boolean.");
+			if (o = El(o, r), o.type = $(o.type, "damage type", 0, 6), o.elementId = $(o.elementId, "damage element", -1), o.elementId > 0 && (o.elementId = Dl(o.elementId, "damage element", a.elements)), o.variance = $(o.variance, "damage variance", 0, 100), typeof o.formula != "string" || typeof o.critical != "boolean") throw Error("damage formula must be text and critical must be boolean.");
 		} else {
 			let e = {
 				successRate: [0, 100],
@@ -10806,8 +10935,8 @@ function kl(e, t, n, r) {
 		JSON.stringify(o) !== JSON.stringify(n[r]) && (i[r] = o);
 	}), i;
 }
-function Al(e, t, n) {
-	if (!Il[t]) throw Error("Unsupported database kind.");
+function jl(e, t, n) {
+	if (!Ll[t]) throw Error("Unsupported database kind.");
 	let r = e ? e.list("skill") : [];
 	return {
 		kind: t,
@@ -10821,25 +10950,25 @@ function Al(e, t, n) {
 		status: ""
 	};
 }
-function jl(e, t, n) {
+function Ml(e, t, n) {
 	if (!Number.isInteger(n) || !e.rows.some((e) => e.id === n)) throw Error("Select a valid database record.");
 	let r = t.read(e.kind, n);
 	if (!r) throw Error("Database record is no longer available.");
-	e.selectedId = n, e.original = Sl(r), e.draft = Sl(r), e.edited = t.isEdited(e.kind, n), e.error = "", e.status = "";
-}
-function Ml(e, t) {
-	if (!e.draft) throw Error("Select a database record first.");
-	let n = kl(e.kind, e.draft, e.original, e.references), r = t.apply(e.kind, e.selectedId, n);
-	return e.original = Sl(r), e.draft = Sl(r), e.edited = t.isEdited(e.kind, e.selectedId), e.error = "", e.status = "Applied. Save the game to keep these changes.", n;
+	e.selectedId = n, e.original = Cl(r), e.draft = Cl(r), e.edited = t.isEdited(e.kind, n), e.error = "", e.status = "";
 }
 function Nl(e, t) {
-	jl(e, t, e.selectedId);
+	if (!e.draft) throw Error("Select a database record first.");
+	let n = Al(e.kind, e.draft, e.original, e.references), r = t.apply(e.kind, e.selectedId, n);
+	return e.original = Cl(r), e.draft = Cl(r), e.edited = t.isEdited(e.kind, e.selectedId), e.error = "", e.status = "Applied. Save the game to keep these changes.", n;
 }
 function Pl(e, t) {
-	if (!e.selectedId) throw Error("Select a database record first.");
-	t.reset(e.kind, e.selectedId), jl(e, t, e.selectedId), e.status = "Reset to original. Save the game to keep this reset.";
+	Ml(e, t, e.selectedId);
 }
-function Fl(e) {
+function Fl(e, t) {
+	if (!e.selectedId) throw Error("Select a database record first.");
+	t.reset(e.kind, e.selectedId), Ml(e, t, e.selectedId), e.status = "Reset to original. Save the game to keep this reset.";
+}
+function Il(e) {
 	let t = {}, n = {
 		skills: "$dataSkills",
 		states: "$dataStates",
@@ -10868,8 +10997,8 @@ function Fl(e) {
 		})).filter((e) => e.id > 0);
 	}), t;
 }
-var Il, Ll = t((() => {
-	Il = {
+var Ll, Rl = t((() => {
+	Ll = {
 		enemy: [
 			"params",
 			"exp",
@@ -10897,8 +11026,8 @@ var Il, Ll = t((() => {
 			"traits"
 		]
 	};
-})), Rl, zl, Bl = t((() => {
-	Sn(), Rl = [
+})), zl, Bl, Vl = t((() => {
+	Cn(), zl = [
 		"Always",
 		"Turn (first / interval)",
 		"HP ratio (min / max)",
@@ -10906,7 +11035,7 @@ var Il, Ll = t((() => {
 		"Affected by state",
 		"Party level at least",
 		"Switch is ON"
-	], zl = {
+	], Bl = {
 		name: "DatabaseRowsEditor",
 		props: {
 			value: {
@@ -10975,7 +11104,7 @@ var Il, Ll = t((() => {
 					return [
 						n("skillId", "Skill", t("skills")),
 						n("rating", "Rating (1..9)"),
-						n("conditionType", "Condition", Rl.map((e, t) => ({
+						n("conditionType", "Condition", zl.map((e, t) => ({
 							text: e,
 							value: t
 						}))),
@@ -10983,7 +11112,7 @@ var Il, Ll = t((() => {
 						n("conditionParam2", r === 2 || r === 3 ? "Maximum ratio (0..1)" : "Interval / second")
 					];
 				}
-				let r = Number(e.code), i = this.type === "traits" ? gn : _n, a = (this.type === "traits" ? {
+				let r = Number(e.code), i = this.type === "traits" ? _n : vn, a = (this.type === "traits" ? {
 					11: "elements",
 					13: "states",
 					14: "states",
@@ -11018,7 +11147,7 @@ var Il, Ll = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/database/EnemyEncounters.js
-function Vl(e) {
+function Hl(e) {
 	let t = e && e.$dataTroops, n = e && e.$dataEnemies;
 	return !Array.isArray(t) || !n ? [] : t.reduce((e, t, r) => {
 		if (!t || !Array.isArray(t.members)) return e;
@@ -11052,13 +11181,13 @@ function Vl(e) {
 		}), e;
 	}, []);
 }
-var Hl = t((() => {})), Ul, Wl = t((() => {
-	E(), Hl(), B(), On(), Pn(), Ul = {
+var Ul = t((() => {})), Wl, Gl = t((() => {
+	D(), Ul(), V(), kn(), Pn(), Wl = {
 		name: "EncounterBrowser",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			GameAsset: z,
-			DatabaseTooltip: Dn,
+			GameAsset: B,
+			DatabaseTooltip: On,
 			VirtualList: Nn
 		},
 		data() {
@@ -11108,7 +11237,7 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			reload() {
 				this.cancel(), this.error = "";
 				try {
-					this.encounters = Object.freeze(Vl(w()));
+					this.encounters = Object.freeze(Hl(T()));
 					let e = this.selected || this.encounters[0];
 					this.selectedTroopId = e ? e.troopId : null, this.updateAvailability(), this.refreshMapEvents();
 				} catch (e) {
@@ -11122,7 +11251,7 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 				this.selected && this.selected.parts.some((t) => t.enemyId === e && !t.missing) && this.$emit("edit", e);
 			},
 			updateAvailability() {
-				let e = this.cheatRuntime || T(), t = e ? JSON.parse(JSON.stringify(e.battle.availability().start)) : {
+				let e = this.cheatRuntime || E(), t = e ? JSON.parse(JSON.stringify(e.battle.availability().start)) : {
 					allowed: !1,
 					reason: "No active game session."
 				};
@@ -11131,7 +11260,7 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			refreshMapEvents() {
 				this.selectedEvent = null, this.mapEvents = [];
 				try {
-					let e = this.cheatRuntime || T();
+					let e = this.cheatRuntime || E();
 					if (!e || !this.selected) return;
 					this.mapEvents = JSON.parse(JSON.stringify(e.battle.mapEventsForTroop(this.selected.troopId))).map((e) => Object.assign({}, e, { label: e.name + " #" + e.eventId + " (troop " + e.troopId + ")" }));
 				} catch (e) {
@@ -11154,10 +11283,10 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 				if (!(!e || !this.confirmation)) {
 					this.cancel(), this.error = "";
 					try {
-						let t = this.cheatRuntime || T();
+						let t = this.cheatRuntime || E();
 						if (!t) throw Error("No active game session.");
 						e.mapEvent ? t.battle.startMapEvent(e.mapEvent) : t.battle.startTroop(e.troopId), window.dispatchEvent(new window.CustomEvent("cheat-return-to-game"));
-						let n = w();
+						let n = T();
 						n !== window && n.dispatchEvent(new n.CustomEvent("cheat-return-to-game")), n.focus && n.focus();
 					} catch (e) {
 						this.error = e.message;
@@ -11167,16 +11296,16 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			}
 		}
 	};
-})), Gl, Kl = t((() => {
-	E(), Ll(), Sn(), Bl(), On(), Wl(), Pn(), B(), Gl = {
+})), Kl, ql = t((() => {
+	D(), Rl(), Cn(), Vl(), kn(), Gl(), Pn(), V(), Kl = {
 		name: "DatabaseEditorPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			DatabaseRowsEditor: zl,
-			DatabaseTooltip: Dn,
-			EncounterBrowser: Ul,
+			DatabaseRowsEditor: Bl,
+			DatabaseTooltip: On,
+			EncounterBrowser: Wl,
 			VirtualList: Nn,
-			GameAsset: z
+			GameAsset: B
 		},
 		props: { kind: {
 			type: String,
@@ -11354,10 +11483,10 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 		template: "<v-card flat class=\"pa-1\">\n    <div v-if=\"kind === 'enemy'\" class=\"workspace-segments record-mode\" role=\"group\" aria-label=\"Enemy view\"><button type=\"button\" :class=\"{'is-selected': enemyView === 'encounters'}\" :aria-pressed=\"enemyView === 'encounters'\" @click=\"enemyView = 'encounters'\">Troops</button><button type=\"button\" :class=\"{'is-selected': enemyView === 'records'}\" :aria-pressed=\"enemyView === 'records'\" @click=\"enemyView = 'records'\">Enemy records</button></div>\n    <encounter-browser v-if=\"kind === 'enemy' && enemyView === 'encounters'\" @edit=\"editEncounterPart\"/>\n    <div v-if=\"kind !== 'enemy' || enemyView === 'records'\">\n    <v-alert v-if=\"error\" type=\"error\" role=\"alert\" dense dismissible @input=\"error = ''\">{{ error }}</v-alert>\n    <div v-if=\"!state\" class=\"workspace-empty\"><p>Records are not available yet. Load a game, then try again.</p><v-btn small outlined @click=\"initialize\">Retry loading</v-btn></div>\n    <section class=\"record-workspace\" v-if=\"state\"><aside class=\"record-finder\" :aria-label=\"title + ' records'\">\n      <div class=\"workspace-rail-heading\"><strong>{{ title }}</strong><span>{{ rows.length }} / {{ state.rows.length }}</span><button type=\"button\" class=\"workspace-icon\" :aria-label=\"'Reload ' + title\" :title=\"'Reload ' + title\" @click=\"reload\"><v-icon small>mdi-refresh</v-icon></button></div>\n      <v-text-field v-model=\"search\" label=\"Search name or ID\" dense outlined hide-details prepend-inner-icon=\"mdi-magnify\" clearable @keydown.stop/>\n      <virtual-list v-if=\"rows.length\" :items=\"rows\" :height=\"Math.min(350, rows.length * 60)\" :item-size=\"60\">\n        <template v-slot=\"{ item: row }\">\n          <div class=\"workspace-choice record-choice\" :class=\"{ 'is-selected': state.selectedId === row.id }\" role=\"button\" tabindex=\"0\" :aria-pressed=\"state.selectedId === row.id\" :title=\"descriptions[row.id] || null\" @click=\"choose(row.id)\" @keydown.enter.stop.prevent=\"choose(row.id)\" @keydown.space.stop.prevent=\"choose(row.id)\">\n            <span class=\"record-choice__body\"><strong><database-tooltip :kind=\"kind\" :record-id=\"row.id\" :label=\"row.name\"/></strong><small>#{{ row.id }}{{ row.edited ? ' · Edited' : '' }}</small></span>\n          </div>\n        </template>\n      </virtual-list>\n      <p v-else class=\"workspace-empty\">No matching records. Try another name or ID.</p>\n    </aside><div class=\"record-inspector\" v-if=\"state.draft\">\n      <header class=\"record-heading\"><game-asset v-if=\"kind !== 'class'\" :kind=\"kind\" :record-id=\"state.selectedId\" :label=\"state.draft.name\" :size=\"52\" :navigate=\"false\"/><div class=\"record-heading__body\"><h3>{{ state.draft.name }}</h3><small>{{ kind === 'class' ? 'Class' : kind === 'skill' ? 'Skill' : 'Enemy' }} #{{ state.selectedId }}{{ state.edited ? ' · Edited in this save' : '' }}</small></div></header>\n      <div class=\"record-apply-bar\"><v-btn small color=\"primary\" :disabled=\"!hasDraftChanges\" @click=\"apply\">Apply</v-btn><v-btn small text :disabled=\"!hasDraftChanges\" @click=\"discard\">Discard Draft</v-btn><span class=\"record-draft-status\" role=\"status\">{{ hasDraftChanges ? 'Unapplied changes' : state.status || 'No pending changes' }}</span></div>\n      <p class=\"workspace-hint\">Apply changes, then save the game. Original game files are never changed.</p>\n      <div class=\"inspector-views\" role=\"group\" :aria-label=\"title + ' sections'\"><button v-for=\"view in inspectorViews\" :key=\"view.value\" type=\"button\" :class=\"{'is-selected': detailView === view.value}\" :aria-pressed=\"detailView === view.value\" @click=\"detailView = view.value\">{{ view.label }}</button></div>\n      <section v-show=\"detailView === 'overview'\">\n      <h4 class=\"record-section-title\">{{ kind === 'enemy' ? 'Rewards' : kind === 'skill' ? 'Costs & performance' : 'Parameter curves' }}</h4>\n      <v-row dense v-if=\"kind !== 'class'\"><v-col v-for=\"field in numericFields\" :key=\"field.key\" cols=\"6\"><v-text-field v-model=\"state.draft[field.key]\" :label=\"field.label\" type=\"number\" dense outlined hide-details @keydown.stop/></v-col></v-row>\n      </section>\n      <template v-if=\"kind === 'enemy'\"><section v-show=\"detailView === 'overview'\"><h4 class=\"record-section-title\">Base parameters</h4><v-row dense><v-col v-for=\"(value,i) in state.draft.params\" :key=\"i\" cols=\"6\"><v-text-field v-model=\"state.draft.params[i]\" :label=\"paramNames[i]\" type=\"number\" dense outlined hide-details @keydown.stop/></v-col></v-row></section>\n        <section v-show=\"detailView === 'behavior'\"><h4 class=\"record-section-title\">Actions</h4><database-rows-editor v-model=\"state.draft.actions\" type=\"actions\" :references=\"state.references\"/></section>\n      </template>\n      <template v-if=\"kind === 'skill'\"><section v-show=\"detailView === 'overview'\"><h4 class=\"record-section-title\">Targeting</h4><v-row dense><v-col cols=\"6\"><v-select v-model=\"state.draft.scope\" :items=\"scopeOptions\" label=\"Target Scope\" dense outlined hide-details/></v-col><v-col cols=\"6\"><v-select v-model=\"state.draft.hitType\" :items=\"[{text:'Certain Hit',value:0},{text:'Physical',value:1},{text:'Magical',value:2}]\" label=\"Hit Type\" dense outlined hide-details/></v-col></v-row></section>\n        <section v-show=\"detailView === 'damage'\"><h4 class=\"record-section-title\">Damage</h4><v-row dense v-if=\"state.draft.damage\"><v-col cols=\"6\"><v-select v-model=\"state.draft.damage.type\" :items=\"[{text:'None',value:0},{text:'HP Damage',value:1},{text:'MP Damage',value:2},{text:'HP Recovery',value:3},{text:'MP Recovery',value:4},{text:'HP Drain',value:5},{text:'MP Drain',value:6}]\" label=\"Damage Type\" dense outlined hide-details/></v-col><v-col cols=\"6\"><v-select v-model=\"state.draft.damage.elementId\" :items=\"elementOptions\" label=\"Element\" dense outlined hide-details/></v-col><v-col cols=\"12\"><v-textarea v-model=\"state.draft.damage.formula\" label=\"Damage Formula (RPG Maker JavaScript)\" rows=\"2\" dense outlined hide-details @keydown.stop/><div class=\"caption cheat-text-warning\">Formulas are code. They are not executed as a preview; invalid code can fail during battle.</div></v-col><v-col cols=\"6\"><v-text-field v-model=\"state.draft.damage.variance\" label=\"Variance (%)\" type=\"number\" dense outlined hide-details @keydown.stop/></v-col><v-col cols=\"6\"><v-checkbox v-model=\"state.draft.damage.critical\" label=\"Critical Hits\" dense hide-details class=\"mt-1\"/></v-col></v-row></section>\n        <section v-show=\"detailView === 'effects'\"><h4 class=\"record-section-title\">Effects</h4><database-rows-editor v-model=\"state.draft.effects\" type=\"effects\" :references=\"state.references\"/></section>\n      </template>\n      <template v-if=\"kind === 'class'\"><section v-show=\"detailView === 'overview'\"><v-text-field v-model.number=\"level\" :min=\"1\" :max=\"maxLevel\" label=\"Edit values at level\" type=\"number\" dense outlined hide-details class=\"my-2 record-level\" @change=\"normalizeLevel\" @keydown.stop/>\n        <v-row dense><v-col v-for=\"(curve,i) in state.draft.params\" :key=\"i\" cols=\"6\"><v-text-field :value=\"curve[validLevel()]\" @input=\"setCurve(i,$event)\" :label=\"paramNames[i] + ' at Lv' + validLevel()\" type=\"number\" dense outlined hide-details @keydown.stop/></v-col></v-row>\n        </section><section v-show=\"detailView === 'progression'\"><h4 class=\"record-section-title\">EXP curve</h4><v-row dense><v-col v-for=\"(name,i) in ['Base Value','Extra Value','Acceleration A','Acceleration B']\" :key=\"i\" cols=\"6\"><v-text-field v-model=\"state.draft.expParams[i]\" :label=\"name\" type=\"number\" dense outlined hide-details @keydown.stop/></v-col></v-row>\n        <h4 class=\"record-section-title\">Level-up skills</h4><p class=\"workspace-hint\">Changes apply to future level-ups, not skills already learned.</p><database-rows-editor v-model=\"state.draft.learnings\" type=\"learnings\" :references=\"state.references\"/></section>\n      </template>\n      <section v-if=\"state.draft.traits\" v-show=\"detailView === (kind === 'enemy' ? 'behavior' : kind === 'skill' ? 'effects' : 'traits')\"><h4 class=\"record-section-title\">Traits</h4><database-rows-editor v-model=\"state.draft.traits\" type=\"traits\" :references=\"state.references\"/></section>\n    <div v-if=\"kind === 'enemy' && state\" v-show=\"detailView === 'battle'\" class=\"mt-3\">\n      <v-btn small color=\"primary\" :disabled=\"!availability.start.allowed || !state.selectedId\" @click=\"confirmAction('Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.', 'selected-enemy')\">Start Battle Here</v-btn>\n      <v-btn small text @click=\"refreshMapEvents\">Refresh map events</v-btn>\n      <div class=\"caption mt-1\">{{ availability.start.reason }} Standalone fights do not move the player.</div>\n      <v-select v-model=\"selectedEvent\" :items=\"mapEvents\" item-text=\"label\" item-value=\"eventId\" label=\"Original battle events on this map\" dense outlined hide-details class=\"mt-2\"/>\n      <div v-if=\"!mapEvents.length\" class=\"caption mt-1\">No matching active event found on this map. You can still use Start Battle Here.</div>\n      <v-btn small class=\"mt-1\" :disabled=\"!selectedEvent || !availability.start.allowed\" @click=\"confirmMapEvent\">Run Map Event</v-btn>\n      <div class=\"caption\">Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.</div>\n    </div>\n    <v-expansion-panels v-if=\"kind === 'enemy' && state\" v-show=\"detailView === 'battle'\" class=\"mt-2\"><v-expansion-panel><v-expansion-panel-header>Troops & Reinforcements</v-expansion-panel-header><v-expansion-panel-content>\n      <div class=\"caption mb-2\">Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.</div>\n      <v-select v-model=\"troopId\" :items=\"state.references.troops\" item-text=\"name\" item-value=\"id\" label=\"Existing Troop\" dense outlined hide-details/>\n      <v-btn x-small class=\"my-2\" :disabled=\"!troopId || !availability.start.allowed\" @click=\"confirmAction('Start the selected troop encounter?', 'troop')\">Fight Troop</v-btn>\n      <div class=\"caption\">{{ availability.start.reason }}</div>\n      <v-btn x-small text :disabled=\"!state.selectedId || roster.length >= 32\" @click=\"roster.push(state.selectedId)\">Add selected enemy to roster</v-btn>\n      <div><v-chip v-for=\"(id,i) in roster\" :key=\"i\" x-small close @click:close=\"roster.splice(i,1)\">{{ enemyName(id) }}</v-chip></div>\n      <v-btn x-small class=\"my-2\" :disabled=\"!roster.length || !availability.start.allowed\" @click=\"confirmAction('Start a custom encounter with this roster?', 'roster')\">Fight Roster</v-btn>\n      <v-btn x-small class=\"ml-1\" :disabled=\"!state.selectedId || !availability.summon.allowed\" @click=\"confirmAction('Add this enemy to the current battle?', 'summon')\">Summon Selected</v-btn><div class=\"caption\">{{ availability.summon.reason }}</div>\n    </v-expansion-panel-content></v-expansion-panel></v-expansion-panels>\n    <details class=\"workspace-advanced mt-3\"><summary>Original values</summary><p class=\"workspace-hint\">Revert this record's saved overrides, not just the current draft.</p><v-btn x-small text color=\"warning\" @click=\"confirmAction('Reset this record to its original values?', 'reset')\">Reset to Original</v-btn></details>\n    </div><div v-else class=\"record-inspector workspace-empty\">Select a record to edit.</div></section>\n    <v-dialog :value=\"!!confirmation\" @input=\"!$event && (confirmation = '')\" max-width=\"400\"><v-card><v-card-text class=\"pt-4\">{{ confirmation }}</v-card-text><v-card-actions><v-btn text @click=\"confirmation = ''\">Cancel</v-btn><v-btn text color=\"primary\" @click=\"proceed\">Continue</v-btn></v-card-actions></v-card></v-dialog>\n    </div>\n  </v-card>",
 		methods: {
 			editEncounterPart(e) {
-				this.enemyView = "records", this.state || this.initialize(), this.state && (this.state.rows = Object.freeze((this.cheatRuntime || T()).database.list(this.kind)), this.cacheDescriptions(), this.choose(e));
+				this.enemyView = "records", this.state || this.initialize(), this.state && (this.state.rows = Object.freeze((this.cheatRuntime || E()).database.list(this.kind)), this.cacheDescriptions(), this.choose(e));
 			},
 			cacheDescriptions() {
-				let e = {}, t = w();
+				let e = {}, t = T();
 				this.kind === "enemy" && this.state && t && t.$dataEnemies && this.state.rows.forEach((n) => {
 					let r = t.$dataEnemies[n.id];
 					r && r.description && (e[n.id] = String(r.description).slice(0, 160));
@@ -11365,7 +11494,7 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			},
 			refreshMapEvents() {
 				try {
-					this.mapEvents = this.kind === "enemy" ? (this.cheatRuntime || T()).battle.mapEvents(this.state.selectedId).map((e) => Object.assign({}, e, { label: e.name + " #" + e.eventId + " (troop " + e.troopIds.join(", ") + ")" })) : [], this.selectedEvent = null;
+					this.mapEvents = this.kind === "enemy" ? (this.cheatRuntime || E()).battle.mapEvents(this.state.selectedId).map((e) => Object.assign({}, e, { label: e.name + " #" + e.eventId + " (troop " + e.troopIds.join(", ") + ")" })) : [], this.selectedEvent = null;
 				} catch (e) {
 					this.mapEvents = [], this.error = e.message;
 				}
@@ -11377,9 +11506,9 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			initialize() {
 				this.error = "";
 				try {
-					let e = this.cheatRuntime || T();
+					let e = this.cheatRuntime || E();
 					if (!e) throw Error("Game feature runtime is not ready. Reload this panel after the game starts.");
-					this.state = Al(e.database, this.kind, Fl(w())), this.paramNames = dn(w()).slice(), this.cacheDescriptions(), this.state.rows.length && jl(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
+					this.state = jl(e.database, this.kind, Il(T())), this.paramNames = fn(T()).slice(), this.cacheDescriptions(), this.state.rows.length && Ml(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -11392,24 +11521,24 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 			},
 			select(e) {
 				try {
-					let t = this.cheatRuntime || T();
-					jl(this.state, t.database, e), this.level = 1, this.refreshMapEvents();
+					let t = this.cheatRuntime || E();
+					Ml(this.state, t.database, e), this.level = 1, this.refreshMapEvents();
 				} catch (e) {
 					this.error = e.message;
 				}
 			},
 			apply() {
 				try {
-					let e = this.cheatRuntime || T();
-					Ml(this.state, e.database), this.state.rows = Object.freeze(e.database.list(this.kind)), this.cacheDescriptions(), this.error = "";
+					let e = this.cheatRuntime || E();
+					Nl(this.state, e.database), this.state.rows = Object.freeze(e.database.list(this.kind)), this.cacheDescriptions(), this.error = "";
 				} catch (e) {
 					this.error = e.message;
 				}
 			},
 			discard() {
 				try {
-					let e = this.cheatRuntime || T();
-					Nl(this.state, e.database), this.error = "";
+					let e = this.cheatRuntime || E();
+					Pl(this.state, e.database), this.error = "";
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -11430,10 +11559,10 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 				let e = this.pending;
 				this.confirmation = "";
 				try {
-					let t = this.cheatRuntime || T();
-					if (e === "reset" ? (Pl(this.state, t.database), this.state.rows = Object.freeze(t.database.list(this.kind)), this.cacheDescriptions()) : e === "reload" ? this.initialize() : e && e.select ? this.select(e.select) : e && e.mapEvent ? t.battle.startMapEvent(e.mapEvent) : e === "selected-enemy" ? t.battle.startEnemies([this.state.selectedId]) : e === "troop" ? t.battle.startTroop(this.troopId) : e === "roster" ? t.battle.startEnemies(this.roster.slice()) : e === "summon" && t.battle.summon(this.state.selectedId), e === "selected-enemy" || e === "troop" || e === "roster" || e === "summon" || e && e.mapEvent) {
+					let t = this.cheatRuntime || E();
+					if (e === "reset" ? (Fl(this.state, t.database), this.state.rows = Object.freeze(t.database.list(this.kind)), this.cacheDescriptions()) : e === "reload" ? this.initialize() : e && e.select ? this.select(e.select) : e && e.mapEvent ? t.battle.startMapEvent(e.mapEvent) : e === "selected-enemy" ? t.battle.startEnemies([this.state.selectedId]) : e === "troop" ? t.battle.startTroop(this.troopId) : e === "roster" ? t.battle.startEnemies(this.roster.slice()) : e === "summon" && t.battle.summon(this.state.selectedId), e === "selected-enemy" || e === "troop" || e === "roster" || e === "summon" || e && e.mapEvent) {
 						window.dispatchEvent(new CustomEvent("cheat-return-to-game"));
-						let e = w();
+						let e = T();
 						e !== window && e.dispatchEvent(new e.CustomEvent("cheat-return-to-game")), e.focus && e.focus();
 					}
 					this.updateAvailability();
@@ -11442,7 +11571,7 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 				}
 			},
 			updateAvailability() {
-				let e = this.cheatRuntime || T();
+				let e = this.cheatRuntime || E();
 				if (!e) return;
 				let t = e.battle.availability();
 				JSON.stringify(t) !== JSON.stringify(this.availability) && (this.availability = t);
@@ -11456,57 +11585,57 @@ var Hl = t((() => {})), Ul, Wl = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/history/MessageLogPanelState.js
-function ql(e, t = T()) {
+function Jl(e, t = E()) {
 	return t ? t.history.list(e) : [];
 }
-function Jl(e = T()) {
+function Yl(e = E()) {
 	return e && e.messageLogPreferences ? e.messageLogPreferences.read() : Object.assign({}, Ie);
 }
-function Yl(e = T()) {
+function Xl(e = E()) {
 	return e && e.messageLogPreferences ? e.messageLogPreferences.revision() : 0;
 }
-function Xl(e, t = T()) {
+function Zl(e, t = E()) {
 	t && t.messageLogPreferences && t.messageLogPreferences.write(e);
 }
-function Zl(e = T()) {
+function Ql(e = E()) {
 	e && e.messageLogPreferences && e.messageLogPreferences.reset();
 }
-var Ql = t((() => {
-	Le(), E();
+var $l = t((() => {
+	Le(), D();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/history/MessageLogScroll.js
-function $l(e, t = au) {
+function eu(e, t = ou) {
 	if (!e) return !0;
 	let n = Number(e.scrollTop) || 0, r = Number(e.clientHeight) || 0, i = (Number(e.scrollHeight) || 0) - r;
 	return i <= 0 || i - n <= t;
 }
-function eu(e, t = au) {
+function tu(e, t = ou) {
 	if (!e) return 0;
 	let n = Number(e.scrollHeight) || 0, r = Number(e.clientHeight) || 0;
 	return Math.max(0, n - r - Math.min(t, 0));
 }
-function tu() {
-	return { ...ou };
+function nu() {
+	return { ...su };
 }
-function nu(e) {
-	return ou = {
-		...ou,
+function ru(e) {
+	return su = {
+		...su,
 		...e,
 		known: !0
-	}, { ...ou };
+	}, { ...su };
 }
-function ru(e, t = au) {
-	return nu({
+function iu(e, t = ou) {
+	return ru({
 		scrollTop: Math.max(0, Number(e && e.scrollTop) || 0),
-		followLatest: $l(e, t)
+		followLatest: eu(e, t)
 	});
 }
-function iu(e, t, n = au) {
-	return !e || !e.known || e.followLatest ? eu(t, n) : Math.max(0, Number(e.scrollTop) || 0);
+function au(e, t, n = ou) {
+	return !e || !e.known || e.followLatest ? tu(t, n) : Math.max(0, Number(e.scrollTop) || 0);
 }
-var au, ou, su = t((() => {
-	au = 32, ou = {
+var ou, su, cu = t((() => {
+	ou = 32, su = {
 		scrollTop: 0,
 		followLatest: !0,
 		known: !1
@@ -11514,12 +11643,12 @@ var au, ou, su = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/FileTransfer.js
-function cu(e, t, n) {
+function lu(e, t, n) {
 	let r = new Blob([t], { type: n || "text/plain;charset=utf-8" }), i = URL.createObjectURL(r), a = document.createElement("a");
 	a.href = i, a.download = e, document.body.appendChild(a), a.click(), document.body.removeChild(a), setTimeout(() => URL.revokeObjectURL(i), 1e3);
 }
-var lu = t((() => {})), uu, du = t((() => {
-	E(), En(), uu = {
+var uu = t((() => {})), du, fu = t((() => {
+	D(), Dn(), du = {
 		name: "MessagePortrait",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -11555,13 +11684,13 @@ var lu = t((() => {})), uu, du = t((() => {
 		},
 		methods: {
 			openActor() {
-				this.actorId && Cn(this.actorId);
+				this.actorId && wn(this.actorId);
 			},
 			async draw() {
 				var e = this;
 				let t = {};
 				e._request = t, e.ready = !1;
-				let n = e.cheatRuntime || T();
+				let n = e.cheatRuntime || E();
 				if (!n || !e.$refs.face) return;
 				let r = () => e._request === t, i = e.faceName ? {
 					type: "face",
@@ -11575,10 +11704,10 @@ var lu = t((() => {})), uu, du = t((() => {
 			}
 		}
 	};
-})), fu, pu = t((() => {
-	B(), fu = {
+})), pu, mu = t((() => {
+	V(), pu = {
 		name: "MessageTextContent",
-		components: { GameAsset: z },
+		components: { GameAsset: B },
 		props: { text: String },
 		computed: { parts() {
 			let e = String(this.text || ""), t = [], n = /\[icon (\d+)\]/g, r = 0, i;
@@ -11590,7 +11719,7 @@ var lu = t((() => {})), uu, du = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/GameFont.js
-function mu(e, t, n) {
+function hu(e, t, n) {
 	if (!e || !t || !e.classList) return;
 	if (e.classList.toggle("cheat-game-font", !!n), !n) {
 		e.style.removeProperty("--cheat-game-font");
@@ -11618,26 +11747,26 @@ function mu(e, t, n) {
 	let s = i.createElement("style");
 	s.id = "cheat-game-fonts", s.textContent = a.join("\n"), i.head.appendChild(s);
 }
-var hu = t((() => {})), gu, _u, vu, yu = t((() => {
-	Ql(), E(), su(), lu(), du(), pu(), B(), hu(), Le(), k(), gu = O([{
+var gu = t((() => {})), _u, vu, yu, bu = t((() => {
+	$l(), D(), cu(), uu(), fu(), mu(), V(), gu(), Le(), A(), _u = k([{
 		text: "Game font (default)",
 		value: "game"
 	}, {
 		text: "Plugin font (fallback)",
 		value: "plugin"
-	}]), _u = O([{
+	}]), vu = k([{
 		text: "Default (16 px)",
 		value: "default"
 	}, {
 		text: "Custom",
 		value: "custom"
-	}]), vu = {
+	}]), yu = {
 		name: "MessageLogPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			MessagePortrait: uu,
-			MessageTextContent: fu,
-			GameAsset: z
+			MessagePortrait: du,
+			MessageTextContent: pu,
+			GameAsset: B
 		},
 		data() {
 			return {
@@ -11645,9 +11774,9 @@ var hu = t((() => {})), gu, _u, vu, yu = t((() => {
 				rows: [],
 				error: "",
 				confirmClear: !1,
-				preferences: Jl(),
-				fontModes: gu,
-				sizeModes: _u,
+				preferences: Yl(),
+				fontModes: _u,
+				sizeModes: vu,
 				followLatest: !0
 			};
 		},
@@ -11655,7 +11784,7 @@ var hu = t((() => {})), gu, _u, vu, yu = t((() => {
 			this.followLatest = !0, this._pendingScroll = !0, this.refresh();
 		} },
 		mounted() {
-			let e = tu();
+			let e = nu();
 			this.followLatest = e.followLatest, this._lastScrollTop = e.scrollTop, this._applyingScroll = !1, this.applyFontPreference(), this.refresh(), this._timer = setInterval(this.refresh, 1e3);
 		},
 		beforeDestroy() {
@@ -11669,19 +11798,19 @@ var hu = t((() => {})), gu, _u, vu, yu = t((() => {
 			applyFontPreference() {
 				if (!this.$el) return;
 				let e = this.preferences.fontMode === "game";
-				mu(this.$el, w(), e), e ? this.$el.style.removeProperty("font-family") : (this.$el.style.fontFamily = Fe, this.$el.style.setProperty("--cheat-game-font", Fe));
+				hu(this.$el, T(), e), e ? this.$el.style.removeProperty("font-family") : (this.$el.style.fontFamily = Fe, this.$el.style.setProperty("--cheat-game-font", Fe));
 			},
 			savePreferences() {
-				Xl(this.preferences), this.preferences = Jl(), this._preferenceRevision = Yl(), this.applyFontPreference();
+				Zl(this.preferences), this.preferences = Yl(), this._preferenceRevision = Xl(), this.applyFontPreference();
 			},
 			resetPreferences() {
-				Zl(), this._preferenceRevision = null, this.refresh();
+				Ql(), this._preferenceRevision = null, this.refresh();
 			},
 			refresh() {
-				let e = O(ql(this.search)), t = e.length ? e[e.length - 1].id : null, n = t !== this._newestId;
+				let e = k(Jl(this.search)), t = e.length ? e[e.length - 1].id : null, n = t !== this._newestId;
 				this.rows = e, this._newestId = t;
-				let r = Yl();
-				r !== this._preferenceRevision && (this.preferences = Jl(), this._preferenceRevision = r, this.applyFontPreference()), (n || this._pendingScroll) && this.applyScroll();
+				let r = Xl();
+				r !== this._preferenceRevision && (this.preferences = Yl(), this._preferenceRevision = r, this.applyFontPreference()), (n || this._pendingScroll) && this.applyScroll();
 			},
 			historyEl() {
 				return this.$refs.history || null;
@@ -11690,96 +11819,30 @@ var hu = t((() => {})), gu, _u, vu, yu = t((() => {
 				this._pendingScroll = !1, this.$nextTick(() => {
 					let e = this.historyEl();
 					if (!e) return;
-					let t = iu(tu(), e);
-					this._applyingScroll = !0, e.scrollTop = t, this._lastScrollTop = e.scrollTop, this.followLatest = $l(e), this.$nextTick(() => {
+					let t = au(nu(), e);
+					this._applyingScroll = !0, e.scrollTop = t, this._lastScrollTop = e.scrollTop, this.followLatest = eu(e), this.$nextTick(() => {
 						this._applyingScroll = !1;
 					});
 				});
 			},
 			onHistoryScroll() {
 				let e = this.historyEl();
-				!e || this._applyingScroll || (this._lastScrollTop = e.scrollTop, this.followLatest = $l(e), ru(e));
+				!e || this._applyingScroll || (this._lastScrollTop = e.scrollTop, this.followLatest = eu(e), iu(e));
 			},
 			persistScrollPosition() {
-				nu({
+				ru({
 					scrollTop: Math.max(0, Number(this._lastScrollTop) || 0),
 					followLatest: this.followLatest
 				});
 			},
 			clearLog() {
-				let e = this.cheatRuntime || T();
+				let e = this.cheatRuntime || E();
 				e && e.history.clear(), this.confirmClear = !1, this.refresh();
 			},
 			exportLog() {
 				try {
-					let e = this.cheatRuntime || T();
-					e && cu("cheat-dialogue.txt", e.history.exportText());
-				} catch (e) {
-					this.error = e.message;
-				}
-			}
-		}
-	};
-})), bu, xu = t((() => {
-	E(), Mn(), Zt(), bu = {
-		name: "LocksPanel",
-		inject: { cheatRuntime: { default: null } },
-		components: { LockFavoriteControls: Xt },
-		data() {
-			return {
-				rows: [],
-				error: "",
-				seconds: 0,
-				working: !1,
-				timer: {
-					frames: 0,
-					working: !1
-				},
-				actorId: null,
-				stateId: null,
-				statePresent: !0,
-				actors: [],
-				states: []
-			};
-		},
-		mounted() {
-			this.refresh(), this._timer = setInterval(this.refresh, 1e3);
-		},
-		beforeDestroy() {
-			clearInterval(this._timer);
-		},
-		template: "<v-card flat class=\"pa-1\"><div class=\"subtitle-1\">Locks & Favorites</div><p class=\"caption cheat-muted\">Stored for this game, across save slots. Not included in portable settings backups. Unlock before loading a save if you do not want its values overridden.</p><v-alert v-if=\"error\" type=\"error\" dense>{{error}}</v-alert>\n    <div v-for=\"row in rows\" :key=\"row.label\" class=\"cheat-row\">\n      <div class=\"cheat-row__main\">\n        <div class=\"body-2\">{{row.label}}</div>\n        <div class=\"caption cheat-muted\">{{row.locked ? ('Locked: ' + display(row.value)) : 'Favorite'}} <span v-if=\"!row.enabled\">- Disabled: {{row.reason}}</span><span v-else-if=\"row.locked && !row.active\">- Waiting for active game</span></div>\n      </div>\n      <lock-favorite-controls :target=\"row.target\" :value=\"row.value\" @change=\"refresh\"/>\n      <v-btn icon x-small title=\"Remove lock and favorite\" @click=\"remove(row)\"><v-icon small>mdi-delete</v-icon></v-btn>\n    </div><p v-if=\"!rows.length\" class=\"caption cheat-muted\">Use the star and lock buttons next to editable values.</p>\n    <v-divider class=\"my-3\"/><div data-feature=\"timer\" class=\"subtitle-2\">Game Timer</div><div class=\"caption cheat-muted mb-2\">Current: {{Math.ceil(timer.frames / 60)}} seconds, {{timer.working ? 'running' : 'stopped'}}</div><v-row dense><v-col cols=\"6\"><v-text-field v-model.number=\"seconds\" type=\"number\" min=\"0\" label=\"Seconds\" dense outlined hide-details @keydown.stop/></v-col><v-col cols=\"6\"><v-checkbox v-model=\"working\" label=\"Running\" dense hide-details class=\"mt-1\"/></v-col></v-row><v-btn small text @click=\"setTimer\">Set Timer</v-btn><lock-favorite-controls :target=\"{kind:'timer'}\" :value=\"timer\" @change=\"refresh\"/>\n    <v-divider class=\"my-3\"/><div class=\"subtitle-2\">Status Effect Lock</div><v-row dense><v-col cols=\"6\"><v-select v-model=\"actorId\" :items=\"actors\" item-text=\"name\" item-value=\"id\" label=\"Actor\" dense outlined hide-details/></v-col><v-col cols=\"6\"><v-select v-model=\"stateId\" :items=\"states\" item-text=\"name\" item-value=\"id\" label=\"Status\" dense outlined hide-details/></v-col></v-row><v-checkbox v-model=\"statePresent\" dense hide-details label=\"Keep present (unchecked: keep absent)\"/><lock-favorite-controls v-if=\"actorId && stateId\" :target=\"{kind:'state',actorId:actorId,id:stateId}\" :value=\"statePresent\" @change=\"refresh\"/>\n  </v-card>",
-		methods: {
-			refresh() {
-				this.rows = kn(this.cheatRuntime || T());
-				let e = w();
-				if (!e) return;
-				let t = e.$gameTimer;
-				this.timer = {
-					frames: t && Number(t._frames) || 0,
-					working: !!(t && t._working)
-				}, this.actors = (e.$dataActors || []).filter(Boolean).map((e) => ({
-					id: e.id,
-					name: e.name || "#" + e.id
-				})), this.states = (e.$dataStates || []).filter(Boolean).map((e) => ({
-					id: e.id,
-					name: e.name || "#" + e.id
-				}));
-			},
-			display(e) {
-				return typeof e == "object" ? JSON.stringify(e) : String(e);
-			},
-			remove(e) {
-				let t = (this.cheatRuntime || T()).locks;
-				t.remove(e.target), t.setFavorite(e.target, !1), this.refresh();
-			},
-			setTimer() {
-				try {
-					let e = w();
-					if (!e.$gameTimer) throw Error("Timer is unavailable");
-					let t = Number(this.seconds);
-					if (!Number.isFinite(t) || t < 0 || t > 35791394) throw Error("Invalid timer seconds");
-					e.$gameTimer.start(Math.floor(t * 60)), this.working || e.$gameTimer.stop(), this.refresh();
+					let e = this.cheatRuntime || E();
+					e && lu("cheat-dialogue.txt", e.history.exportText());
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -11788,14 +11851,304 @@ var hu = t((() => {})), gu, _u, vu, yu = t((() => {
 	};
 }));
 //#endregion
+//#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesPanelState.js
+function xu(e) {
+	if (!e) return Cu();
+	let t = e.$gameScreen, n = Su(t), r = e.$gameTimer, i = r && Number(r._frames) || 0, a = e.AudioManager;
+	return {
+		gameReady: !!t,
+		pictures: n,
+		pictureSignature: wu(n),
+		timerSeconds: Math.ceil(i / 60),
+		timerWorking: !!(r && r._working),
+		bgm: Tu(a, "_currentBgm"),
+		bgs: Tu(a, "_currentBgs"),
+		me: Tu(a, "_currentMe"),
+		seCount: Eu(a)
+	};
+}
+function Su(e) {
+	if (!e || !Array.isArray(e._pictures)) return [];
+	let t = typeof e.maxPictures == "function" && Number(e.maxPictures()) || 100, n = [];
+	for (let r = 1; r <= t * 2; r += 1) {
+		let i = e._pictures[r];
+		if (!i || !i._name) continue;
+		let a = r > t, o = Number(i._opacity), s = Number(i._scaleX), c = Number(i._scaleY), l = Number(i._origin) || 0;
+		n.push({
+			realId: r,
+			id: a ? r - t : r,
+			battle: a,
+			name: String(i._name),
+			origin: l,
+			originLabel: l === 1 ? "Center" : "Upper left",
+			x: Number(i._x) || 0,
+			y: Number(i._y) || 0,
+			opacity: Number.isFinite(o) ? o : 255,
+			opacityPercent: Math.round((Number.isFinite(o) ? o : 255) / 2.55),
+			scaleX: Number.isFinite(s) ? s : 1,
+			scaleY: Number.isFinite(c) ? c : 1
+		});
+	}
+	return n;
+}
+function Cu() {
+	return {
+		gameReady: !1,
+		pictures: [],
+		pictureSignature: "",
+		timerSeconds: 0,
+		timerWorking: !1,
+		bgm: "",
+		bgs: "",
+		me: "",
+		seCount: 0
+	};
+}
+function wu(e) {
+	return e.map((e) => [
+		e.realId,
+		e.name,
+		e.origin,
+		e.x,
+		e.y,
+		e.opacity,
+		e.scaleX,
+		e.scaleY
+	].join(":")).join("|");
+}
+function Tu(e, t) {
+	let n = e && e[t];
+	return n && n.name ? String(n.name) : "";
+}
+function Eu(e) {
+	return !e || !Array.isArray(e._seBuffers) ? 0 : e._seBuffers.length;
+}
+var Du = t((() => {}));
+//#endregion
+//#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesCommands.js
+function Ou(e, t) {
+	let n = Fu(e), r = Iu(n), i = Number(t);
+	if (!Number.isInteger(i) || i < 1 || i > r * 2) throw Error("Invalid picture id");
+	let a = i > r;
+	return a === Lu(e) && typeof n.erasePicture == "function" ? n.erasePicture(a ? i - r : i) : n._pictures[i] = null, !0;
+}
+function ku(e) {
+	let t = Pu(e);
+	if (typeof t.clearPictures == "function") return t.clearPictures(), !0;
+	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
+	for (let e = 0; e < t._pictures.length; e += 1) t._pictures[e] = null;
+	return !0;
+}
+function Au(e, t) {
+	let n = Ru[t];
+	if (!n) throw Error("Unknown screen effect");
+	let r = Pu(e);
+	if (typeof r[n.method] != "function") throw Error(n.label + " cannot be cleared");
+	return r[n.method](), !0;
+}
+function ju(e) {
+	let t = Pu(e), n = 0;
+	for (let e of Object.keys(Ru)) {
+		let r = Ru[e].method;
+		typeof t[r] == "function" && (t[r](), n += 1);
+	}
+	if (n === 0) throw Error("Screen effects are unavailable");
+	return n;
+}
+function Mu(e, t) {
+	let n = e && e.AudioManager;
+	if (!n) throw Error("Audio is unavailable");
+	if (t === "all") {
+		if (typeof n.stopAll == "function") return n.stopAll(), !0;
+		let e = !1;
+		for (let t of Object.keys(zu)) typeof n[zu[t].method] == "function" && (n[zu[t].method](), e = !0);
+		if (!e) throw Error("Audio controls are unavailable");
+		return !0;
+	}
+	let r = zu[t];
+	if (!r) throw Error("Unknown audio channel");
+	if (typeof n[r.method] != "function") throw Error(r.label + " cannot be stopped");
+	return n[r.method](), !0;
+}
+function Nu(e, t, n) {
+	let r = e && e.$gameTimer;
+	if (!r || typeof r.start != "function") throw Error("Game timer is unavailable");
+	let i = Number(t);
+	if (!Number.isFinite(i) || i < 0 || i > 35791394) throw Error("Timer must be between 0 and 35791394 seconds");
+	let a = Math.floor(i * 60);
+	if (r.start(a), !n) {
+		if (typeof r.stop != "function") throw Error("The timer cannot be stopped");
+		r.stop();
+	}
+	return {
+		frames: a,
+		seconds: Math.ceil(a / 60),
+		working: !!n
+	};
+}
+function Pu(e) {
+	let t = e && e.$gameScreen;
+	if (!t) throw Error("Screen controls are unavailable");
+	return t;
+}
+function Fu(e) {
+	let t = Pu(e);
+	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
+	return t;
+}
+function Iu(e) {
+	if (typeof e.maxPictures == "function") {
+		let t = Number(e.maxPictures());
+		if (Number.isFinite(t) && t > 0) return Math.floor(t);
+	}
+	return 100;
+}
+function Lu(e) {
+	return !!(e && e.$gameParty && typeof e.$gameParty.inBattle == "function" && e.$gameParty.inBattle());
+}
+var Ru, zu, Bu = t((() => {
+	Ru = Object.freeze({
+		fade: {
+			method: "clearFade",
+			label: "Fade"
+		},
+		tone: {
+			method: "clearTone",
+			label: "Tone"
+		},
+		flash: {
+			method: "clearFlash",
+			label: "Flash"
+		},
+		shake: {
+			method: "clearShake",
+			label: "Shake"
+		},
+		weather: {
+			method: "clearWeather",
+			label: "Weather"
+		}
+	}), zu = Object.freeze({
+		bgm: {
+			method: "stopBgm",
+			label: "BGM"
+		},
+		bgs: {
+			method: "stopBgs",
+			label: "BGS"
+		},
+		me: {
+			method: "stopMe",
+			label: "ME"
+		},
+		se: {
+			method: "stopSe",
+			label: "Sound effects"
+		}
+	});
+})), Vu, Hu = t((() => {
+	D(), R(), Du(), Bu(), Vu = {
+		name: "UtilitiesPanel",
+		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">Utilities</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? 'Live picture, screen, audio and timer controls' : 'Waiting for a game session' }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            title=\"Reload utilities from the game\"\n            aria-label=\"Reload utilities from the game\"\n            @click=\"refresh\">\n            <v-icon left small>mdi-refresh</v-icon>\n            Refresh\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        Start or load a game to use these utilities.\n    </v-alert>\n    <v-alert v-if=\"error\" dense text type=\"error\" class=\"mb-3\">{{ error }}</v-alert>\n\n    <section data-feature=\"pictures\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Pictures</div>\n        <p class=\"caption cheat-muted mb-2\">Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.</p>\n        <p v-if=\"!pictures.length\" class=\"caption cheat-muted\">No pictures are showing.</p>\n        <div v-for=\"picture in pictures\" :key=\"picture.realId\" class=\"cheat-row\">\n            <v-icon small class=\"mr-2\">mdi-image</v-icon>\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2 cheat-break-word\">{{ picture.name }}</div>\n                <div class=\"caption cheat-muted\">\n                    {{ picture.battle ? 'Battle' : 'Map' }} #{{ picture.id }} &middot; {{ picture.originLabel }} &middot; {{ picture.x }}, {{ picture.y }} &middot; {{ picture.opacityPercent }}%\n                </div>\n            </div>\n            <v-btn\n                icon\n                x-small\n                title=\"Erase this picture\"\n                :aria-label=\"'Erase ' + picture.name\"\n                @click=\"erase(picture)\">\n                <v-icon small>mdi-delete</v-icon>\n            </v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady || !pictures.length\" @click=\"eraseAll\">\n                <v-icon left small>mdi-delete</v-icon>\n                Erase all pictures\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"screen-effects\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Screen effects</div>\n        <p class=\"caption cheat-muted mb-2\">Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.</p>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear fade\" @click=\"clearEffect('fade')\">Fade</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear tone\" @click=\"clearEffect('tone')\">Tone</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear flash\" @click=\"clearEffect('flash')\">Flash</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear shake\" @click=\"clearEffect('shake')\">Shake</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear weather\" @click=\"clearEffect('weather')\">Weather</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" title=\"Clear every screen effect\" @click=\"clearEffects\">Clear all</v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"audio\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Audio</div>\n        <p class=\"caption cheat-muted mb-2\">Stop a channel or silence everything that is currently playing.</p>\n        <div v-for=\"channel in audioChannels\" :key=\"channel.id\" class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">{{ channel.label }}</div>\n                <div class=\"caption cheat-muted cheat-break-word\">{{ channel.name || 'Not playing' }}</div>\n            </div>\n            <v-btn small text :disabled=\"!channel.name\" @click=\"stopAudio(channel.id)\">Stop</v-btn>\n        </div>\n        <div class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">Sound effects</div>\n                <div class=\"caption cheat-muted\">{{ seCount }} playing</div>\n            </div>\n            <v-btn small text :disabled=\"!seCount\" @click=\"stopAudio('se')\">Stop</v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"stopAudio('all')\">\n                <v-icon left small>mdi-close</v-icon>\n                Stop all audio\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"timer\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">Game Timer</div>\n        <div class=\"caption cheat-muted mb-2\">Current: {{ timerSeconds }} seconds, {{ timerWorking ? 'running' : 'stopped' }}</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                v-model.number=\"seconds\"\n                type=\"number\"\n                min=\"0\"\n                max=\"35791394\"\n                label=\"Seconds\"\n                dense\n                outlined\n                hide-details\n                class=\"cheat-field-max130\"\n                @keydown.stop />\n            <v-checkbox\n                v-model=\"timerRunning\"\n                label=\"Running\"\n                dense\n                hide-details\n                class=\"mt-0\" />\n            <v-btn small text :disabled=\"!gameReady\" @click=\"setTimer\">Set timer</v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
+		data() {
+			return {
+				gameReady: !1,
+				pictures: [],
+				pictureSignature: "",
+				timerSeconds: 0,
+				timerWorking: !1,
+				timerRunning: !0,
+				seconds: 0,
+				bgm: "",
+				bgs: "",
+				me: "",
+				seCount: 0,
+				error: ""
+			};
+		},
+		computed: { audioChannels() {
+			return [
+				{
+					id: "bgm",
+					label: "BGM",
+					name: this.bgm
+				},
+				{
+					id: "bgs",
+					label: "BGS",
+					name: this.bgs
+				},
+				{
+					id: "me",
+					label: "ME",
+					name: this.me
+				}
+			];
+		} },
+		created() {
+			this.refresh(), this.timerRunning = this.timerWorking;
+		},
+		mounted() {
+			this._timer = setInterval(this.refresh, 1e3);
+		},
+		beforeDestroy() {
+			clearInterval(this._timer);
+		},
+		methods: {
+			refresh() {
+				let e = xu(T());
+				e.pictureSignature !== this.pictureSignature && (this.pictureSignature = e.pictureSignature, this.pictures = e.pictures), Ht(this, {
+					gameReady: e.gameReady,
+					timerSeconds: e.timerSeconds,
+					timerWorking: e.timerWorking,
+					bgm: e.bgm,
+					bgs: e.bgs,
+					me: e.me,
+					seCount: e.seCount
+				});
+			},
+			run(e) {
+				this.error = "";
+				try {
+					e(T());
+				} catch (e) {
+					this.error = e && e.message ? e.message : String(e);
+				}
+				this.refresh();
+			},
+			erase(e) {
+				this.run((t) => Ou(t, e.realId));
+			},
+			eraseAll() {
+				this.run(ku);
+			},
+			clearEffect(e) {
+				this.run((t) => Au(t, e));
+			},
+			clearEffects() {
+				this.run(ju);
+			},
+			stopAudio(e) {
+				this.run((t) => Mu(t, e));
+			},
+			setTimer() {
+				this.run((e) => {
+					let t = Nu(e, this.seconds, this.timerRunning);
+					this.seconds = t.seconds;
+				});
+			}
+		}
+	};
+}));
+//#endregion
 //#region cheat-engine/www/cheat/js/panels/options/GameOptionsPanelState.js
-function Su(e = T()) {
+function Uu(e = E()) {
 	return e ? e.options.list() : [];
 }
-var Cu = t((() => {
-	E();
-})), wu, Tu = t((() => {
-	E(), Cu(), lu(), wu = {
+var Wu = t((() => {
+	D();
+})), Gu, Ku = t((() => {
+	D(), Wu(), uu(), Gu = {
 		name: "GameOptionsPanel",
 		inject: { cheatRuntime: { default: null } },
 		data() {
@@ -11814,25 +12167,25 @@ var Cu = t((() => {
 		template: "<v-card flat class=\"pa-1\"><div class=\"d-flex align-center subtitle-1\">Game Options<v-spacer/><v-btn text x-small @click=\"refresh\">Reload</v-btn></div><p class=\"caption\">Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.</p><v-alert v-if=\"error\" dense type=\"error\">{{error}}</v-alert><v-alert v-if=\"status\" dense type=\"info\">{{status}}</v-alert>\n    <div v-for=\"row in rows\" :key=\"row.symbol\" :data-feature=\"anchor(row.symbol)\" class=\"cheat-game-option\" :class=\"{ 'cheat-game-option--boolean': row.type === 'boolean' }\"><div class=\"d-flex align-center\"><v-checkbox v-if=\"row.type==='boolean'\" :input-value=\"row.value\" :label=\"row.label + (row.custom ? ' (game)' : '')\" :disabled=\"!row.supported\" dense hide-details class=\"mt-0\" @change=\"set(row,$event)\"/><v-text-field v-else-if=\"row.type==='number'\" :value=\"row.value\" :label=\"row.label + (row.custom ? ' (game)' : '')\" type=\"number\" :min=\"row.min\" :max=\"row.max\" :step=\"row.step\" :disabled=\"!row.supported\" dense outlined hide-details @keydown.stop @change=\"set(row,Number($event))\"/><span v-else class=\"body-2\">{{row.label}}</span><v-btn v-if=\"row.included\" text x-small title=\"Keep current value, exclude it from future backups\" @click=\"exclude(row)\">Exclude from Backup</v-btn></div><div v-if=\"!row.supported\" class=\"caption cheat-muted\">{{row.reason}}</div></div>\n    <v-divider class=\"my-3\"/><div data-feature=\"settings-profile\" class=\"subtitle-2\">Portable Settings Backup</div><p class=\"caption\">Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.</p>\n    <v-btn small class=\"mr-1\" @click=\"exportProfile\">Export File</v-btn><v-btn small text @click=\"$refs.file.click()\">Open File</v-btn><input ref=\"file\" type=\"file\" accept=\".json,application/json\" class=\"d-none\" @change=\"readFile\"/>\n    <v-textarea v-model=\"profileText\" label=\"Settings JSON (paste or open a file)\" rows=\"4\" outlined dense class=\"mt-2\" hide-details @keydown.stop/><v-btn small class=\"mt-2\" :disabled=\"!profileText.trim()\" @click=\"previewImport\">Preview Import</v-btn>\n    <v-dialog v-model=\"confirmImport\" max-width=\"480\"><v-card><v-card-title class=\"subtitle-1\">Restore Settings?</v-card-title><v-card-text v-if=\"preview\" class=\"cheat-dialog-scroll\"><div v-for=\"(row,i) in preview.changes\" :key=\"'c'+i\">{{row.label}}: {{row.value}}</div><div v-for=\"(row,i) in preview.ignored\" :key=\"'i'+i\" class=\"cheat-text-warning\">Skipped {{row.symbol}}: {{row.reason}}</div><p class=\"caption cheat-muted mt-2\">Unlisted game settings are left unchanged.</p></v-card-text><v-card-actions><v-btn text @click=\"confirmImport=false\">Cancel</v-btn><v-btn text color=\"primary\" @click=\"importProfile\">Apply</v-btn></v-card-actions></v-card></v-dialog>\n  </v-card>",
 		methods: {
 			refresh() {
-				this.rows = Su(this.cheatRuntime || T());
+				this.rows = Uu(this.cheatRuntime || E());
 			},
 			anchor(e) {
 				return e === "alwaysDash" ? "always-dash" : e === "commandRemember" ? "command-remember" : /Volume$/.test(e) ? "volume" : e;
 			},
 			set(e, t) {
 				try {
-					(this.cheatRuntime || T()).options.set(e.symbol, t), this.error = "", this.refresh();
+					(this.cheatRuntime || E()).options.set(e.symbol, t), this.error = "", this.refresh();
 				} catch (e) {
 					this.error = e.message, this.refresh();
 				}
 			},
 			exclude(e) {
-				(this.cheatRuntime || T()).options.removeFromProfile(e.symbol), this.refresh();
+				(this.cheatRuntime || E()).options.removeFromProfile(e.symbol), this.refresh();
 			},
 			exportProfile() {
 				try {
-					let e = this.cheatRuntime || T();
-					this.profileText = e.options.exportProfile(), cu("cheat-settings-profile.json", this.profileText, "application/json");
+					let e = this.cheatRuntime || E();
+					this.profileText = e.options.exportProfile(), lu("cheat-settings-profile.json", this.profileText, "application/json");
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -11853,7 +12206,7 @@ var Cu = t((() => {
 			},
 			previewImport() {
 				try {
-					let e = this.cheatRuntime || T();
+					let e = this.cheatRuntime || E();
 					this.preview = e.options.previewProfile(this.profileText), this.confirmImport = !0, this.error = "";
 				} catch (e) {
 					this.error = e.message;
@@ -11861,7 +12214,7 @@ var Cu = t((() => {
 			},
 			importProfile() {
 				try {
-					let e = (this.cheatRuntime || T()).options.importProfile(this.profileText);
+					let e = (this.cheatRuntime || E()).options.importProfile(this.profileText);
 					this.status = "Applied " + e.applied.length + " settings; skipped " + e.ignored.length + "; errors " + e.errors.length + ".", this.error = e.errors.map((e) => e.symbol + ": " + e.reason).join("; "), this.confirmImport = !1, this.refresh(), window.dispatchEvent(new CustomEvent("cheat-profile-change"));
 				} catch (e) {
 					this.error = e.message;
@@ -11872,14 +12225,14 @@ var Cu = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/FeatureCatalog.js
-function Eu(e) {
+function qu(e) {
 	return Object.assign({}, e);
 }
-function Du(e) {
+function Ju(e) {
 	return String(e || "").toLowerCase().replace(/\+/g, " ").replace(/\s+/g, " ").trim();
 }
-function Ou(e, t) {
-	let n = Au.map((e) => ({
+function Yu(e, t) {
+	let n = Zu.map((e) => ({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -11888,7 +12241,7 @@ function Ou(e, t) {
 		description: "Open " + e[1],
 		keywords: e[0] === "map-events" ? "map events npc characters realistic minimap" : ""
 	}));
-	return ju.forEach((e) => n.push({
+	return Qu.forEach((e) => n.push({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -11908,10 +12261,10 @@ function Ou(e, t) {
 		});
 	}), n;
 }
-function ku(e, t, n) {
-	let r = Du(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
-	return (t || Ou()).map((e, t) => {
-		let n = Du(e.label), a = Du([
+function Xu(e, t, n) {
+	let r = Ju(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
+	return (t || Yu()).map((e, t) => {
+		let n = Ju(e.label), a = Ju([
 			e.label,
 			e.keywords,
 			e.description,
@@ -11920,13 +12273,13 @@ function ku(e, t, n) {
 		return {
 			row: e,
 			index: t,
-			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : Du(e.keywords).includes(r) || Du(e.shortcut) === r ? 2 : 3 : 0,
+			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : Ju(e.keywords).includes(r) || Ju(e.shortcut) === r ? 2 : 3 : 0,
 			match: i.every((e) => a.includes(e))
 		};
-	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => Eu(e.row));
+	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => qu(e.row));
 }
-var Au, ju, Mu = t((() => {
-	Au = [
+var Zu, Qu, $u = t((() => {
+	Zu = [
 		[
 			"general",
 			"General",
@@ -12041,16 +12394,16 @@ var Au, ju, Mu = t((() => {
 			"message-log-panel"
 		],
 		[
-			"locks",
-			"Locks & Favorites",
-			"locks-panel"
+			"utilities",
+			"Utilities",
+			"utilities-panel"
 		],
 		[
 			"options",
 			"Game Options",
 			"game-options-panel"
 		]
-	], ju = [
+	], Qu = [
 		[
 			"floating-minimap",
 			"Floating Minimap",
@@ -12086,6 +12439,12 @@ var Au, ju, Mu = t((() => {
 			"Game Speed",
 			"general-panel",
 			"fast forward slow"
+		],
+		[
+			"hold-speed-boost",
+			"Hold Ctrl Speed Boost",
+			"general-panel",
+			"fast forward ctrl hold x2"
 		],
 		[
 			"move-speed",
@@ -12136,14 +12495,32 @@ var Au, ju, Mu = t((() => {
 			"profile import export restore"
 		],
 		[
+			"pictures",
+			"Erase Pictures",
+			"utilities-panel",
+			"picture image erase clear"
+		],
+		[
+			"screen-effects",
+			"Clear Screen Effects",
+			"utilities-panel",
+			"fade tone flash shake weather"
+		],
+		[
+			"audio",
+			"Stop Audio",
+			"utilities-panel",
+			"bgm bgs me se music sound"
+		],
+		[
 			"timer",
-			"Timer Lock",
-			"locks-panel",
-			"freeze time countdown"
+			"Game Timer",
+			"utilities-panel",
+			"time countdown clock"
 		]
 	];
-})), Nu, Pu = t((() => {
-	Mu(), Nu = {
+})), ed, td = t((() => {
+	$u(), ed = {
 		name: "FeatureFinder",
 		props: {
 			value: Boolean,
@@ -12160,7 +12537,7 @@ var Au, ju, Mu = t((() => {
 		},
 		computed: {
 			results() {
-				return ku(this.search, this.catalog);
+				return Xu(this.search, this.catalog);
 			},
 			resultSummary() {
 				let e = this.results.length;
@@ -12201,8 +12578,8 @@ var Au, ju, Mu = t((() => {
 			}
 		}
 	};
-})), Fu, Iu = t((() => {
-	Ha(), Fu = {
+})), nd, rd = t((() => {
+	Ha(), nd = {
 		name: "OverlayResize",
 		props: {
 			width: Number,
@@ -12243,8 +12620,8 @@ var Au, ju, Mu = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/NavigationModule.js
-function Lu(e) {
-	let t = O(e), n = {}, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
+function id(e) {
+	let t = k(e), n = {}, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
 	function a(e, t, o) {
 		if (Array.isArray(e)) for (let n of e) a(n, t, o);
 		else e && Object.hasOwnProperty.call(e, "items") ? a(e.items, e, o) : e && Object.hasOwnProperty.call(e, "children") ? a(e.children, t, e) : e && (e.component && (n[e.component] = e), t && r.set(e.name, t), o && i.set(e.name, o));
@@ -12275,7 +12652,7 @@ function Lu(e) {
 		}
 	});
 }
-function Ru(e, t = []) {
+function ad(e, t = []) {
 	let n = {
 		navTreeModel: void 0,
 		openGroups: [...t]
@@ -12335,8 +12712,8 @@ function Ru(e, t = []) {
 		}
 	};
 }
-function zu(e, t = []) {
-	let n = Lu(e), r = Ru(n, t);
+function od(e, t = []) {
+	let n = id(e), r = ad(n, t);
 	return {
 		model: n,
 		state: r,
@@ -12357,8 +12734,8 @@ function zu(e, t = []) {
 		getDefaultItem: () => n.getDefaultItem()
 	};
 }
-var Bu, Vu = t((() => {
-	k(), Bu = Object.freeze([
+var sd, cd = t((() => {
+	A(), sd = Object.freeze([
 		{
 			label: "Play",
 			items: Object.freeze([
@@ -12472,9 +12849,9 @@ var Bu, Vu = t((() => {
 				icon: "mdi-keyboard-outline",
 				component: "shortcut-panel"
 			}, {
-				name: "Locks & Favorites",
-				icon: "mdi-star",
-				component: "locks-panel"
+				name: "Utilities",
+				icon: "mdi-eraser",
+				component: "utilities-panel"
 			}])
 		},
 		{
@@ -12510,9 +12887,9 @@ var Bu, Vu = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/PanelRegistryModule.js
-function Hu(e, t = {}) {
+function ld(e, t = {}) {
 	let n = Object.freeze({
-		...Gu,
+		...fd,
 		...t
 	}), r = Object.freeze({ ...e });
 	return Object.freeze({
@@ -12529,7 +12906,7 @@ function Hu(e, t = {}) {
 			return e || "general-panel";
 		},
 		register(e, t, i) {
-			return Hu({
+			return ld({
 				...r,
 				[e]: t
 			}, i ? {
@@ -12551,7 +12928,7 @@ function Hu(e, t = {}) {
 		}
 	});
 }
-function Uu(e, t) {
+function ud(e, t) {
 	let n = { currentComponentName: t || "general-panel" }, r = /* @__PURE__ */ new Set();
 	function i() {
 		for (let e of r) e(n);
@@ -12587,8 +12964,8 @@ function Uu(e, t) {
 		getAll: () => e.getAll()
 	};
 }
-function Wu(e, t, n) {
-	let r = Hu(e, n), i = Uu(r, t);
+function dd(e, t, n) {
+	let r = ld(e, n), i = ud(r, t);
 	return {
 		registry: r,
 		state: i,
@@ -12604,8 +12981,8 @@ function Wu(e, t, n) {
 		getDatabaseKind: (e) => i.getDatabaseKind(e)
 	};
 }
-var Gu, Ku = t((() => {
-	Gu = Object.freeze({
+var fd, pd = t((() => {
+	fd = Object.freeze({
 		"enemy-editor-panel": "enemy",
 		"skill-editor-panel": "skill",
 		"class-editor-panel": "class"
@@ -12613,7 +12990,7 @@ var Gu, Ku = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/ProfileSyncModule.js
-function qu(e, t) {
+function md(e, t) {
 	let n = t || (typeof window < "u" ? window.Vue : null);
 	if (!n || typeof n.observable != "function") return e;
 	try {
@@ -12622,19 +12999,19 @@ function qu(e, t) {
 		return e;
 	}
 }
-function Ju(e, t, n = {}) {
-	let { isWindow: r = !1, vue: i } = n, a = qu({
-		windowOpacity: Ge(Xu, .9),
-		isSidebarVisible: D(Yu, !0),
+function hd(e, t, n = {}) {
+	let { isWindow: r = !1, vue: i } = n, a = md({
+		windowOpacity: We(_d, .9),
+		isSidebarVisible: O(gd, !0),
 		primaryColor: null,
-		darkMode: D($u, !0),
-		gameFont: D(Qu, !1)
+		darkMode: O(bd, !0),
+		gameFont: O(yd, !1)
 	}, i), o = /* @__PURE__ */ new Set(), s = !1;
 	function c() {
 		for (let e of o) e(a);
 	}
 	function l() {
-		let e = S.getItem(Zu), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : st;
+		let e = C.getItem(vd), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : ot;
 		return a.primaryColor = t, t;
 	}
 	function u(n) {
@@ -12642,7 +13019,7 @@ function Ju(e, t, n = {}) {
 	}
 	function d(t, n) {
 		if (!n || !n.style) return;
-		let r = nt(t, !!(e && e.theme.dark));
+		let r = tt(t, !!(e && e.theme.dark));
 		if (!r) return;
 		let i = [n];
 		if (n.closest) {
@@ -12655,13 +13032,13 @@ function Ju(e, t, n = {}) {
 		}
 	}
 	function f() {
-		let n = Je();
-		it(e, t.closest(".v-application") || t, n), a.windowOpacity = Ge(Xu, .9), a.isSidebarVisible = D(Yu, !0), a.darkMode = D($u, !0), a.gameFont = D(Qu, !1), e.theme.dark = a.darkMode, u(l()), c();
+		let n = qe();
+		rt(e, t.closest(".v-application") || t, n), a.windowOpacity = We(_d, .9), a.isSidebarVisible = O(gd, !0), a.darkMode = O(bd, !0), a.gameFont = O(yd, !1), e.theme.dark = a.darkMode, u(l()), c();
 	}
 	function p() {
-		a.gameFont = D(Qu, !1);
-		let e = w();
-		e && mu(t, e, a.gameFont), c();
+		a.gameFont = O(yd, !1);
+		let e = T();
+		e && hu(t, e, a.gameFont), c();
 	}
 	function m(e) {
 		let t = e && e.detail;
@@ -12681,34 +13058,34 @@ function Ju(e, t, n = {}) {
 	function v() {
 		if (s) return;
 		s = !0, g(window);
-		let e = w();
+		let e = T();
 		e && e !== window && g(e);
 	}
 	function y() {
 		_(window);
-		let e = w();
+		let e = T();
 		e && e !== window && _(e), s = !1;
 	}
 	function b() {
-		return a.isSidebarVisible = !a.isSidebarVisible, We(Yu, a.isSidebarVisible), c(), a.isSidebarVisible;
+		return a.isSidebarVisible = !a.isSidebarVisible, Ue(gd, a.isSidebarVisible), c(), a.isSidebarVisible;
 	}
 	function ee(e) {
 		a.windowOpacity = Math.max(0, Math.min(1, e)), c();
 	}
 	function te(e) {
-		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, S.setItem(Zu, e), u(e), c());
+		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, C.setItem(vd, e), u(e), c());
 	}
 	function ne(t) {
 		a.darkMode = !!t, e.theme.dark = a.darkMode, u(a.primaryColor || l()), c();
 	}
 	function re(e) {
-		a.gameFont = !!e, We(Qu, a.gameFont);
-		let n = w();
-		n && mu(t, n, a.gameFont), c();
+		a.gameFont = !!e, Ue(yd, a.gameFont);
+		let n = T();
+		n && hu(t, n, a.gameFont), c();
 	}
 	l(), u(a.primaryColor);
-	let ie = w();
-	return ie && mu(t, ie, a.gameFont), v(), f(), {
+	let ie = T();
+	return ie && hu(t, ie, a.gameFont), v(), f(), {
 		get windowOpacity() {
 			return r ? 1 : a.windowOpacity;
 		},
@@ -12743,13 +13120,13 @@ function Ju(e, t, n = {}) {
 		}
 	};
 }
-var Yu, Xu, Zu, Qu, $u, ed = t((() => {
-	mt(), qe(), C(), E(), hu(), Yu = "cheatModal.sidebarVisible", Xu = "cheatModal.windowOpacity", Zu = "cheatModal.themePrimaryColor", Qu = "cheatModal.gameFont", $u = "cheatModal.themeDarkMode";
-})), td = /* @__PURE__ */ n({ default: () => nd }), nd, rd = t((() => {
-	$t(), Jn(), or(), hr(), ji(), Pi(), Li(), Ca(), Oa(), Aa(), ao(), so(), Ss(), ss(), Xs(), Cc(), Vc(), gl(), xl(), Kl(), yu(), xu(), Tu(), Pu(), Iu(), Ha(), Mu(), k(), Us(), Vu(), Ku(), ed(), qe(), C(), nd = {
+var gd, _d, vd, yd, bd, xd = t((() => {
+	pt(), Ke(), w(), D(), gu(), gd = "cheatModal.sidebarVisible", _d = "cheatModal.windowOpacity", vd = "cheatModal.themePrimaryColor", yd = "cheatModal.gameFont", bd = "cheatModal.themeDarkMode";
+})), Sd = /* @__PURE__ */ n({ default: () => Cd }), Cd, wd = t((() => {
+	en(), Jn(), or(), hr(), ji(), Pi(), Li(), Ca(), Oa(), Aa(), ao(), so(), Cs(), cs(), Zs(), wc(), Hc(), _l(), Sl(), ql(), bu(), Hu(), Ku(), td(), rd(), Ha(), $u(), A(), Ws(), cd(), pd(), xd(), Ke(), w(), Cd = {
 		name: "CheatModal",
 		components: {
-			GeneralPanel: Qt,
+			GeneralPanel: $t,
 			ActorSettingPanel: qn,
 			HealthSettingPanel: ar,
 			StatsSettingPanel: mr,
@@ -12760,20 +13137,20 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			SwitchSettingPanel: Da,
 			WatcherPanel: ka,
 			SaveRecallPanel: io,
-			MapEventPanel: xs,
-			MinimapPanel: os,
+			MapEventPanel: Ss,
+			MinimapPanel: ss,
 			TeleportPanel: oo,
-			ShortcutPanel: Ys,
-			TranslateSettingsPanel: Sc,
-			AboutPanel: Bc,
-			EventAnalyzerPanel: hl,
-			AppearancePanel: bl,
-			DatabaseEditorPanel: Gl,
-			MessageLogPanel: vu,
-			LocksPanel: bu,
-			GameOptionsPanel: wu,
-			FeatureFinder: Nu,
-			OverlayResize: Fu
+			ShortcutPanel: Xs,
+			TranslateSettingsPanel: Cc,
+			AboutPanel: Vc,
+			EventAnalyzerPanel: gl,
+			AppearancePanel: xl,
+			DatabaseEditorPanel: Kl,
+			MessageLogPanel: yu,
+			UtilitiesPanel: Vu,
+			GameOptionsPanel: Gu,
+			FeatureFinder: ed,
+			OverlayResize: nd
 		},
 		template: "\n<v-card\n    :dark=\"$vuetify.theme.dark\"\n    class=\"cheat-shell z-index-cheat-0\"\n    :class=\"{ 'cheat-shell--window': isWindow }\"\n    :style=\"{ position: 'fixed', top: 0, left: 0, opacity: effectiveOpacity, transition: 'opacity 0.2s' }\"\n    :width=\"isWindow ? '100vw' : overlaySize.width\"\n    :height=\"isWindow ? '100vh' : overlaySize.height\"\n    role=\"dialog\"\n    aria-label=\"Cheat engine\"\n    @mouseenter=\"isHovered = true\"\n    @mouseleave=\"isHovered = false\"\n    @wheel.stop\n>\n    <header class=\"cheat-shell__bar\">\n        <button\n            type=\"button\"\n            class=\"cheat-icon-button\"\n            :title=\"isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'\"\n            :aria-label=\"isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'\"\n            :aria-expanded=\"isSidebarVisible ? 'true' : 'false'\"\n            @click=\"toggleSidebar\">\n            <v-icon small>{{ isSidebarVisible ? 'mdi-menu-open' : 'mdi-menu' }}</v-icon>\n        </button>\n        <div class=\"cheat-shell__titles\">\n            <div class=\"cheat-shell__title\">{{ navigation.getActiveLabel() }}</div>\n            <div class=\"cheat-shell__subtitle\">{{ navigation.getActiveGroupLabel() || 'Cheat engine' }}</div>\n        </div>\n        <span class=\"cheat-shell__spacer\"></span>\n        <button\n            type=\"button\"\n            class=\"cheat-bar__action\"\n            title=\"Find a feature\"\n            aria-label=\"Find a feature\"\n            @click=\"openFinder\">\n            <v-icon small>mdi-magnify</v-icon>\n            <span>Find</span>\n            <kbd v-if=\"finderShortcut\" class=\"ml-2\">{{ finderShortcut }}</kbd>\n        </button>\n    </header>\n    <div class=\"cheat-body\">\n        <nav v-if=\"isSidebarVisible\" class=\"cheat-nav\" aria-label=\"Cheat panels\">\n            <div v-for=\"group in navigation.getNavGroups()\" :key=\"group.label\" class=\"cheat-nav__group\">\n                <div class=\"cheat-nav__heading\">{{ group.label }}</div>\n                <template v-for=\"item in group.items\">\n                    <button\n                        v-if=\"!item.children\"\n                        :key=\"item.component\"\n                        type=\"button\"\n                        class=\"cheat-nav__item\"\n                        :class=\"{ 'is-active': navigation.isNavItemActive(item) }\"\n                        :aria-current=\"navigation.isNavItemActive(item) ? 'page' : null\"\n                        @click=\"selectNavItem(item)\">\n                        <v-icon small>{{ item.icon }}</v-icon>\n                        <span>{{ item.name }}</span>\n                    </button>\n                    <div v-else :key=\"item.name\" class=\"cheat-nav__subgroup\">\n                        <button\n                            type=\"button\"\n                            class=\"cheat-nav__item cheat-nav__parent\"\n                            :aria-expanded=\"navigation.isGroupOpen(item) ? 'true' : 'false'\"\n                            @click=\"navigation.toggleGroup(item)\">\n                            <v-icon small>{{ item.icon }}</v-icon>\n                            <span>{{ item.name }}</span>\n                            <v-icon small class=\"cheat-nav__chevron\">mdi-chevron-down</v-icon>\n                        </button>\n                        <div v-show=\"navigation.isGroupOpen(item)\" class=\"cheat-nav__children\">\n                            <button\n                                v-for=\"child in item.children\"\n                                :key=\"child.component\"\n                                type=\"button\"\n                                class=\"cheat-nav__item\"\n                                :class=\"{ 'is-active': navigation.isNavItemActive(child) }\"\n                                :aria-current=\"navigation.isNavItemActive(child) ? 'page' : null\"\n                                @click=\"selectNavItem(child)\">\n                                <v-icon small>{{ child.icon }}</v-icon>\n                                <span>{{ child.name }}</span>\n                            </button>\n                        </div>\n                    </div>\n                </template>\n            </div>\n        </nav>\n        <main class=\"cheat-content\">\n            <component\n                ref=\"panel\"\n                :is=\"panelRegistry.getActiveComponent()\"\n                :key=\"panelRegistry.getActiveKey()\"\n                v-bind=\"panelRegistry.getActiveProps()\"\n            ></component>\n        </main>\n    </div>\n    <feature-finder v-model=\"finderOpen\" :catalog=\"featureCatalog\" @navigate=\"navigateFeature\"></feature-finder>\n    <overlay-resize v-if=\"!isWindow\" :width=\"overlaySize.width\" :height=\"overlaySize.height\" @resize=\"resizeOverlay\"/>\n</v-card>\n    ",
 		model: {
@@ -12789,8 +13166,8 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 		},
 		data() {
 			return {
-				overlayWidth: J.width,
-				overlayHeight: J.height,
+				overlayWidth: Y.width,
+				overlayHeight: Y.height,
 				viewportWidth: window.innerWidth,
 				viewportHeight: window.innerHeight,
 				finderOpen: !1,
@@ -12827,9 +13204,9 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			}
 		},
 		created() {
-			this.navigation = zu(Bu, ["Items", "Settings"]);
+			this.navigation = od(sd, ["Items", "Settings"]);
 			let e = {
-				GeneralPanel: Qt,
+				GeneralPanel: $t,
 				ActorSettingPanel: qn,
 				HealthSettingPanel: ar,
 				StatsSettingPanel: mr,
@@ -12840,30 +13217,30 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 				SwitchSettingPanel: Da,
 				WatcherPanel: ka,
 				SaveRecallPanel: io,
-				MapEventPanel: xs,
-				MinimapPanel: os,
+				MapEventPanel: Ss,
+				MinimapPanel: ss,
 				TeleportPanel: oo,
-				ShortcutPanel: Ys,
-				TranslateSettingsPanel: Sc,
-				AboutPanel: Bc,
-				EventAnalyzerPanel: hl,
-				AppearancePanel: bl,
-				DatabaseEditorPanel: Gl,
-				MessageLogPanel: vu,
-				LocksPanel: bu,
-				GameOptionsPanel: wu
+				ShortcutPanel: Xs,
+				TranslateSettingsPanel: Cc,
+				AboutPanel: Vc,
+				EventAnalyzerPanel: gl,
+				AppearancePanel: xl,
+				DatabaseEditorPanel: Kl,
+				MessageLogPanel: yu,
+				UtilitiesPanel: Vu,
+				GameOptionsPanel: Gu
 			};
-			this.panelRegistry = Wu(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
+			this.panelRegistry = dd(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
 				this.$forceUpdate();
 			}), this._unsubPanelRegistry = this.panelRegistry.onChange(() => {
 				this.$forceUpdate();
 			});
 		},
 		mounted() {
-			this.profile = Ju(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
+			this.profile = hd(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
 				this.$forceUpdate();
 			}), this._layoutChanged = () => {
-				this.overlayWidth = Ge("cheatModal.width", J.width), this.overlayHeight = Ge("cheatModal.height", J.height);
+				this.overlayWidth = We("cheatModal.width", Y.width), this.overlayHeight = We("cheatModal.height", Y.height);
 			}, this._viewportChanged = () => {
 				this.viewportWidth = window.innerWidth, this.viewportHeight = window.innerHeight;
 			}, window.addEventListener("cheat-layout-change", this._layoutChanged), window.addEventListener("resize", this._viewportChanged), this._layoutChanged(), this._openFinder = () => this.openFinder(), window.addEventListener("cheat-open-finder", this._openFinder), this._navigateActor = (e) => {
@@ -12893,10 +13270,10 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 		methods: {
 			resizeOverlay(e) {
 				let t = Ba(e.width, e.height, window.innerWidth, window.innerHeight);
-				this.overlayWidth = t.width, this.overlayHeight = t.height, e.commit && (S.setItem("cheatModal.width", t.width), S.setItem("cheatModal.height", t.height));
+				this.overlayWidth = t.width, this.overlayHeight = t.height, e.commit && (C.setItem("cheatModal.width", t.width), C.setItem("cheatModal.height", t.height));
 			},
 			openFinder() {
-				this.featureCatalog = O(Ou(Z.shortcutSettings, Z.shortcutConfig)), this.finderOpen = !0;
+				this.featureCatalog = k(Yu(Z.shortcutSettings, Z.shortcutConfig)), this.finderOpen = !0;
 			},
 			selectNavItem(e) {
 				!e || !e.component || (this.navigation.select(e), this.panelRegistry.setComponent(e.component), this.$emit("change", e.component));
@@ -12919,8 +13296,8 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			}
 		}
 	};
-})), id = /* @__PURE__ */ n({ default: () => ad }), ad, od = t((() => {
-	j(), ad = {
+})), Td = /* @__PURE__ */ n({ default: () => Ed }), Ed, Dd = t((() => {
+	M(), Ed = {
 		name: "AlertSnackbar",
 		template: "\n<v-snackbar\n    app\n    top\n    left\n    v-model=\"showSnackbar\"\n    :timeout=\"timeout\"\n    :class=\"['z-index-cheat-1', 'cheat-snackbar', 'cheat-snackbar--' + level]\">\n    <span \n        v-for=\"(line, idx) in text\"\n        :key=\"idx\"\n        class=\"font-weight-bold caption d-block\">\n        {{ line }}\n    </span>\n    <template v-slot:action=\"{ attrs }\">\n    <v-btn\n        x-small\n        class=\"cheat-snackbar__close\"\n        icon\n        v-bind=\"attrs\"\n        @click=\"showSnackbar = false\">\n        <v-icon small>mdi-close</v-icon>\n    </v-btn>\n    </template>\n</v-snackbar>\n    ",
 		data() {
@@ -12932,7 +13309,7 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			};
 		},
 		mounted() {
-			A.alertInternal = (e, t, n = null, r = 1500) => {
+			j.alertInternal = (e, t, n = null, r = 1500) => {
 				let i = "info";
 				switch (e) {
 					case "success":
@@ -12961,8 +13338,8 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			this.showSnackbar = !1, this.text = e.text.split("\n"), this.timeout = e.timeout, e.level && (this.level = e.level), this.showSnackbar = !0;
 		} }
 	};
-})), sd = /* @__PURE__ */ n({ default: () => cd }), cd, ld = t((() => {
-	Ta(), cd = {
+})), Od = /* @__PURE__ */ n({ default: () => kd }), kd, Ad = t((() => {
+	Ta(), kd = {
 		name: "ConfirmDialog",
 		template: "\n  <v-dialog v-model=\"showDialog\" v-if=\"options\" :width=\"options.width\">\n    <v-card\n        class=\"pt-4\">\n      <v-card-text\n        class=\"subtitle-1\">\n        <template v-for=\"(msg, idx) in messageArray\">\n          <span :key=\"idx\">{{msg}}</span>\n          <br :key=\"-idx - 1\"/>\n        </template>\n      </v-card-text>\n\n      <v-card-actions>\n        <v-spacer></v-spacer>\n        <v-btn\n          v-for=\"(action, idx) in options.actions\"\n          :key=\"idx\"\n          text\n          class=\"font-weight-bold\"\n          :color=\"action.color\"\n          @click=\"action.action\">\n          <v-icon\n            v-if=\"!action.iconRight\"\n            class=\"mr-1\">\n            {{action.icon}}\n          </v-icon>\n          <span>{{action.label}}</span>\n          <v-icon\n            v-if=\"action.iconRight\"\n            class=\"ml-1\">\n            {{action.icon}}\n          </v-icon>\n        </v-btn>\n      </v-card-actions>\n    </v-card>\n  </v-dialog>\n  ",
 		data: () => ({
@@ -13004,8 +13381,8 @@ var Yu, Xu, Zu, Qu, $u, ed = t((() => {
 			}
 		}
 	};
-})), ud = /* @__PURE__ */ n({ handleFeatureShortcut: () => dd });
-function dd(e, t, n) {
+})), jd = /* @__PURE__ */ n({ handleFeatureShortcut: () => Md });
+function Md(e, t, n) {
 	if (e.target && e.target.closest && e.target.closest(".cheat-shortcut-input")) return !1;
 	let r = x.fromEvent(e);
 	for (let i of ["openFeatureFinder", "openMessageLog"]) {
@@ -13014,34 +13391,34 @@ function dd(e, t, n) {
 	}
 	return !1;
 }
-var fd = t((() => {
+var Nd = t((() => {
 	oe();
 }));
-y(), E();
-function pd(e, t) {
+y(), D();
+function Pd(e, t) {
 	let n = document.getElementById("error-display"), r = document.getElementById("status-text"), i = t && t.stack ? t.stack : t;
 	n && (n.textContent = e + (i ? "\n\nDetails: " + i : ""), n.style.display = "block"), r && (r.textContent = "Initialization Failed", r.style.color = "#ff5252");
 }
-async function md() {
+async function Fd() {
 	window.onerror = function(e, t, n, r, i) {
-		return pd("Global Script Error: " + e, i), !1;
+		return Pd("Global Script Error: " + e, i), !1;
 	};
 	let e = document.getElementById("status-text"), t = window.__cheatOpener || window.opener;
 	if (!t) {
-		pd("Error: Game window not found. Please open the cheat from within the game.");
+		Pd("Error: Game window not found. Please open the cheat from within the game.");
 		return;
 	}
-	He(window, t), p("separate-window"), t.GeneralCheat && (window.GeneralCheat = t.GeneralCheat);
+	Ve(window, t), p("separate-window"), t.GeneralCheat && (window.GeneralCheat = t.GeneralCheat);
 	try {
-		let { Alert: e } = await Promise.resolve().then(() => (j(), _t));
+		let { Alert: e } = await Promise.resolve().then(() => (M(), gt));
 		window.Alert = e;
 	} catch (e) {
 		console.warn("Could not load local AlertHelper, trying to use opener's", e), t.Alert && (window.Alert = t.Alert);
 	}
 	e.textContent = "Loading Components...";
 	try {
-		let t = (await Promise.resolve().then(() => (rd(), td))).default, n = (await Promise.resolve().then(() => (od(), id))).default, r = (await Promise.resolve().then(() => (ld(), sd))).default, { GLOBAL_SHORTCUT: i } = await Promise.resolve().then(() => (Us(), Bs)), { handleFeatureShortcut: a } = await Promise.resolve().then(() => (fd(), ud));
-		e.textContent = "Mounting UI...", gt({
+		let t = (await Promise.resolve().then(() => (wd(), Sd))).default, n = (await Promise.resolve().then(() => (Dd(), Td))).default, r = (await Promise.resolve().then(() => (Ad(), Od))).default, { GLOBAL_SHORTCUT: i } = await Promise.resolve().then(() => (Ws(), Vs)), { handleFeatureShortcut: a } = await Promise.resolve().then(() => (Nd(), jd));
+		e.textContent = "Mounting UI...", ht({
 			Vue,
 			Vuetify,
 			components: {
@@ -13049,7 +13426,7 @@ async function md() {
 				AlertSnackbar: n,
 				ConfirmDialog: r
 			},
-			resolveRuntime: () => T(),
+			resolveRuntime: () => E(),
 			options: {
 				el: "#app",
 				data: { activeComponentName: null },
@@ -13069,12 +13446,12 @@ async function md() {
 			}
 		});
 	} catch (e) {
-		throw pd("Failed to load Vue components", e), e;
+		throw Pd("Failed to load Vue components", e), e;
 	}
 	console.log("Cheat Window Initialized & Linked to Game Context"), t.GeneralCheat && (t.GeneralCheat.__cheatWindow = window);
 }
-window.__cheatCompactMode || md().catch((e) => {
+window.__cheatCompactMode || Fd().catch((e) => {
 	console.error("Critical Init Error:", e);
 });
 //#endregion
-export { md as startSeparateWindow };
+export { Fd as startSeparateWindow };

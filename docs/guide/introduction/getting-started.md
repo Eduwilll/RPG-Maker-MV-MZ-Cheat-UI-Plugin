@@ -65,7 +65,7 @@ Once the overlay is visible, these sidebar groups are available:
 | --- | --- |
 | Play | General, HP/MP/Battle, Stats/Level, Actors, Items, Variables, Switches, Enemies, Skills, Classes |
 | World | Map / Minimap, Teleport, Save Locations, Message Log, Event Analyzer, Watch |
-| Tools | Shortcuts, Locks & Favorites |
+| Tools | Shortcuts, Utilities |
 | System | Settings: Game Options, Appearance, Translate, About |
 
 ## Recommended next pages

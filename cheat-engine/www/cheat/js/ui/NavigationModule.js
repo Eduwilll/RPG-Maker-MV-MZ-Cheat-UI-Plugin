@@ -125,9 +125,9 @@ export const NAV_GROUPS = Object.freeze([
         component: "shortcut-panel",
       },
       {
-        name: "Locks & Favorites",
-        icon: "mdi-star",
-        component: "locks-panel",
+        name: "Utilities",
+        icon: "mdi-eraser",
+        component: "utilities-panel",
       },
     ]),
   },

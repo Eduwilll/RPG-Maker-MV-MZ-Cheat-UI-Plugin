@@ -30,7 +30,7 @@ test("catalog covers existing panels, new routes, and stable setting anchors", a
     "skill-editor-panel",
     "class-editor-panel",
     "message-log-panel",
-    "locks-panel",
+    "utilities-panel",
     "game-options-panel",
   ]) {
     assert.ok(
@@ -49,6 +49,9 @@ test("catalog covers existing panels, new routes, and stable setting anchors", a
     findFeature("floating-minimap", entries).anchor,
     "floating-minimap",
   );
+  assert.equal(findFeature("pictures", entries).panel, "utilities-panel");
+  assert.equal(findFeature("hold-speed-boost", entries).panel, "general-panel");
+  assert.equal(findFeature("timer", entries).label, "Game Timer");
   assert.equal(findFeature("unknown", entries), null);
 });
 

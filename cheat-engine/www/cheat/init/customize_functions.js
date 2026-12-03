@@ -2,6 +2,7 @@
 
 // customize mv functions
 import { MessageCheat } from "../js/cheats/SpeedCheat.js";
+import { HoldSpeedBoost } from "../js/cheats/HoldSpeedBoost.js";
 import { IN_GAME_TRANSLATOR } from "../js/translation/in-game/InGameTranslator.js";
 import { isMvProject } from "../js/runtime/RuntimeEnv.js";
 import { initializeFeatureRuntime } from "../js/runtime/FeatureRuntime.js";
@@ -78,6 +79,7 @@ export function customizeRPGMakerFunctions(mainComponent) {
   }
 
   MessageCheat.initialize();
+  HoldSpeedBoost.initialize(window);
   IN_GAME_TRANSLATOR.initialize();
   initializeFeatureRuntime(window, {
     shortcuts: {

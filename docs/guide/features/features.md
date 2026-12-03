@@ -52,19 +52,35 @@ Hover, focus, or click database names in the supported item, actor, and editor
 views. Bounded cards show applicable stats, effects, traits, costs/rewards, and
 prices. Descriptions and formulas are displayed as text, never executable HTML.
 
+## Utilities
+
+**Utilities** collects cleanup actions that normally need an event or a save
+reload:
+
+- **Pictures**: every active map or battle picture with its authored id,
+  position, origin and opacity. Erase one picture or all of them. A picture an
+  event is currently showing does not return until that event runs again.
+- **Screen effects**: clear fade, tone, flash, shake or weather individually or
+  together. Screen zoom is left untouched.
+- **Audio**: see the current BGM, BGS and ME, stop one channel, or silence
+  everything including sound effects.
+- **Game timer**: read the remaining time and set whole seconds, running or
+  stopped. The old timer lock is gone; this sets the timer once.
+
+Battle pictures are listed separately from map pictures and use the id the
+event command shows (1-100 in each scene), even though the engine stores them in
+one shared slot list.
+
 ## Locks and favorites
 
 Use the star and lock buttons beside inventory quantities, gold, variables,
 switches, and actor states. Favorites stay above normal rows while respecting
 search/filter choices and the selected ordering within each group.
 
-**Locks & Favorites** reviews all targets and includes timer and status-presence
-controls. A timer lock freezes both its exact remaining frames and running/stopped
-state. Status locks can keep a state present or absent; locking death requires a
-warning confirmation. Inventory locks affect unequipped inventory, not equipped copies.
-
 Locks/favorites are game-local, persist across save slots, and never enter portable
 settings profiles. Missing targets are disabled with diagnostics and remain removable.
+There is no separate review panel; manage locks and favorites from the star and
+lock buttons on the value rows.
 
 ## Message log
 
@@ -447,6 +463,10 @@ opening settings temporarily enlarges the map without changing its saved size.
 
 - Speed multiplier ranges from `x0.1` to `x10`.
 - Speed changes can apply globally or only in battle, depending on the selected setting.
+- **Hold left Ctrl** for a moment to play at `x2` (or your current faster rate)
+  while the key stays down. Release it to restore the previous speed and scene
+  scope. Other keys cancel the boost until you release Ctrl. Turn the gesture
+  off under **General > Game Speed**.
 - Encounter controls let you disable random encounters or force one immediately.
 
 ## Shortcuts panel

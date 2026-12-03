@@ -109,6 +109,7 @@ HIME, Victor Engine, Olivia, CGMZ, Eli and PKD.
 ### Cheat and runtime
 
 - Gold, party stats, HP/MP/TP, EXP, movement speed and game speed.
+- Hold left Ctrl for a temporary 2x speed boost, with a General toggle to turn it off.
 - Items, weapons, armor, skills, states, actors, enemies, troops and classes.
 - No Clip, God Mode, Force Save, Disable Encounters and One-Hit Kill.
 - Force victory, defeat, escape or abort; set party/enemy HP; fill TP; recover.
@@ -127,7 +128,7 @@ HIME, Victor Engine, Olivia, CGMZ, Eli and PKD.
 ### Database editors
 
 - Structured editors for enemies, troops, skills, classes, actors and items.
-- Locks & Favorites for inventory, gold, variables, switches, timers and states.
+- Utilities for pictures, screen effects, audio channels and the game timer.
 - Detailed cards, searchable lists and windowed rendering for large databases.
 - Direct skill learning and optional switch evidence review, without automatic
   global flag changes. Unknown plugin-script dependencies may not be detectable.

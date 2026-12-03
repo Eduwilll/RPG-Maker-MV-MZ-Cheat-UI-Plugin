@@ -2,6 +2,8 @@
 
 import { GeneralCheat } from "../../cheats/GeneralCheat.js";
 import { GameSpeedCheat, SpeedCheat } from "../../cheats/SpeedCheat.js";
+import { HoldSpeedBoost } from "../../cheats/HoldSpeedBoost.js";
+import { getGameWindow } from "../../runtime/FeatureRuntime.js";
 
 export function readGeneralGold() {
   if (typeof $gameParty === "undefined" || !$gameParty) return 0;
@@ -48,5 +50,6 @@ export function readGeneralPanelState() {
     applyBattleForGameSpeed:
       isAllGameSpeed ||
       gameSpeedSceneOption === GameSpeedCheat.sceneOptions().battle,
+    holdSpeedBoost: HoldSpeedBoost.isEnabled(getGameWindow()),
   };
 }

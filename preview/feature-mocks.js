@@ -179,6 +179,76 @@ export function installBrowserFixture(game) {
       if (this._working) this._frames--;
     },
   };
+  game.$gameScreen = {
+    _pictures: [],
+    maxPictures: () => 100,
+    picture(id) {
+      return this._pictures[id] || null;
+    },
+    erasePicture(id) {
+      this._pictures[id] = null;
+    },
+    clearPictures() {
+      this._pictures = [];
+    },
+    clearFade() {
+      this.__clearedFade = (this.__clearedFade || 0) + 1;
+    },
+    clearTone() {
+      this.__clearedTone = (this.__clearedTone || 0) + 1;
+    },
+    clearFlash() {
+      this.__clearedFlash = (this.__clearedFlash || 0) + 1;
+    },
+    clearShake() {
+      this.__clearedShake = (this.__clearedShake || 0) + 1;
+    },
+    clearWeather() {
+      this.__clearedWeather = (this.__clearedWeather || 0) + 1;
+    },
+  };
+  game.$gameScreen._pictures[1] = {
+    _name: "Pictures/Guide",
+    _origin: 1,
+    _x: 320,
+    _y: 240,
+    _opacity: 255,
+    _scaleX: 1,
+    _scaleY: 1,
+  };
+  game.$gameScreen._pictures[101] = {
+    _name: "Pictures/Battle Banner",
+    _origin: 0,
+    _x: 0,
+    _y: 0,
+    _opacity: 192,
+    _scaleX: 1,
+    _scaleY: 1,
+  };
+  game.AudioManager = {
+    _currentBgm: { name: "Field Theme", volume: 90, pitch: 100, pan: 0 },
+    _currentBgs: { name: "Rain", volume: 80, pitch: 100, pan: 0 },
+    _currentMe: null,
+    _seBuffers: [{}],
+    stopBgm() {
+      this._currentBgm = null;
+    },
+    stopBgs() {
+      this._currentBgs = null;
+    },
+    stopMe() {
+      this._currentMe = null;
+    },
+    stopSe() {
+      this._seBuffers = [];
+    },
+    stopAll() {
+      this.stopBgm();
+      this.stopBgs();
+      this.stopMe();
+      this.stopSe();
+    },
+  };
   game.Game_Message = class {
     constructor() {
       this._texts = [];

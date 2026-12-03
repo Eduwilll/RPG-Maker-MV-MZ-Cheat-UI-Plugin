@@ -437,10 +437,12 @@ async function run() {
     !!document.querySelector('button[title="Lock this value"]'),
     "Switches expose locks",
   );
-  await route("locks-panel");
+  await route("utilities-panel");
   assert(
-    document.body.textContent.includes("Game Timer"),
-    "Lock review includes timer and statuses",
+    document.body.textContent.includes("Game Timer") &&
+      document.body.textContent.includes("Pictures") &&
+      document.body.textContent.includes("Audio"),
+    "Utilities exposes pictures, audio and the game timer",
   );
   await route("game-options-panel");
   assert(
@@ -1537,11 +1539,11 @@ async function run() {
       !$dataMap.__ob__,
     "Separate-window destination previews preserve the game map",
   );
-  popupRoot.activeComponentName = "locks-panel";
+  popupRoot.activeComponentName = "utilities-panel";
   await tick();
   assert(
     frame.contentDocument.body.textContent.includes("Game Timer"),
-    "Pop-out shows shared locks and timer",
+    "Pop-out shows shared utilities and timer",
   );
   popupRoot.activeComponentName = "game-options-panel";
   await tick();

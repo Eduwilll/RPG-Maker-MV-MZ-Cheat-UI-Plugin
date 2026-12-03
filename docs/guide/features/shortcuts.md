@@ -28,6 +28,14 @@ Many actions come pre-bound to convenient shortcuts. You can use these immediate
 | **Party Recovery** | <kbd>Alt</kbd> + <kbd>9</kbd> |
 | **Open DevTools** | <kbd>F12</kbd> |
 
+## Hold to Speed Up
+
+Hold <kbd>Ctrl</kbd> (the left one) for about a fifth of a second to run the
+game at `x2` until you let go. Releasing restores the previous speed and scene
+scope. Pressing another key cancels the boost until Ctrl is released, so normal
+Ctrl shortcuts keep working. Disable the gesture under **General > Game Speed**
+if you use left Ctrl for something else.
+
 ## Customizing Shortcuts
 
 You can change any of these bindings or add new ones in the **Shortcuts** tab:

@@ -21,7 +21,7 @@ const PANELS = [
   ["skill-editor", "Skills", "skill-editor-panel", "skill"],
   ["class-editor", "Classes", "class-editor-panel", "class"],
   ["message-log", "Message Log", "message-log-panel"],
-  ["locks", "Locks & Favorites", "locks-panel"],
+  ["utilities", "Utilities", "utilities-panel"],
   ["options", "Game Options", "game-options-panel"],
 ];
 const SETTINGS = [
@@ -41,6 +41,12 @@ const SETTINGS = [
   ],
   ["mouse-teleport", "Mouse Teleport", "general-panel", "mouse tele"],
   ["game-speed", "Game Speed", "general-panel", "fast forward slow"],
+  [
+    "hold-speed-boost",
+    "Hold Ctrl Speed Boost",
+    "general-panel",
+    "fast forward ctrl hold x2",
+  ],
   ["move-speed", "Move Speed", "general-panel", "walk run speed"],
   ["one-hit-kill", "One-Hit Kill", "health-setting-panel", "enemy damage kill"],
   [
@@ -69,7 +75,20 @@ const SETTINGS = [
     "game-options-panel",
     "profile import export restore",
   ],
-  ["timer", "Timer Lock", "locks-panel", "freeze time countdown"],
+  [
+    "pictures",
+    "Erase Pictures",
+    "utilities-panel",
+    "picture image erase clear",
+  ],
+  [
+    "screen-effects",
+    "Clear Screen Effects",
+    "utilities-panel",
+    "fade tone flash shake weather",
+  ],
+  ["audio", "Stop Audio", "utilities-panel", "bgm bgs me se music sound"],
+  ["timer", "Game Timer", "utilities-panel", "time countdown clock"],
 ];
 function clone(entry) {
   return Object.assign({}, entry);

@@ -19,7 +19,7 @@ import EventAnalyzerPanel from "./panels/EventAnalyzerPanel.js";
 import AppearancePanel from "./panels/AppearancePanel.js";
 import DatabaseEditorPanel from "./panels/DatabaseEditorPanel.js";
 import MessageLogPanel from "./panels/MessageLogPanel.js";
-import LocksPanel from "./panels/LocksPanel.js";
+import UtilitiesPanel from "./panels/UtilitiesPanel.js";
 import GameOptionsPanel from "./panels/GameOptionsPanel.js";
 import FeatureFinder from "./components/FeatureFinder.js";
 import OverlayResize from "./components/OverlayResize.js";
@@ -59,7 +59,7 @@ export default {
     AppearancePanel,
     DatabaseEditorPanel,
     MessageLogPanel,
-    LocksPanel,
+    UtilitiesPanel,
     GameOptionsPanel,
     FeatureFinder,
     OverlayResize,
@@ -267,7 +267,7 @@ export default {
       AppearancePanel,
       DatabaseEditorPanel,
       MessageLogPanel,
-      LocksPanel,
+      UtilitiesPanel,
       GameOptionsPanel,
     };
     this.panelRegistry = createPanelRegistryModule(
