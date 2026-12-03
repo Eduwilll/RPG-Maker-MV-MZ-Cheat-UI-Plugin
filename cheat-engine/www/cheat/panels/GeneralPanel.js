@@ -185,7 +185,7 @@ export default {
             dense
             label="Hold left Ctrl for x2 speed"
             @change="onHoldSpeedBoostChange" />
-        <div class="caption cheat-muted">Releasing Ctrl restores the previous game speed. Other keys cancel the boost.</div>
+        <div class="caption cheat-muted">Releasing Ctrl restores the previous game speed. You can keep moving while boosted.</div>
     </section>
 
     <section class="cheat-section">

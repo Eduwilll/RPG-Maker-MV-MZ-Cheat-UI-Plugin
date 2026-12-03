@@ -74,11 +74,12 @@ function createStorage(initial) {
   };
 }
 
-function pressCtrl(win, location = 1) {
+function pressCtrl(win, location = 1, target = null) {
   win.dispatch("keydown", {
     keyCode: 17,
     location,
     repeat: false,
+    target,
   });
 }
 
@@ -144,7 +145,7 @@ test("right Ctrl is ignored", async () => {
   assert.equal(speed.rate, 1);
 });
 
-test("another key cancels the boost until Ctrl is released", async () => {
+test("movement keys do not cancel an active boost", async () => {
   const win = createWindow();
   const speed = createSpeed(1, "all");
   const boost = new HoldSpeedBoost(win, {
@@ -155,28 +156,76 @@ test("another key cancels the boost until Ctrl is released", async () => {
   boost.attach();
 
   pressCtrl(win);
-  win.dispatch("keydown", { keyCode: 65, location: 0, repeat: false });
   await wait();
-  assert.equal(speed.rate, 1, "the other key cancels the pending boost");
+  assert.equal(speed.rate, 2);
 
-  win.dispatch("keyup", { keyCode: 65, location: 0 });
+  win.dispatch("keydown", { keyCode: 39, location: 0, repeat: false });
   await wait();
-  assert.equal(speed.rate, 1, "releasing the other key alone does not resume");
+  assert.equal(speed.rate, 2, "walking keeps the boost running");
 
-  pressCtrl(win);
+  win.dispatch("keyup", { keyCode: 39, location: 0 });
   await wait();
-  assert.equal(
-    speed.rate,
-    1,
-    "Ctrl is still held, so the press stays cancelled",
-  );
+  assert.equal(speed.rate, 2, "releasing the movement key keeps the boost");
 
   releaseCtrl(win);
+  assert.equal(speed.rate, 1);
+});
+
+test("a key held before Ctrl does not block the boost", async () => {
+  const win = createWindow();
+  const speed = createSpeed(1, "all");
+  const boost = new HoldSpeedBoost(win, {
+    delay: 0,
+    speed,
+    storage: createStorage(null),
+  });
+  boost.attach();
+
+  win.dispatch("keydown", { keyCode: 39, location: 0, repeat: false });
   pressCtrl(win);
   await wait();
-  assert.equal(speed.rate, 2, "a fresh Ctrl press boosts again");
+  assert.equal(speed.rate, 2, "holding Ctrl while walking boosts the game");
 
   releaseCtrl(win);
+  assert.equal(speed.rate, 1);
+  win.dispatch("keyup", { keyCode: 39, location: 0 });
+});
+
+test("a quick Ctrl tap does not change the speed", async () => {
+  const win = createWindow();
+  const speed = createSpeed(1, "all");
+  const boost = new HoldSpeedBoost(win, {
+    delay: 20,
+    speed,
+    storage: createStorage(null),
+  });
+  boost.attach();
+
+  pressCtrl(win);
+  releaseCtrl(win);
+  await wait(40);
+
+  assert.equal(speed.rate, 1);
+  assert.equal(boost._active, false);
+});
+
+test("Ctrl pressed inside a text field does not boost", async () => {
+  const win = createWindow();
+  const speed = createSpeed(1, "all");
+  const boost = new HoldSpeedBoost(win, {
+    delay: 0,
+    speed,
+    storage: createStorage(null),
+  });
+  boost.attach();
+
+  pressCtrl(win, 1, { tagName: "INPUT" });
+  await wait();
+  assert.equal(speed.rate, 1);
+
+  releaseCtrl(win);
+  pressCtrl(win, 1, { tagName: "DIV", isContentEditable: true });
+  await wait();
   assert.equal(speed.rate, 1);
 });
 

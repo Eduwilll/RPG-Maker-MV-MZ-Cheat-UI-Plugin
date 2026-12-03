@@ -32,9 +32,9 @@ Many actions come pre-bound to convenient shortcuts. You can use these immediate
 
 Hold <kbd>Ctrl</kbd> (the left one) for about a fifth of a second to run the
 game at `x2` until you let go. Releasing restores the previous speed and scene
-scope. Pressing another key cancels the boost until Ctrl is released, so normal
-Ctrl shortcuts keep working. Disable the gesture under **General > Game Speed**
-if you use left Ctrl for something else.
+scope. You can keep moving and using other keys while boosted; a quick Ctrl
+shortcut that finishes before the delay does not trigger it. Disable the gesture
+under **General > Game Speed** if you use left Ctrl for something else.
 
 ## Customizing Shortcuts
 

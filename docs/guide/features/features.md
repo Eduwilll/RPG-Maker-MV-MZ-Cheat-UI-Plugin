@@ -465,8 +465,9 @@ opening settings temporarily enlarges the map without changing its saved size.
 - Speed changes can apply globally or only in battle, depending on the selected setting.
 - **Hold left Ctrl** for a moment to play at `x2` (or your current faster rate)
   while the key stays down. Release it to restore the previous speed and scene
-  scope. Other keys cancel the boost until you release Ctrl. Turn the gesture
-  off under **General > Game Speed**.
+  scope. You can keep walking and using other keys while boosted; a quick Ctrl
+  shortcut that ends before the delay does not trigger it. Turn the gesture off
+  under **General > Game Speed**.
 - Encounter controls let you disable random encounters or force one immediately.
 
 ## Shortcuts panel

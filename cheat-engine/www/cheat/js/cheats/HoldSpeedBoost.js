@@ -10,10 +10,11 @@ export const HOLD_SPEED_BOOST_RATE = 2;
 /**
  * Hold left Ctrl to temporarily speed the game up.
  *
- * The boost waits briefly so a normal Ctrl shortcut does not flash the speed,
- * and any other key cancels it until Ctrl is released. The previous game speed
- * and scene option are restored on release, blur or when the feature is turned
- * off. A separate settings file keeps the toggle independent from the normal
+ * The boost waits briefly so a quick Ctrl shortcut does not flash the speed.
+ * Other keys do not interrupt it: players need arrow keys to walk, and holding
+ * Ctrl while moving is the main use case. The previous game speed and scene
+ * option are restored on release, blur or when the feature is turned off. A
+ * separate settings file keeps the toggle independent from the normal
  * game-speed setting.
  */
 export class HoldSpeedBoost {
@@ -42,13 +43,11 @@ export class HoldSpeedBoost {
     this.enabled = true;
     this._attached = false;
     this._ctrlDown = false;
-    this._suspended = false;
     this._active = false;
     this._backup = null;
     this._boostRate = 0;
     this._boostSceneOption = null;
     this._timer = null;
-    this._otherKeysDown = new Set();
 
     this._onKeyDown = this._handleKeyDown.bind(this);
     this._onKeyUp = this._handleKeyUp.bind(this);
@@ -207,38 +206,23 @@ export class HoldSpeedBoost {
    * @returns {void}
    */
   _handleKeyDown(event) {
-    if (!event) {
+    if (!event || Number(event.keyCode) !== 17) {
       return;
     }
 
-    const code = Number(event.keyCode);
-
-    if (code === 17) {
-      // location 2 is the right Ctrl key; only the left one boosts.
-      if (event.location === 2) {
-        return;
-      }
-      if (event.repeat || this._ctrlDown) {
-        return;
-      }
-
-      this._ctrlDown = true;
-      this._suspended = this._otherKeysDown.size > 0;
-      this._schedule();
+    // location 2 is the right Ctrl key; only the left one boosts.
+    if (event.location === 2) {
+      return;
+    }
+    if (event.repeat || this._ctrlDown) {
+      return;
+    }
+    if (this._isEditableTarget(event.target)) {
       return;
     }
 
-    if (code > 0) {
-      this._otherKeysDown.add(code);
-    }
-
-    if (this._ctrlDown) {
-      this._suspended = true;
-      this._cancelPending();
-      if (this._active) {
-        this._deactivate();
-      }
-    }
+    this._ctrlDown = true;
+    this._schedule();
   }
 
   /**
@@ -246,58 +230,57 @@ export class HoldSpeedBoost {
    * @returns {void}
    */
   _handleKeyUp(event) {
-    if (!event) {
+    if (!event || Number(event.keyCode) !== 17) {
+      return;
+    }
+    if (event.location === 2) {
+      return;
+    }
+    if (!this._ctrlDown) {
       return;
     }
 
-    const code = Number(event.keyCode);
-
-    if (code === 17) {
-      if (event.location === 2) {
-        return;
-      }
-      if (!this._ctrlDown) {
-        return;
-      }
-
-      this._ctrlDown = false;
-      this._suspended = false;
-      this._cancelPending();
-      if (this._active) {
-        this._deactivate();
-      }
-      return;
-    }
-
-    if (code > 0) {
-      this._otherKeysDown.delete(code);
-    }
-  }
-
-  _handleBlur() {
     this._ctrlDown = false;
-    this._suspended = false;
-    this._otherKeysDown.clear();
     this._cancelPending();
     if (this._active) {
       this._deactivate();
     }
   }
 
+  _handleBlur() {
+    this._ctrlDown = false;
+    this._cancelPending();
+    if (this._active) {
+      this._deactivate();
+    }
+  }
+
+  /**
+   * @param {any} target
+   * @returns {boolean}
+   */
+  _isEditableTarget(target) {
+    if (!target || typeof target !== "object") {
+      return false;
+    }
+    const tag =
+      typeof target.tagName === "string" ? target.tagName.toLowerCase() : "";
+    if (tag === "input" || tag === "textarea" || tag === "select") {
+      return true;
+    }
+    return !!target.isContentEditable;
+  }
+
   _schedule() {
     this._cancelPending();
-    if (!this.enabled || !this._ctrlDown || this._suspended || this._active) {
-      return;
-    }
-    if (this._otherKeysDown.size > 0) {
-      this._suspended = true;
+    if (!this.enabled || !this._ctrlDown || this._active) {
       return;
     }
 
     const self = this;
     this._timer = setTimeout(function () {
       self._timer = null;
-      if (!self.enabled || !self._ctrlDown || self._suspended || self._active) {
+      if (!self.enabled || !self._ctrlDown || self._active) {
         return;
       }
       self._activate();
@@ -313,8 +296,6 @@ export class HoldSpeedBoost {
 
   _cancelPress() {
     this._ctrlDown = false;
-    this._suspended = false;
-    this._otherKeysDown.clear();
     this._cancelPending();
     if (this._active) {
       this._deactivate();

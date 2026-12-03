@@ -1,9 +1,9 @@
 {
   "generatedBy": "tools/vendor/build-bundles.mjs",
   "vite": "8.1.6",
-  "sourcesHash": "da753b0fdcd39bddc5f65460d06fc32c000104ad45d646399a82c8bc9c1279e9",
+  "sourcesHash": "dce5ff5e059ce71f7d9b3aab417c3c46c62c671b15c85fd3d5c126e6873cea1e",
   "bundles": {
-    "cheat-engine/www/cheat/init/setup.bundle.js": "d0e194ea57fd717b8a3e26432c0a7cd39cee772fbe9657d98441dfa3a9fa3c29",
-    "cheat-engine/www/cheat/js/window-init.bundle.js": "2d63ba686488f0cdadf66767ccb65e50e36d8692ec8ff151d8bae56acb9ea99a"
+    "cheat-engine/www/cheat/init/setup.bundle.js": "581b81a786f7ffa8a2f87adf5f13b81cb0a6936b95536ca54396ff3c7a29392b",
+    "cheat-engine/www/cheat/js/window-init.bundle.js": "6a6fff42e018c06c6173ec9a4f54b84194aae2c6cfb7cf3b5762e9002591493a"
   }
 }

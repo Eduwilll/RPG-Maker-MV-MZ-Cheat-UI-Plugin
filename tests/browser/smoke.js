@@ -1690,6 +1690,44 @@ async function run() {
     ) && !bundleScripts.some((name) => /\/cheat\/js\/[^/]+\.js$/.test(name)),
     "Overlay smoke loads the bundle instead of source modules",
   );
+  const holdBoost = bundleWindow.__cheatHoldSpeedBoost;
+  assert(
+    !!holdBoost,
+    "Shipped overlay bundle attaches the hold-Ctrl speed boost",
+  );
+  let sceneUpdates = 0;
+  bundleWindow.SceneManager.updateScene = function () {
+    sceneUpdates++;
+  };
+  const holdKey = (type, keyCode, location) =>
+    bundleWindow.dispatchEvent(
+      new bundleWindow.KeyboardEvent(type, {
+        keyCode,
+        location,
+        bubbles: true,
+        cancelable: true,
+      }),
+    );
+  holdKey("keydown", 17, 1);
+  holdKey("keydown", 39, 0);
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  assert(
+    holdBoost._active,
+    "Hold left Ctrl boosts while a movement key is held",
+  );
+  for (let n = 0; n < 10; n++) bundleWindow.SceneManager.updateScene();
+  assert(
+    sceneUpdates === 20,
+    "Hold left Ctrl doubles scene updates while walking",
+  );
+  holdKey("keyup", 17, 1);
+  assert(!holdBoost._active, "Releasing left Ctrl ends the boost");
+  bundleWindow.SceneManager.updateScene();
+  assert(
+    sceneUpdates === 21,
+    "Releasing left Ctrl restores the original update rate",
+  );
+  holdKey("keyup", 39, 0);
   bundleFrame.remove();
   assert(
     errors.length === 0,

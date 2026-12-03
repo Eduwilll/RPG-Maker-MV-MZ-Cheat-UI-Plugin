@@ -15,6 +15,10 @@ import { GLOBAL_SHORTCUT } from "../js/shortcuts/GlobalShortcut.js";
  * @returns {void}
  */
 export function customizeRPGMakerFunctions(mainComponent) {
+  // Attach the speed boost first: it only needs the game window, and it should
+  // survive an engine patch or translator failing later in this setup.
+  HoldSpeedBoost.initialize(window);
+
   const touchInput = /** @type {MvTouchInputLike & MzTouchInputLike} */ (
     /** @type {any} */ (TouchInput)
   );
@@ -79,7 +83,6 @@ export function customizeRPGMakerFunctions(mainComponent) {
   }
 
   MessageCheat.initialize();
-  HoldSpeedBoost.initialize(window);
   IN_GAME_TRANSLATOR.initialize();
   initializeFeatureRuntime(window, {
     shortcuts: {

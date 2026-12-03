@@ -203,6 +203,26 @@ window.SceneManager = {
   pop: () => {
     console.log("Popping scene");
   },
+  changeScene: () => {},
+  updateInputData: () => {},
+};
+
+// Speed and message cheats patch these prototypes during overlay startup.
+window.Window_Message = class {
+  updateShowFast() {}
+  updateInput() {
+    return false;
+  }
+};
+window.Window_ScrollText = class {
+  scrollSpeed() {
+    return 2;
+  }
+};
+window.Window_BattleLog = class {
+  messageSpeed() {
+    return 1;
+  }
 };
 
 window.DataManager = {
