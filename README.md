@@ -45,14 +45,13 @@ HIME, Victor Engine, Olivia, CGMZ, Eli and PKD.
 
 ![Cheat UI General panel](docs/public/images/overlay-general.png)
 
-## Latest: v1.11.0
+## Latest: v1.12.0
 
-- Connected map, actor and Event Analyzer navigation, with tagged saved-point pins.
-- Interactive Teleport and Save Locations previews with pan, zoom and tile selection.
-- Focused actor, enemy, skill and class inspectors; direct skill Learn/Forget actions.
-- Optional skill-switch review with event evidence and individually confirmed changes.
-  Related flags are not guaranteed prerequisites; learning never enables them automatically.
-- An 880 x 660 default window in both overlay and separate-window modes.
+- **Utilities panel** replaces Locks & Favorites: erase map and battle pictures,
+  clear screen effects, stop audio channels and set the game timer in one place.
+- **Hold left Ctrl** for a temporary 2x speed boost, even while moving; release
+  Ctrl to restore the previous speed and scene scope. A General toggle turns it off.
+- Existing locks and favorites still work from the star and lock buttons on value rows.
 
 ## ✨ Highlights
 
@@ -109,8 +108,9 @@ HIME, Victor Engine, Olivia, CGMZ, Eli and PKD.
 ### Cheat and runtime
 
 - Gold, party stats, HP/MP/TP, EXP, movement speed and game speed.
-- Hold left Ctrl for a temporary 2x speed boost, with a General toggle to turn it off.
+- Hold left Ctrl for a temporary 2x speed boost, even while moving, with a General toggle to turn it off.
 - Items, weapons, armor, skills, states, actors, enemies, troops and classes.
+- Utilities panel for pictures, screen effects, audio channels and the game timer.
 - No Clip, God Mode, Force Save, Disable Encounters and One-Hit Kill.
 - Force victory, defeat, escape or abort; set party/enemy HP; fill TP; recover.
 - Save/load shortcuts, return to title, NW.js console and the RPG Maker debug menu.
@@ -128,7 +128,6 @@ HIME, Victor Engine, Olivia, CGMZ, Eli and PKD.
 ### Database editors
 
 - Structured editors for enemies, troops, skills, classes, actors and items.
-- Utilities for pictures, screen effects, audio channels and the game timer.
 - Detailed cards, searchable lists and windowed rendering for large databases.
 - Direct skill learning and optional switch evidence review, without automatic
   global flag changes. Unknown plugin-script dependencies may not be detectable.

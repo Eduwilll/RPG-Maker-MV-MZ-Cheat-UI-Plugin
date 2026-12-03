@@ -1,13 +1,14 @@
 # Changelog
 
-## Unreleased
+## v1.12.0 - Latest
 
 ### Utilities and Speed
 - [Feat] **Utilities Panel**: Replaces Locks & Favorites with picture erase (map and battle), screen-effect clearing, audio channel stops and a one-shot game timer. The star and lock buttons on value rows still manage locks and favorites.
 - [Feat] **Hold Ctrl Speed Boost**: Hold left Ctrl for about 200 ms to play at 2x, or at the current rate when it is already faster. Releasing restores the previous speed and scene scope. Other keys keep working while boosted, and a quick Ctrl shortcut that finishes before the delay does not trigger it. A General toggle turns the gesture off; the setting persists in `cheat-settings/hold-speed-boost.json`.
+- [Fix] **Hold Ctrl While Moving**: Movement and other gameplay keys no longer cancel the boost. Ctrl pressed in a text field is ignored, and releasing Ctrl or leaving the game window restores the previous speed.
 - [Tweak] **Locks & Favorites Panel Removed**: The dedicated review panel is gone; existing locks and favorites keep working from the star and lock buttons.
 
-## v1.11.0 - Latest
+## v1.11.0
 
 ### Connected Map and Event Workflows
 - [Feat] **Interactive Destination Previews**: Teleport and Save Locations now pair searchable lists with sharper map previews, pan/zoom, tile selection, compact coordinates and explicit teleport actions. Selecting Map center does not transfer the player until confirmed with Teleport.
