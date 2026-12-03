@@ -70,6 +70,7 @@ Once the overlay is visible, these sidebar groups are available:
 
 ## Recommended next pages
 
+- [Local, Offline and Private](/guide/introduction/local-and-offline)
 - [Installer](/guide/installation/installer)
 - [Install on RPG Maker MV](/guide/installation/install-mv)
 - [Install on RPG Maker MZ](/guide/installation/install-mz)

@@ -110,6 +110,10 @@ export default defineConfig({
             link: "/guide/introduction/getting-started",
           },
           {
+            text: "Local & Offline",
+            link: "/guide/introduction/local-and-offline",
+          },
+          {
             text: "Development & Test",
             link: "/guide/introduction/development",
           },
