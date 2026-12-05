@@ -10,9 +10,20 @@ export function installBrowserFixture(game) {
   };
   actorPrototype.characterName = () => "$Hero";
   actorPrototype.characterIndex = () => 0;
+  actorPrototype.battlerName = () => "Actor1_1";
   game.$dataActors[3] = Object.assign({}, game.$dataActors[1], {
     id: 3,
     name: "Recruit",
+  });
+  [1, 2, 3].forEach((id) => {
+    if (game.$dataActors[id])
+      Object.assign(game.$dataActors[id], {
+        battlerName: "Actor1_1",
+        traits: [
+          { code: 22, dataId: 0, value: 0.05 },
+          { code: 51, dataId: 1, value: 1 },
+        ],
+      });
   });
   game.$gameActors._data[3] = new game.Game_Actor(3, "Recruit", 1);
   game.$gameParty._actors = [1, 2];
@@ -38,6 +49,19 @@ export function installBrowserFixture(game) {
   actorPrototype.profile = function () {
     return this._profile || "";
   };
+  actorPrototype.equipSlots = () => [1, 4];
+  actorPrototype.equips = function () {
+    return this._actorId === 1
+      ? [game.$dataWeapons[1] || null, game.$dataArmors[1] || null]
+      : [null, game.$dataArmors[1] || null];
+  };
+  actorPrototype.maxTp = () => 100;
+  actorPrototype.currentLevelExp = () => 0;
+  actorPrototype.nextLevelExp = () => 100;
+  actorPrototype.nextRequiredExp = function () {
+    return this.nextLevelExp() - this.currentLevelExp();
+  };
+  actorPrototype.isMaxLevel = () => false;
   actorPrototype.skills = function () {
     return (this._skills || [1])
       .map((id) => game.$dataSkills[id])
@@ -68,6 +92,19 @@ export function installBrowserFixture(game) {
   actorPrototype.clearStates = function () {
     this._states = [];
   };
+  actorPrototype.allTraits = function () {
+    const data = game.$dataActors[this._actorId] || {};
+    const klass = game.$dataClasses[this._classId] || {};
+    let rows = (data.traits || []).concat(klass.traits || []);
+    (this.equips() || []).forEach((item) => {
+      if (item && Array.isArray(item.traits)) rows = rows.concat(item.traits);
+    });
+    (this.states() || []).forEach((state) => {
+      if (state && Array.isArray(state.traits))
+        rows = rows.concat(state.traits);
+    });
+    return rows;
+  };
   actorPrototype.refresh = function () {};
   Object.defineProperty(actorPrototype, "level", {
     configurable: true,
@@ -85,6 +122,10 @@ export function installBrowserFixture(game) {
   game.$dataItems[0] = null;
   game.$dataWeapons[0] = null;
   game.$dataArmors[0] = null;
+  if (game.$dataWeapons[1] && !game.$dataWeapons[1].wtypeId)
+    game.$dataWeapons[1].wtypeId = 1;
+  if (game.$dataArmors[1] && !game.$dataArmors[1].atypeId)
+    game.$dataArmors[1].atypeId = 1;
   [game.$dataItems, game.$dataWeapons, game.$dataArmors].forEach((table) =>
     table.filter(Boolean).forEach((row) =>
       Object.assign(row, {
@@ -113,8 +154,19 @@ export function installBrowserFixture(game) {
         conditionParam1: 0,
         conditionParam2: 0,
       },
+      {
+        skillId: 1,
+        rating: 3,
+        conditionType: 1,
+        conditionParam1: 2,
+        conditionParam2: 0,
+      },
     ],
-    traits: [],
+    traits: [
+      { code: 11, dataId: 1, value: 0.5 },
+      { code: 22, dataId: 0, value: 0.25 },
+      { code: 63, dataId: 1, value: 1 },
+    ],
   };
   game.$dataSkills[1] = {
     id: 1,
@@ -151,7 +203,7 @@ export function installBrowserFixture(game) {
     skillTypes: ["", "Magic"],
     weaponTypes: ["", "Sword"],
     armorTypes: ["", "Light"],
-    equipTypes: ["", "Weapon", "Armor"],
+    equipTypes: ["", "Weapon", "Shield", "Head", "Body", "Accessory"],
   });
   const counts = new Map();
   game.$gameParty.numItems = (item) =>

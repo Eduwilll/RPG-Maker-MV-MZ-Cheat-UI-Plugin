@@ -6,7 +6,7 @@ export function installDemoWorld(game) {
     names = ["Rowan", "Lyra", "Cass", "Mira"];
   names.forEach((name, index) => {
     const id = index + 1;
-    game.$dataActors[id] = {
+    const data = {
       id,
       name,
       nickname: id === 1 ? "The Wayfarer" : "",
@@ -17,14 +17,32 @@ export function installDemoWorld(game) {
       faceIndex: index,
       characterName: "PreviewPeople",
       characterIndex: index,
+      battlerName: "PreviewBattler",
+      traits: [
+        { code: 22, dataId: 0, value: 0.08 },
+        { code: 31, dataId: 1, value: 1 },
+        { code: 32, dataId: 2, value: 0.25 },
+        { code: 51, dataId: 1, value: 1 },
+        { code: 52, dataId: 1, value: 1 },
+      ],
     };
-    game.$gameActors._data[id] = new game.Game_Actor(id, name, 8 + id);
+    game.$dataActors[id] = data;
+    const actor = new game.Game_Actor(id, name, 8 + id);
+    actor._nickname = data.nickname;
+    actor._profile = data.profile;
+    actor._exp = { 1: (8 + id) * 20 + 35 + index * 25 };
+    game.$gameActors._data[id] = actor;
   });
   game.$gameActors.actor = function (id) {
     if (!this._data[id] && game.$dataActors[id])
       this._data[id] = new game.Game_Actor(id, game.$dataActors[id].name, 1);
     return this._data[id];
   };
+  game.$dataClasses[1].traits = [
+    { code: 21, dataId: 2, value: 1.15 },
+    { code: 23, dataId: 0, value: 0.95 },
+    { code: 64, dataId: 0, value: 1 },
+  ];
   const actor = game.Game_Actor.prototype;
   Object.assign(actor, {
     faceName() {
@@ -39,6 +57,10 @@ export function installDemoWorld(game) {
     characterIndex() {
       return this._actorId - 1;
     },
+    battlerName() {
+      const data = game.$dataActors[this._actorId] || {};
+      return data.battlerName || "";
+    },
     setName(value) {
       this._name = String(value);
     },
@@ -51,6 +73,33 @@ export function installDemoWorld(game) {
     changeClass(id) {
       this._classId = id;
     },
+    currentLevelExp() {
+      return this._level * 20;
+    },
+    nextLevelExp() {
+      return 120 + this._level * 15;
+    },
+    nextRequiredExp() {
+      return this.nextLevelExp() - this.currentLevelExp();
+    },
+    isMaxLevel() {
+      return this._level >= 99;
+    },
+    equipSlots() {
+      return [1, 2, 3, 4, 5];
+    },
+    equips() {
+      if (!this._equips) {
+        this._equips = [
+          this._actorId === 1 ? game.$dataWeapons[1] : null,
+          null,
+          null,
+          game.$dataArmors[1],
+          null,
+        ];
+      }
+      return this._equips;
+    },
     skills() {
       return (this._skills || [1, 2])
         .map((id) => game.$dataSkills[id])
@@ -58,6 +107,19 @@ export function installDemoWorld(game) {
     },
     isLearnedSkill(id) {
       return (this._skills || [1, 2]).includes(id);
+    },
+    allTraits() {
+      const actor = game.$dataActors[this._actorId] || {};
+      const klass = game.$dataClasses[this._classId] || {};
+      let rows = (actor.traits || []).concat(klass.traits || []);
+      (this.equips() || []).forEach((item) => {
+        if (item && Array.isArray(item.traits)) rows = rows.concat(item.traits);
+      });
+      (this.states() || []).forEach((state) => {
+        if (state && Array.isArray(state.traits))
+          rows = rows.concat(state.traits);
+      });
+      return rows;
     },
     learnSkill(id) {
       if (!this._skills) this._skills = [1, 2];
@@ -188,6 +250,40 @@ export function installDemoWorld(game) {
     name: "Fern Slime",
     battlerName: "PreviewSlime",
     description: "A woodland slime. All artwork and data are preview fixtures.",
+    actions: [
+      {
+        skillId: 1,
+        rating: 5,
+        conditionType: 0,
+        conditionParam1: 0,
+        conditionParam2: 0,
+      },
+      {
+        skillId: 2,
+        rating: 4,
+        conditionType: 2,
+        conditionParam1: 0,
+        conditionParam2: 0.5,
+      },
+      {
+        skillId: 1,
+        rating: 3,
+        conditionType: 6,
+        conditionParam1: 1,
+        conditionParam2: 0,
+      },
+    ],
+    dropItems: [
+      { kind: 1, dataId: 1, denominator: 2 },
+      { kind: 2, dataId: 1, denominator: 8 },
+      { kind: 3, dataId: 1, denominator: 16 },
+    ],
+    traits: [
+      { code: 11, dataId: 1, value: 0.5 },
+      { code: 22, dataId: 0, value: 0.1 },
+      { code: 32, dataId: 2, value: 0.25 },
+      { code: 63, dataId: 1, value: 1 },
+    ],
   });
   game.$dataEnemies.push(
     body,

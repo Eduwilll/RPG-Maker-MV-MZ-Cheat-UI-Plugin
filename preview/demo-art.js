@@ -139,6 +139,33 @@ export function installDemoArt(game) {
   ac.fillRect(8, 0, 24, 120);
   ac.fillStyle = "#93b596";
   ac.fillRect(12, 96, 16, 20);
+  /* Original full-body battler for the side-view artwork slot. */
+  const battler = canvas(128, 192),
+    tc = battler.getContext("2d");
+  tc.fillStyle = "rgba(10, 20, 24, 0.28)";
+  tc.beginPath();
+  tc.ellipse(64, 176, 34, 10, 0, 0, Math.PI * 2);
+  tc.fill();
+  tc.fillStyle = "#4a7c86";
+  tc.beginPath();
+  tc.moveTo(40, 70);
+  tc.lineTo(88, 70);
+  tc.lineTo(104, 172);
+  tc.lineTo(24, 172);
+  tc.closePath();
+  tc.fill();
+  tc.fillStyle = "#d9a05b";
+  tc.fillRect(38, 116, 52, 9);
+  tc.fillStyle = "#e8bd99";
+  tc.beginPath();
+  tc.ellipse(64, 52, 20, 24, 0, 0, Math.PI * 2);
+  tc.fill();
+  tc.fillStyle = "#2f3e45";
+  tc.fillRect(42, 25, 44, 18);
+  tc.fillStyle = "#f7e5b5";
+  tc.fillRect(94, 38, 6, 92);
+  tc.fillStyle = "#7d5b3e";
+  tc.fillRect(84, 126, 26, 6);
   const bitmap = (image) => ({
     canvas: image,
     isReady: () => true,
@@ -162,9 +189,11 @@ export function installDemoArt(game) {
             ? characters
             : url.includes("/system/")
               ? icons
-              : url.includes("/enemies/") || url.includes("/sv_enemies/")
-                ? enemyByName(url)
-                : tiles,
+              : url.includes("/sv_actors/")
+                ? battler
+                : url.includes("/enemies/") || url.includes("/sv_enemies/")
+                  ? enemyByName(url)
+                  : tiles,
       );
     },
   };
@@ -179,5 +208,5 @@ export function installDemoArt(game) {
     loadCharacter: () => bitmap(characters),
     loadSystem: () => bitmap(icons),
   });
-  return { tiles, characters, faces, icons, enemy, bitmap };
+  return { tiles, characters, faces, icons, enemy, battler, bitmap };
 }

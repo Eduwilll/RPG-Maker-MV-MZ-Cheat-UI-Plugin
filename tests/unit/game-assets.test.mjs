@@ -5,7 +5,15 @@ const load = () =>
 test("game asset descriptors are detached and use live actor identity without creating actors", async () => {
   const { createGameAssets, assetFrame } = await load();
   const game = {
-    $dataActors: [null, { name: "Ada", faceName: "Actor1", faceIndex: 2 }],
+    $dataActors: [
+      null,
+      {
+        name: "Ada",
+        faceName: "Actor1",
+        faceIndex: 2,
+        battlerName: "Actor1_1",
+      },
+    ],
     $gameActors: {
       _data: [],
       actor() {
@@ -22,6 +30,12 @@ test("game asset descriptors are detached and use live actor identity without cr
     index: 2,
     actorId: 1,
   });
+  assert.deepEqual(assets.describe("battler", 1), {
+    type: "battler",
+    name: "Actor1_1",
+    actorId: 1,
+  });
+  assert.equal(assets.describe("battler", 2), null);
   assert.equal(assets.describe("item", 1).index, 17);
   assert.deepEqual(
     assetFrame(assets.describe("actor", 1), { width: 576, height: 288 }, {}),
@@ -40,6 +54,22 @@ test("game asset descriptors are detached and use live actor identity without cr
     { x: 48, y: 0, width: 48, height: 48 },
   );
 });
+test("battler assets load from the side-view actor folder", async () => {
+  const { loadOptionalBitmap } = await load();
+  let requested = "";
+  function Bitmap() {}
+  Bitmap.prototype.initialize = function () {};
+  Bitmap.prototype._requestImage = function (url) {
+    requested = url;
+    this._loader();
+  };
+  Bitmap.prototype._onError = function () {};
+  Bitmap.prototype.isReady = () => true;
+  const game = { Bitmap, location: { href: "file:///game/www/index.html" } };
+  await loadOptionalBitmap(game, { type: "battler", name: "Actor1_1" });
+  assert.match(requested, /game\/www\/img\/sv_actors\/Actor1_1\.png$/);
+});
+
 test("optional asset requests cache once, contain failures and paint without observing engine objects", async () => {
   const { createGameAssets } = await load();
   let loads = 0;

@@ -71,6 +71,7 @@ export function loadOptionalBitmap(game, asset) {
       const folders = {
         face: "faces",
         character: "characters",
+        battler: "sv_actors",
         enemy: asset.sideView ? "sv_enemies" : "enemies",
         icon: "system",
         tileset: "tilesets",
@@ -314,6 +315,23 @@ export function createGameAssets(game, loader) {
         ),
         actorId: id,
       };
+    }
+    if (kind === "battler") {
+      const actor =
+        (game.$gameActors &&
+          game.$gameActors._data &&
+          game.$gameActors._data[id]) ||
+        (game.$dataActors && game.$dataActors[id]);
+      if (!actor) return null;
+      const data = game.$dataActors && game.$dataActors[id];
+      const name = String(
+        value(
+          actor,
+          "battlerName",
+          actor._battlerName || (data && data.battlerName) || "",
+        ) || "",
+      );
+      return name ? { type: "battler", name: name, actorId: id } : null;
     }
     if (kind === "enemy") {
       const row = game.$dataEnemies && game.$dataEnemies[id];

@@ -46,6 +46,13 @@ still require testing in the actual game. See
 [Plugin Compatibility](/guide/plugins/compatibility) for tested plugin families
 and known limits.
 
+Enemy records also offer **Profile** in the inspector header. It opens the same
+read-only sheet with the enemy battler artwork, description, base parameters,
+EXP and gold rewards, drops, actions and traits. The sheet reads the applied
+game record, not an unapplied editor draft, so apply changes before opening it
+when you want to review them. Close it with **Escape**, the close control or the
+footer button, then continue editing.
+
 ## Detailed cards
 
 Hover, focus, or click database names in the supported item, actor, and editor
@@ -358,6 +365,16 @@ In **Actors**, search by name or ID and choose **All** or **Party** to filter th
 roster. **Overview** contains identity, progression, and vitals; **Parameters**,
 **Skills**, and **Status** keep their editing tools in focused sections. Actor
 edits apply immediately, unlike database drafts. Save the game to keep them.
+
+Choose **Profile** above the actor inspector to open a read-only **character
+sheet**. The header shows the face portrait beside the map character sprite and
+the side-view battler artwork when the game provides them. Biography comes
+first, followed by compact vitals and EXP progress, attributes (including
+plugin-extended parameters), equipment, learned skills, active states and
+traits gathered from the actor, class, equipment and states. The sheet is a
+snapshot for reference; it does not add editing controls. Close it with
+**Escape**, the close control or the footer button, then use the editor sections
+for changes.
 
 In **Skills**, type a name or ID to see matching rows immediately. **All**,
 **Available**, and **Learned** filter the list. Use each row's **Learn** or

@@ -28,9 +28,9 @@ class MockActor {
     this._classId = 1;
     this._paramPlus = new Array(8).fill(0);
     this.hp = 100;
-    this.mhp = 1000;
+    this.mhp = 100;
     this.mp = 50;
-    this.mmp = 500;
+    this.mmp = 50;
     this.tp = 0;
   }
   name() {
@@ -43,6 +43,8 @@ class MockActor {
     return 100;
   }
   param(id) {
+    if (id === 0) return this.mhp;
+    if (id === 1) return this.mmp;
     return (this._paramPlus[id] || 0) + 10;
   }
   addParam(id, v) {

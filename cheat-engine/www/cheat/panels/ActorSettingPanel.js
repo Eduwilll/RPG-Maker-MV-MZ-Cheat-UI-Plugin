@@ -10,14 +10,15 @@ import {
   findLiveActorById,
   changeActorName,
   changeActorNickname,
-  changeActorProfile,
 } from "../js/panels/actors/ActorPanelState.js";
+import { readActorProfile } from "../js/panels/actors/ActorProfileState.js";
 import DatabaseTooltip from "../components/DatabaseTooltip.js";
 import LockFavoriteControls from "../components/LockFavoriteControls.js";
 import { favoriteSort } from "../js/panels/locks/LockPanelState.js";
 import GameAsset from "../components/GameAsset.js";
 import VirtualList from "../components/VirtualList.js";
 import ActorSkillsEditor from "../components/ActorSkillsEditor.js";
+import ActorProfileDialog from "../components/ActorProfileDialog.js";
 import { getFeatureRuntime } from "../js/runtime/FeatureRuntime.js";
 import { getGameWindow } from "../js/runtime/FeatureRuntime.js";
 import { readMapActors } from "../js/panels/map/MapActors.js";
@@ -32,6 +33,7 @@ export default {
     GameAsset,
     VirtualList,
     ActorSkillsEditor,
+    ActorProfileDialog,
   },
 
   template: `
@@ -50,8 +52,8 @@ export default {
             <p v-else class="workspace-empty">{{ actors.length ? 'No matching actors. Try another name or ID.' : 'Load a game to see actors.' }}</p>
         </aside>
         <div class="record-inspector" v-if="detail">
-            <header class="record-heading"><game-asset kind="actor" :record-id="detail.id" :label="detail.name" :size="52" :navigate="false"/><div class="record-heading__body"><h3>{{ detail.name }}</h3><small>Actor #{{ detail.id }} · {{ selectedInParty ? 'Party member' : 'Not in party' }}</small></div></header>
-            <div class="record-actions"><v-btn small :color="selectedInParty ? undefined : 'primary'" @click="partyConfirmation = true">{{ selectedInParty ? 'Remove from Party' : 'Add to Party' }}</v-btn><v-btn v-if="selectedMapActor" small text @click="showOnMap"><v-icon small left>mdi-map-marker</v-icon>Show on map</v-btn></div>
+            <header class="record-heading"><game-asset kind="actor" :record-id="detail.id" :label="detail.name" :size="52" :navigate="false" aria-hidden="true"/><div class="record-heading__body"><h3>{{ detail.name }}</h3><small>Actor #{{ detail.id }} · {{ selectedInParty ? 'Party member' : 'Not in party' }}</small></div></header>
+            <div class="record-actions"><v-btn small outlined title="Open character sheet" :aria-label="'Open character sheet for ' + detail.name" @click="openProfile"><v-icon small left>mdi-file-document-outline</v-icon>Profile</v-btn><v-btn small :color="selectedInParty ? undefined : 'primary'" @click="partyConfirmation = true">{{ selectedInParty ? 'Remove from Party' : 'Add to Party' }}</v-btn><v-btn v-if="selectedMapActor" small text @click="showOnMap"><v-icon small left>mdi-map-marker</v-icon>Show on map</v-btn></div>
             <p class="workspace-hint">Changes apply immediately. Save the game to keep them.</p>
             <div class="inspector-views" role="group" aria-label="Actor sections"><button v-for="view in actorViews" :key="view.value" type="button" :class="{'is-selected': detailView === view.value}" :aria-pressed="detailView === view.value" @click="detailView = view.value">{{ view.label }}</button></div>
             <section v-show="detailView === 'overview'" aria-label="Identity and vitals">
@@ -205,6 +207,7 @@ export default {
     <v-alert v-if="partyError" type="error" role="alert" dense>{{ partyError }}</v-alert>
     <v-dialog v-model="partyConfirmation" max-width="400"><v-card><v-card-text class="pt-4">{{ selectedInParty ? 'Remove this actor from your party?' : 'Recruit this actor? This may bypass story progression and does not override battle-party limits.' }}</v-card-text><v-card-actions><v-btn text @click="partyConfirmation = false">Cancel</v-btn><v-btn text @click="changeParty">Confirm</v-btn></v-card-actions></v-card></v-dialog>
     <v-dialog v-model="clearStatesConfirmation" max-width="360"><v-card><v-card-text class="pt-4">Remove all status effects from this actor?</v-card-text><v-card-actions><v-btn text @click="clearStatesConfirmation = false">Cancel</v-btn><v-btn text @click="clearStatesConfirmation = false; onClearStates()">Clear effects</v-btn></v-card-actions></v-card></v-dialog>
+    <actor-profile-dialog v-model="profileOpen" :profile="profile"/>
 </v-card>
     `,
 
@@ -229,6 +232,8 @@ export default {
       stateToAdd: null,
       partyConfirmation: false,
       clearStatesConfirmation: false,
+      profileOpen: false,
+      profile: null,
       partyError: "",
     };
   },
@@ -375,6 +380,12 @@ export default {
       this.selectedActorId = actorId;
       this.detail = readActorDetail(actorId);
       this.stateToAdd = null;
+    },
+
+    openProfile() {
+      if (!this.detail) return;
+      this.profile = readActorProfile(this.detail.id);
+      this.profileOpen = !!this.profile;
     },
 
     liveActor() {

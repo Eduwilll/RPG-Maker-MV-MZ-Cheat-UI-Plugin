@@ -10,10 +10,12 @@ import {
   resetDatabaseRecord,
   readDatabaseReferences,
 } from "../js/panels/database/DatabaseEditorState.js";
+import { readEnemyProfile } from "../js/panels/database/EnemyProfileState.js";
 import { databaseParamNames } from "../js/ui/DatabaseDetails.js";
 import DatabaseRowsEditor from "../components/DatabaseRowsEditor.js";
 import DatabaseTooltip from "../components/DatabaseTooltip.js";
 import EncounterBrowser from "../components/EncounterBrowser.js";
+import EnemyProfileDialog from "../components/EnemyProfileDialog.js";
 import VirtualList from "../components/VirtualList.js";
 import GameAsset from "../components/GameAsset.js";
 
@@ -24,6 +26,7 @@ export default {
     DatabaseRowsEditor,
     DatabaseTooltip,
     EncounterBrowser,
+    EnemyProfileDialog,
     VirtualList,
     GameAsset,
   },
@@ -42,6 +45,8 @@ export default {
       paramNames: [],
       pending: null,
       confirmation: "",
+      profileOpen: false,
+      profile: null,
       roster: [],
       troopId: null,
       availability: {
@@ -177,7 +182,7 @@ export default {
       </virtual-list>
       <p v-else class="workspace-empty">No matching records. Try another name or ID.</p>
     </aside><div class="record-inspector" v-if="state.draft">
-      <header class="record-heading"><game-asset v-if="kind !== 'class'" :kind="kind" :record-id="state.selectedId" :label="state.draft.name" :size="52" :navigate="false"/><div class="record-heading__body"><h3>{{ state.draft.name }}</h3><small>{{ kind === 'class' ? 'Class' : kind === 'skill' ? 'Skill' : 'Enemy' }} #{{ state.selectedId }}{{ state.edited ? ' · Edited in this save' : '' }}</small></div></header>
+      <header class="record-heading"><game-asset v-if="kind !== 'class'" :kind="kind" :record-id="state.selectedId" :label="state.draft.name" :size="52" :navigate="false"/><div class="record-heading__body"><h3>{{ state.draft.name }}</h3><small>{{ kind === 'class' ? 'Class' : kind === 'skill' ? 'Skill' : 'Enemy' }} #{{ state.selectedId }}{{ state.edited ? ' · Edited in this save' : '' }}</small></div><v-btn v-if="kind === 'enemy'" small outlined class="record-heading__action" title="Open read-only enemy profile" :aria-label="'Open enemy profile for ' + state.draft.name" @click="openProfile"><v-icon small left>mdi-file-document-outline</v-icon>Profile</v-btn></header>
       <div class="record-apply-bar"><v-btn small color="primary" :disabled="!hasDraftChanges" @click="apply">Apply</v-btn><v-btn small text :disabled="!hasDraftChanges" @click="discard">Discard Draft</v-btn><span class="record-draft-status" role="status">{{ hasDraftChanges ? 'Unapplied changes' : state.status || 'No pending changes' }}</span></div>
       <p class="workspace-hint">Apply changes, then save the game. Original game files are never changed.</p>
       <div class="inspector-views" role="group" :aria-label="title + ' sections'"><button v-for="view in inspectorViews" :key="view.value" type="button" :class="{'is-selected': detailView === view.value}" :aria-pressed="detailView === view.value" @click="detailView = view.value">{{ view.label }}</button></div>
@@ -220,9 +225,24 @@ export default {
     <details class="workspace-advanced mt-3"><summary>Original values</summary><p class="workspace-hint">Revert this record's saved overrides, not just the current draft.</p><v-btn x-small text color="warning" @click="confirmAction('Reset this record to its original values?', 'reset')">Reset to Original</v-btn></details>
     </div><div v-else class="record-inspector workspace-empty">Select a record to edit.</div></section>
     <v-dialog :value="!!confirmation" @input="!$event && (confirmation = '')" max-width="400"><v-card><v-card-text class="pt-4">{{ confirmation }}</v-card-text><v-card-actions><v-btn text @click="confirmation = ''">Cancel</v-btn><v-btn text color="primary" @click="proceed">Continue</v-btn></v-card-actions></v-card></v-dialog>
+    <enemy-profile-dialog v-model="profileOpen" :profile="profile"/>
     </div>
   </v-card>`,
   methods: {
+    openProfile() {
+      try {
+        this.profile = this.state
+          ? readEnemyProfile(this.state.selectedId)
+          : null;
+        this.profileOpen = !!this.profile;
+        if (!this.profile)
+          this.error = "The selected enemy record is no longer available.";
+      } catch (error) {
+        this.profile = null;
+        this.profileOpen = false;
+        this.error = error.message;
+      }
+    },
     editEncounterPart(id) {
       this.enemyView = "records";
       if (!this.state) this.initialize();
