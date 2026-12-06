@@ -9,8 +9,6 @@ There are two main workflows:
 - Browser preview for fast UI iteration.
 - Dev-sync into a real MV or MZ game for runtime validation.
 
-You will usually use both.
-
 ## Prerequisites
 
 ### Node and pnpm
@@ -52,7 +50,7 @@ Phase 1 uses a lightweight TypeScript configuration for JavaScript projects:
 
 ### Automated UI smoke tests
 
-```sh
+```sh [pnpm]
 pnpm run test:browser:install
 pnpm run test:browser-runner
 pnpm run test:browser
@@ -187,6 +185,9 @@ Use this when you need to validate behavior inside an actual RPG Maker MV or MZ 
 .venv\Scripts\python.exe deploy\dev.py --mz
 ```
 :::
+Default dev-sync links the source `cheat/` folder into the game. Add
+`--bundle-only` to copy only the generated bundles and test the shipped files;
+re-run `pnpm run build:cheat` before each bundle-only sync.
 
 ### Bundle-only mode (test the shipped bundle)
 

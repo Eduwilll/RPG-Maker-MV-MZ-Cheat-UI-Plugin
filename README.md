@@ -128,9 +128,31 @@ games. Manual steps are in the [install guides](https://eduwilll.github.io/RPG-M
 
 ## Development
 
-The UI is Vue 2 + Vuetify with locally bundled assets. Browser preview, dev-sync,
-builds and tests are documented in
-[Development & Test](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/development).
+Vue 2 + Vuetify with locally bundled assets. Node 22+, pnpm and Python 3 are
+required.
+
+```sh
+pnpm install                 # install dependencies
+py -3 start-preview.py      # UI preview at http://localhost:8080/preview/index.html
+pnpm run test:unit           # runtime unit tests
+pnpm run test:browser        # rendered UI checks
+pnpm run check:repo          # unit, types, MV compatibility and docs
+pnpm run build:cheat         # rebuild the shipped bundles
+```
+
+Run `pnpm run test:browser:install` once before the browser checks.
+
+To link the current source directly into a game instead of using an installed
+release:
+
+```sh
+py -3 deploy\dev.py --game-path "C:/Games/MyTestGame"
+py -3 deploy\dev.py --mv     # bundled MV test game that is in tests/MV folder
+py -3 deploy\dev.py --mz     # bundled MZ test game that is in tests/MZ folder
+```
+
+Dev-sync into a real MV/MZ game and the release workflow are in the
+[Development & Test guide](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/development).
 
 ## Credits
 
