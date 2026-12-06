@@ -66,8 +66,16 @@ function createGame() {
         name: "Traveller's Coat",
         price: 320,
         atypeId: 1,
-        etypeId: 5,
+        etypeId: 4,
         params: [40, 0, 0, 8, 0, 3, 0, 0],
+      },
+      {
+        id: 2,
+        name: "Silver Ring",
+        price: 180,
+        atypeId: 1,
+        etypeId: 5,
+        params: [0, 0, 0, 0, 4, 0, 0, 2],
       },
     ],
     $dataSkills: [
@@ -165,6 +173,10 @@ test("weapons and armors reuse parameter labels instead of raw indices", () => {
   assert.equal(armor.accent, "guard");
   assert.equal(armor.eyebrow, "Armor");
   assert.equal(armor.category, "Light Armor");
+  const accessory = readTcgCard(game, "armor", 2);
+  assert.equal(accessory.accent, "accessory");
+  assert.equal(accessory.category, "Accessory");
+  assert.equal(accessory.accentLabel, "Accessory");
 });
 
 test("skills summarize cost, damage and effects without leaking records", () => {

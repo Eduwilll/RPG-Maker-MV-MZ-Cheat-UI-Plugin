@@ -61,6 +61,19 @@ export default {
                 </v-tooltip>
             </div>
             <div class="cheat-filter-bar" role="group" aria-label="Table display options">
+                <v-select
+                    v-if="hasTypeFilter"
+                    v-model="typeFilter"
+                    class="cheat-filter-select"
+                    :items="typeFilterOptions"
+                    item-text="text"
+                    item-value="value"
+                    :label="typeFilterLabel"
+                    prepend-inner-icon="mdi-format-list-bulleted"
+                    dense
+                    solo
+                    hide-details>
+                </v-select>
                 <v-checkbox
                     v-model="excludeNameless"
                     dense
@@ -172,6 +185,7 @@ export default {
   data() {
     return {
       search: "",
+      typeFilter: "all",
       excludeNameless: readBooleanSetting(HIDE_NAMELESS_ITEMS_SETTING, true),
       onlyOwnedItems: false,
       showPriceColumn: false,
@@ -210,6 +224,52 @@ export default {
   },
 
   computed: {
+    tableKind() {
+      const row = this.tableItems.find((item) => !!item._itemKind);
+      return row ? row._itemKind : "";
+    },
+
+    hasTypeFilter() {
+      return this.typeFilterOptions.length > 1;
+    },
+
+    typeFilterLabel() {
+      if (this.tableKind === "weapon") return "Weapon type";
+      if (this.tableKind === "armor") return "Armor type";
+      return "Item type";
+    },
+
+    typeFilterOptions() {
+      if (this.tableKind === "item") {
+        return [
+          { text: "All item types", value: "all" },
+          { text: "Regular items", value: 1 },
+          { text: "Key items", value: 2 },
+          { text: "Hidden items A", value: 3 },
+          { text: "Hidden items B", value: 4 },
+        ];
+      }
+
+      if (this.tableKind === "weapon" || this.tableKind === "armor") {
+        const list =
+          (this.tableKind === "weapon"
+            ? $dataSystem && $dataSystem.weaponTypes
+            : $dataSystem && $dataSystem.armorTypes) || [];
+        const options = [{ text: "All types", value: "all" }];
+        list.forEach((name, id) => {
+          if (id > 0 && name) {
+            options.push({ text: String(name), value: id });
+          }
+        });
+        if (this.tableKind === "armor") {
+          options.push({ text: "Accessories", value: "accessory" });
+        }
+        return options;
+      }
+
+      return [];
+    },
+
     filteredTableItems() {
       return this.tableItems.filter((item) => {
         if (this.excludeNameless && !item.name) {
@@ -218,6 +278,17 @@ export default {
 
         if (this.onlyOwnedItems && item.amount === 0) {
           return false;
+        }
+
+        if (this.typeFilter === "accessory") {
+          if (!item._accessory) return false;
+        } else if (this.typeFilter !== "all") {
+          if (
+            !item._itemKind ||
+            Number(item._itemType) !== Number(this.typeFilter)
+          ) {
+            return false;
+          }
         }
 
         return true;

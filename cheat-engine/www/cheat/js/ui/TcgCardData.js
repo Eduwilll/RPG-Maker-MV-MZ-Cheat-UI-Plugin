@@ -87,6 +87,7 @@ const ACCENT_LABELS = {
   quest: "Key Item",
   might: "Might",
   guard: "Guard",
+  accessory: "Accessory",
   arcane: "Arcane",
   legacy: "Legacy",
 };
@@ -443,11 +444,15 @@ function traitBadges(game, record) {
         ),
       );
     } else if (code === 22 || code === 23) {
-      var parsed = splitLine(formatTrait(game, row));
-      var target = parsed.value;
-      var eq = target.lastIndexOf(" = ");
-      if (eq > 0) target = target.slice(0, eq) + " " + target.slice(eq + 3);
-      badges.push(badge("mdi-star", target || parsed.label, "neutral"));
+      var formatted = formatTrait(game, row);
+      var colon = formatted.indexOf(": ");
+      var equals = formatted.lastIndexOf(" = ");
+      var label =
+        colon >= 0
+          ? formatted.slice(colon + 2, equals > colon ? equals : undefined)
+          : formatted;
+      if (equals > 0) label += " " + formatted.slice(equals + 3);
+      badges.push(badge("mdi-star", label, "neutral"));
     } else if (code === 31) {
       badges.push(dotBadge(elementName(game, dataId) + " attack", "neutral"));
     } else if (code === 32) {
@@ -620,7 +625,13 @@ function frontBadges(game, kind, record) {
     badges.push(badge("mdi-star", "Key item", "positive"));
   if (!badges.length && (kind === "weapon" || kind === "armor"))
     badges.push(
-      badge("mdi-sword-cross", categoryFor(game, kind, record), "neutral"),
+      badge(
+        kind === "armor" && isAccessory(game, record)
+          ? "mdi-star"
+          : "mdi-sword-cross",
+        categoryFor(game, kind, record),
+        "neutral",
+      ),
     );
   return badges.slice(0, 6);
 }
@@ -729,16 +740,33 @@ function buildStats(game, kind, record) {
   return stats.slice(0, 3);
 }
 
+function isAccessory(game, record) {
+  var etype = number(record.etypeId, 0);
+  var slot = systemValue(game, "equipTypes", etype).toLowerCase();
+  var type = systemValue(
+    game,
+    "armorTypes",
+    number(record.atypeId, 0),
+  ).toLowerCase();
+  return (
+    etype === 5 ||
+    slot.indexOf("accessor") >= 0 ||
+    type.indexOf("accessor") >= 0
+  );
+}
+
 function categoryFor(game, kind, record) {
   if (kind === "item") return ITEM_TYPES[number(record.itypeId, 1)] || "Item";
   if (kind === "weapon")
     return (
       systemValue(game, "weaponTypes", number(record.wtypeId, 0)) || "Weapon"
     );
-  if (kind === "armor")
+  if (kind === "armor") {
+    if (isAccessory(game, record)) return "Accessory";
     return (
       systemValue(game, "armorTypes", number(record.atypeId, 0)) || "Armor"
     );
+  }
   if (kind === "skill")
     return (
       systemValue(game, "skillTypes", number(record.stypeId, 1)) || "Skill"
@@ -765,7 +793,8 @@ function accentFor(game, kind, record) {
     return "relic";
   }
   if (kind === "weapon") return "might";
-  if (kind === "armor") return "guard";
+  if (kind === "armor")
+    return isAccessory(game, record) ? "accessory" : "guard";
   if (kind === "class") return "legacy";
   if (kind === "skill") {
     var damageType = record.damage && number(record.damage.type, 0);

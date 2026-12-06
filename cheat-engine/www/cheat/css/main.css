@@ -3754,6 +3754,21 @@
   font-size: 11.5px;
 }
 
+.cheat-filter-bar .cheat-filter-select {
+  flex: 0 0 180px;
+  max-width: 180px;
+  margin: 0 16px 0 0;
+}
+
+.cheat-filter-bar .cheat-filter-select .v-input__slot {
+  min-height: 30px !important;
+  padding: 0 8px !important;
+}
+
+.cheat-filter-bar .cheat-filter-select .v-select__selection {
+  font-size: 11.5px;
+}
+
 /* Party tabs and the recruitment button share one row; the button stays
    pinned to the right even when the tabs overflow into arrows. */
 .stats-actor-tabs {
@@ -4725,6 +4740,12 @@ body {
   --tcg-accent-soft: rgba(106, 169, 255, 0.14);
   --tcg-accent-line: rgba(106, 169, 255, 0.46);
 }
+.tcg-card--accessory {
+  --tcg-accent: #e879a8;
+  --tcg-accent-ink: #f9a8d4;
+  --tcg-accent-soft: rgba(232, 121, 168, 0.14);
+  --tcg-accent-line: rgba(232, 121, 168, 0.46);
+}
 .tcg-card--arcane {
   --tcg-accent: #67d7ee;
   --tcg-accent-ink: #a5f3fc;
@@ -4793,6 +4814,9 @@ body {
 }
 .v-application.theme--light .tcg-card--guard {
   --tcg-accent-ink: #1a55a8;
+}
+.v-application.theme--light .tcg-card--accessory {
+  --tcg-accent-ink: #a32663;
 }
 .v-application.theme--light .tcg-card--arcane {
   --tcg-accent-ink: #0b6b7b;
