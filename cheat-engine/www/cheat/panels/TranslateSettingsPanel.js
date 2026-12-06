@@ -25,480 +25,377 @@ export default {
   name: "TranslateSettingsPanel",
 
   template: `
-<v-card flat class="ma-0 pa-0">
-    <v-card-subtitle class="pb-0 font-weight-bold">Usage</v-card-subtitle>
-    <v-card-text class="pb-0">
-        <span
-            v-if="selectedDefaultEndPoint">
-            <a 
-                v-if="selectedDefaultEndPoint.helpUrl" 
-                :href="selectedDefaultEndPoint.helpUrl" 
-                target="_blank">
-                {{selectedDefaultEndPoint.name}}
-            </a>
-            <span v-else>{{selectedDefaultEndPoint.name}}</span>
-            must be running before translation.
-        </span>
-        <span
-            v-if="isCustomEndPoint">
-            Custom translation server must be running before translation.
-        </span>
-    </v-card-text>
-    <v-card-text class="py-0" :class="translatorStatusColor">
-        {{translatorStatusMessage}}
-    </v-card-text>
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">Translate</v-card-subtitle>
-    <v-card-text class="py-0">
+<v-card flat class="ma-0 pa-0 translation-panel">
+    <header class="translation-hero">
+        <div class="translation-hero__copy">
+            <span class="translation-hero__eyebrow">Tools · Translation</span>
+            <h2 class="translation-hero__title">In-game translation</h2>
+            <p class="translation-hero__text">Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.</p>
+        </div>
         <v-switch
             v-model="enabled"
-            label="Enable"
+            label="Enabled"
+            class="translation-hero__switch"
             dense
             hide-details
             @click.self.stop
             @change="onChangeEnabled">
         </v-switch>
-    </v-card-text>
-    
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">End Point</v-card-subtitle>
-    <v-card-text class="py-0">
-        <v-radio-group 
-            hide-details
-            v-model="endPointSelection" 
-            @change="onChangeEndPoint"
-            :disabled="!enabled">
-            <v-radio
-                v-for="item in endPointList"
-                :key="item.id"
-                :label="item.name"
-                :value="item.id">
-            </v-radio>
-        </v-radio-group>
-    </v-card-text>
-    
-    <v-card-text 
-        class="py-0 mt-1 mb-0" 
-        v-if="selectedDefaultEndPoint && selectedDefaultEndPoint.helpUrl">
-        <a :href="selectedDefaultEndPoint.helpUrl" target="_blank">How to set up "{{selectedDefaultEndPoint.name}}"</a>
-    </v-card-text>
-    
-    <v-card-text 
-        class="py-0 mt-4 mb-0"
-        v-if="isCustomEndPoint">
-        <v-row>
-            <v-col
-                cols="12"
-                md="3">
-                <v-select
-                    v-model="customEndPointData.method"
+    </header>
+
+    <div class="translation-status" :class="translatorStatusClass" role="status">
+        <v-icon class="translation-status__icon" aria-hidden="true">{{ translatorStatusIcon }}</v-icon>
+        <div class="translation-status__body">
+            <strong>{{ translatorStatusTitle }}</strong>
+            <span>{{ translatorStatusDetail }}</span>
+        </div>
+        <v-btn
+            small
+            text
+            class="translation-status__action"
+            :loading="isTestingTranslation"
+            :disabled="!enabled"
+            @click="testTranslationEndpoint">
+            <v-icon small left>mdi-flask</v-icon>Test
+        </v-btn>
+    </div>
+
+    <div class="workspace-segments translation-tabs" role="tablist" aria-label="Translation sections">
+        <button
+            v-for="item in tabs"
+            :key="item.value"
+            type="button"
+            role="tab"
+            :class="{ 'is-selected': tab === item.value }"
+            :aria-selected="tab === item.value ? 'true' : 'false'"
+            @click="tab = item.value">
+            {{ item.label }}
+        </button>
+    </div>
+
+    <div class="translation-body">
+        <section v-show="tab === 'setup'" class="translation-section" aria-label="Translation setup">
+            <h3 class="record-section-title">Connection</h3>
+            <v-select
+                v-model="endPointSelection"
+                :items="endPointList"
+                item-text="name"
+                item-value="id"
+                label="Translation provider"
+                dense
+                outlined
+                hide-details
+                :disabled="!enabled"
+                @change="onChangeEndPoint">
+            </v-select>
+            <p class="translation-help">
+                <template v-if="selectedDefaultEndPoint">
+                    {{ selectedDefaultEndPoint.name }} must be running before translation.
+                    <a v-if="selectedDefaultEndPoint.helpUrl" :href="selectedDefaultEndPoint.helpUrl" target="_blank" rel="noopener">Setup guide</a>
+                </template>
+                <template v-else>
+                    Your custom server must be running before translation.
+                </template>
+            </p>
+
+            <div v-if="isCustomEndPoint" class="translation-config">
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>Custom endpoint</div>
+                <v-row dense>
+                    <v-col cols="12" md="3">
+                        <v-select
+                            v-model="customEndPointData.method"
+                            dense
+                            outlined
+                            hide-details
+                            :items="restApiMethods"
+                            item-value="value"
+                            item-text="name"
+                            label="Method"
+                            :disabled="!enabled"
+                            @change="onChangeCustomEndPointMethod">
+                        </v-select>
+                    </v-col>
+                    <v-col cols="12" md="9">
+                        <v-text-field
+                            v-model="customEndPointData.urlPattern"
+                            dense
+                            outlined
+                            hide-details
+                            label="URL pattern"
+                            :disabled="!enabled"
+                            @keydown.self.stop
+                            @change="onChangeCustomEndPointUrlPattern">
+                        </v-text-field>
+                    </v-col>
+                </v-row>
+                <v-textarea
+                    class="mt-2"
+                    v-model="customEndPointData.body"
                     dense
+                    outlined
                     hide-details
-                    :items="restApiMethods"
-                    item-value="value"
-                    item-text="name"
-                    label="Method"
-                    solo
-                    :disabled="!enabled"
-                    @change="onChangeCustomEndPointMethod">
-                    <template v-slot:selection="{ item }">
-                        <span class="body-2">{{item.name}}</span>
-                    </template>
-                </v-select>
-            </v-col>
-            <v-col
-                cols="12"
-                md="9">
-                <v-text-field
-                    class="body-2"
-                    v-model="customEndPointData.urlPattern"
-                    dense
-                    hide-details
-                    label="URL Pattern"
-                    solo
+                    row-height="1"
+                    auto-grow
+                    label="Request body"
                     :disabled="!enabled"
                     @keydown.self.stop
-                    @change="onChangeCustomEndPointUrlPattern">
+                    @change="onChangeCustomEndPointBody">
+                </v-textarea>
+            </div>
+
+            <div v-if="isLLMEndPoint" class="translation-config">
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>AI model</div>
+                <v-text-field
+                    v-model="llmConfig.model"
+                    dense
+                    outlined
+                    hide-details
+                    label="Model name"
+                    hint="For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat."
+                    persistent-hint
+                    :disabled="!enabled"
+                    @keydown.self.stop
+                    @change="onChangeLLMConfig">
                 </v-text-field>
-            </v-col>
-        </v-row>
-        
-        <v-textarea
-            class="mt-2"
-            v-model="customEndPointData.body"
-            solo
-            dense
-            hide-details
-            row-height="1"
-            auto-grow
-            label="Body"
-            :disabled="!enabled"
-            @keydown.self.stop
-            @change="onChangeCustomEndPointBody">
-        </v-textarea>
-    </v-card-text>
-    
-    <!-- LLM Configuration Panel -->
-    <v-card-text 
-        class="py-0 mt-4 mb-0"
-        v-if="isLLMEndPoint">
-        <v-card-subtitle class="pa-0 mb-2 font-weight-bold">🤖 LLM Configuration</v-card-subtitle>
-        
-        <v-text-field
-            class="body-2 mb-2"
-            v-model="llmConfig.model"
-            dense
-            hide-details
-            label="Model Name"
-            hint="e.g. qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash, deepseek-chat"
-            persistent-hint
-            solo
-            :disabled="!enabled"
-            @keydown.self.stop
-            @change="onChangeLLMConfig">
-        </v-text-field>
+                <v-text-field
+                    v-if="selectedDefaultEndPoint && selectedDefaultEndPoint.data.requiresApiKey || llmConfig.apiKey"
+                    class="mt-3"
+                    v-model="llmConfig.apiKey"
+                    dense
+                    outlined
+                    hide-details
+                    label="API key"
+                    type="password"
+                    :disabled="!enabled"
+                    @keydown.self.stop
+                    @change="onChangeLLMConfig">
+                </v-text-field>
+                <v-text-field
+                    v-if="endPointSelection === 'llmCustom'"
+                    class="mt-3"
+                    v-model="llmConfig.apiUrl"
+                    dense
+                    outlined
+                    hide-details
+                    label="API URL"
+                    hint="OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions."
+                    persistent-hint
+                    :disabled="!enabled"
+                    @keydown.self.stop
+                    @change="onChangeLLMConfig">
+                </v-text-field>
+                <p class="translation-help">Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.</p>
+            </div>
 
-        <v-text-field
-            class="body-2 mb-2"
-            v-if="selectedDefaultEndPoint && selectedDefaultEndPoint.data.requiresApiKey || llmConfig.apiKey"
-            v-model="llmConfig.apiKey"
-            dense
-            hide-details
-            label="API Key"
-            type="password"
-            solo
-            :disabled="!enabled"
-            @keydown.self.stop
-            @change="onChangeLLMConfig">
-        </v-text-field>
+            <v-expansion-panels flat class="translation-advanced">
+                <v-expansion-panel>
+                    <v-expansion-panel-header>
+                        <span class="translation-config__title"><v-icon small aria-hidden="true">mdi-tune</v-icon>Performance and batching</span>
+                    </v-expansion-panel-header>
+                    <v-expansion-panel-content>
+                        <v-text-field
+                            v-model="bulkTranslateChunkSize"
+                            dense
+                            outlined
+                            hide-details
+                            label="Chunk size"
+                            :disabled="!enabled"
+                            @keydown.self.stop
+                            @change="onChnageBulkTranslateChunkSize">
+                        </v-text-field>
+                        <p class="translation-help">
+                            Number of strings combined into one request. Higher values use fewer calls but longer requests.
+                            <strong v-if="recommendChunkSizeDesc" class="cheat-text-success">{{ recommendChunkSizeDesc }}</strong>
+                        </p>
+                        <p v-if="chunkSizeWarning.message" :class="chunkSizeWarning.class">{{ chunkSizeWarning.message }}</p>
 
-        <v-text-field
-            class="body-2 mb-2"
-            v-if="endPointSelection === 'llmCustom'"
-            v-model="llmConfig.apiUrl"
-            dense
-            hide-details
-            label="API URL (OpenAI-compatible endpoint)"
-            hint="e.g. http://localhost:11434/v1/chat/completions"
-            persistent-hint
-            solo
-            :disabled="!enabled"
-            @keydown.self.stop
-            @change="onChangeLLMConfig">
-        </v-text-field>
+                        <v-switch
+                            v-model="useBatchTranslation"
+                            label="Batch requests"
+                            :disabled="!enabled"
+                            dense
+                            hide-details
+                            class="mt-2"
+                            @change="onChangeBatchTranslation">
+                        </v-switch>
+                        <p class="translation-help">Combines several strings per request, so large databases need far fewer calls.</p>
+                        <p v-if="isJpToKrEndpoint" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>JP→KR endpoints keep the original request method.</p>
+                    </v-expansion-panel-content>
+                </v-expansion-panel>
+            </v-expansion-panels>
+        </section>
 
-        <v-card-text class="pa-0 mt-1 caption cheat-muted">
-            <strong>Recommended models:</strong> qwen3:8b, gemma3:12b (Ollama) · gpt-4o-mini (OpenAI) · gemini-2.0-flash (Google) · deepseek-chat (DeepSeek)
-        </v-card-text>
-    </v-card-text>
-    
-    
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">Bulk translate</v-card-subtitle>
-    <v-card-text class="py-0 mt-1">
-        <v-text-field
-            class="body-2"
-            v-model="bulkTranslateChunkSize"
-            dense
-            hide-details
-            label="Chunk size"
-            solo
-            :disabled="!enabled"
-            @keydown.self.stop
-            @change="onChnageBulkTranslateChunkSize">
-        </v-text-field>
-        <span class="caption cheat-muted">Number of items to combine into single API requests using delimiters.</span><br/>
-        <span class="caption cheat-muted">Higher values = fewer API calls but longer requests.</span><br/>
-        <span v-if="recommendChunkSizeDesc" class="caption font-weight-bold cheat-text-success">{{recommendChunkSizeDesc}}</span><br/>
-        <span v-if="chunkSizeWarning.message" :class="chunkSizeWarning.class">{{chunkSizeWarning.message}}</span>
+        <section v-show="tab === 'content'" class="translation-section" aria-label="Translation content">
+            <div class="translation-content-head">
+                <div>
+                    <h3 class="record-section-title">What to translate</h3>
+                    <p class="translation-help">Database records and full game text are translated in the same pass. Everything is selected by default.</p>
+                </div>
+                <span class="translation-count">{{ selectedTargetCount }} of {{ targetCount }} selected</span>
+            </div>
 
-        <v-switch
-            v-model="useBatchTranslation"
-            label="Use Batch Translation (Combine multiple texts per request)"
-            :disabled="!enabled"
-            dense
-            hide-details
-            class="mt-3"
-            @change="onChangeBatchTranslation">
-        </v-switch>
-        <span class="caption cheat-muted">
-            Batch mode combines multiple texts with delimiters, dramatically reducing API calls.<br/>
-            Example: 200 variables → 4-8 API calls instead of 200 individual calls.<br/>
-            <span v-if="isJpToKrEndpoint" class="cheat-text-warning font-weight-bold">
-                ⚠️ JP→KR endpoints use original method (batch mode disabled for compatibility)
-            </span>
-        </span>
-    </v-card-text>
+            <div class="translation-target-actions">
+                <v-btn x-small outlined :disabled="!enabled" @click="selectAllTargets">Select all</v-btn>
+                <v-btn x-small text :disabled="!enabled" @click="selectDatabaseTargets">Database only</v-btn>
+                <v-btn x-small text :disabled="!enabled" @click="clearAllTargets">None</v-btn>
+            </div>
 
-    
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">Targets</v-card-subtitle>
-    <v-card-text class="py-0">
-        <v-switch
-            class="mb-1 mt-4"
-            v-model="targets.items"
-            label="Translate Items"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        
-        <v-switch
-            class="my-1"
-            v-model="targets.weapons"
-            label="Translate Weapons"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        
-        <v-switch
-            class="my-1"
-            v-model="targets.armors"
-            label="Translate Armors"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        
-        <v-switch
-            class="mb-1 mt-4"
-            v-model="targets.variables"
-            label="Translate Variables"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        
-        <v-switch
-            v-model="targets.switches"
-            class="my-1"
-            label="Translate Switches"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        
-        <v-switch
-            v-model="targets.maps"
-            class="my-1"
-            label="Translate Maps"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
+            <div v-for="group in targetGroups" :key="group.id" class="translation-target-group">
+                <div class="translation-target-group__head">
+                    <v-icon small aria-hidden="true">{{ group.icon }}</v-icon>
+                    <strong>{{ group.title }}</strong>
+                    <span v-if="group.note" class="translation-help">{{ group.note }}</span>
+                </div>
+                <div class="translation-targets">
+                    <v-checkbox
+                        v-for="target in group.targets"
+                        :key="target.key"
+                        v-model="targets[target.key]"
+                        dense
+                        hide-details
+                        class="translation-target"
+                        :disabled="!enabled"
+                        @change="onChangeTargetsValue">
+                        <template v-slot:label>
+                            <span class="translation-target__label"><v-icon small aria-hidden="true">{{ target.icon }}</v-icon>{{ target.label }}</span>
+                        </template>
+                    </v-checkbox>
+                </div>
+            </div>
 
-        <v-divider class="my-2"></v-divider>
+            <p class="translation-help">Full game text scans every map and common event. The first run can take longer.</p>
+        </section>
 
-        <v-switch
-            v-model="targets.skills"
-            class="my-1"
-            label="Translate Skills"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-switch
-            v-model="targets.states"
-            class="my-1"
-            label="Translate States"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-switch
-            v-model="targets.classes"
-            class="my-1"
-            label="Translate Classes"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-switch
-            v-model="targets.enemies"
-            class="my-1"
-            label="Translate Enemies"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-divider class="my-2"></v-divider>
-        <span class="caption font-weight-bold cheat-text-primary">🌐 Full Game Translation</span>
-
-        <v-switch
-            v-model="targets.actors"
-            class="my-1"
-            label="Translate Actors (Names, Nicknames, Profiles)"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-switch
-            v-model="targets.system"
-            class="my-1"
-            label="Translate System Terms (Menus, Battle Messages, Parameters)"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-
-        <v-switch
-            v-model="targets.dialogues"
-            class="my-1"
-            label="Translate ALL Dialogues (Event Text, Choices, Common Events)"
-            :disabled="!enabled"
-            dense
-            hide-details
-            @click.self.stop
-            @change="onChangeTargetsValue">
-        </v-switch>
-        <span class="caption cheat-muted">
-            Scans ALL map files and extracts every dialogue, choice, scroll text,<br/>
-            battle event text, and common event text for translation.
-        </span>
-    </v-card-text>
-
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">In-Game Translation Status</v-card-subtitle>
-    <v-card-text class="py-0">
-        <v-row class="mt-1">
-            <v-col cols="12">
-                <v-chip small outlined :color="isDataPatched ? 'success' : 'secondary'" class="mr-2">
-                    <v-icon small left>{{isDataPatched ? 'mdi-check-circle' : 'mdi-close-circle'}}</v-icon>
-                    Game Data: {{isDataPatched ? 'Translated' : 'Original'}}
-                </v-chip>
-                <v-chip small outlined color="info">
-                    <v-icon small left>mdi-translate</v-icon>
-                    {{inGamePatchCount}} strings patched
-                </v-chip>
-            </v-col>
-        </v-row>
-        <v-btn
-            small
-            color="success"
-            class="mt-2"
-            @click="reapplyInGameTranslation"
-            :disabled="!enabled || bankStats.totalEntries === 0">
-            <v-icon small left>mdi-refresh</v-icon>
-            Re-apply Translation to Game Data
-        </v-btn>
-        <v-btn
-            small
-            color="warning"
-            class="mt-2 ml-2"
-            @click="revertInGameTranslation"
-            :disabled="!isDataPatched">
-            <v-icon small left>mdi-undo</v-icon>
-            Revert to Original
-        </v-btn>
-        <br/>
-        <span class="caption cheat-muted">
-            After running "Start Translation", the plugin automatically applies<br/>
-            translations to ALL in-game text (menus, dialogues, battles, shops).<br/>
-            Use "Re-apply" if the game reloads data. Use "Revert" to restore Japanese.
-        </span>
-    </v-card-text>
-
-    <v-card-subtitle class="pb-0 mt-4 font-weight-bold">Translation Bank</v-card-subtitle>
-    <v-card-text class="py-0">
-        <v-row>
-            <v-col cols="12" md="6">
-                <v-chip small outlined color="success" class="mr-2">
-                    <v-icon small left>mdi-database</v-icon>
-                    {{bankStats.totalEntries}} cached
-                </v-chip>
-                <v-chip small outlined color="info">
-                    <v-icon small left>mdi-clock</v-icon>
-                    {{bankStats.ageText}}
-                </v-chip>
-            </v-col>
-            <v-col cols="12" md="6">
+        <section v-show="tab === 'run'" class="translation-section" aria-label="Run translation">
+            <div class="translation-run">
+                <div class="translation-run__copy">
+                    <span class="translation-run__eyebrow">Translation pass</span>
+                    <h3>Translate selected content</h3>
+                    <p v-if="selectedTargetCount">{{ selectedTargetCount }} content types selected. Cached strings are reused automatically.</p>
+                    <p v-else class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>Choose at least one content type in Content.</p>
+                </div>
                 <v-btn
-                    small
-                    color="warning"
-                    @click="clearTranslationBank"
-                    :disabled="!enabled">
-                    <v-icon small left>mdi-delete</v-icon>
-                    Clear Bank
+                    color="success"
+                    large
+                    :disabled="!enabled || isTranslatingGlobals || !selectedTargetCount"
+                    :loading="isTranslatingGlobals"
+                    @click="startGlobalTranslation">
+                    <v-icon left>mdi-play</v-icon>Start translation
                 </v-btn>
-                <v-btn
-                    small
-                    color="info"
-                    class="ml-2"
-                    @click="exportTranslationBank"
-                    :disabled="!enabled">
-                    <v-icon small left>mdi-export</v-icon>
-                    Export
-                </v-btn>
-            </v-col>
-        </v-row>
-        <span class="caption cheat-muted">
-            Translation bank stores successful translations for instant reuse.<br/>
-            Cached translations load instantly without API calls.
-        </span>
+            </div>
 
-        <v-divider class="my-4"></v-divider>
-        <div class="d-flex align-center mt-2">
-            <v-btn
-                color="success"
-                class="flex-grow-1"
-                @click="startGlobalTranslation"
-                :disabled="!enabled || isTranslatingGlobals">
-                <v-icon left>mdi-translate</v-icon>
-                Start {{ isTranslatingGlobals ? 'Translating' : 'Translation' }}
-            </v-btn>
+            <div v-if="isTranslatingGlobals" class="translation-progress">
+                <v-progress-linear :value="globalTranslationProgress" height="8" rounded color="success"></v-progress-linear>
+                <div class="translation-progress__meta"><span>{{ globalTranslationText }}</span><strong>{{ Math.round(globalTranslationProgress) }}%</strong></div>
+            </div>
 
-            <v-chip
-                v-if="isTranslatingGlobals"
-                small
-                outlined
-                color="warning"
-                class="ml-3 px-3 py-4 font-weight-bold cheat-chip--tall">
-                <v-icon small left>mdi-translate</v-icon>
-                {{globalTranslationText}}... {{Math.round(globalTranslationProgress)}}%
-            </v-chip>
-        </div>
+            <div class="translation-cards">
+                <div class="translation-card">
+                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>In-game text</div>
+                    <div class="translation-chip-row">
+                        <v-chip small outlined :color="isDataPatched ? 'success' : 'secondary'">
+                            <v-icon small left>{{ isDataPatched ? 'mdi-check-circle' : 'mdi-close-circle' }}</v-icon>
+                            Game data: {{ isDataPatched ? 'Translated' : 'Original' }}
+                        </v-chip>
+                        <v-chip small outlined color="info">
+                            <v-icon small left>mdi-translate</v-icon>
+                            {{ inGamePatchCount }} strings patched
+                        </v-chip>
+                    </div>
+                    <p class="translation-help">Translations apply to menus, dialogue and battles automatically after a run.</p>
+                    <div class="translation-actions">
+                        <v-btn small color="success" :disabled="!enabled || bankStats.totalEntries === 0" @click="reapplyInGameTranslation">
+                            <v-icon small left>mdi-refresh</v-icon>Re-apply
+                        </v-btn>
+                        <v-btn small color="warning" :disabled="!isDataPatched" @click="revertInGameTranslation">
+                            <v-icon small left>mdi-undo</v-icon>Revert
+                        </v-btn>
+                    </div>
+                </div>
 
-        <v-btn
-            color="primary"
-            class="mt-2"
-            block
-            outlined
-            @click="testTranslationEndpoint"
-            :loading="isTestingTranslation">
-            <v-icon left>mdi-flask</v-icon>
-            Test Translation Connection
-        </v-btn>
-    </v-card-text>
+                <div class="translation-card">
+                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-database</v-icon>Translation bank</div>
+                    <div class="translation-chip-row">
+                        <v-chip small outlined color="success">
+                            <v-icon small left>mdi-database</v-icon>
+                            {{ bankStats.totalEntries }} cached
+                        </v-chip>
+                        <v-chip small outlined color="info">
+                            <v-icon small left>mdi-timer-sand</v-icon>
+                            {{ bankStats.ageText }}
+                        </v-chip>
+                    </div>
+                    <p class="translation-help">Cached strings load instantly and skip API calls.</p>
+                    <div class="translation-actions">
+                        <v-btn small color="info" :disabled="!enabled" @click="exportTranslationBank">
+                            <v-icon small left>mdi-export</v-icon>Export
+                        </v-btn>
+                        <v-btn small color="warning" :disabled="!enabled" @click="clearTranslationBank">
+                            <v-icon small left>mdi-delete</v-icon>Clear
+                        </v-btn>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
 </v-card>
-    `,
+  `,
 
   data() {
     return {
+      tab: "setup",
+      tabs: [
+        { value: "setup", label: "Setup" },
+        { value: "content", label: "Content" },
+        { value: "run", label: "Run" },
+      ],
+      targetGroups: [
+        {
+          id: "database",
+          title: "Database",
+          icon: "mdi-database",
+          note: "Names and descriptions used in menus and battle.",
+          targets: [
+            { key: "items", label: "Items", icon: "mdi-flask-empty-plus" },
+            { key: "weapons", label: "Weapons", icon: "mdi-sword" },
+            { key: "armors", label: "Armors", icon: "mdi-shield-plus" },
+            { key: "skills", label: "Skills", icon: "mdi-book-open-variant" },
+            { key: "states", label: "States", icon: "mdi-alert-circle" },
+            { key: "classes", label: "Classes", icon: "mdi-account-group" },
+            { key: "enemies", label: "Enemies", icon: "mdi-skull" },
+          ],
+        },
+        {
+          id: "world",
+          title: "World and systems",
+          icon: "mdi-map",
+          note: "Labels used by events, menus and map features.",
+          targets: [
+            { key: "variables", label: "Variables", icon: "mdi-variable" },
+            { key: "switches", label: "Switches", icon: "mdi-toggle-switch" },
+            { key: "maps", label: "Maps", icon: "mdi-map" },
+          ],
+        },
+        {
+          id: "full",
+          title: "Full game text",
+          icon: "mdi-message-text",
+          note: "Can take longer on the first run.",
+          targets: [
+            {
+              key: "actors",
+              label: "Actor names and profiles",
+              icon: "mdi-account",
+            },
+            { key: "system", label: "Menu and battle terms", icon: "mdi-cog" },
+            {
+              key: "dialogues",
+              label: "Dialogues, choices and events",
+              icon: "mdi-message-text",
+            },
+          ],
+        },
+      ],
       translatorStatusChangedTime: 0,
       translatorChecking: false,
       translatorRunning: false,
@@ -578,31 +475,60 @@ export default {
   },
 
   computed: {
-    translatorStatusMessage() {
-      if (this.translatorChecking) {
-        return "Checking translation server...";
-      }
-
-      if (this.translatorRunning) {
-        const serverName = this.selectedDefaultEndPoint
-          ? this.selectedDefaultEndPoint.name
-          : "Custom";
-        return `Translation server(${serverName}) is now running`;
-      }
-
-      return "WARN: Translator server is not running";
+    providerName() {
+      return this.selectedDefaultEndPoint
+        ? this.selectedDefaultEndPoint.name
+        : "Custom server";
     },
 
-    translatorStatusColor() {
+    translatorStatusTitle() {
+      if (!this.enabled) return "Translation disabled";
+      if (this.translatorChecking) return "Checking provider";
+      if (this.translatorRunning) return "Provider ready";
+      return "Provider offline";
+    },
+
+    translatorStatusDetail() {
+      if (!this.enabled) {
+        return "Turn on translation to choose a provider and start.";
+      }
       if (this.translatorChecking) {
-        return "cheat-text-warning";
+        return "Testing " + this.providerName + "…";
       }
-
       if (this.translatorRunning) {
-        return "cheat-text-success";
+        return this.providerName + " is reachable and ready to translate.";
       }
+      return (
+        "Start " +
+        this.providerName +
+        " before translating, then test the connection."
+      );
+    },
 
-      return "cheat-text-error";
+    translatorStatusIcon() {
+      if (!this.enabled) return "mdi-close-circle";
+      if (this.translatorChecking) return "mdi-timer-sand";
+      if (this.translatorRunning) return "mdi-check-circle";
+      return "mdi-alert-circle";
+    },
+
+    translatorStatusClass() {
+      if (!this.enabled) return { "is-offline": true };
+      if (this.translatorChecking) return { "is-checking": true };
+      if (this.translatorRunning) return { "is-ready": true };
+      return { "is-offline": true };
+    },
+
+    selectedTargetCount() {
+      const targets = this.targets || {};
+      return Object.keys(targets).filter((key) => targets[key]).length;
+    },
+
+    targetCount() {
+      return this.targetGroups.reduce(
+        (total, group) => total + group.targets.length,
+        0,
+      );
     },
 
     endPointList() {
@@ -642,6 +568,40 @@ export default {
 
     onChangeTargetsValue() {
       TRANSLATE_SETTINGS.setTargets(this.targets);
+    },
+
+    setTargetValue(key, value) {
+      if (Object.prototype.hasOwnProperty.call(this.targets, key)) {
+        this.targets[key] = value;
+      }
+    },
+
+    selectAllTargets() {
+      this.targetGroups.forEach((group) => {
+        group.targets.forEach((target) =>
+          this.setTargetValue(target.key, true),
+        );
+      });
+      this.onChangeTargetsValue();
+    },
+
+    selectDatabaseTargets() {
+      this.targetGroups.forEach((group) => {
+        const selected = group.id === "database";
+        group.targets.forEach((target) =>
+          this.setTargetValue(target.key, selected),
+        );
+      });
+      this.onChangeTargetsValue();
+    },
+
+    clearAllTargets() {
+      this.targetGroups.forEach((group) => {
+        group.targets.forEach((target) =>
+          this.setTargetValue(target.key, false),
+        );
+      });
+      this.onChangeTargetsValue();
     },
 
     async checkTranslatorAvailable() {
@@ -778,6 +738,7 @@ export default {
 
     async startGlobalTranslation() {
       if (!this.enabled) return;
+      this.tab = "run";
       console.log("Starting global pre-translation module");
       await TRANSLATOR.translateAllGlobals();
       this.updateBankStats();
