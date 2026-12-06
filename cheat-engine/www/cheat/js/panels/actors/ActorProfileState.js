@@ -11,6 +11,16 @@ import { readTraitRows } from "../../ui/TraitSummary.js";
  */
 
 var DEFAULT_PARAMS = ["MHP", "MMP", "ATK", "DEF", "MAT", "MDF", "AGI", "LUK"];
+var PARAM_ICONS = [
+  "mdi-heart",
+  "mdi-flask",
+  "mdi-sword",
+  "mdi-lock",
+  "mdi-auto-fix",
+  "mdi-star",
+  "mdi-run-fast",
+  "mdi-star",
+];
 var DEFAULT_EQUIP_TYPES = ["", "Weapon", "Shield", "Head", "Body", "Accessory"];
 
 function safeDataArray(globalName) {
@@ -293,6 +303,7 @@ function readAttributes(actor, values) {
         id: i,
         name: names[i] || "Param " + i,
         value: value,
+        icon: PARAM_ICONS[i] || "mdi-star",
       });
     }
   }

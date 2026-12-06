@@ -173,7 +173,7 @@ export default {
 
             </section>
             <section v-show="detailView === 'status'" aria-label="Actor status effects">
-            <h4 class="record-section-title">Active effects · {{ detail.activeStates.length }}</h4>
+            <h4 class="record-section-title"><v-icon small left aria-hidden="true">mdi-alert-circle</v-icon>Active effects · {{ detail.activeStates.length }}</h4>
             <div class="cheat-chip-row">
                 <v-chip
                     v-for="st in favoriteStates"
@@ -193,7 +193,10 @@ export default {
                         :items="allStates"
                         item-text="name"
                         item-value="id"
-                        outlined dense hide-details></v-select>
+                        outlined dense hide-details>
+                        <template v-slot:selection="{ item }"><game-asset kind="state" :record-id="item.id" :label="item.name" :size="18" :navigate="false"/><span class="ml-1">{{ item.name }}</span></template>
+                        <template v-slot:item="{ item }"><game-asset kind="state" :record-id="item.id" :label="item.name" :size="18" :navigate="false"/><span class="ml-1">{{ item.name }}</span></template>
+                    </v-select>
                 </v-col>
                 <v-col cols="12">
                     <v-btn x-small :disabled="!stateToAdd" @click="onAddState">Add</v-btn>

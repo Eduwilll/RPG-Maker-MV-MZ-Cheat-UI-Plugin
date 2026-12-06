@@ -1,5 +1,6 @@
 import CheatModal from "../cheat-engine/www/cheat/CheatModal.js";
 import MinimapOverlay from "../cheat-engine/www/cheat/components/MinimapOverlay.js";
+import TcgCardLayer from "../cheat-engine/www/cheat/components/TcgCardLayer.js";
 import { installBrowserFixture } from "./feature-mocks.js";
 import { installDemoWorld } from "./demo-world.js";
 import { initializeFeatureRuntime } from "../cheat-engine/www/cheat/js/runtime/FeatureRuntime.js";
@@ -65,7 +66,7 @@ if (window.axios)
 const app = new Vue({
   el: "#app",
   vuetify: new Vuetify({ theme: createVuetifyTheme() }),
-  components: { CheatModal, MinimapOverlay },
+  components: { CheatModal, MinimapOverlay, TcgCardLayer },
   data: {
     activeComponentName:
       scene === "title"
@@ -81,7 +82,7 @@ const app = new Vue({
     notice: "Demo data only. No game files are accessed.",
     reloadStatus: testing ? "Test mode" : "Checking live reload...",
   },
-  template: `<v-app class="preview-shell"><header class="preview-toolbar"><strong class="preview-brand">CHEAT UI LAB</strong><label>Panel <select v-model="activeComponentName" aria-label="Preview panel"><option v-for="panel in panels" :key="panel.value" :value="panel.value">{{panel.text}}</option></select></label><label>Scene <select :value="scene" aria-label="Preview scene" @change="setScene($event.target.value)"><option value="map">Exploration</option><option value="battle">Battle</option><option value="title">Title / no save</option></select></label><label>Engine <select v-model="engine" aria-label="Preview engine" @change="changeEngine"><option>MV</option><option>MZ</option></select></label><button @click="addDialogue">Add dialogue</button><button @click="reload">Reload demo</button><span class="preview-status">{{reloadStatus}}</span></header><main class="preview-stage"><canvas ref="backdrop" class="preview-backdrop" width="640" height="640" aria-label="Original preview village artwork"/><cheat-modal class="preview-modal" :key="scene" v-model="activeComponentName"/><minimap-overlay/><div class="preview-notice">{{notice}}</div><div v-if="errors.length" class="preview-errors" role="alert"><strong>Preview errors</strong><div v-for="(error,index) in errors" :key="index">{{error}}</div></div></main></v-app>`,
+  template: `<v-app class="preview-shell"><header class="preview-toolbar"><strong class="preview-brand">CHEAT UI LAB</strong><label>Panel <select v-model="activeComponentName" aria-label="Preview panel"><option v-for="panel in panels" :key="panel.value" :value="panel.value">{{panel.text}}</option></select></label><label>Scene <select :value="scene" aria-label="Preview scene" @change="setScene($event.target.value)"><option value="map">Exploration</option><option value="battle">Battle</option><option value="title">Title / no save</option></select></label><label>Engine <select v-model="engine" aria-label="Preview engine" @change="changeEngine"><option>MV</option><option>MZ</option></select></label><button @click="addDialogue">Add dialogue</button><button @click="reload">Reload demo</button><span class="preview-status">{{reloadStatus}}</span></header><main class="preview-stage"><canvas ref="backdrop" class="preview-backdrop" width="640" height="640" aria-label="Original preview village artwork"/><cheat-modal class="preview-modal" :key="scene" v-model="activeComponentName"/><tcg-card-layer/><minimap-overlay/><div class="preview-notice">{{notice}}</div><div v-if="errors.length" class="preview-errors" role="alert"><strong>Preview errors</strong><div v-for="(error,index) in errors" :key="index">{{error}}</div></div></main></v-app>`,
   watch: {
     activeComponentName() {
       const url = new URL(location.href);

@@ -77,6 +77,8 @@ export async function startSeparateWindow() {
       .default;
     const ConfirmDialog = (await import("../components/ConfirmDialog.js"))
       .default;
+    const TcgCardLayer = (await import("../components/TcgCardLayer.js"))
+      .default;
     const { GLOBAL_SHORTCUT } = await import("./shortcuts/GlobalShortcut.js");
     const { handleFeatureShortcut } = await import("./ui/FeatureShortcuts.js");
 
@@ -90,6 +92,7 @@ export async function startSeparateWindow() {
         CheatModal,
         AlertSnackbar,
         ConfirmDialog,
+        TcgCardLayer,
       },
       // The runtime belongs to the game window; resolve it lazily so the
       // first panel that mounts reads the opener's installed object.

@@ -8,6 +8,9 @@
 - [Fix] **Hold Ctrl While Moving**: Movement and other gameplay keys no longer cancel the boost. Ctrl pressed in a text field is ignored, and releasing Ctrl or leaving the game window restores the previous speed.
 - [Tweak] **Locks & Favorites Panel Removed**: The dedicated review panel is gone; existing locks and favorites keep working from the star and lock buttons.
 
+### Collectible Database Cards
+- [Feat] **Trading-Card Tooltips**: Items, weapons, armors, skills and classes now open a flippable trading-card style sheet. The front shows artwork, type, rarity when the record provides it, key stats, trait and effect chips with state/skill icons, quick facts and a short description; the back lists the full description, effects, traits, parameter growth, damage and trade data. Hover, focus or click to open, press Enter or click the card to flip, and press Escape to close. Cards clamp to the window and respect reduced motion.
+
 ### Documentation
 - [Docs] **README Rewrite**: Both English and Korean READMEs rewritten as concise landing pages with a compact 2×2 UI gallery, linking to the full documentation for features, installation, translation, and development.
 - [Docs] **Local, Offline and Private Guide**: New guide explaining what stays on the user's PC, when the plugin uses the network, translation privacy (local vs cloud engines), and reversible installation. Linked from the READMEs, docs sidebar, and Getting Started page.

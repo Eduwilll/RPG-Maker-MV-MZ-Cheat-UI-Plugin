@@ -36,6 +36,11 @@ test("actor Profile button opens a read-only character sheet", () => {
   assert.match(dialog, /kind="battler"/);
   assert.match(dialog, /kind="actorSprite"/);
   assert.match(dialog, /profile\.traits/);
+  assert.match(dialog, /attribute\.icon/);
+  assert.match(dialog, /traitIcon/);
+  assert.match(dialog, /mdi-heart/);
+  assert.match(panel, /v-slot:selection/);
+  assert.match(panel, /Add state/);
   assert.match(state, /export function readActorProfile/);
   assert.match(state, /equipSlots/);
   assert.match(state, /nextRequiredExp/);

@@ -4,6 +4,7 @@ import { GLOBAL_SHORTCUT } from "./js/shortcuts/GlobalShortcut.js";
 import { GeneralCheat } from "./js/cheats/GeneralCheat.js";
 import AlertSnackbar from "./components/AlertSnackbar.js";
 import ConfirmDialog from "./components/ConfirmDialog.js";
+import TcgCardLayer from "./components/TcgCardLayer.js";
 import WatcherOverlay from "./components/WatcherOverlay.js";
 import MinimapOverlay from "./components/MinimapOverlay.js";
 import { customizeRPGMakerFunctions } from "./init/customize_functions.js";
@@ -26,6 +27,7 @@ export default {
     CheatModal,
     AlertSnackbar,
     ConfirmDialog,
+    TcgCardLayer,
     WatcherOverlay,
     MinimapOverlay,
   },
@@ -43,6 +45,7 @@ export default {
     </v-fade-transition>
     <alert-snackbar></alert-snackbar>
     <confirm-dialog></confirm-dialog>
+    <tcg-card-layer></tcg-card-layer>
     <watcher-overlay :hide-while-modal="show"></watcher-overlay>
     <minimap-overlay></minimap-overlay>
 </div>`,

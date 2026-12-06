@@ -286,6 +286,31 @@ function traitGroup(code) {
   return { id: "other", label: "Other traits" };
 }
 
+function traitIcon(code, dataId) {
+  if ([13, 14, 32].indexOf(code) >= 0 && dataId > 0) {
+    return { kind: "state", id: dataId };
+  }
+  if ([35, 43, 44].indexOf(code) >= 0 && dataId > 0) {
+    return { kind: "skill", id: dataId };
+  }
+  if ([33, 34, 61].indexOf(code) >= 0) {
+    return { icon: "mdi-repeat" };
+  }
+  if ([51, 52, 53, 54, 55].indexOf(code) >= 0) {
+    return { icon: "mdi-sword-cross" };
+  }
+  if (code === 64) {
+    return { icon: "mdi-account-group" };
+  }
+  if (code === 63) {
+    return { icon: "mdi-skull" };
+  }
+  if (code === 62) {
+    return { icon: "mdi-star" };
+  }
+  return { dot: true };
+}
+
 /**
  * Collapse raw engine trait rows into display groups.
  * @param {Array<any>} traits
@@ -327,11 +352,17 @@ export function readTraitRows(traits) {
     var entry = entries[order[o]];
     var group = traitGroup(entry.code);
     if (!buckets[group.id]) {
-      buckets[group.id] = { id: group.id, label: group.label, items: [] };
+      buckets[group.id] = {
+        id: group.id,
+        label: group.label,
+        items: [],
+        itemIcons: [],
+      };
     }
     buckets[group.id].items.push(
       traitText(entry.code, entry.dataId, entry.value),
     );
+    buckets[group.id].itemIcons.push(traitIcon(entry.code, entry.dataId));
   }
 
   var groups = [];

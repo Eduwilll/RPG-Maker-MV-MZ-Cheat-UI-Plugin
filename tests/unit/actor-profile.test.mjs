@@ -201,6 +201,12 @@ test("actor profile groups plugin-extended traits from every trait source", () =
     assert.deepEqual(rows.xparams, ["Hit +5%"]);
     assert.deepEqual(rows.attackElements, ["Fire"]);
     assert.deepEqual(rows.attackStates, ["Poison 25%"]);
+    const attackStates = profile.traits.find(
+      (row) => row.id === "attackStates",
+    );
+    assert.deepEqual(attackStates.itemIcons, [{ kind: "state", id: 2 }]);
+    assert.equal(profile.attributes[0].icon, "mdi-heart");
+    assert.equal(profile.attributes[2].icon, "mdi-sword");
     assert.deepEqual(rows.weaponTypes, ["Sword"]);
     assert.deepEqual(rows.armorTypes, ["Light"]);
     assert.deepEqual(rows.partyAbilities, ["Encounter Half"]);

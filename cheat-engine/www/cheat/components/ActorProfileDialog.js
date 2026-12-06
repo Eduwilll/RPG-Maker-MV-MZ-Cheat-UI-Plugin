@@ -73,6 +73,12 @@ export default {
       var content = this.$el.querySelector('[role="dialog"]');
       if (content) content.setAttribute("aria-labelledby", this.titleId);
     },
+    traitIcon(row, index) {
+      if (row && Array.isArray(row.itemIcons) && row.itemIcons[index]) {
+        return row.itemIcons[index];
+      }
+      return { dot: true };
+    },
   },
   template: `
 <v-dialog :value="value" @input="$emit('input', $event)" max-width="820" scrollable>
@@ -119,7 +125,7 @@ export default {
             <h3 :id="titleId + '-vitals'" class="profile-sheet__section-title">Vitals &amp; progression</h3>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label">HP</span>
+              <span class="profile-sheet__vital-label" title="Hit points"><v-icon x-small aria-hidden="true">mdi-heart</v-icon><span class="profile-sheet__vital-code">HP</span></span>
               <div class="profile-sheet__meter" role="progressbar" aria-label="Hit points" aria-valuemin="0" :aria-valuemax="profile.mhp" :aria-valuenow="profile.hp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--hp" :style="{ width: hpPercent + '%' }"></span>
               </div>
@@ -127,7 +133,7 @@ export default {
             </div>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label">MP</span>
+              <span class="profile-sheet__vital-label" title="Magic points"><v-icon x-small aria-hidden="true">mdi-flask</v-icon><span class="profile-sheet__vital-code">MP</span></span>
               <div class="profile-sheet__meter" role="progressbar" aria-label="Magic points" aria-valuemin="0" :aria-valuemax="profile.mmp" :aria-valuenow="profile.mp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--mp" :style="{ width: mpPercent + '%' }"></span>
               </div>
@@ -135,7 +141,7 @@ export default {
             </div>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label">TP</span>
+              <span class="profile-sheet__vital-label" title="Tactical points"><v-icon x-small aria-hidden="true">mdi-star</v-icon><span class="profile-sheet__vital-code">TP</span></span>
               <div class="profile-sheet__meter" role="progressbar" aria-label="Tactical points" aria-valuemin="0" :aria-valuemax="profile.maxTp" :aria-valuenow="profile.tp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--tp" :style="{ width: tpPercent + '%' }"></span>
               </div>
@@ -160,6 +166,7 @@ export default {
             <h3 :id="titleId + '-attributes'" class="profile-sheet__section-title">Attributes</h3>
             <dl class="profile-sheet__stats">
               <div v-for="attribute in profile.attributes" :key="attribute.id" class="profile-sheet__stat">
+                <span class="profile-sheet__stat-icon" aria-hidden="true"><v-icon x-small>{{ attribute.icon }}</v-icon></span>
                 <dt>{{ attribute.name }}</dt>
                 <dd>{{ attribute.value }}</dd>
               </div>
@@ -214,7 +221,12 @@ export default {
           <div v-for="row in profile.traits" :key="row.id" class="profile-sheet__trait">
             <dt>{{ row.label }}</dt>
             <dd>
-              <span v-for="(item, index) in row.items" :key="index" class="profile-sheet__trait-item">{{ item }}</span>
+              <span v-for="(item, index) in row.items" :key="index" class="profile-sheet__trait-item">
+                <game-asset v-if="traitIcon(row, index).kind" :kind="traitIcon(row, index).kind" :record-id="traitIcon(row, index).id" :label="item" :size="14" :navigate="false" aria-hidden="true"/>
+                <v-icon v-else-if="traitIcon(row, index).icon" x-small aria-hidden="true">{{ traitIcon(row, index).icon }}</v-icon>
+                <span v-else class="profile-sheet__trait-dot" aria-hidden="true"></span>
+                <span>{{ item }}</span>
+              </span>
             </dd>
           </div>
         </dl>

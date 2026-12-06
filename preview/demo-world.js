@@ -43,6 +43,101 @@ export function installDemoWorld(game) {
     { code: 23, dataId: 0, value: 0.95 },
     { code: 64, dataId: 0, value: 1 },
   ];
+
+  // Richer database fixtures for the trading-card tooltips.
+  const growth = (start, end) =>
+    Array.from({ length: 99 }, (_, index) =>
+      Math.round(start + ((end - start) * index) / 98),
+    );
+  game.$dataSystem.elements = ["", "Fire", "Ice", "Thunder", "Earth"];
+  game.$dataSystem.skillTypes = ["", "Magic", "Special"];
+  game.$dataSystem.weaponTypes = ["", "Sword", "Dagger", "Axe", "Bow"];
+  game.$dataSystem.armorTypes = ["", "Light Armor", "Heavy Armor", "Robe"];
+  game.$dataSystem.equipTypes = [
+    "",
+    "Weapon",
+    "Shield",
+    "Head",
+    "Body",
+    "Accessory",
+  ];
+  game.$dataSkills[1] = {
+    id: 1,
+    name: "Ember Lance",
+    description:
+      "A focused lance of flame. Deals magical fire damage and may leave the target burning.",
+    iconIndex: 64,
+    stypeId: 1,
+    hitType: 2,
+    animationId: 1,
+    mpCost: 12,
+    tpCost: 0,
+    tpGain: 0,
+    occasion: 1,
+    scope: 1,
+    speed: 0,
+    successRate: 95,
+    repeats: 1,
+    damage: {
+      type: 2,
+      elementId: 1,
+      formula: "a.mat * 2 + 12",
+      variance: 10,
+      critical: true,
+      hitType: 2,
+    },
+    effects: [{ code: 21, dataId: 2, value1: 0.3, value2: 0 }],
+    traits: [],
+    note: "<Rarity: Rare><Description: A focused lance of flame.>",
+  };
+  game.$dataSkills[3] = {
+    id: 3,
+    name: "Lantern Sweep",
+    description:
+      "A wide physical sweep that pushes nearby foes back. Uses no MP.",
+    iconIndex: 76,
+    stypeId: 2,
+    hitType: 1,
+    animationId: 1,
+    mpCost: 0,
+    tpCost: 10,
+    tpGain: 0,
+    occasion: 1,
+    scope: 2,
+    speed: 4,
+    successRate: 100,
+    repeats: 1,
+    damage: {
+      type: 1,
+      elementId: 0,
+      formula: "a.atk * 1.4",
+      variance: 5,
+      critical: false,
+      hitType: 1,
+    },
+    effects: [{ code: 21, dataId: 2, value1: 0.25, value2: 0 }],
+    traits: [{ code: 32, dataId: 2, value: 0.2 }],
+    note: "<Rarity: Uncommon>",
+  };
+  game.$dataClasses[1] = Object.assign({}, game.$dataClasses[1], {
+    params: [
+      growth(180, 900),
+      growth(60, 400),
+      growth(14, 120),
+      growth(12, 96),
+      growth(10, 80),
+      growth(10, 82),
+      growth(11, 88),
+      growth(10, 70),
+    ],
+    expParams: [30, 20, 30, 30],
+    learnings: [
+      { level: 1, skillId: 1 },
+      { level: 2, skillId: 2 },
+      { level: 5, skillId: 3 },
+    ],
+    note: "<Description: A front-line wayfarer who protects the village with blade and lantern.><Rarity: Uncommon>",
+  });
   const actor = game.Game_Actor.prototype;
   Object.assign(actor, {
     faceName() {
@@ -141,6 +236,8 @@ export function installDemoWorld(game) {
     },
   });
   game.$gameParty.leader = () => game.$gameParty.members()[0] || null;
+  game.$gameActors.actor(1)._states = [2];
+  game.$gameActors.actor(2)._states = [1];
   game.$dataSkills[2] = Object.assign({}, game.$dataSkills[1], {
     id: 2,
     name: "Mending Light",
@@ -166,9 +263,17 @@ export function installDemoWorld(game) {
       price: 80,
       iconIndex: 1,
       itypeId: 1,
+      occasion: 0,
+      scope: 7,
+      hitType: 0,
+      animationId: 1,
+      successRate: 100,
+      repeats: 1,
+      tpGain: 0,
       effects: [{ code: 11, dataId: 0, value1: 0.4, value2: 0 }],
       params: [],
       traits: [],
+      note: "<Rarity: Uncommon>",
     },
     {
       id: 2,
@@ -177,9 +282,17 @@ export function installDemoWorld(game) {
       price: 240,
       iconIndex: 2,
       itypeId: 1,
+      occasion: 0,
+      scope: 7,
+      hitType: 0,
+      animationId: 1,
+      successRate: 100,
+      repeats: 1,
+      tpGain: 0,
       effects: [{ code: 12, dataId: 0, value1: 0, value2: 30 }],
       params: [],
       traits: [],
+      note: "<Rarity: Epic>",
     },
     {
       id: 3,
@@ -202,6 +315,7 @@ export function installDemoWorld(game) {
       effects: [],
       params: [],
       traits: [],
+      note: "<Rarity: Legendary>",
     },
   ];
   game.$dataWeapons = [
@@ -214,9 +328,14 @@ export function installDemoWorld(game) {
       price: 400,
       wtypeId: 1,
       etypeId: 1,
+      animationId: 1,
       params: [0, 0, 14, 0, 0, 0, 2, 0],
-      traits: [],
+      traits: [
+        { code: 31, dataId: 4, value: 1 },
+        { code: 22, dataId: 2, value: 0.08 },
+      ],
       effects: [],
+      note: "<Rarity: Rare>",
     },
   ];
   game.$dataArmors = [
@@ -229,9 +348,11 @@ export function installDemoWorld(game) {
       price: 320,
       atypeId: 1,
       etypeId: 2,
+      animationId: 1,
       params: [40, 0, 0, 8, 0, 3, 0, 0],
-      traits: [],
+      traits: [{ code: 11, dataId: 2, value: 0.5 }],
       effects: [],
+      note: "<Rarity: Uncommon>",
     },
   ];
   game.DataManager.isItem = (row) => !!row && !!row.itypeId;

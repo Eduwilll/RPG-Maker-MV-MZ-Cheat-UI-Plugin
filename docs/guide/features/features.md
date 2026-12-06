@@ -53,11 +53,29 @@ game record, not an unapplied editor draft, so apply changes before opening it
 when you want to review them. Close it with **Escape**, the close control or the
 footer button, then continue editing.
 
-## Detailed cards
+## Collectible database cards
 
-Hover, focus, or click database names in the supported item, actor, and editor
-views. Bounded cards show applicable stats, effects, traits, costs/rewards, and
-prices. Descriptions and formulas are displayed as text, never executable HTML.
+Hover, focus, or click names for **items, weapons, armors, skills, and classes**
+in the item tables, actor skill picker, and database editor. Each one opens a
+trading-card style sheet instead of a plain popover:
+
+- The **front** shows the icon or class emblem, name, type, a rarity ribbon when
+  the record carries rarity metadata, the most useful stats, a short
+  description, trait and effect chips with their state/skill icons, and a
+  quick-facts grid (scope, occasion, hit type, speed, success, repeat, TP gain,
+  sell value, animation, and class progression).
+- The **back** holds the full description plus the applicable sections: use and
+  restrictions, parameter curves, effects, traits, damage formula, price, and
+  learnable skills for classes.
+- **Click** the card, press **Enter**, or use the **Show details / Show front**
+  button to flip it. **Escape** closes the card and returns focus to the name.
+  Hovering keeps a card open; clicking or focusing pins it until you close it.
+
+Cards stay inside the viewport at any window size, never cover the whole screen,
+and respect reduced-motion preferences. Only documented RPG Maker fields are
+shown; missing data is omitted rather than invented. Descriptions and formulas
+are displayed as text, never executable HTML. Actor, enemy, and state tooltips
+keep their compact popovers.
 
 ## Utilities
 
