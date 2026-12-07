@@ -1,12 +1,12 @@
 # Changelog
 
-## v1.12.0 - Latest
+## v1.13.0 - Latest
 
-### Utilities and Speed
-- [Feat] **Utilities Panel**: Replaces Locks & Favorites with picture erase (map and battle), screen-effect clearing, audio channel stops and a one-shot game timer. The star and lock buttons on value rows still manage locks and favorites.
-- [Feat] **Hold Ctrl Speed Boost**: Hold left Ctrl for about 200 ms to play at 2x, or at the current rate when it is already faster. Releasing restores the previous speed and scene scope. Other keys keep working while boosted, and a quick Ctrl shortcut that finishes before the delay does not trigger it. A General toggle turns the gesture off; the setting persists in `cheat-settings/hold-speed-boost.json`.
-- [Fix] **Hold Ctrl While Moving**: Movement and other gameplay keys no longer cancel the boost. Ctrl pressed in a text field is ignored, and releasing Ctrl or leaving the game window restores the previous speed.
-- [Tweak] **Locks & Favorites Panel Removed**: The dedicated review panel is gone; existing locks and favorites keep working from the star and lock buttons.
+### Collectible Database Cards
+- [Feat] **Trading-Card Tooltips**: Items, weapons, armors, skills and classes open a flippable trading-card style sheet. The front shows artwork, type, rarity when the record provides it, key stats, trait and effect chips with state/skill icons, quick facts and a short description; the back lists the full description, effects, traits, parameter growth, damage and trade data. Hover, focus or click to open, press Enter or click the card to flip, and press Escape to close. Cards clamp to the window and respect reduced motion.
+- [Feat] **Accessory Cards**: Accessories now use their own card accent and category instead of the generic armor treatment.
+- [Feat] **Inventory Type Filters**: Items, weapons and armors can be filtered by their native database type. Armor also has a dedicated Accessories filter.
+- [Feat] **Actor Profile Icons**: Character sheets show icons for vitals, attributes and trait entries, and the Status tab shows state icons in active effects and the Add State picker.
 
 ### Translation
 - [Feat] **LibreTranslate Migration**: Replaces the abandoned Lingva/Google Translate backend with LibreTranslate. The plugin now ships with LibreTranslate presets (public API + 3-node local Docker cluster), a server-fetched output-language list, and an API key field for the public service.
@@ -16,11 +16,22 @@
 - [Fix] **Lingva 500/403 Errors**: The old Lingva scraper no longer works (Google blocks the `/m` endpoint). LibreTranslate uses a stable JSON API that works reliably.
 - [Migration] **Automatic Settings Migration**: Existing Lingva endpoint selections and the chosen output language are converted to LibreTranslate equivalents on first load.
 
-### Collectible Database Cards
-- [Feat] **Trading-Card Tooltips**: Items, weapons, armors, skills and classes now open a flippable trading-card style sheet. The front shows artwork, type, rarity when the record provides it, key stats, trait and effect chips with state/skill icons, quick facts and a short description; the back lists the full description, effects, traits, parameter growth, damage and trade data. Hover, focus or click to open, press Enter or click the card to flip, and press Escape to close. Cards clamp to the window and respect reduced motion.
-
 ### Startup
 - [Fix] **MZ First Launch**: MZ injects the bootstrap before `js/main.js` has loaded `rmmz_core.js`/`rmmz_managers.js`, so mounting immediately aborted component setup on `TouchInput` and the hotkey only worked after a reload. The overlay now waits for the engine globals (and MZ's deferred plugin scripts) before mounting; MV keeps its existing load order.
+
+### Packaging
+- [Tweak] **Offline Source Edition**: The Offline package now ships the complete unbundled plugin with panels, components, vendored libraries, themes, icons and fonts. It runs directly from local source files and needs no bundle or network. Online remains the compact verified bundle with a shared dependency cache.
+
+### Documentation
+- [Docs] **Development Quick Start**: README and the development guide list the install, preview, test and bundle commands, plus dev-sync commands for linking the cheat directly into a game.
+
+## v1.12.0
+
+### Utilities and Speed
+- [Feat] **Utilities Panel**: Replaces Locks & Favorites with picture erase (map and battle), screen-effect clearing, audio channel stops and a one-shot game timer. The star and lock buttons on value rows still manage locks and favorites.
+- [Feat] **Hold Ctrl Speed Boost**: Hold left Ctrl for about 200 ms to play at 2x, or at the current rate when it is already faster. Releasing restores the previous speed and scene scope. Other keys keep working while boosted, and a quick Ctrl shortcut that finishes before the delay does not trigger it. A General toggle turns the gesture off; the setting persists in `cheat-settings/hold-speed-boost.json`.
+- [Fix] **Hold Ctrl While Moving**: Movement and other gameplay keys no longer cancel the boost. Ctrl pressed in a text field is ignored, and releasing Ctrl or leaving the game window restores the previous speed.
+- [Tweak] **Locks & Favorites Panel Removed**: The dedicated review panel is gone; existing locks and favorites keep working from the star and lock buttons.
 
 ### Documentation
 - [Docs] **README Rewrite**: Both English and Korean READMEs rewritten as concise landing pages with a compact 2×2 UI gallery, linking to the full documentation for features, installation, translation, and development.

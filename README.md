@@ -83,10 +83,13 @@ games. Manual steps are in the [install guides](https://eduwilll.github.io/RPG-M
 
 - Live editors for gold, stats, items, actors, enemies, troops, skills, classes,
   switches and variables.
+- Trading-card style tooltips with flippable fronts and detailed backs, plus
+  native type filters for items, weapons and armors.
+- Actor and enemy profile sheets with artwork, icons, stats, traits and states.
 - Interactive map, minimap, teleport and saved locations.
 - Message Log with speaker portraits, search and export.
 - Utilities for pictures, screen effects, audio channels and the game timer.
-- Optional translation with local or cloud engines and a local translation bank.
+- Optional LibreTranslate, Ollama or ezTrans translation with a local bank.
 
 [Full feature reference →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)
 
