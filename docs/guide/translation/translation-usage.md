@@ -7,8 +7,8 @@ The Cheat UI can translate game data (Items, Variables, Switches, Maps) in real-
 ## Before you begin
 
 1.  Pick an engine in the **Settings** or **Translate** tab (see the [Engines Guide](/guide/translation/translation-engines) for more details).
-2.  If using a local engine (Lingva Docker, Ollama, ezTrans), ensure the background server is running.
-3.  Check your target language (Target default is **English**).
+2.  If using a local engine (LibreTranslate Docker, Ollama, ezTrans), ensure the background server is running.
+3.  For LibreTranslate, choose the **Output language** under Setup (default is **English**). Local nodes list only the languages installed with `LT_LOAD_ONLY`.
 
 ---
 
@@ -23,7 +23,7 @@ The Batch Translation feature is the fastest way to translate entire sections of
 5.  Wait for the process to complete — you will see a **Metrics Report** in the JS console with throughput and latency data.
 
 > [!TIP]
-> Use the **Lingva Docker Cluster** for the best balance of speed and reliability during batch operations.
+> Use the **LibreTranslate Docker Cluster** for the best balance of speed and reliability during batch operations.
 
 ---
 
@@ -42,6 +42,7 @@ To save performance and avoid repeat API calls, the plugin uses a **Translation 
 
 - All successful translations are saved to `www/cheat-settings/translation-bank.json` (MV) or `cheat-settings/translation-bank.json` (MZ).
 - If the plugin sees the same Japanese text again, it will pull the translation instantly from the bank instead of making a new request.
+- LibreTranslate entries are stored per output language, so switching from English to Spanish does not reuse the English text. Switching back restores the earlier language's cached entries.
 - You can share your `translation-bank.json` with other players to help them skip the translation wait!
 
 ---
@@ -49,10 +50,10 @@ To save performance and avoid repeat API calls, the plugin uses a **Translation 
 ## Performance Tips
 
 ### Use Batches
-The engine is optimized to batch up to 80 strings into a single HTTP request. This increases throughput from ~1 string/sec to ~160 strings/sec.
+The engine combines multiple strings into one HTTP request. Local LibreTranslate nodes batch up to 60 strings per request, which greatly reduces overhead on large databases.
 
 ### Use Local Nodes
-If you are translating a large game (10,000+ strings), a local **Lingva Docker Cluster** is highly recommended. It bypasses all rate limits and performs the task in minutes instead of hours.
+If you are translating a large game (10,000+ strings), a local **LibreTranslate Docker Cluster** is highly recommended. It avoids public rate limits and performs the task in minutes instead of hours.
 
 ### Check the Console
 Press **F12** to see the **TRANSLATION METRICS REPORT**. This shows:

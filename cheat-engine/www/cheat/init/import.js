@@ -200,11 +200,20 @@ function installCheatBootWatchdog(delayMs) {
   try {
     setTimeout(function () {
       var status = getCheatBootStatus();
-      if (status && !status.started && !status.warned) {
-        showCheatBootWarning(
-          status.error || "setup.js did not report a successful start",
-        );
+      if (!status || status.started || status.warned) {
+        return;
       }
+
+      // MZ injects the cheat before its engine scripts have loaded. setup.js
+      // reports this phase while it waits, so a slow game is not a failure.
+      if (status.phase === "waiting-for-engine") {
+        installCheatBootWatchdog(30000);
+        return;
+      }
+
+      showCheatBootWarning(
+        status.error || "setup.js did not report a successful start",
+      );
     }, delayMs || 12000);
   } catch (e) {
     // ignore

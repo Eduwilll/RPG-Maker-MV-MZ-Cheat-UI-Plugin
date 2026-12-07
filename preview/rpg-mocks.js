@@ -210,20 +210,36 @@ window.SceneManager = {
 };
 
 // Speed and message cheats patch these prototypes during overlay startup.
+window.Window_Base = class {
+  drawText() {}
+  drawTextEx() {}
+  drawItemName() {}
+};
 window.Window_Message = class {
+  startMessage() {}
   updateShowFast() {}
   updateInput() {
     return false;
   }
 };
 window.Window_ScrollText = class {
+  startMessage() {}
   scrollSpeed() {
     return 2;
   }
 };
 window.Window_BattleLog = class {
+  addText() {}
   messageSpeed() {
     return 1;
+  }
+};
+window.Window_ChoiceList = class {
+  makeCommandList() {}
+};
+window.Game_Enemy = class {
+  name() {
+    return "Enemy";
   }
 };
 
@@ -240,7 +256,16 @@ window.DataManager = {
   },
 };
 
-window.TouchInput = { x: 0, y: 0 };
+window.TouchInput = {
+  x: 0,
+  y: 0,
+  _events: { wheelX: 0, wheelY: 0 },
+  _newState: { wheelX: 0, wheelY: 0 },
+  _onWheel() {},
+  _onMouseDown() {},
+  _onLeftButtonDown() {},
+  _onRightButtonDown() {},
+};
 window.SoundManager = { playEscape: () => {}, playOk: () => {} };
 window.ImageManager = {
   loadCharacter: () => ({ addLoadListener: (f) => f() }),

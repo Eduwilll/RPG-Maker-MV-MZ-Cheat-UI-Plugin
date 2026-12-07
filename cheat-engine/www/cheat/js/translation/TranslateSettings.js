@@ -2,10 +2,13 @@
 
 import { KeyValueStorage } from "../storage/KeyValueStorage.js";
 import { getGameRootDir } from "../runtime/RuntimeEnv.js";
+import { DEFAULT_END_POINTS } from "./TranslationConfig.js";
+import { normalizeLibreLanguageCode } from "./LibreLanguages.js";
 import {
-  DEFAULT_END_POINTS,
-  END_POINT_URL_PATTERN_TEXT_SYMBOL,
-} from "./TranslationConfig.js";
+  createDefaultTranslateSettings,
+  getLibreCacheScope,
+  migrateTranslateSettings,
+} from "./TranslateSettingsData.js";
 
 export class TranslateSettings {
   constructor() {
@@ -22,60 +25,11 @@ export class TranslateSettings {
     const json = this.kvStorage.getItem("data");
 
     if (!json) {
-      this.data = {
-        enabled: false,
-        endPointSelection: "lingva",
-        customEndPointData: {
-          method: "get",
-          urlPattern: `http://localhost:5000/translate?text=${END_POINT_URL_PATTERN_TEXT_SYMBOL}`,
-          body: "",
-        },
-        targets: {
-          items: true,
-          weapons: true,
-          armors: true,
-          skills: true,
-          states: true,
-          classes: true,
-          enemies: true,
-          variables: true,
-          switches: true,
-          maps: true,
-          actors: true,
-          system: true,
-          dialogues: true,
-        },
-        bulkTranslateChunkSize: 10,
-        llmConfig: {
-          apiKey: "",
-          model: "",
-          apiUrl: "",
-          systemPrompt: "",
-        },
-      };
+      this.data = createDefaultTranslateSettings();
       return;
     }
 
-    this.data = JSON.parse(json);
-
-    if (this.data.targets) {
-      if (this.data.targets.actors === undefined)
-        this.data.targets.actors = true;
-      if (this.data.targets.system === undefined)
-        this.data.targets.system = true;
-      if (this.data.targets.dialogues === undefined) {
-        this.data.targets.dialogues = true;
-      }
-    }
-
-    if (!this.data.llmConfig) {
-      this.data.llmConfig = {
-        apiKey: "",
-        model: "",
-        apiUrl: "",
-        systemPrompt: "",
-      };
-    }
+    this.data = migrateTranslateSettings(JSON.parse(json));
   }
 
   __writeSettings() {
@@ -88,6 +42,14 @@ export class TranslateSettings {
     }
 
     const epData = DEFAULT_END_POINTS[this.getEndPointSelection()].data;
+
+    if (epData.isLibreTranslate) {
+      return {
+        ...epData,
+        targetLang: this.getLibreTargetLang(),
+        apiKey: this.getLibreApiKey(),
+      };
+    }
 
     if (epData.isLLM) {
       const llm = this.getLLMConfig();
@@ -118,6 +80,40 @@ export class TranslateSettings {
   setEndPointSelection(endPointId) {
     this.data.endPointSelection = endPointId;
     this.__writeSettings();
+  }
+
+  getLibreTargetLang() {
+    return normalizeLibreLanguageCode(this.data.libreTargetLang);
+  }
+
+  setLibreTargetLang(targetLang) {
+    const normalized = normalizeLibreLanguageCode(targetLang);
+    this.data.libreTargetLang = normalized;
+    this.__writeSettings();
+    return normalized;
+  }
+
+  getLibreApiKey() {
+    return typeof this.data.libreApiKey === "string"
+      ? this.data.libreApiKey
+      : "";
+  }
+
+  setLibreApiKey(apiKey) {
+    const normalized = typeof apiKey === "string" ? apiKey.trim() : "";
+    this.data.libreApiKey = normalized;
+    this.__writeSettings();
+    return normalized;
+  }
+
+  getTranslationCacheScope() {
+    const epData = this.getEndPointData();
+
+    if (!epData || !epData.isLibreTranslate) {
+      return "";
+    }
+
+    return getLibreCacheScope(epData.targetLang);
   }
 
   getCustomEndPointData() {

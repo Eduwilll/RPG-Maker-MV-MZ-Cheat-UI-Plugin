@@ -23,6 +23,37 @@ export function customizeRPGMakerFunctions(mainComponent) {
     /** @type {any} */ (TouchInput)
   );
 
+  function isInsideCheatModal(event) {
+    if (!mainComponent.show) return false;
+
+    const modal = document.querySelector("#cheat-modal");
+    if (!modal) return false;
+
+    const bcr = modal.getBoundingClientRect();
+    return (
+      bcr.left <= event.clientX &&
+      event.clientX <= bcr.left + bcr.width &&
+      bcr.top <= event.clientY &&
+      event.clientY <= bcr.top + bcr.height
+    );
+  }
+
+  // Wrap the button handlers instead of _onMouseDown. TouchInput binds its
+  // document listeners with .bind(this) during initialize(); replacing
+  // _onMouseDown after that point would not affect the already-bound listener.
+  // These handlers are looked up dynamically, so the guard works either way.
+  const TouchInput_onLeftButtonDown = touchInput._onLeftButtonDown;
+  touchInput._onLeftButtonDown = function (event) {
+    if (isInsideCheatModal(event)) return;
+    TouchInput_onLeftButtonDown.call(this, event);
+  };
+
+  const TouchInput_onRightButtonDown = touchInput._onRightButtonDown;
+  touchInput._onRightButtonDown = function (event) {
+    if (isInsideCheatModal(event)) return;
+    TouchInput_onRightButtonDown.call(this, event);
+  };
+
   if (isMvProject()) {
     // WARN: directly changing engine code can be dangerous
     // remove preventDefault
@@ -30,26 +61,6 @@ export function customizeRPGMakerFunctions(mainComponent) {
       const wheelEvent = /** @type {WheelEvent} */ (event);
       this._events.wheelX += wheelEvent.deltaX;
       this._events.wheelY += wheelEvent.deltaY;
-    };
-
-    // ignore click event when cheat modal shown and click inside cheat modal
-    const TouchInput_onMouseDown = touchInput._onMouseDown;
-    touchInput._onMouseDown = function (event) {
-      if (mainComponent.show) {
-        const bcr = document
-          .querySelector("#cheat-modal")
-          .getBoundingClientRect();
-        if (
-          bcr.left <= event.clientX &&
-          event.clientX <= bcr.left + bcr.width &&
-          bcr.top <= event.clientY &&
-          event.clientY <= bcr.top + bcr.height
-        ) {
-          return;
-        }
-      }
-
-      TouchInput_onMouseDown.call(this, event);
     };
   } else {
     // MZ Settings
@@ -59,26 +70,6 @@ export function customizeRPGMakerFunctions(mainComponent) {
       const wheelEvent = /** @type {WheelEvent} */ (event);
       this._newState.wheelX += wheelEvent.deltaX;
       this._newState.wheelY += wheelEvent.deltaY;
-    };
-
-    // ignore click event when cheat modal shown and click inside cheat modal
-    const TouchInput_onMouseDown = touchInput._onMouseDown;
-    touchInput._onMouseDown = function (event) {
-      if (mainComponent.show) {
-        const bcr = document
-          .querySelector("#cheat-modal")
-          .getBoundingClientRect();
-        if (
-          bcr.left <= event.clientX &&
-          event.clientX <= bcr.left + bcr.width &&
-          bcr.top <= event.clientY &&
-          event.clientY <= bcr.top + bcr.height
-        ) {
-          return;
-        }
-      }
-
-      TouchInput_onMouseDown.call(this, event);
     };
   }
 

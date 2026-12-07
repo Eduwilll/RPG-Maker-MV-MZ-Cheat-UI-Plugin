@@ -527,7 +527,7 @@ The translation system can batch-translate and cache multiple categories of game
 | Capability | Details |
 | --- | --- |
 | Supported targets | Items, weapons, armors, actors, maps, system terms, variables, switches, and dialogue-related text |
-| Backends | Lingva, local Lingva nodes, Ollama, OpenAI-compatible APIs, and Gemini-style endpoints |
+| Backends | LibreTranslate, local LibreTranslate nodes, Ollama, OpenAI-compatible APIs, and Gemini-style endpoints |
 | Cache behavior | Translations are stored locally so repeated strings do not need to be fetched again |
 | Runtime application | Cached results are applied to game data and text rendering hooks during gameplay |
 

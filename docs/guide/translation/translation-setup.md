@@ -43,23 +43,44 @@ You must have **ezTrans XP** installed on your Windows machine. It is a commerci
 
 ---
 
-## 🐳 Lingva Setup (Auto-detect → EN/Others)
+## 🐳 LibreTranslate Setup (Any Output Language)
 
-Lingva is an open-source front-end for Google Translate. For bulk translations, you should always run it locally via Docker.
+LibreTranslate is a self-hosted machine translation API. It supports the languages you install; choose one under **Output language** in the translation Setup tab. English is the default. For bulk translations, run it locally via Docker.
 
 ### Running a Cluster (Recommended)
-This repository includes a `docker-compose.yml` that runs a 3-node balanced cluster for extreme performance (~160 strings/sec).
+This repository includes a `docker-compose.yml` that runs a 3-node balanced cluster on ports 5000, 5001 and 5002.
 
 1.  Install [Docker Desktop](https://www.docker.com/).
 2.  Open your terminal in the plugin root directory.
-3.  **Run**: `docker-compose up -d`
-4.  Cheat UI will now be able to use ports 3000, 3001, and 3002.
+3.  **Run**: `docker compose up -d`
+4.  Wait for the first model download. English and Japanese are installed by default.
+5.  In Cheat UI, select **Local LibreTranslate Docker** and choose the output language.
+
+### Adding Languages
+All three nodes must load the same languages so the plugin can balance requests across ports. Set the list once in a `.env` file:
+
+1.  Copy `.env.example` to `.env`.
+2.  Set the codes you want, keeping `en` so non-English pairs can pivot through English:
+    ```ini
+    LT_LOAD_ONLY=en,ja,es,fr,de
+    ```
+3.  Recreate the cluster so the new models download:
+    ```bash
+    docker compose up -d
+    ```
+
+You can also edit the `LT_LOAD_ONLY` default directly in `docker-compose.yml`. Any code accepted by the server's `/languages` endpoint works, such as `ko`, `ru`, `it` or `pt`. The output-language list in Cheat UI reads the installed languages from the server, so only languages that are actually available appear.
+
+Adding languages increases startup time, memory use on every node, and disk usage: each of the three nodes keeps its own copy of every model. Without a `.env` file, the cluster loads `en,ja`.
 
 ### Running a Single Instance
 If you just want a simple local node:
 ```bash
-docker run -d -p 3000:3000 thedaviddelta/lingva-translate
+docker run -d -p 5000:5000 -e LT_LOAD_ONLY=en,ja -e LT_UPDATE_MODELS=true libretranslate/libretranslate
 ```
+
+### Public API
+The public `libretranslate.com` service requires a free API key from [portal.libretranslate.com](https://portal.libretranslate.com). Select a **LibreTranslate Public API** preset and paste the key into the **API key** field.
 
 ---
 

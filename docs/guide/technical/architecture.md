@@ -182,9 +182,9 @@ Main modules:
 - `TranslateHelper.js`: translator orchestration, batching flow, and extraction entry points.
 - `translation/TranslationConfig.js`: endpoint definitions and chunking limits.
 - `translation/TranslationBank.js`: cached translation storage and translation metrics.
-- `translation/TranslationBatching.js`: chunk sizing, batch splitting, recursive fallback, and Lingva batch concurrency.
+- `translation/TranslationBatching.js`: chunk sizing, batch splitting, recursive fallback, and batched-endpoint concurrency.
 - `translation/TranslationBasicRequest.js`: shared request helper for simple GET/POST translation endpoints.
-- `translation/TranslationLingvaRequest.js`: shared request helper for Lingva and Lingva-style fallback handling.
+- `translation/TranslationLibreRequest.js`: shared request helper for LibreTranslate, API-key handling, and local node round-robin.
 - `translation/TranslationLlmRequest.js`: shared request helper for OpenAI-compatible and local LLM translation endpoints.
 - `translation/TranslationExtractors.js`: game-data and event-text extraction helpers.
 - `translation/TranslationPool.js`: builds the uncached translation pool from extracted target lists.

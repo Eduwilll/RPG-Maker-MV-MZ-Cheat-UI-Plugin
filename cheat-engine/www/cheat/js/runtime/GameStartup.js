@@ -12,13 +12,28 @@ export const GAME_STARTUP_GLOBALS = [
   "Game_Enemy",
 ];
 
-export function waitForEngine(game, timeout = 60000) {
+/**
+ * Wait until the engine globals and save hooks exist.
+ *
+ * `requireDocumentComplete` defaults to true, which is what the compact
+ * startup needs. The overlay passes false for MV, where the cheat already
+ * loads after the core and plugin scripts, so it can mount at the same point
+ * as before. MZ keeps the default: its deferred plugin scripts may still be
+ * running when the core globals appear.
+ *
+ * @param {any} game
+ * @param {number} [timeout]
+ * @param {{ requireDocumentComplete?: boolean }} [options]
+ * @returns {Promise<void>}
+ */
+export function waitForEngine(game, timeout = 60000, options = {}) {
+  const requireDocumentComplete = options.requireDocumentComplete !== false;
   const deadline = Date.now() + timeout;
   return new Promise((resolve, reject) => {
     function check() {
       if (
-        game.document &&
-        game.document.readyState === "complete" &&
+        (!requireDocumentComplete ||
+          (game.document && game.document.readyState === "complete")) &&
         GAME_STARTUP_GLOBALS.every((name) => !!game[name]) &&
         ["makeSaveContents", "extractSaveContents", "setupNewGame"].every(
           (name) => typeof game.DataManager[name] === "function",

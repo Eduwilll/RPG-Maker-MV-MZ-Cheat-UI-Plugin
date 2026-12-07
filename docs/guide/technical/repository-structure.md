@@ -48,9 +48,9 @@ Most contributor work happens under `cheat-engine/www/`.
 | `cheat-engine/www/cheat/js/TranslateHelper.js` | Change translation orchestration, extraction flow, or batch execution |
 | `cheat-engine/www/cheat/js/translation/TranslationConfig.js` | Change built-in endpoints and chunking defaults |
 | `cheat-engine/www/cheat/js/translation/TranslationBank.js` | Change cached translation storage or metrics collection |
-| `cheat-engine/www/cheat/js/translation/TranslationBatching.js` | Change batch sizing, split fallback behavior, and Lingva batch concurrency |
-| `cheat-engine/www/cheat/js/translation/TranslationBasicRequest.js` | Change the simple GET/POST request path for non-Lingva, non-LLM endpoints |
-| `cheat-engine/www/cheat/js/translation/TranslationLingvaRequest.js` | Change the Lingva retry, fallback, and round-robin request path |
+| `cheat-engine/www/cheat/js/translation/TranslationBatching.js` | Change batch sizing, split fallback behavior, and batched-endpoint concurrency |
+| `cheat-engine/www/cheat/js/translation/TranslationBasicRequest.js` | Change the simple GET/POST request path for non-LibreTranslate, non-LLM endpoints |
+| `cheat-engine/www/cheat/js/translation/TranslationLibreRequest.js` | Change the LibreTranslate retry, API-key, and round-robin request path |
 | `cheat-engine/www/cheat/js/translation/TranslationLlmRequest.js` | Change the LLM-backed translation request path and retry behavior |
 | `cheat-engine/www/cheat/js/translation/TranslationExtractors.js` | Change database, common-event, and map-dialogue extraction rules |
 | `cheat-engine/www/cheat/js/translation/TranslationPool.js` | Change how extracted strings are deduplicated into the uncached translation pool |

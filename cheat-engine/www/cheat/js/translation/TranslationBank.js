@@ -15,6 +15,8 @@ class TranslationBank {
     );
     /** @type {Record<string, TranslationCacheEntry>} */
     this.cache = this.loadCache();
+    /** @type {(() => string) | null} */
+    this.scopeResolver = null;
     /** @type {boolean} */
     this._dirty = false;
     /** @type {ReturnType<typeof setTimeout> | null} */
@@ -64,31 +66,70 @@ class TranslationBank {
     );
   }
 
-  get(originalText) {
+  /**
+   * @param {(() => string) | null} resolver
+   */
+  setScopeResolver(resolver) {
+    this.scopeResolver = typeof resolver === "function" ? resolver : null;
+  }
+
+  /**
+   * @param {string | undefined} scope
+   * @returns {string}
+   */
+  resolveScope(scope) {
+    if (typeof scope === "string") return scope;
+    if (typeof this.scopeResolver !== "function") return "";
+
+    try {
+      return this.scopeResolver() || "";
+    } catch (error) {
+      return "";
+    }
+  }
+
+  /**
+   * @param {string} originalText
+   * @param {string} [scope]
+   * @returns {TranslationCacheEntry | null}
+   */
+  get(originalText, scope) {
     if (!originalText || typeof originalText !== "string") return null;
-    const key = this.createKey(originalText);
+    const key = this.createKey(originalText, this.resolveScope(scope));
     return this.cache[key] || null;
   }
 
-  set(originalText, translatedText) {
+  /**
+   * @param {string} originalText
+   * @param {string} translatedText
+   * @param {string} [scope]
+   * @returns {void}
+   */
+  set(originalText, translatedText, scope) {
     if (!originalText || !translatedText || typeof originalText !== "string") {
       return;
     }
     if (originalText === translatedText) return;
 
-    const key = this.createKey(originalText);
+    const key = this.createKey(originalText, this.resolveScope(scope));
     this.cache[key] = {
       original: originalText,
       translated: translatedText,
       timestamp: Date.now(),
-      source: "lingva",
+      source: "libretranslate",
     };
     this.debouncedSave();
   }
 
-  createKey(text) {
+  /**
+   * @param {string} text
+   * @param {string} [scope]
+   * @returns {string}
+   */
+  createKey(text, scope = "") {
     if (!text || typeof text !== "string") return "";
-    return text.trim().toLowerCase().replace(/\s+/g, " ");
+    const normalized = text.trim().toLowerCase().replace(/\s+/g, " ");
+    return scope ? `${scope}::${normalized}` : normalized;
   }
 
   getStats() {

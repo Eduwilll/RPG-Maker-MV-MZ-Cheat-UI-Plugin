@@ -36,7 +36,7 @@ features:
     details: Live tile artwork, pan/zoom/follow, event, enemy and treasure markers, layered visibility, and explicit teleport actions.
 
   - title: Dialogue Log and Translation
-    details: Capture and search the last 1,000 messages with speaker portraits, then batch-translate items, maps, terms and dialogue through Lingva or OpenAI-compatible endpoints.
+    details: Capture and search the last 1,000 messages with speaker portraits, then batch-translate items, maps, terms and dialogue through LibreTranslate or OpenAI-compatible endpoints.
 
   - title: Plugin-Aware by Design
     details: Tested alongside Yanfly, VisuStella, MOG, GALV, SRD, HIME and more. FOSSIL entry points are patched automatically.

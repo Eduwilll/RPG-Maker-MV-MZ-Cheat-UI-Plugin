@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>MZ cold-start overlay</title>
+  </head>
+  <body>
+    <!-- Mirrors MZ: index.html loads cheat/init/import.js before js/main.js has
+         fetched rmmz_core.js and rmmz_managers.js. The engine globals therefore
+         appear only after the overlay bundle has started. -->
+    <div id="app">
+      <v-app app dark style="background-color: black;">
+        <v-main dark><main-component></main-component></v-main>
+      </v-app>
+    </div>
+
+    <script>
+      window.__bundleErrors = [];
+      window.__consoleErrors = [];
+      window.addEventListener("error", function (event) {
+        if (event.message) window.__bundleErrors.push(event.message);
+      });
+      window.addEventListener("unhandledrejection", function (event) {
+        window.__bundleErrors.push(String(event.reason));
+      });
+      var originalConsoleError = console.error.bind(console);
+      console.error = function () {
+        window.__consoleErrors.push(
+          Array.prototype.map.call(arguments, String).join(" "),
+        );
+        originalConsoleError.apply(console, arguments);
+      };
+      window.__cheatBoot = {
+        phase: "mz-cold-start",
+        started: false,
+        warned: false,
+        error: null,
+      };
+
+      window.addEventListener("load", function () {
+        // Give the bundle time to mount first, then publish the engine globals.
+        setTimeout(function () {
+          var script = document.createElement("script");
+          script.src = "/preview/rpg-mocks.js";
+          script.onload = function () {
+            // Hold back one required global until the feature fixture is
+            // installed, so the overlay cannot mount between the two setup
+            // steps while still seeing the delayed MZ load order.
+            var gameEnemy = window.Game_Enemy;
+            delete window.Game_Enemy;
+            import("/preview/feature-mocks.js")
+              .then(function (module) {
+                module.installBrowserFixture(window);
+              })
+              .catch(function (error) {
+                window.__bundleErrors.push(String(error));
+              })
+              .finally(function () {
+                window.Game_Enemy = gameEnemy;
+              });
+          };
+          document.body.appendChild(script);
+        }, 50);
+      });
+    </script>
+
+    <script
+      type="module"
+      src="/cheat-engine/www/cheat/init/setup.bundle.js"
+    ></script>
+  </body>
+</html>

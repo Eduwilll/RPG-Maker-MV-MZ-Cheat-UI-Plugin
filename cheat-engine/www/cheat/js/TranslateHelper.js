@@ -13,12 +13,16 @@ import {
   createBatches as createTranslationBatches,
   getAdaptiveChunkSize as getAdaptiveTranslationChunkSize,
   translateBatch as runTranslationBatch,
+  translateBatchedChunk as runBatchedTranslationChunk,
   translateBulkOriginal as runOriginalBulkTranslation,
-  translateLingvaChunk as runLingvaTranslationChunk,
 } from "./translation/TranslationBatching.js";
 import { translateWithBasicEndpoint } from "./translation/TranslationBasicRequest.js";
 import { collectTranslationTargets } from "./translation/TranslationExtractors.js";
-import { translateWithLingvaEndpoint } from "./translation/TranslationLingvaRequest.js";
+import {
+  fetchLibreLanguages,
+  translateWithLibreEndpoint,
+  translateWithLibreEndpointBatch,
+} from "./translation/TranslationLibreRequest.js";
 import { translateWithLlmEndpoint } from "./translation/TranslationLlmRequest.js";
 import { buildUncachedTranslationPool } from "./translation/TranslationPool.js";
 import { translateUncachedSets } from "./translation/TranslationWorkflow.js";
@@ -44,6 +48,12 @@ export {
   TRANSLATION_METRICS,
 } from "./translation/TranslationBank.js";
 
+// Keep cache entries separated by output language. English keeps the legacy
+// keys so translation banks created before this setting stay valid.
+TRANSLATION_BANK.setScopeResolver(() =>
+  TRANSLATE_SETTINGS.getTranslationCacheScope(),
+);
+
 class Translator {
   /**
    * @param {import("./translation/TranslateSettings.js").TranslateSettings} settings
@@ -54,6 +64,21 @@ class Translator {
   }
 
   async isAvailable() {
+    const epData = this.settings.getEndPointData();
+
+    if (epData.isLibreTranslate) {
+      if (epData.requiresApiKey && !epData.apiKey) {
+        return false;
+      }
+
+      try {
+        const languages = await fetchLibreLanguages(epData);
+        return languages.length > 0;
+      } catch (e) {
+        return false;
+      }
+    }
+
     try {
       await this.__translate("test");
       return true;
@@ -65,8 +90,8 @@ class Translator {
   async __translate(text) {
     const epData = this.settings.getEndPointData();
 
-    if (epData.isLingva) {
-      return await this.__translateLingva(text);
+    if (epData.isLibreTranslate) {
+      return await this.__translateLibre(text);
     }
 
     if (epData.isLLM) {
@@ -76,8 +101,8 @@ class Translator {
     return await translateWithBasicEndpoint(epData, text);
   }
 
-  async __translateLingva(text) {
-    const result = await translateWithLingvaEndpoint(
+  async __translateLibre(text) {
+    const result = await translateWithLibreEndpoint(
       this.settings.getEndPointData(),
       text,
       this._rrIndex,
@@ -119,7 +144,7 @@ class Translator {
 
   getAdaptiveChunkSize(requestedSize, endPointId) {
     return getAdaptiveTranslationChunkSize(
-      this.settings.getEndPointData().isLingva,
+      this.settings.getEndPointData().isLibreTranslate,
       requestedSize,
       endPointId,
     );
@@ -157,8 +182,8 @@ class Translator {
         Math.min(cleanedTexts.length, i + safeChunkSize),
       );
 
-      if (epData.isLingva) {
-        translatedChunks.push(await this.translateLingvaChunk(chunk));
+      if (epData.isLibreTranslate) {
+        translatedChunks.push(await this.translateBatchedChunk(chunk));
       } else {
         translatedChunks.push(await this.__translateBulk(chunk));
       }
@@ -185,13 +210,91 @@ class Translator {
     );
   }
 
-  async translateLingvaChunk(chunk) {
+  async translateBatchedChunk(chunk) {
     const epData = this.settings.getEndPointData();
     const endPointId = epData.id || this.settings.getEndPointSelection();
 
-    return await runLingvaTranslationChunk(chunk, endPointId, async (batch) =>
+    // Use native batch API for LibreTranslate to avoid delimiter issues
+    if (epData.isLibreTranslate) {
+      return await this.translateBatchLibre(chunk);
+    }
+
+    return await runBatchedTranslationChunk(chunk, endPointId, async (batch) =>
       this.translateBatch(batch),
     );
+  }
+
+  /**
+   * Translate a chunk using LibreTranslate's native batch API (array input/output).
+   * This avoids the delimiter hack which doesn't preserve delimiters in translation.
+   *
+   * @param {string[]} chunk
+   * @returns {Promise<string[]>}
+   */
+  async translateBatchLibre(chunk) {
+    const epData = this.settings.getEndPointData();
+    const endPointId = epData.id || this.settings.getEndPointSelection();
+
+    // Create batches for rate limiting / parallel processing
+    const batches = createTranslationBatches(chunk, endPointId);
+
+    console.log(
+      `[Translator] ${batches.length} batches × ${endPointId} (native batch) — ${chunk.length} strings`,
+    );
+
+    const allResults = new Array(batches.length);
+    const maxParallel = 5; // Conservative for local nodes
+    let currentIndex = 0;
+    let completedStrings = 0;
+    const totalStrings = chunk.length;
+    let lastReportedProgress = -1;
+
+    const worker = async () => {
+      while (currentIndex < batches.length) {
+        const index = currentIndex++;
+        const batch = batches[index];
+
+        try {
+          const result = await translateWithLibreEndpointBatch(epData, batch, this._rrIndex);
+          this._rrIndex = result.rrIndex;
+          const translatedBatch = result.translated;
+          allResults[index] = translatedBatch;
+          completedStrings += batch.length;
+
+          // Cache each translated string
+          batch.forEach((original, i) => {
+            const translated = translatedBatch[i];
+            if (translated && translated !== original) {
+              TRANSLATION_BANK.set(original, translated);
+            }
+          });
+
+          const progress = Math.min(
+            Math.round((completedStrings / totalStrings) * 100),
+            99,
+          );
+          if (progress >= lastReportedProgress + 2) {
+            lastReportedProgress = progress;
+            TRANSLATE_PROGRESS.update(
+              true,
+              progress,
+              `Translating... (${completedStrings}/${totalStrings})`,
+            );
+          }
+        } catch (error) {
+          console.error(`[LibreTranslate] Batch ${index} failed:`, error);
+          allResults[index] = batch; // Return original on failure
+        }
+      }
+    };
+
+    const workers = [];
+    for (let i = 0; i < Math.min(maxParallel, batches.length); i++) {
+      workers.push(worker());
+    }
+
+    await Promise.all(workers);
+    return [].concat(...allResults);
   }
 
   async translateAllGlobals() {
@@ -230,7 +333,7 @@ class Translator {
     TRANSLATION_METRICS.totalStrings = totalUncached;
 
     try {
-      if (epData.isLingva) {
+      if (epData.isLibreTranslate) {
         await this.translateBulk(finalPool);
       } else {
         await translateUncachedSets(

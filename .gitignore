@@ -1,5 +1,7 @@
 .idea/
 .vscode/
+.env
+.env.local
 .agents/
 .planning/
 .opencode/

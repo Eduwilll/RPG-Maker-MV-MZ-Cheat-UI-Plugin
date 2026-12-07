@@ -6,10 +6,10 @@ This page explains what happens from game launch to active overlay, and how the 
 
 When the plugin is installed into a game, the startup path is:
 
-1. The game launches the injected `main.js`.
-2. That file loads `cheat/init/import.js` before the standard engine scripts.
+1. The game launches its bootstrap: `js/main.js`, or `index.html` for MZ.
+2. MV loads `cheat/init/import.js` from `main.js` after the core scripts. MZ loads it from `index.html` before `main.js` has fetched `rmmz_core.js` and `rmmz_managers.js`.
 3. `import.js` creates the app root, injects CSS and libraries, and loads the prebuilt `cheat/init/setup.bundle.js`.
-4. That bundle mounts the Vue app and renders `MainComponent`. It is generated from `setup.js` and its imports by `pnpm run build:cheat`.
+4. That bundle waits for the engine globals (`TouchInput`, `DataManager`, the `Window_*` classes and the game data objects) before mounting the Vue app and rendering `MainComponent`. MV already has its core and plugin scripts loaded, so it can mount immediately; MZ also waits for the document load event so its deferred plugin scripts have run. This keeps MZ's early bootstrap from touching globals that do not exist yet. The bundle is generated from `setup.js` and its imports by `pnpm run build:cheat`.
 5. `MainComponent` initializes RPG Maker customizations, registers keyboard listeners, and exposes helper actions.
 6. `CheatModal` renders the active panel tree.
 
@@ -113,12 +113,12 @@ Key split modules in this flow:
 
 - `TranslateHelper.js` coordinates the overall translation workflow.
 - `TranslationBatching.js` handles chunk sizing, batch grouping, and recursive batch fallback.
-- `TranslationBasicRequest.js`, `TranslationLingvaRequest.js`, and `TranslationLlmRequest.js` handle endpoint-family-specific requests.
+- `TranslationBasicRequest.js`, `TranslationLibreRequest.js`, and `TranslationLlmRequest.js` handle endpoint-family-specific requests.
 - `TranslationPool.js` and `TranslationWorkflow.js` handle uncached-pool construction and per-target progress flow.
 
 Supported endpoint families visible in the repo include:
 
-- Lingva and local Lingva clusters
+- LibreTranslate and local LibreTranslate clusters
 - Ollama
 - OpenAI-compatible APIs
 - Gemini-compatible APIs

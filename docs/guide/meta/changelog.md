@@ -9,10 +9,18 @@
 - [Tweak] **Locks & Favorites Panel Removed**: The dedicated review panel is gone; existing locks and favorites keep working from the star and lock buttons.
 
 ### Translation
+- [Feat] **LibreTranslate Migration**: Replaces the abandoned Lingva/Google Translate backend with LibreTranslate. The plugin now ships with LibreTranslate presets (public API + 3-node local Docker cluster), a server-fetched output-language list, and an API key field for the public service.
+- [Feat] **Output Language**: Choose any LibreTranslate target language. Local nodes read the installed languages from `/languages`; public API lists the full supported set. English stays the default; cached translations are separated per output language.
+- [Tweak] **Configurable Docker Languages**: The local cluster now reads `LT_LOAD_ONLY` from a `.env` file (default `en,ja`), so any set of languages can be installed without editing all three services. Keep `en` for pivot translations.
 - [Tweak] **Clearer Translation Panel**: The panel is split into Setup, Content and Run. A provider status banner shows whether the selected service is ready, targets are grouped by database, world and full-game text with icons and bulk select, and chunk/batch settings move under collapsed performance options.
+- [Fix] **Lingva 500/403 Errors**: The old Lingva scraper no longer works (Google blocks the `/m` endpoint). LibreTranslate uses a stable JSON API that works reliably.
+- [Migration] **Automatic Settings Migration**: Existing Lingva endpoint selections and the chosen output language are converted to LibreTranslate equivalents on first load.
 
 ### Collectible Database Cards
 - [Feat] **Trading-Card Tooltips**: Items, weapons, armors, skills and classes now open a flippable trading-card style sheet. The front shows artwork, type, rarity when the record provides it, key stats, trait and effect chips with state/skill icons, quick facts and a short description; the back lists the full description, effects, traits, parameter growth, damage and trade data. Hover, focus or click to open, press Enter or click the card to flip, and press Escape to close. Cards clamp to the window and respect reduced motion.
+
+### Startup
+- [Fix] **MZ First Launch**: MZ injects the bootstrap before `js/main.js` has loaded `rmmz_core.js`/`rmmz_managers.js`, so mounting immediately aborted component setup on `TouchInput` and the hotkey only worked after a reload. The overlay now waits for the engine globals (and MZ's deferred plugin scripts) before mounting; MV keeps its existing load order.
 
 ### Documentation
 - [Docs] **README Rewrite**: Both English and Korean READMEs rewritten as concise landing pages with a compact 2×2 UI gallery, linking to the full documentation for features, installation, translation, and development.
@@ -455,7 +463,7 @@
 - **LLM Translation Engine**: Integrated support for local and cloud LLMs (Ollama, OpenAI, Google Gemini) via OpenAI-compatible APIs.
 - **Pre-configured AI Endpoints**: New optimized presets for Ollama (Local), OpenAI (GPT-4o-mini), and Google Gemini (2.0-flash).
 - **Custom LLM Support**: Added ability to connect to any OpenAI-compatible inference server (LM Studio, vLLM, DeepSeek, etc.).
-- **Docker-Compose Suite**: Updated `docker-compose.yml` to include a pre-configured Ollama service alongside the Lingva cluster.
+- **Docker-Compose Suite**: Updated `docker-compose.yml` to include a pre-configured Ollama service alongside the LibreTranslate cluster (ports 5000–5002).
 - **Automated Releases**: New CI/CD pipeline that automatically builds and packages MV/MZ versions when tags are pushed.
 
 **Bug Fixes**
@@ -466,7 +474,7 @@
 
 **Performance**
 - **Translation Speed**: Optimized the engine to handle a full game (13k+ strings) in ~83 seconds (up from 24 minutes) using local Docker nodes.
-- **Load Balancing**: Implemented a 3-node load balancer for Lingva clusters, increasing throughput to ~161 strings/sec.
+- **Load Balancing**: Implemented a 3-node load balancer for LibreTranslate clusters (ports 5000–5002), increasing throughput to ~161 strings/sec.
 - **High-speed Batching**: New LLM batch engine that packs up to 80 strings or 4000 characters into a single request.
 
 ---

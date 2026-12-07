@@ -8,7 +8,13 @@ import {
   TRANSLATION_BANK,
 } from "../../TranslateHelper.js";
 import { IN_GAME_TRANSLATOR } from "../../translation/in-game/InGameTranslator.js";
+import {
+  getLibreLanguageName,
+  LIBRE_TARGET_LANGUAGES,
+} from "../../translation/LibreLanguages.js";
 import { deepFreeze } from "../../ui/StaticData.js";
+
+export { getLibreLanguageName, LIBRE_TARGET_LANGUAGES };
 
 export const TRANSLATE_SETTINGS_REST_API_METHODS = deepFreeze([
   { name: "GET", value: "get" },
@@ -81,6 +87,11 @@ export function isLlmTranslateEndPoint(endPointSelection) {
   return !!(ep && ep.data && ep.data.isLLM);
 }
 
+export function isLibreTranslateEndPoint(endPointSelection) {
+  const ep = DEFAULT_END_POINTS[endPointSelection];
+  return !!(ep && ep.data && ep.data.isLibreTranslate);
+}
+
 export function getSelectedDefaultTranslateEndPoint(endPointSelection) {
   return DEFAULT_END_POINTS[endPointSelection];
 }
@@ -105,11 +116,15 @@ export function isJpToKrTranslateEndPoint(endPointSelection) {
 
 export function readTranslateSettingsPanelState() {
   const endPointSelection = TRANSLATE_SETTINGS.getEndPointSelection();
+  const libreTargetLang = TRANSLATE_SETTINGS.getLibreTargetLang();
 
   return {
     enabled: TRANSLATE_SETTINGS.isEnabled(),
     targets: TRANSLATE_SETTINGS.getTargets(),
     endPointSelection,
+    libreTargetLang,
+    libreTargetLanguageName: getLibreLanguageName(libreTargetLang),
+    libreApiKey: TRANSLATE_SETTINGS.getLibreApiKey(),
     customEndPointData: TRANSLATE_SETTINGS.getCustomEndPointData(),
     llmConfig: TRANSLATE_SETTINGS.getLLMConfig(),
     bulkTranslateChunkSize: TRANSLATE_SETTINGS.getBulkTranslateChunkSize(),

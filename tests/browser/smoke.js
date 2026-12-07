@@ -1729,6 +1729,57 @@ async function run() {
   );
   holdKey("keyup", 39, 0);
   bundleFrame.remove();
+
+  // MZ loads the cheat before js/main.js has fetched the engine scripts. The
+  // overlay must wait instead of aborting MainComponent.created() on TouchInput.
+  const coldFrame = document.createElement("iframe");
+  coldFrame.setAttribute("aria-hidden", "true");
+  coldFrame.style.cssText =
+    "position:absolute;left:-10000px;width:800px;height:500px;border:0;";
+  coldFrame.src = "./mz-cold-start.html";
+  document.body.appendChild(coldFrame);
+  await new Promise((resolve) => {
+    coldFrame.onload = resolve;
+  });
+  const coldWindow = coldFrame.contentWindow;
+  let coldStarted = false;
+  for (let n = 0; n < 150; n++) {
+    await tick();
+    if (coldWindow.__cheatStarted) {
+      coldStarted = true;
+      break;
+    }
+  }
+  assert(
+    coldStarted,
+    "MZ cold start waits for the engine and mounts the overlay" +
+      (coldStarted
+        ? ""
+        : ": " +
+          JSON.stringify(coldWindow.__cheatBoot) +
+          " / " +
+          (coldWindow.__bundleErrors || []).join("; ")),
+  );
+  assert(
+    !!coldWindow.GeneralCheat &&
+      typeof coldWindow.GeneralCheat.toggleCheatModal === "function",
+    "MZ cold start finishes MainComponent.created() and wires GeneralCheat",
+  );
+  assert(
+    !(coldWindow.__cheatBoot && coldWindow.__cheatBoot.error) &&
+      (coldWindow.__bundleErrors || []).length === 0,
+    "MZ cold start reports no boot errors: " +
+      ((coldWindow.__cheatBoot && coldWindow.__cheatBoot.error) || "") +
+      " " +
+      (coldWindow.__bundleErrors || []).join("; "),
+  );
+  assert(
+    (coldWindow.__consoleErrors || []).length === 0,
+    "MZ cold start logs no console errors: " +
+      (coldWindow.__consoleErrors || []).join("; "),
+  );
+  coldFrame.remove();
+
   assert(
     errors.length === 0,
     "All mounted Vue templates render without errors: " + errors.join("; "),

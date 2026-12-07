@@ -32,10 +32,11 @@ Online installation to another computer may require another download.
 Translation is opt-in. Nothing is translated until you choose an endpoint and
 start a translation.
 
-- **Local engines** such as Lingva Docker, Ollama and ezTrans keep the text on
-  your machine or local network.
-- **Public or cloud engines** such as the public Lingva API, OpenAI or Gemini
-  receive the text you ask them to translate. Their own privacy policies apply.
+- **Local engines** such as LibreTranslate Docker, Ollama and ezTrans keep the
+  text on your machine or local network.
+- **Public or cloud engines** such as the public LibreTranslate API, OpenAI or
+  Gemini receive the text you ask them to translate. Their own privacy policies
+  apply.
 - The translation bank is a local JSON cache. You can delete it at any time.
 
 For local setup, see [Translation Engines](/guide/translation/translation-engines)

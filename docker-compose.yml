@@ -1,27 +1,46 @@
-version: '3.8'
+# Language settings are shared by the whole LibreTranslate cluster.
+# Copy .env.example to .env and set LT_LOAD_ONLY to change them.
+x-libretranslate: &libretranslate
+  image: libretranslate/libretranslate:latest
+  environment:
+    - LT_LOAD_ONLY=${LT_LOAD_ONLY:-en,ja}
+    - LT_UPDATE_MODELS=true
+    - LT_DISABLE_WEB_UI=true
+  restart: unless-stopped
+  healthcheck:
+    test: ['CMD-SHELL', './venv/bin/python scripts/healthcheck.py']
+    interval: 30s
+    timeout: 10s
+    retries: 3
+    start_period: 120s
 
 services:
-  # ─── Lingva Translation Cluster ───────────────────────────
-  lingva-1:
-    image: thedaviddelta/lingva-translate:latest
-    container_name: lingva-1
+  # ─── LibreTranslate Cluster ───────────────────────────────
+  # All three nodes share the same language list so the plugin can rotate
+  # requests across ports 5000, 5001 and 5002 for any output language.
+  libretranslate-1:
+    <<: *libretranslate
+    container_name: libretranslate-1
     ports:
-      - "3000:3000"
-    restart: unless-stopped
+      - "5000:5000"
+    volumes:
+      - libretranslate_models_1:/home/libretranslate/.local:rw
 
-  lingva-2:
-    image: thedaviddelta/lingva-translate:latest
-    container_name: lingva-2
+  libretranslate-2:
+    <<: *libretranslate
+    container_name: libretranslate-2
     ports:
-      - "3001:3000"
-    restart: unless-stopped
+      - "5001:5000"
+    volumes:
+      - libretranslate_models_2:/home/libretranslate/.local:rw
 
-  lingva-3:
-    image: thedaviddelta/lingva-translate:latest
-    container_name: lingva-3
+  libretranslate-3:
+    <<: *libretranslate
+    container_name: libretranslate-3
     ports:
-      - "3002:3000"
-    restart: unless-stopped
+      - "5002:5000"
+    volumes:
+      - libretranslate_models_3:/home/libretranslate/.local:rw
 
   # ─── Ollama LLM Server ───────────────────────────────────
   # For GPU acceleration, install NVIDIA Container Toolkit:
@@ -44,4 +63,7 @@ services:
     #           capabilities: [gpu]
 
 volumes:
+  libretranslate_models_1:
+  libretranslate_models_2:
+  libretranslate_models_3:
   ollama_data:

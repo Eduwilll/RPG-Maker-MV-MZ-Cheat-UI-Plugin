@@ -31,6 +31,8 @@ declare interface MvTouchInputLike {
   };
   _onWheel(event?: WheelEvent): void;
   _onMouseDown(event: MouseEvent): void;
+  _onLeftButtonDown(event: MouseEvent): void;
+  _onRightButtonDown(event: MouseEvent): void;
 }
 
 declare interface MzTouchInputLike {
@@ -40,6 +42,8 @@ declare interface MzTouchInputLike {
   };
   _onWheel(event?: WheelEvent): void;
   _onMouseDown(event: MouseEvent): void;
+  _onLeftButtonDown(event: MouseEvent): void;
+  _onRightButtonDown(event: MouseEvent): void;
 }
 
 declare var nw: NwGlobalLike;

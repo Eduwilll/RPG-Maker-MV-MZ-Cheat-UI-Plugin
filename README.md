@@ -51,8 +51,8 @@ game's own NW.js process — no external trainer, memory scanner or account.
 - **Smaller online package.** **Online (cached)** is a much smaller package. It
   fetches pinned dependencies once, verifies them with SHA-256, then runs offline.
 - **Translation is opt-in.** Text goes only to the endpoint you choose. Local
-  Lingva, Ollama and ezTrans keep it on your machine; public or cloud engines
-  receive only the text you translate.
+  LibreTranslate, Ollama and ezTrans keep it on your machine; public or cloud
+  engines receive only the text you translate.
 - **Reversible install.** The installer backs up the original game files and
   supports restore and uninstall. Database edits never rewrite `data/*.json`.
 - **One automatic request.** The plugin checks GitHub for a newer release at

@@ -10,16 +10,20 @@ import { IN_GAME_TRANSLATOR } from "../js/translation/in-game/InGameTranslator.j
 import {
   buildChunkSizeWarning,
   buildTranslateEndPointList,
+  getLibreLanguageName,
   getRecommendedChunkSizeDescription,
   getSelectedDefaultTranslateEndPoint,
   isCustomTranslateEndPoint,
   isJpToKrTranslateEndPoint,
+  isLibreTranslateEndPoint,
   isLlmTranslateEndPoint,
+  LIBRE_TARGET_LANGUAGES,
   readTranslateSettingsPanelState,
   readTranslationBankStats,
   TRANSLATE_SETTINGS_REST_API_METHODS,
 } from "../js/panels/translation-settings/TranslateSettingsPanelState.js";
 import { applyPanelSnapshot } from "../js/panels/PanelGameState.js";
+import { fetchLibreLanguages } from "../js/translation/TranslationLibreRequest.js";
 
 export default {
   name: "TranslateSettingsPanel",
@@ -97,6 +101,45 @@ export default {
                     Your custom server must be running before translation.
                 </template>
             </p>
+
+            <div v-if="isLibreEndPoint" class="translation-config">
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>Output language</div>
+                <v-autocomplete
+                    v-model="libreTargetLang"
+                    :items="libreTargetLanguages"
+                    item-text="name"
+                    item-value="value"
+                    label="Translate into"
+                    dense
+                    outlined
+                    hide-details
+                    :menu-props="{ maxHeight: 320 }"
+                    :disabled="!enabled"
+                    :loading="isLoadingLibreLanguages"
+                    @change="onChangeLibreTargetLang">
+                    <template v-slot:append-outer>
+                        <v-btn icon small :disabled="!enabled || isLoadingLibreLanguages" title="Refresh installed languages" @click="loadLibreLanguages">
+                            <v-icon small>mdi-refresh</v-icon>
+                        </v-btn>
+                    </template>
+                </v-autocomplete>
+                <p class="translation-help">LibreTranslate translates game text into {{ libreTargetLanguageName }}. Local nodes only list languages installed with LT_LOAD_ONLY.</p>
+                <p v-if="libreTargetUnavailable" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>{{ libreTargetLanguageName }} is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.</p>
+                <v-text-field
+                    class="mt-3"
+                    v-model="libreApiKey"
+                    dense
+                    outlined
+                    hide-details
+                    label="API key"
+                    type="password"
+                    :hint="libreApiKeyHint"
+                    persistent-hint
+                    :disabled="!enabled"
+                    @keydown.self.stop
+                    @change="onChangeLibreApiKey">
+                </v-text-field>
+            </div>
 
             <div v-if="isCustomEndPoint" class="translation-config">
                 <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>Custom endpoint</div>
@@ -404,6 +447,12 @@ export default {
 
       endPointSelection: "",
 
+      libreTargetLang: "en",
+      libreApiKey: "",
+      libreLanguages: [],
+      libreLanguagesFromServer: false,
+      isLoadingLibreLanguages: false,
+
       restApiMethods: TRANSLATE_SETTINGS_REST_API_METHODS,
 
       customEndPointData: {},
@@ -543,6 +592,53 @@ export default {
       return isLlmTranslateEndPoint(this.endPointSelection);
     },
 
+    isLibreEndPoint() {
+      return isLibreTranslateEndPoint(this.endPointSelection);
+    },
+
+    libreTargetLanguages() {
+      const source =
+        this.libreLanguages && this.libreLanguages.length > 0
+          ? this.libreLanguages
+          : LIBRE_TARGET_LANGUAGES;
+      const items = source.slice();
+      const current = this.libreTargetLang;
+
+      if (current && !items.some((lang) => lang.value === current)) {
+        items.push({
+          value: current,
+          name: getLibreLanguageName(current),
+        });
+      }
+
+      return items;
+    },
+
+    libreTargetLanguageName() {
+      return getLibreLanguageName(
+        this.libreTargetLang,
+        this.libreTargetLanguages,
+      );
+    },
+
+    libreTargetUnavailable() {
+      if (!this.isLibreEndPoint || !this.libreLanguagesFromServer) {
+        return false;
+      }
+
+      const current = this.libreTargetLang;
+      return (
+        !!current && !this.libreLanguages.some((lang) => lang.value === current)
+      );
+    },
+
+    libreApiKeyHint() {
+      const ep = this.selectedDefaultEndPoint;
+      return ep && ep.data && ep.data.requiresApiKey
+        ? "Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com."
+        : "Optional. Only needed if you enabled API keys on your local server.";
+    },
+
     selectedDefaultEndPoint() {
       return getSelectedDefaultTranslateEndPoint(this.endPointSelection);
     },
@@ -559,6 +655,11 @@ export default {
   methods: {
     async initializeVariables() {
       applyPanelSnapshot(this, readTranslateSettingsPanelState());
+
+      if (this.isLibreEndPoint) {
+        this.loadLibreLanguages();
+      }
+
       this.checkTranslatorAvailable();
     },
 
@@ -619,6 +720,63 @@ export default {
 
     onChangeEndPoint() {
       TRANSLATE_SETTINGS.setEndPointSelection(this.endPointSelection);
+
+      if (this.isLibreEndPoint) {
+        this.loadLibreLanguages();
+      }
+
+      this.checkTranslatorAvailable();
+    },
+
+    async loadLibreLanguages() {
+      if (!this.isLibreEndPoint || this.isLoadingLibreLanguages) {
+        return;
+      }
+
+      const requestId = (this._libreLanguagesRequestId || 0) + 1;
+      this._libreLanguagesRequestId = requestId;
+      this.isLoadingLibreLanguages = true;
+
+      try {
+        const languages = await fetchLibreLanguages(
+          TRANSLATE_SETTINGS.getEndPointData(),
+        );
+
+        if (requestId !== this._libreLanguagesRequestId) {
+          return;
+        }
+
+        if (languages && languages.length > 0) {
+          this.libreLanguages = languages;
+          this.libreLanguagesFromServer = true;
+        }
+      } catch (error) {
+        if (requestId !== this._libreLanguagesRequestId) {
+          return;
+        }
+
+        this.libreLanguages = [];
+        this.libreLanguagesFromServer = false;
+        console.info(
+          "[LibreTranslate] Could not load installed languages; using the built-in list.",
+          error && error.message ? error.message : error,
+        );
+      } finally {
+        if (requestId === this._libreLanguagesRequestId) {
+          this.isLoadingLibreLanguages = false;
+        }
+      }
+    },
+
+    onChangeLibreTargetLang() {
+      this.libreTargetLang = TRANSLATE_SETTINGS.setLibreTargetLang(
+        this.libreTargetLang,
+      );
+      this.checkTranslatorAvailable();
+    },
+
+    onChangeLibreApiKey() {
+      this.libreApiKey = TRANSLATE_SETTINGS.setLibreApiKey(this.libreApiKey);
       this.checkTranslatorAvailable();
     },
 

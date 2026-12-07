@@ -231,7 +231,9 @@ export function getTargetName(type, id) {
  * @returns {string[]}
  */
 function getSourceNames(type) {
-  if (!$dataSystem) return [];
+  // The overlay can mount before Scene_Boot loads the database; reading an
+  // undeclared global throws, so check the binding before the value.
+  if (typeof $dataSystem === "undefined" || !$dataSystem) return [];
   return type === "switch"
     ? ($dataSystem.switches || []).slice()
     : ($dataSystem.variables || []).slice();

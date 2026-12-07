@@ -8,7 +8,7 @@ For instructions on how to actually start these servers, see the **[Server Setup
 
 | Engine | Best For | Languages | Setup |
 |--------|----------|-----------|-------|
-| **Lingva** | General Use | Most pairs (JA → EN focus) | Docker (Free) |
+| **LibreTranslate** | General Use | 50+ output languages (server-dependent) | Docker (Free) or API key |
 | **ezTrans** | Japanese to Korean | JA → KR ONLY | Local App (Windows) |
 | **LLMs** | Dialogue / Immersion | All | API Key or Ollama |
 
@@ -34,18 +34,26 @@ Legacy support for the popular Korean translation tools. This remains the fastes
 
 ---
 
-## Lingva Translate (Private & Free)
+## LibreTranslate (Private & Free)
 
-Lingva is an open-source front-end for Google Translate that doesn't track you and doesn't require an API key.
+LibreTranslate is an open-source machine translation API. It runs entirely on your machine, does not use Google, and local nodes need no API key.
 
-### Public Nodes
-By default, the plugin uses `lingva.ml`. While free, public nodes may rate-limit you during bulk translations.
+Choose the **Output language** in the translation Setup tab. English remains the default. The list is read from the selected server, so local Docker nodes only show the languages installed with `LT_LOAD_ONLY`.
+
+### Public API
+The plugin ships with `libretranslate.com` presets. The public service requires a free API key from [portal.libretranslate.com](https://portal.libretranslate.com); paste it into the **API key** field. Public requests are rate-limited.
 
 ### Local Docker Cluster (Recommended)
-For unlimited, high-speed translation, we recommend running Lingva locally:
+For unlimited, high-speed translation, we recommend running LibreTranslate locally:
 1. Install [Docker](https://www.docker.com/).
-2. Run our pre-configured suite: `docker-compose up -d`.
-3. In Cheat UI, select **Local Lingva Docker**.
+2. Run our pre-configured suite: `docker compose up -d`.
+3. Wait for the first model download (English and Japanese by default).
+4. In Cheat UI, select **Local LibreTranslate Docker** and choose the output language.
+
+The bundled cluster exposes ports 5000, 5001 and 5002. To install more languages, copy `.env.example` to `.env` and set `LT_LOAD_ONLY` (for example `en,ja,es,fr,de`), then run `docker compose up -d` again. Keep `en` in the list for pivot translations. Each node keeps its own model volume, so every language is downloaded three times.
+
+> [!NOTE]
+> Lingva presets were replaced by LibreTranslate. Existing Lingva endpoint selections and the chosen output language are migrated automatically the first time the plugin loads.
 
 ---
 

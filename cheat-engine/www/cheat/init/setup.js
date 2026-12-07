@@ -9,6 +9,8 @@ import "../libs/vuetify.js";
 import { initializeCheatDiagnostics } from "../js/runtime/CheatDiagnostics.js";
 import { createCheatApp } from "../js/ui/CheatApp.js";
 import { getFeatureRuntime } from "../js/runtime/FeatureRuntime.js";
+import { waitForEngine } from "../js/runtime/GameStartup.js";
+import { isMvProject } from "../js/runtime/RuntimeEnv.js";
 import MainComponent from "../MainComponent.js";
 
 function markCheatStarted() {
@@ -34,6 +36,16 @@ function markCheatStarted() {
     }
   } catch (e) {
     // ignore
+  }
+}
+
+function setBootPhase(phase) {
+  try {
+    if (typeof window !== "undefined" && window.__cheatBoot) {
+      window.__cheatBoot.phase = phase;
+    }
+  } catch (e) {
+    // ignore - boot status is best effort
   }
 }
 
@@ -65,23 +77,43 @@ function reportCheatStartFailure(error) {
 export function startOverlay() {
   initializeCheatDiagnostics("overlay");
 
-  // Match the old version's dark look by default (pop-out + preview use dark:true).
-  // Saved Appearance settings win when present; fresh installs fall back to dark.
-  // initialize vue
-  try {
-    createCheatApp({
-      Vue,
-      Vuetify,
-      components: { MainComponent },
-      // MainComponent's created() hook builds the runtime, so resolve lazily:
-      // the first panel that mounts reads the installed object.
-      resolveRuntime: () => getFeatureRuntime(),
-    }).$mount("#app");
-    markCheatStarted();
-  } catch (e) {
-    reportCheatStartFailure(e);
-    throw e;
-  }
+  // MZ loads cheat/init/import.js from index.html before js/main.js has fetched
+  // rmmz_core.js/rmmz_managers.js. Mounting right away makes MainComponent's
+  // created() hook touch TouchInput (and the watcher read $dataSystem) before
+  // those globals exist. MV loads the cheat from main.js after its core
+  // scripts, so it never sees this. Wait for the engine globals; MZ also waits
+  // for the deferred plugin scripts to finish. The overlay stays hidden until
+  // the game is ready.
+  setBootPhase("waiting-for-engine");
+
+  var engineReady = isMvProject()
+    ? waitForEngine(window, 60000, { requireDocumentComplete: false })
+    : waitForEngine(window);
+
+  return engineReady
+    .then(function () {
+      setBootPhase("mounting");
+      // Match the old version's dark look by default (pop-out + preview use
+      // dark:true). Saved Appearance settings win when present; fresh installs
+      // fall back to dark.
+      createCheatApp({
+        Vue,
+        Vuetify,
+        components: { MainComponent },
+        // MainComponent's created() hook builds the runtime, so resolve
+        // lazily: the first panel that mounts reads the installed object.
+        resolveRuntime: () => getFeatureRuntime(),
+      }).$mount("#app");
+      markCheatStarted();
+    })
+    .catch(function (error) {
+      setBootPhase("failed");
+      reportCheatStartFailure(error);
+      throw error;
+    });
 }
 
-if (!window.__cheatCompactMode) startOverlay();
+if (!window.__cheatCompactMode) {
+  // The watchdog surfaces the failure banner; avoid an unhandled rejection.
+  startOverlay().catch(function () {});
+}
