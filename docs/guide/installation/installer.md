@@ -136,9 +136,11 @@ The GUI lists detected backups for manual restore, but uninstall does not use th
 ## Offline and Online editions
 
 The normal install screen includes an edition choice. **Offline** is the default:
-it includes all dependencies and is portable. **Online (cached)** prepares a
-verified shared dependency cache before changing game files. After that it works
-offline. Copying it to another computer may require a download again.
+it ships the complete unbundled plugin, including the source modules, themes,
+icons and fonts, and is portable. **Online (cached)** ships a compact bundle and
+prepares a verified shared dependency cache before changing game files. After
+that it works offline. Copying it to another computer may require a download
+again.
 
 Windows cache: `%LOCALAPPDATA%\RPGMakerCheatUI\dependencies`. It is not game
 settings, is not included in game backups, and is kept when uninstalling a game.

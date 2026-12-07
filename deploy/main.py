@@ -162,7 +162,7 @@ def build_release_packages(version, *, project_root=None, runtime_root=None, out
     for edition in ('offline', 'online'):
         source = runtime_root / edition
         if not (source / 'runtime-layout.json').is_file():
-            raise FileNotFoundError(f'Build compact output first: pnpm run build:compact ({source})')
+            raise FileNotFoundError(f'Build runtime output first: pnpm run build:compact ({source})')
         layouts[edition] = read_package_metadata(source, edition=edition, source=True)
     outputs = []
     for edition, metadata in layouts.items():
@@ -171,10 +171,16 @@ def build_release_packages(version, *, project_root=None, runtime_root=None, out
             with tempfile.TemporaryDirectory(prefix='.package-', dir=output_dir) as staging:
                 stage = Path(staging)
                 payload = stage / 'www' if engine == 'mv' else stage / 'payload'
-                for relative in COMPACT_FILES:
-                    destination = payload / relative
-                    destination.parent.mkdir(parents=True, exist_ok=True)
-                    shutil.copy2(runtime_root / edition / relative, destination)
+                if metadata["layout"] == "compact":
+                    for relative in COMPACT_FILES:
+                        destination = payload / relative
+                        destination.parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copy2(runtime_root / edition / relative, destination)
+                else:
+                    shutil.copytree(
+                        runtime_root / edition / 'cheat',
+                        payload / 'cheat',
+                    )
                 for name in ('DEPENDENCIES.md', 'LICENSES.txt'):
                     source = runtime_root / edition / 'cheat' / name
                     if source.is_file():

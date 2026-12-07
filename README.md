@@ -46,9 +46,10 @@ game's own NW.js process — no external trainer, memory scanner or account.
 
 - **Runs on your PC.** The UI is part of the game process. Nothing is sent to a
   project server, and there is no telemetry.
-- **Works without internet.** The **Offline** edition bundles the UI, themes,
-  icons and fonts. Disconnect the network and the cheat still opens.
-- **Smaller online package.** **Online (cached)** is a much smaller package. It
+- **Works without internet.** The **Offline** edition ships the complete
+  unbundled plugin — source modules, themes, icons and fonts — so it runs from
+  local files only. Disconnect the network and the cheat still opens.
+- **Smaller online package.** **Online (cached)** ships a compact bundle. It
   fetches pinned dependencies once, verifies them with SHA-256, then runs offline.
 - **Translation is opt-in.** Text goes only to the endpoint you choose. Local
   LibreTranslate, Ollama and ezTrans keep it on your machine; public or cloud

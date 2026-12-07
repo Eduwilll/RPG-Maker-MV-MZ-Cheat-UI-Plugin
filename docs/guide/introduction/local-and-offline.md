@@ -22,8 +22,9 @@ remote service. There is no account, no external trainer, and no telemetry.
 | Game startup | The plugin checks GitHub for a newer release. | No; it fails silently when offline |
 | Translation | The selected text is sent to the endpoint you choose. | Only when you enable translation |
 
-The Offline edition is the portable default. The Online (cached) edition is a
-much smaller package, prepares a shared cache in
+The Offline edition is the portable default and ships the complete unbundled
+plugin, so every script, theme, icon and font is already local. The Online
+(cached) edition is a compact bundle, prepares a shared cache in
 `%LOCALAPPDATA%\RPGMakerCheatUI\dependencies`, and then runs offline. Copying an
 Online installation to another computer may require another download.
 

@@ -12,8 +12,9 @@ else:
 
 COMPACT_FILES = ["cheat/init/import.js", "cheat/cheat-bundle.js", "cheat/cheat-bundle.css",
                  "cheat/window.html", "cheat/dependencies.json"]
-LEGACY_FILES = ["cheat/init/import.js", "cheat/init/setup.js", "cheat/init/setup.bundle.js",
-                "cheat/js/window-init.bundle.js", "cheat/CheatModal.js", "cheat/MainComponent.js"]
+LEGACY_FILES = ["cheat/init/import.js", "cheat/init/setup.js",
+                "cheat/js/window-init.js", "cheat/window.html",
+                "cheat/css/main.css", "cheat/CheatModal.js", "cheat/MainComponent.js"]
 
 
 def validate_metadata(data, *, engine=None, edition=None, source=False):
@@ -30,9 +31,9 @@ def validate_metadata(data, *, engine=None, edition=None, source=False):
         if engine and result.get("engine", engine) != engine:
             raise ValueError(f"This game needs the {engine} package")
     else:
-        if result.get("layout") is not None or result.get("schema") not in {None, 1}:
+        if result.get("layout") not in {None, "legacy"} or result.get("schema") not in {None, 1}:
             raise ValueError("Unsupported package layout")
-        result["edition"] = "legacy"
+        result["edition"] = "offline"
         result["layout"] = "legacy"
     actual = result["edition"]
     if edition and actual != edition and not (edition == "offline" and actual == "legacy"):

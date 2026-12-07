@@ -1,4 +1,11 @@
-import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
+import {
+  cpSync,
+  copyFileSync,
+  mkdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { shippedDependencies, vendorRoot } from "./dependency-manifest.mjs";
@@ -160,6 +167,72 @@ async function compile(entry, name, { stripVendors = false } = {}) {
   return code;
 }
 
+export function buildLegacyOffline(outputRoot = path.join(ROOT, "output/runtime")) {
+  const directory = path.join(outputRoot, "offline");
+  rmSync(directory, { recursive: true, force: true });
+  mkdirSync(path.join(directory, "cheat"), { recursive: true });
+
+  cpSync(CHEAT, path.join(directory, "cheat"), {
+    recursive: true,
+    filter(source) {
+      const relative = path
+        .relative(CHEAT, source)
+        .split(path.sep)
+        .join("/");
+      return (
+        relative !== "init/setup.bundle.js" &&
+        relative !== "init/bundle-manifest.json" &&
+        relative !== "js/window-init.bundle.js" &&
+        !relative.startsWith("init/compact-")
+      );
+    },
+  });
+
+  const importPath = path.join(directory, "cheat/init/import.js");
+  writeFileSync(
+    importPath,
+    readFileSync(importPath, "utf8")
+      .replace(
+        '__addScript("module", "cheat/init/setup.bundle.js");',
+        '__addScript("module", "cheat/init/setup.js");',
+      )
+      .replace(
+        "// setup.js is bundled by pnpm run build:cheat; the committed bundle keeps",
+        "// Offline edition: load the unbundled source tree directly.",
+      ),
+  );
+
+  const windowPath = path.join(directory, "cheat/window.html");
+  writeFileSync(
+    windowPath,
+    readFileSync(windowPath, "utf8")
+      .replace(
+        '<script type="module" src="./js/window-init.bundle.js"></script>',
+        '<script type="module" src="./js/window-init.js"></script>',
+      )
+      .replace(
+        "Failed to load js/window-init.bundle.js. Reinstall the cheat files.",
+        "Failed to load js/window-init.js. Reinstall the cheat files.",
+      ),
+  );
+
+  cpSync(
+    path.join(ROOT, "cheat-engine/www/_cheat_initialize"),
+    path.join(directory, "_cheat_initialize"),
+    { recursive: true },
+  );
+
+  writeFileSync(
+    path.join(directory, "runtime-layout.json"),
+    JSON.stringify(
+      { schema: 1, layout: "legacy", edition: "offline" },
+      null,
+      2,
+    ),
+  );
+  console.log("Built offline legacy source tree (no bundle)");
+}
+
 export async function buildCompact(
   outputRoot = path.join(ROOT, "output/runtime"),
 ) {
@@ -168,7 +241,7 @@ export async function buildCompact(
   });
   const prelude = await compile("init/compact-startup.js", "CheatStartup");
   const dependencies = shippedDependencies();
-  for (const edition of ["offline", "online"]) {
+  for (const edition of ["online"]) {
     const directory = path.join(outputRoot, edition, "cheat");
     mkdirSync(path.join(directory, "init"), { recursive: true });
     const rendered = renderEdition({ edition, core, prelude, ...dependencies });
@@ -211,6 +284,7 @@ export async function buildCompact(
         " KB CSS",
     );
   }
+  buildLegacyOffline(outputRoot);
 }
 
 if (

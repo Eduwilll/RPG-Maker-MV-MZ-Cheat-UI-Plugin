@@ -16,19 +16,24 @@ pnpm run docs:build
 
 The built site is emitted under `docs/.vitepress/dist`.
 
-## Compact release editions
+## Release editions
 
-`pnpm run build:compact` generates `output/runtime/offline` and
-`output/runtime/online` from the same source graph. Each contains two main
-files, `cheat/cheat-bundle.js` and `cheat/cheat-bundle.css`, plus the classic
-integration loader, pop-out HTML, dependency manifest and license notices.
-Panel source files and source maps are not installed by compact releases.
+`pnpm run build:compact` generates the two release layouts from the same source
+graph:
 
-- **Offline:** vendor JS is embedded in the JS bundle; CSS embeds fonts/icons.
-  The installation is self-contained and portable.
-- **Online (cached):** dependencies are downloaded from immutable revision-pinned
-  sources, size/hash checked and published atomically to a shared user cache.
-  A complete valid cache requires no CDN requests on subsequent starts.
+- **Offline:** `output/runtime/offline` is the complete unbundled plugin — source
+  modules, `init/setup.js`, vendored Vue/Vuetify, themes, icons and fonts. There
+  is no `cheat-bundle.js`; `init/import.js` loads the source entry directly and
+  the installation never needs the network. Source maps are not shipped.
+- **Online (cached):** `output/runtime/online` contains
+  `cheat/cheat-bundle.js` and `cheat/cheat-bundle.css`, the integration loader,
+  pop-out HTML, dependency manifest and license notices. Panel source files are
+  not installed.
+
+The Offline release is self-contained and portable. The Online release downloads
+dependencies from immutable revision-pinned sources, size/hash checks them and
+publishes them atomically to a shared user cache.
+
 - Windows cache: `%LOCALAPPDATA%/RPGMakerCheatUI/dependencies/<asset-set-id>/`.
   It is separate from game settings/backups and kept on uninstall.
 - The installer prepares Online's cache before replacing files or resetting
@@ -36,10 +41,11 @@ Panel source files and source maps are not installed by compact releases.
 - Missing/damaged runtime cache triggers bounded repair. If repair fails, the
   game remains playable and the cheat displays a repair/reinstall message.
 
-The compact JS installs database save hooks before awaiting dependencies, then
-evaluates one deferred UI factory after vendor startup and game-window bridging.
-This avoids losing save edits during a failed or slow dependency download.
-The classic integration path remains `cheat/init/import.js` for MV/MZ/FOSSIL.
+The compact Online JS installs database save hooks before awaiting dependencies,
+then evaluates one deferred UI factory after vendor startup and game-window
+bridging. This avoids losing save edits during a failed or slow dependency
+download. The classic integration path remains `cheat/init/import.js` for
+MV/MZ/FOSSIL; Offline points it at `setup.js`, Online at `setup.bundle.js`.
 
 Production caching requires NW.js. Browser tests inject local dependency bytes
 but still verify their release hashes. Test native NW.js separately, especially
@@ -121,7 +127,8 @@ is that components no longer have to go through the global:
 
 `pnpm run test:unit` fails when development bundles are stale.
 `pnpm run test:browser` exercises those bundles; `pnpm run test:compact`
-exercises the compact release outputs with external requests blocked.
+checks the Offline legacy layout and exercises the Online compact output with
+external requests blocked.
 
 ## Local release packaging
 
@@ -152,16 +159,16 @@ offline-capable distribution, not a reduced Online-only installer download.
 The release script:
 
 1. Validates prebuilt `output/runtime/<edition>/` layouts and dependency identity.
-2. Copies only the compact payload allowlist into a uniquely owned staging folder.
+2. Copies the Online compact payload, or the full Offline source tree.
 3. Adds the MV or MZ `main.js` from `_cheat_initialize/`.
 4. Writes version, edition, engine and dependency identity metadata.
 5. Creates four archives and cleans only its own staging folders.
 
 The important architectural consequence is that the repo stores shared runtime code once, then merges engine-specific bootstrap files during packaging.
 
-Python packaging does not rebuild JavaScript or copy source panels. Build compact
-output first. `--runtime-root` and `--output-dir` allow alternate artifact paths.
-Existing legacy archives remain supported by the installer as local/legacy.
+Python packaging does not rebuild JavaScript. Build the runtime output first.
+`--runtime-root` and `--output-dir` allow alternate artifact paths. Existing
+legacy archives remain supported by the installer as local/legacy.
 
 ## Release automation
 
@@ -172,9 +179,9 @@ It runs when a tag matching `v*` is pushed.
 Workflow summary:
 
 1. Validate the tag/version/changelog, runtime tests, types, MV scan and docs.
-2. Build compact payloads, verify immutable sources and upload build artifacts.
+2. Build the Offline legacy tree and Online compact bundle, verify immutable sources and upload build artifacts.
 3. Package both editions for both engines using those artifacts.
-4. Run browser/preview and both compact edition suites, retaining failure artifacts.
+4. Run browser/preview, Offline layout and Online compact suites, retaining failure artifacts.
 5. Test/build the Windows installer ZIP containing all four archives.
 6. Create a draft GitHub Release with its existing notes and all five assets.
 

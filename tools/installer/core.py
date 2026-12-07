@@ -163,7 +163,7 @@ def get_status(game_path):
             with open(target.version_path, "r", encoding="utf-8") as rf:
                 description = json.load(rf)
                 version = description.get("version")
-                edition = description.get("edition", "legacy") if description.get("layout") == "compact" else "legacy"
+                edition = description.get("edition", "legacy")
         except (OSError, ValueError, AttributeError):
             version = "unreadable"
             edition = "unknown"
@@ -192,9 +192,17 @@ def install_from_source(
     cache_root=None,
 ):
     project_root = get_project_root()
-    if source_root is None and edition == "online":
-        source_root = os.path.join(project_root, "output", "runtime", edition)
-    source_root = os.path.abspath(source_root or os.path.join(project_root, "cheat-engine", "www"))
+    if source_root is None:
+        built = os.path.join(project_root, "output", "runtime", edition)
+        if os.path.isfile(os.path.join(built, "runtime-layout.json")):
+            source_root = built
+        elif edition == "online":
+            raise FileNotFoundError(
+                "No built Online runtime found. Run the compact build first."
+            )
+        else:
+            source_root = os.path.join(project_root, "cheat-engine", "www")
+    source_root = os.path.abspath(source_root)
     version = normalize_version_string(version or read_package_version(project_root))
     target = detect_game(game_path)
 

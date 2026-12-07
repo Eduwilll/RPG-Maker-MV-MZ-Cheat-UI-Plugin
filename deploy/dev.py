@@ -297,7 +297,8 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
     merge_directory(paths.source.get_js_source_path(), paths.target.get_js_source_path())
 
     # 4. Publish the 'cheat' folder
-    # Default is a junction so edits in cheat-engine/www/cheat/ appear instantly.
+    # Default is a junction so the source tree stays available for editing.
+    # The game still loads setup.bundle.js, so runtime edits need a rebuild.
     # Bundle-only mode copies a filtered tree instead, excluding the source
     # overlay entry (setup.js), so the target can only load setup.bundle.js.
     cheat_src = paths.source.get_cheat_source_path()
@@ -323,6 +324,8 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
         copy_bundle_only_tree(cheat_src, cheat_dst)
     else:
         print(f"Linking: {cheat_src} <===> {cheat_dst}")
+        print("  Source is linked for editing; the game still loads setup.bundle.js.")
+        print("  Run 'pnpm run build:cheat' after runtime changes.")
 
         # Use Junctions on Windows (/J) as they don't require Admin privileges 
         # in most local developer environments.
@@ -341,14 +344,15 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
     print("\n" + "="*40)
     print("[SUCCESS] Dev-Sync setup complete!")
     print("="*40)
-    print("1. Your UI source is now LINKED to the game." if not bundle_only
-          else "1. Your UI source was COPIED to the game (bundle-only mode).")
-    print("2. Simply EDIT your .js files in 'cheat-engine/www/cheat/'.")
     if bundle_only:
-        print("   Run 'pnpm run build:cheat' and dev-sync again after edits.")
-        print("   setup.js is not present; the game loads setup.bundle.js only.")
-    print("3. Press [F5] in the game to see changes INSTANTLY." if not bundle_only
-          else "3. Press [F5] in the game to reload the bundled UI.")
+        print("1. Copies only the runtime bundles and their assets.")
+        print("2. Source modules (panels, components, setup.js) are excluded.")
+        print("3. Run 'pnpm run build:cheat', re-run dev-sync, then press [F5].")
+    else:
+        print("1. The full cheat source tree is linked for editing.")
+        print("2. The game runs setup.bundle.js and window-init.bundle.js, not the source modules.")
+        print("3. Run 'pnpm run build:cheat' after runtime changes, then press [F5].")
+        print("4. For a target with only shipped files, add --bundle-only.")
     print("="*40)
 
 if __name__ == '__main__':
