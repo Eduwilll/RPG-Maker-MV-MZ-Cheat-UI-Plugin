@@ -84,65 +84,65 @@ export default {
 <v-dialog :value="value" @input="$emit('input', $event)" max-width="820" scrollable>
   <v-card v-if="profile" class="profile-sheet" role="document" :aria-labelledby="titleId">
     <div class="profile-sheet__header">
-      <div class="profile-sheet__art" aria-label="Actor artwork">
+      <div class="profile-sheet__art" :aria-label="$cheatT('Actor artwork')">
         <figure v-if="profile.art.portrait" class="profile-sheet__art-frame profile-sheet__art-frame--portrait">
           <game-asset kind="actor" :record-id="profile.id" :label="profile.name" :size="88" :navigate="false" aria-hidden="true"/>
-          <figcaption>Portrait</figcaption>
+          <figcaption>{{ $cheatT('Portrait') }}</figcaption>
         </figure>
         <figure v-if="profile.art.character" class="profile-sheet__art-frame profile-sheet__art-frame--character">
-          <game-asset kind="actorSprite" :record-id="profile.id" :label="profile.name + ' character sprite'" :size="88" :navigate="false" aria-hidden="true"/>
-          <figcaption>Character</figcaption>
+          <game-asset kind="actorSprite" :record-id="profile.id" :label="profile.name + $cheatT(' character sprite')" :size="88" :navigate="false" aria-hidden="true"/>
+          <figcaption>{{ $cheatT('Character') }}</figcaption>
         </figure>
         <figure v-if="profile.art.battler" class="profile-sheet__art-frame profile-sheet__art-frame--battler">
-          <game-asset kind="battler" :record-id="profile.id" :label="profile.name + ' battler'" :size="128" :navigate="false" aria-hidden="true"/>
-          <figcaption>Battler</figcaption>
+          <game-asset kind="battler" :record-id="profile.id" :label="profile.name + $cheatT(' battler')" :size="128" :navigate="false" aria-hidden="true"/>
+          <figcaption>{{ $cheatT('Battler') }}</figcaption>
         </figure>
       </div>
       <div class="profile-sheet__identity">
-        <p class="profile-sheet__eyebrow">Character sheet · Actor #{{ profile.id }}</p>
+        <p class="profile-sheet__eyebrow">{{ $cheatT('Character sheet · Actor #') }}{{ profile.id }}</p>
         <h2 :id="titleId" class="profile-sheet__name">{{ profile.name }}</h2>
         <p v-if="profile.nickname" class="profile-sheet__nickname">{{ profile.nickname }}</p>
         <div class="profile-sheet__tags">
           <span class="profile-sheet__tag">{{ profile.className }}</span>
-          <span class="profile-sheet__tag">Level {{ profile.level }}</span>
-          <span v-if="profile.godMode" class="profile-sheet__tag profile-sheet__tag--warning">God Mode</span>
+          <span class="profile-sheet__tag">{{ $cheatT('Level') }} {{ profile.level }}</span>
+          <span v-if="profile.godMode" class="profile-sheet__tag profile-sheet__tag--warning">{{ $cheatT('God Mode') }}</span>
         </div>
       </div>
-      <button type="button" class="cheat-icon-button profile-sheet__close" title="Close character sheet" aria-label="Close character sheet" @click="close">
+      <button type="button" class="cheat-icon-button profile-sheet__close" :title="$cheatT('Close character sheet')" :aria-label="$cheatT('Close character sheet')" @click="close">
         <v-icon small>mdi-close</v-icon>
       </button>
     </div>
 
     <div class="profile-sheet__body">
       <section class="profile-sheet__bio" :aria-labelledby="titleId + '-bio'">
-        <h3 :id="titleId + '-bio'" class="profile-sheet__section-title">Biography</h3>
-        <p>{{ profile.profile || 'No biography recorded.' }}</p>
+        <h3 :id="titleId + '-bio'" class="profile-sheet__section-title">{{ $cheatT('Biography') }}</h3>
+        <p>{{ profile.profile || $cheatT('No biography recorded.') }}</p>
       </section>
 
       <div class="profile-sheet__grid">
         <div class="profile-sheet__column">
           <section class="profile-sheet__section" :aria-labelledby="titleId + '-vitals'">
-            <h3 :id="titleId + '-vitals'" class="profile-sheet__section-title">Vitals &amp; progression</h3>
+            <h3 :id="titleId + '-vitals'" class="profile-sheet__section-title">{{ $cheatT('Vitals & progression') }}</h3>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label" title="Hit points"><v-icon x-small aria-hidden="true">mdi-heart</v-icon><span class="profile-sheet__vital-code">HP</span></span>
-              <div class="profile-sheet__meter" role="progressbar" aria-label="Hit points" aria-valuemin="0" :aria-valuemax="profile.mhp" :aria-valuenow="profile.hp">
+              <span class="profile-sheet__vital-label" :title="$cheatT('Hit points')"><v-icon x-small aria-hidden="true">mdi-heart</v-icon><span class="profile-sheet__vital-code">{{ $cheatT('HP') }}</span></span>
+              <div class="profile-sheet__meter" role="progressbar" :aria-label="$cheatT('Hit points')" aria-valuemin="0" :aria-valuemax="profile.mhp" :aria-valuenow="profile.hp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--hp" :style="{ width: hpPercent + '%' }"></span>
               </div>
               <span class="profile-sheet__vital-value">{{ profile.hp }} / {{ profile.mhp }}</span>
             </div>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label" title="Magic points"><v-icon x-small aria-hidden="true">mdi-flask</v-icon><span class="profile-sheet__vital-code">MP</span></span>
-              <div class="profile-sheet__meter" role="progressbar" aria-label="Magic points" aria-valuemin="0" :aria-valuemax="profile.mmp" :aria-valuenow="profile.mp">
+              <span class="profile-sheet__vital-label" :title="$cheatT('Magic points')"><v-icon x-small aria-hidden="true">mdi-flask</v-icon><span class="profile-sheet__vital-code">{{ $cheatT('MP') }}</span></span>
+              <div class="profile-sheet__meter" role="progressbar" :aria-label="$cheatT('Magic points')" aria-valuemin="0" :aria-valuemax="profile.mmp" :aria-valuenow="profile.mp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--mp" :style="{ width: mpPercent + '%' }"></span>
               </div>
               <span class="profile-sheet__vital-value">{{ profile.mp }} / {{ profile.mmp }}</span>
             </div>
 
             <div class="profile-sheet__vital">
-              <span class="profile-sheet__vital-label" title="Tactical points"><v-icon x-small aria-hidden="true">mdi-star</v-icon><span class="profile-sheet__vital-code">TP</span></span>
-              <div class="profile-sheet__meter" role="progressbar" aria-label="Tactical points" aria-valuemin="0" :aria-valuemax="profile.maxTp" :aria-valuenow="profile.tp">
+              <span class="profile-sheet__vital-label" :title="$cheatT('Tactical points')"><v-icon x-small aria-hidden="true">mdi-star</v-icon><span class="profile-sheet__vital-code">{{ $cheatT('TP') }}</span></span>
+              <div class="profile-sheet__meter" role="progressbar" :aria-label="$cheatT('Tactical points')" aria-valuemin="0" :aria-valuemax="profile.maxTp" :aria-valuenow="profile.tp">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--tp" :style="{ width: tpPercent + '%' }"></span>
               </div>
               <span class="profile-sheet__vital-value">{{ profile.tp }} / {{ profile.maxTp }}</span>
@@ -150,20 +150,20 @@ export default {
 
             <div class="profile-sheet__exp">
               <div class="profile-sheet__progress-head">
-                <span>Level {{ profile.level }}</span>
-                <span v-if="profile.exp.available">{{ profile.exp.intoLevel }} / {{ profile.exp.required }} EXP</span>
-                <span v-else-if="profile.exp.maxed">Max level</span>
-                <span v-else>{{ profile.exp.current }} EXP</span>
+                <span>{{ $cheatT('Level') }} {{ profile.level }}</span>
+                <span v-if="profile.exp.available">{{ profile.exp.intoLevel }} / {{ profile.exp.required }} {{ $cheatT('EXP') }}</span>
+                <span v-else-if="profile.exp.maxed">{{ $cheatT('Max level') }}</span>
+                <span v-else>{{ profile.exp.current }} {{ $cheatT('EXP') }}</span>
               </div>
-              <div v-if="profile.exp.available" class="profile-sheet__meter profile-sheet__meter--exp" role="progressbar" aria-label="Experience to next level" aria-valuemin="0" :aria-valuemax="profile.exp.required" :aria-valuenow="profile.exp.intoLevel">
+              <div v-if="profile.exp.available" class="profile-sheet__meter profile-sheet__meter--exp" role="progressbar" :aria-label="$cheatT('Experience to next level')" aria-valuemin="0" :aria-valuemax="profile.exp.required" :aria-valuenow="profile.exp.intoLevel">
                 <span class="profile-sheet__meter-fill profile-sheet__meter-fill--exp" :style="{ width: expPercent + '%' }"></span>
               </div>
-              <p class="profile-sheet__note">{{ profile.className }} · Total EXP: {{ profile.exp.current }}</p>
+              <p class="profile-sheet__note">{{ profile.className }} {{ $cheatT('· Total EXP:') }} {{ profile.exp.current }}</p>
             </div>
           </section>
 
           <section class="profile-sheet__section" :aria-labelledby="titleId + '-attributes'">
-            <h3 :id="titleId + '-attributes'" class="profile-sheet__section-title">Attributes</h3>
+            <h3 :id="titleId + '-attributes'" class="profile-sheet__section-title">{{ $cheatT('Attributes') }}</h3>
             <dl class="profile-sheet__stats">
               <div v-for="attribute in profile.attributes" :key="attribute.id" class="profile-sheet__stat">
                 <span class="profile-sheet__stat-icon" aria-hidden="true"><v-icon x-small>{{ attribute.icon }}</v-icon></span>
@@ -176,7 +176,7 @@ export default {
 
         <div class="profile-sheet__column">
           <section class="profile-sheet__section" :aria-labelledby="titleId + '-equipment'">
-            <h3 :id="titleId + '-equipment'" class="profile-sheet__section-title">Equipment</h3>
+            <h3 :id="titleId + '-equipment'" class="profile-sheet__section-title">{{ $cheatT('Equipment') }}</h3>
             <ul class="profile-sheet__equipment">
               <li v-for="slot in profile.equipment" :key="slot.index" :class="{ 'is-empty': slot.empty }">
                 <game-asset v-if="!slot.empty && slot.kind" :kind="slot.kind" :record-id="slot.itemId" :label="slot.name" :size="24" :navigate="false" aria-hidden="true"/>
@@ -186,40 +186,40 @@ export default {
               </li>
               <li v-if="!profile.equipment.length" class="is-empty">
                 <span class="profile-sheet__equipment-empty" aria-hidden="true">·</span>
-                <span class="profile-sheet__equipment-name">No equipment slots</span>
+                <span class="profile-sheet__equipment-name">{{ $cheatT('No equipment slots') }}</span>
               </li>
             </ul>
           </section>
 
           <section class="profile-sheet__section" :aria-labelledby="titleId + '-skills'">
-            <h3 :id="titleId + '-skills'" class="profile-sheet__section-title">Skills · {{ profile.skills.length }}</h3>
+            <h3 :id="titleId + '-skills'" class="profile-sheet__section-title">{{ $cheatT('Skills ·') }} {{ profile.skills.length }}</h3>
             <div class="profile-sheet__pills">
               <span v-for="skill in profile.skills" :key="skill.id" class="profile-sheet__pill">
                 <game-asset kind="skill" :record-id="skill.id" :label="skill.name" :size="18" :navigate="false" aria-hidden="true"/>
                 <span>{{ skill.name }}</span>
               </span>
-              <span v-if="!profile.skills.length" class="profile-sheet__note">No learned skills.</span>
+              <span v-if="!profile.skills.length" class="profile-sheet__note">{{ $cheatT('No learned skills.') }}</span>
             </div>
           </section>
 
           <section class="profile-sheet__section" :aria-labelledby="titleId + '-states'">
-            <h3 :id="titleId + '-states'" class="profile-sheet__section-title">Active states · {{ profile.states.length }}</h3>
+            <h3 :id="titleId + '-states'" class="profile-sheet__section-title">{{ $cheatT('Active states ·') }} {{ profile.states.length }}</h3>
             <div class="profile-sheet__pills">
               <span v-for="state in profile.states" :key="state.id" class="profile-sheet__pill profile-sheet__pill--state">
                 <game-asset kind="state" :record-id="state.id" :label="state.name" :size="18" :navigate="false" aria-hidden="true"/>
                 <span>{{ state.name }}</span>
               </span>
-              <span v-if="!profile.states.length" class="profile-sheet__note">No active states.</span>
+              <span v-if="!profile.states.length" class="profile-sheet__note">{{ $cheatT('No active states.') }}</span>
             </div>
           </section>
         </div>
       </div>
 
       <section class="profile-sheet__traits" :aria-labelledby="titleId + '-traits'">
-        <h3 :id="titleId + '-traits'" class="profile-sheet__section-title">Traits · {{ profile.traits.length }}</h3>
+        <h3 :id="titleId + '-traits'" class="profile-sheet__section-title">{{ $cheatT('Traits ·') }} {{ profile.traits.length }}</h3>
         <dl v-if="profile.traits.length" class="profile-sheet__trait-list">
           <div v-for="row in profile.traits" :key="row.id" class="profile-sheet__trait">
-            <dt>{{ row.label }}</dt>
+            <dt>{{ $cheatT(row.label) }}</dt>
             <dd>
               <span v-for="(item, index) in row.items" :key="index" class="profile-sheet__trait-item">
                 <game-asset v-if="traitIcon(row, index).kind" :kind="traitIcon(row, index).kind" :record-id="traitIcon(row, index).id" :label="item" :size="14" :navigate="false" aria-hidden="true"/>
@@ -230,13 +230,13 @@ export default {
             </dd>
           </div>
         </dl>
-        <p v-else class="profile-sheet__note">No traits from the actor, class, equipment or active states.</p>
+        <p v-else class="profile-sheet__note">{{ $cheatT('No traits from the actor, class, equipment or active states.') }}</p>
       </section>
     </div>
 
     <div class="profile-sheet__footer">
-      <span class="profile-sheet__note">Read-only summary · Edit values in the Actors panel.</span>
-      <v-btn text small @click="close">Close</v-btn>
+      <span class="profile-sheet__note">{{ $cheatT('Read-only summary · Edit values in the Actors panel.') }}</span>
+      <v-btn text small @click="close">{{ $cheatT('Close') }}</v-btn>
     </div>
   </v-card>
 </v-dialog>

@@ -13,6 +13,7 @@ import {
   LIBRE_TARGET_LANGUAGES,
 } from "../../translation/LibreLanguages.js";
 import { deepFreeze } from "../../ui/StaticData.js";
+import { t } from "../../i18n/I18n.js";
 
 export { getLibreLanguageName, LIBRE_TARGET_LANGUAGES };
 
@@ -25,13 +26,14 @@ export function readTranslationBankStats() {
   const stats = TRANSLATION_BANK.getStats();
   const bankStats = {
     totalEntries: stats.totalEntries,
-    ageText: "No data",
+    ageText: t("No data"),
   };
 
   if (stats.newestEntry) {
     const age = Date.now() - stats.newestEntry;
     const days = Math.floor(age / (24 * 60 * 60 * 1000));
-    bankStats.ageText = days > 0 ? `${days} days old` : "Recent";
+    bankStats.ageText =
+      days > 0 ? t("{count} days old", { count: days }) : t("Recent");
   }
 
   return bankStats;
@@ -43,27 +45,30 @@ export function buildChunkSizeWarning(chunkSize, endPointSelection) {
 
   if (numericChunkSize <= 0) {
     return {
-      message: "Chunk size must be greater than 0",
+      message: t("Chunk size must be greater than 0"),
       class: "caption font-weight-bold cheat-text-error",
     };
   }
 
   if (numericChunkSize > maxSafe) {
     return {
-      message: `Large chunk size (${numericChunkSize}) may cause issues with ${endPointSelection}. Recommended max: ${maxSafe}`,
+      message: t(
+        "Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}",
+        { size: numericChunkSize, endpoint: endPointSelection, max: maxSafe },
+      ),
       class: "caption font-weight-bold cheat-text-warning",
     };
   }
 
   if (numericChunkSize > 100) {
     return {
-      message: "Large chunk size may be slower due to rate limiting",
+      message: t("Large chunk size may be slower due to rate limiting"),
       class: "caption font-weight-bold cheat-text-warning",
     };
   }
 
   return {
-    message: "Good chunk size for reliable translation",
+    message: t("Good chunk size for reliable translation"),
     class: "caption font-weight-bold cheat-text-success",
   };
 }
@@ -73,7 +78,7 @@ export function buildTranslateEndPointList() {
     id: ep.id,
     name: ep.name,
   }));
-  ret.push({ id: "custom", name: "Custom" });
+  ret.push({ id: "custom", name: t("Custom") });
 
   return ret;
 }
@@ -105,7 +110,10 @@ export function getRecommendedChunkSizeDescription(endPointSelection) {
   }
 
   const selected = getSelectedDefaultTranslateEndPoint(endPointSelection);
-  return `Recommended chunk size for ${selected.name} : ${RECOMMEND_CHUNK_SIZE[endPointSelection]}`;
+  return t("Recommended chunk size for {provider} : {size}", {
+    provider: selected.name,
+    size: RECOMMEND_CHUNK_SIZE[endPointSelection],
+  });
 }
 
 export function isJpToKrTranslateEndPoint(endPointSelection) {

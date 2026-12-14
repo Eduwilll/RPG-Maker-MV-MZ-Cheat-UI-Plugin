@@ -27,7 +27,7 @@ class LayoutTests(unittest.TestCase):
         self.game = Path(self.temp.name) / "Example"
         (self.game / "js").mkdir(parents=True)
         (self.game / "js/rmmz_core.js").write_text("// fixture")
-        self.app = InstallerApp(visible=False, search_dirs=[], source_root=None)
+        self.app = InstallerApp(visible=False, search_dirs=[], source_root=None, locale="en")
         self.addCleanup(self.app.destroy)
         self.errors = []
         self.app.report_callback_exception = lambda *args: self.errors.append(args)
@@ -98,6 +98,38 @@ class LayoutTests(unittest.TestCase):
         self.app._set_notice("error", "Can't install", "Close the game and check permissions.")
         self.assertEqual(self.app.notice_label.winfo_manager(), "pack")
 
+    def test_language_selector_is_styled_and_shows_every_native_name(self):
+        from tools.installer import i18n
+
+        self.app.geometry("920x620")
+        self.app.deiconify()
+        self.app.update()
+        combo = self.app.language_combo
+        self.assertEqual(str(combo.cget("style")), "Sidebar.TCombobox")
+        self.assertEqual(
+            list(combo.cget("values")),
+            [name for _code, name in i18n.SUPPORTED_LOCALES],
+        )
+        self.assert_inside(combo, combo.master)
+        self.assertGreater(
+            combo.winfo_rooty(), combo.master.winfo_rooty() + combo.master.winfo_height() / 2
+        )
+
+    def test_language_selector_rebuilds_the_installer_in_place(self):
+        from tools.installer import i18n, installer_ui
+
+        self.addCleanup(i18n.init_locale, "en")
+        with mock.patch.object(installer_ui, "set_locale", i18n.init_locale):
+            self.app.language_var.set("日本語")
+            self.app._change_locale()
+            self.app.update()
+
+        self.assertEqual(i18n.get_locale(), "ja")
+        self.assertEqual(self.app.language_combo.get(), "日本語")
+        self.assertIn("インストール", self.app.heading.cget("text"))
+        self.assertIn("インストール", self.app.setup_button.cget("text"))
+        self.assertEqual(self.errors, [])
+
     def test_help_is_available_on_demand_and_dismissible(self):
         button = ttk.Button(self.app.scroller.body, text="Help")
         button.pack()
@@ -133,6 +165,88 @@ class LayoutTests(unittest.TestCase):
         editor.load_selected_save()
         editor.update()
         return editor, path
+
+    def test_language_switch_keeps_the_open_save_editor_alive_and_relabels_it(self):
+        from tools.installer import i18n
+
+        self.addCleanup(i18n.init_locale, "en")
+        data = {"party": {"_gold": 10, "_items": {"1": 2}}, "actors": {"_data": [None, {"_actorId": 1, "_name": "Hero", "_nickname": "", "_level": 3, "_hp": 100, "_mp": 50, "_tp": 0, "_paramPlus": [0] * 8}]}}
+        editor, _path = self.loaded_editor(data)
+        self.assertIn("Save Editor", editor.title())
+
+        i18n.init_locale("pt-BR")
+        self.app._rebuild_ui()
+        self.app._refresh_save_editors_locale()
+        self.app.update()
+
+        self.assertTrue(editor.winfo_exists())
+        self.assertIn("Editor de saves", editor.title())
+        self.assertEqual(editor.gold_var.get(), "10")
+        self.assertEqual(editor.status_text.get(), "Editando file1.rmmzsave")
+        self.assertEqual(self.app.notice_title.get(), "Comece pela pasta do jogo")
+        self.assertEqual(self.app.status_text.get(), "Pronto quando você estiver")
+        self.assertEqual(
+            self.app.save_editor_button.cget("text"), "Editor de saves"
+        )
+
+        i18n.init_locale("es")
+        self.app._rebuild_ui()
+        self.app._refresh_save_editors_locale()
+        self.app.update()
+
+        self.assertTrue(editor.winfo_exists())
+        self.assertIn("Editor de partidas", editor.title())
+        self.assertEqual(editor.gold_var.get(), "10")
+        self.assertEqual(self.app.notice_title.get(), "Empieza por la carpeta de tu juego")
+        self.assertEqual(self.app.status_text.get(), "Listo cuando quieras")
+        self.assertEqual(
+            self.app.save_editor_button.cget("text"), "Editor de partidas"
+        )
+
+        for locale, expected in (
+            (
+                "zh-CN",
+                {
+                    "title": "存档编辑器",
+                    "editing": "正在编辑 file1.rmmzsave",
+                    "notice": "从游戏文件夹开始",
+                    "status": "准备就绪",
+                },
+            ),
+            (
+                "ja",
+                {
+                    "title": "セーブエディター",
+                    "editing": "file1.rmmzsave を編集中",
+                    "notice": "ゲームフォルダーから開始",
+                    "status": "準備はできています",
+                },
+            ),
+            (
+                "ko",
+                {
+                    "title": "세이브 편집기",
+                    "editing": "file1.rmmzsave 편집 중",
+                    "notice": "게임 폴더에서 시작",
+                    "status": "준비되면 시작하세요",
+                },
+            ),
+        ):
+            i18n.init_locale(locale)
+            self.app._rebuild_ui()
+            self.app._refresh_save_editors_locale()
+            self.app.update()
+
+            self.assertTrue(editor.winfo_exists())
+            self.assertIn(expected["title"], editor.title())
+            self.assertEqual(editor.gold_var.get(), "10")
+            self.assertEqual(editor.status_text.get(), expected["editing"])
+            self.assertEqual(self.app.notice_title.get(), expected["notice"])
+            self.assertEqual(self.app.status_text.get(), expected["status"])
+            self.assertEqual(
+                self.app.save_editor_button.cget("text"), expected["title"]
+            )
+        self.assertEqual(self.errors, [])
 
     def test_one_save_button_writes_actor_bonuses_gold_and_inventory(self):
         data = {"party": {"_gold": 10, "_items": {"1": 2}}, "actors": {"_data": [None, {"_actorId": 1, "_name": "Hero", "_nickname": "", "_level": 3, "_hp": 100, "_mp": 50, "_tp": 0, "_paramPlus": [0] * 8}]}}

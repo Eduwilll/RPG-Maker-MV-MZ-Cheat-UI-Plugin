@@ -10,6 +10,7 @@
  */
 
 import { createVuetifyTheme } from "./CheatTheme.js";
+import { install as installI18n } from "../i18n/I18n.js";
 
 /**
  * Build the `provide` object for the feature runtime.
@@ -64,6 +65,8 @@ export function createCheatApp(settings) {
   const Vuetify = settings.Vuetify;
   const components = settings.components || {};
   const options = settings.options || {};
+
+  installI18n(Vue);
 
   /** @type {Record<string, any>} */
   const appOptions = {

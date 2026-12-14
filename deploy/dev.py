@@ -242,7 +242,31 @@ def select_game_interactively(game_paths, type_name):
             print("\nSync cancelled.")
             return None
 
-def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
+def write_ui_locale(paths, locale):
+    """Seed the persisted UI language for the synced test game.
+
+    KeyValueStorage reads ``cheat-settings/kv-storage.json`` from the engine
+    root, so the overlay starts in a deterministic language instead of
+    auto-detecting the host. Existing unrelated settings are preserved.
+    """
+    settings_dir = os.path.join(paths.root, 'cheat-settings')
+    settings_path = os.path.join(settings_dir, 'kv-storage.json')
+    data = {}
+    if os.path.isfile(settings_path):
+        try:
+            with open(settings_path, 'r', encoding='utf-8') as rf:
+                loaded = json.load(rf)
+            if isinstance(loaded, dict):
+                data = loaded
+        except (OSError, ValueError):
+            data = {}
+    data['ui.locale'] = locale
+    os.makedirs(settings_dir, exist_ok=True)
+    with open(settings_path, 'w', encoding='utf-8') as wf:
+        json.dump(data, wf, ensure_ascii=False, indent=2)
+
+
+def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en'):
     try:
         paths = DevPaths(game_path)
     except Exception as e:
@@ -339,11 +363,17 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
     with open(os.path.join(paths.root, 'cheat-version-description.json'), 'w') as wf:
         json.dump({'version': version}, wf, indent=2)
 
+    # 6. Deterministic UI language for development. English is the default so
+    # test runs do not depend on the host language; -pt/-es/-zh/-ja/-ko opt into
+    # the translated catalogs.
+    write_ui_locale(paths, locale)
+
     validate_dev_sync_install(paths, require_source_entry=not bundle_only)
         
     print("\n" + "="*40)
     print("[SUCCESS] Dev-Sync setup complete!")
     print("="*40)
+    print(f"UI language: {locale} (English by default; use -pt, -es, -zh, -ja or -ko for translations)")
     if bundle_only:
         print("1. Copies only the runtime bundles and their assets.")
         print("2. Source modules (panels, components, setup.js) are excluded.")
@@ -355,7 +385,8 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False):
         print("4. For a target with only shipped files, add --bundle-only.")
     print("="*40)
 
-if __name__ == '__main__':
+
+def build_parser():
     parser = argparse.ArgumentParser(description='RPG Maker Cheat Dev-Sync Tool')
     parser.add_argument('--game-path', type=str, help='Path to game root folder')
     parser.add_argument('--mv', action='store_true', help='Target local MV test game')
@@ -363,6 +394,19 @@ if __name__ == '__main__':
     parser.add_argument('--version', type=str, default='vDEV-SYNC', help='Version string to write to cheat-version-description.json')
     parser.add_argument('--validate-only', action='store_true', help='Validate an existing dev-sync target without changing files')
     parser.add_argument('--bundle-only', action='store_true', help='Copy the cheat tree without the source setup.js entry, so the game loads only setup.bundle.js')
+    language = parser.add_mutually_exclusive_group()
+    language.add_argument('-en', '--en', dest='locale', action='store_const', const='en', help='Use English in the synced game (default)')
+    language.add_argument('-pt', '--pt', dest='locale', action='store_const', const='pt-BR', help='Use Brazilian Portuguese in the synced game')
+    language.add_argument('-es', '--es', dest='locale', action='store_const', const='es', help='Use Spanish in the synced game')
+    language.add_argument('-zh', '--zh', dest='locale', action='store_const', const='zh-CN', help='Use Simplified Chinese in the synced game')
+    language.add_argument('-ja', '--ja', dest='locale', action='store_const', const='ja', help='Use Japanese in the synced game')
+    language.add_argument('-ko', '--ko', dest='locale', action='store_const', const='ko', help='Use Korean in the synced game')
+    parser.set_defaults(locale='en')
+    return parser
+
+
+if __name__ == '__main__':
+    parser = build_parser()
     args = parser.parse_args()
     
     # Auto-target common test paths if flags provided
@@ -390,5 +434,5 @@ if __name__ == '__main__':
             except Exception as error:
                 print(f"Dev-sync validation failed: {error}")
         else:
-            setup_dev_sync(target, args.version, bundle_only=args.bundle_only)
+            setup_dev_sync(target, args.version, bundle_only=args.bundle_only, locale=args.locale)
 

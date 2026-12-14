@@ -34,12 +34,10 @@ export default {
         skill: "skill",
         class: "class",
       }[this.kind];
-      return (
-        "Show " +
-        (noun || "database") +
-        " card for " +
-        (this.label || "#" + this.recordId)
-      );
+      return this.$cheatT("Show {kind} card for {name}", {
+        kind: this.$cheatT(noun || "database"),
+        name: this.label || "#" + this.recordId,
+      });
     },
   },
   beforeDestroy() {
@@ -80,11 +78,7 @@ export default {
       // Returning focus from the card (Escape, outside click) must not reopen
       // it; only focus arriving from elsewhere should show the card.
       const related = event && event.relatedTarget;
-      if (
-        related &&
-        related.closest &&
-        related.closest(".tcg-card-layer")
-      )
+      if (related && related.closest && related.closest(".tcg-card-layer"))
         return;
       this.open(false);
     },

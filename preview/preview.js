@@ -9,6 +9,7 @@ import { handleFeatureShortcut } from "../cheat-engine/www/cheat/js/ui/FeatureSh
 import { GLOBAL_SHORTCUT } from "../cheat-engine/www/cheat/js/shortcuts/GlobalShortcut.js";
 import { createVuetifyTheme } from "../cheat-engine/www/cheat/js/ui/CheatTheme.js";
 import { KEY_VALUE_STORAGE } from "../cheat-engine/www/cheat/js/storage/KeyValueStorage.js";
+import { install as installI18n } from "../cheat-engine/www/cheat/js/i18n/I18n.js";
 import {
   drawMinimap,
   renderBaseMap,
@@ -19,6 +20,7 @@ const params = new URLSearchParams(location.search),
   testing = params.has("testing");
 KEY_VALUE_STORAGE.filePath = "./preview-settings/kv-storage.json";
 installBrowserFixture(window);
+installI18n(Vue);
 const world = installDemoWorld(window);
 const runtime = initializeFeatureRuntime(window);
 const loadDestination = runtime.previews.load;

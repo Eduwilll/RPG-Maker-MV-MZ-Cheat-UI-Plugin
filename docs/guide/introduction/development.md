@@ -189,6 +189,23 @@ Default dev-sync links the source `cheat/` folder into the game. Add
 `--bundle-only` to copy only the generated bundles and test the shipped files;
 re-run `pnpm run build:cheat` before each bundle-only sync.
 
+### Choose the test-game UI language
+
+Dev-sync writes `cheat-settings/kv-storage.json` so the synced game starts in a
+deterministic interface language instead of following the host. English is the
+default. Pass `-pt`, `-es`, `-zh`, `-ja` or `-ko` for Brazilian Portuguese,
+Spanish, Simplified Chinese, Japanese or Korean; `-en` is the explicit default:
+
+::: code-group
+```sh [.py]
+.venv\Scripts\python.exe deploy\dev.py --mv -pt
+.venv\Scripts\python.exe deploy\dev.py --mz -es
+```
+:::
+
+The flags only seed the plugin's interface language; the translation feature's
+output language stays independent.
+
 ### Bundle-only mode (test the shipped bundle)
 
 Default dev-sync **junctions** the source `cheat/` folder, so the game sees every source module plus both generated bundles. To test the game with only the generated bundles available, add `--bundle-only`:
@@ -233,6 +250,7 @@ Use this when you want to confirm that a game still has the expected cheat boots
 - Merges support files into the target game
 - Links the source `cheat/` folder into the game
 - Writes a development version descriptor
+- Seeds the interface language (English by default, or `-pt`/`-es`/`-zh`/`-ja`/`-ko`)
 - Validates that the cheat bootstrap files are reachable after sync
 
 ### Typical edit loop
@@ -253,9 +271,24 @@ Games load the generated bundles (`cheat/init/setup.bundle.js` for the overlay, 
 | Navigation and panel mounting | `cheat-engine/www/cheat/CheatModal.js` |
 | Feature panels | `cheat-engine/www/cheat/panels/` |
 | Shared helpers and storage | `cheat-engine/www/cheat/js/` |
+| UI translations | `cheat-engine/www/cheat/js/i18n/` |
+| Installer translations | `tools/installer/locales/` |
 | Bootstrapping and engine patches | `cheat-engine/www/cheat/init/` |
 | Browser preview bridge | `preview/` |
 | Packaging scripts | `deploy/` |
+
+## UI localization
+
+The overlay ships English, Brazilian Portuguese, Spanish, Simplified Chinese,
+Japanese and Korean catalogs under `cheat-engine/www/cheat/js/i18n/locales/`.
+English source strings are the dictionary keys, so an unknown key falls back to
+the English text. Templates use `$cheatT("English text")`; plain JavaScript uses
+`t(...)`, and `tp(...)` picks between singular and plural keys. Add or update all
+translated catalogs when you add interface text, then run `pnpm run test:unit` to
+check key and placeholder parity.
+
+The installer keeps matching JSON catalogs under `tools/installer/locales/` and
+uses the same English-key convention through `tools/installer/i18n.py`.
 
 ## Contributor habits that help
 

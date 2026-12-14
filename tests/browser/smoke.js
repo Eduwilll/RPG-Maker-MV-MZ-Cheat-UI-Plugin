@@ -15,6 +15,10 @@ import {
   readMinimapSettings,
 } from "../../cheat-engine/www/cheat/js/panels/minimap/MinimapPanelState.js";
 import { KEY_VALUE_STORAGE } from "../../cheat-engine/www/cheat/js/storage/KeyValueStorage.js";
+import {
+  install as installI18n,
+  setLocale,
+} from "../../cheat-engine/www/cheat/js/i18n/I18n.js";
 import { connectedMapChecks } from "./connected-map-checks.js";
 import { recordPanelChecks } from "./record-panel-checks.js";
 
@@ -104,6 +108,7 @@ async function chooseMenuOption(label, text, view) {
 }
 async function run() {
   installBrowserFixture(window);
+  installI18n(Vue);
   const runtime = initializeFeatureRuntime(window);
   const savedPlayer = window.$gamePlayer;
   const savedParty = window.$gameParty;
@@ -1779,6 +1784,30 @@ async function run() {
       (coldWindow.__consoleErrors || []).join("; "),
   );
   coldFrame.remove();
+
+  await route("general-panel");
+  const panelTitle = () => {
+    const node = document.querySelector(".cheat-panel__title");
+    return node ? node.textContent.trim() : "";
+  };
+  const englishTitle = panelTitle();
+  const translatedTitles = {};
+  for (const locale of ["pt-BR", "zh-CN", "ja", "ko"]) {
+    setLocale(locale, { persist: false });
+    await tick();
+    translatedTitles[locale] = panelTitle();
+  }
+  setLocale("en", { persist: false });
+  await tick();
+  assert(
+    englishTitle === "Gameplay" &&
+      translatedTitles["pt-BR"] === "Jogabilidade" &&
+      translatedTitles["zh-CN"] === "游戏玩法" &&
+      translatedTitles.ja === "ゲームプレイ" &&
+      translatedTitles.ko === "게임플레이",
+    "Language switch re-renders mounted panels without a reload: " +
+      JSON.stringify({ englishTitle, translatedTitles }),
+  );
 
   assert(
     errors.length === 0,

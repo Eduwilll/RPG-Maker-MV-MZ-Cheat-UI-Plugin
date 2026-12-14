@@ -1,4 +1,5 @@
 import { searchFeatures } from "../js/ui/FeatureCatalog.js";
+import { tp } from "../js/i18n/I18n.js";
 export default {
   name: "FeatureFinder",
   props: { value: Boolean, catalog: { type: Array, default: () => [] } },
@@ -11,8 +12,9 @@ export default {
     },
     resultSummary() {
       const count = this.results.length;
-      if (!this.search) return count + " features";
-      return count === 1 ? "1 match" : count + " matches";
+      if (!this.search)
+        return tp("{count} feature", "{count} features", count, { count });
+      return tp("{count} match", "{count} matches", count, { count });
     },
   },
   watch: {
@@ -36,9 +38,9 @@ export default {
     <v-card class="cheat-finder">
       <div class="cheat-finder__head">
         <v-icon small class="cheat-finder__icon">mdi-magnify</v-icon>
-        <span class="cheat-finder__title">Find a feature</span>
+        <span class="cheat-finder__title">{{ $cheatT('Find a feature') }}</span>
         <span class="cheat-finder__count">{{ resultSummary }}</span>
-        <button type="button" class="cheat-icon-button cheat-finder__close" aria-label="Close feature finder" title="Close" @click="$emit('input', false)">
+        <button type="button" class="cheat-icon-button cheat-finder__close" :aria-label="$cheatT('Close feature finder')" :title="$cheatT('Close')" @click="$emit('input', false)">
           <v-icon small>mdi-close</v-icon>
         </button>
       </div>
@@ -50,10 +52,10 @@ export default {
           dense
           outlined
           hide-details
-          label="Search panels, settings, shortcuts"
+          :label="$cheatT('Search panels, settings, shortcuts')"
           @keydown.stop="onKeyDown" />
       </div>
-      <div class="cheat-finder__results" role="listbox" aria-label="Matching features">
+      <div class="cheat-finder__results" role="listbox" :aria-label="$cheatT('Matching features')">
         <button
           v-for="(entry, i) in results"
           :key="entry.id"
@@ -64,18 +66,18 @@ export default {
           :aria-selected="i === selectedIndex ? 'true' : 'false'"
           @click="choose(entry)"
           @mouseenter="selectedIndex = i">
-          <span class="cheat-finder__label">{{ entry.label }}</span>
-          <span class="cheat-finder__type">{{ entry.type }}</span>
+          <span class="cheat-finder__label">{{ $cheatT(entry.label) }}</span>
+          <span class="cheat-finder__type">{{ $cheatT(entry.type) }}</span>
           <kbd v-if="entry.shortcut">{{ entry.shortcut }}</kbd>
         </button>
         <div v-if="!results.length" class="cheat-finder__empty">
-          No matching features. Try a shorter word.
+          {{ $cheatT('No matching features. Try a shorter word.') }}
         </div>
       </div>
       <div class="cheat-finder__foot">
-        <span><kbd>Up</kbd> <kbd>Down</kbd> to move</span>
-        <span><kbd>Enter</kbd> to open</span>
-        <span><kbd>Esc</kbd> to close</span>
+        <span><kbd>{{ $cheatT('Up') }}</kbd> <kbd>{{ $cheatT('Down') }}</kbd> {{ $cheatT('to move') }}</span>
+        <span><kbd>{{ $cheatT('Enter') }}</kbd> {{ $cheatT('to open') }}</span>
+        <span><kbd>{{ $cheatT('Esc') }}</kbd> {{ $cheatT('to close') }}</span>
       </div>
     </v-card>
   </v-dialog>`,

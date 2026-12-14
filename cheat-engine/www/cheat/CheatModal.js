@@ -74,7 +74,7 @@ export default {
     :width="isWindow ? '100vw' : overlaySize.width"
     :height="isWindow ? '100vh' : overlaySize.height"
     role="dialog"
-    aria-label="Cheat engine"
+    :aria-label="$cheatT('Cheat engine')"
     @mouseenter="isHovered = true"
     @mouseleave="isHovered = false"
     @wheel.stop
@@ -83,32 +83,32 @@ export default {
         <button
             type="button"
             class="cheat-icon-button"
-            :title="isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'"
-            :aria-label="isSidebarVisible ? 'Hide sidebar' : 'Show sidebar'"
+            :title="isSidebarVisible ? $cheatT('Hide sidebar') : $cheatT('Show sidebar')"
+            :aria-label="isSidebarVisible ? $cheatT('Hide sidebar') : $cheatT('Show sidebar')"
             :aria-expanded="isSidebarVisible ? 'true' : 'false'"
             @click="toggleSidebar">
             <v-icon small>{{ isSidebarVisible ? 'mdi-menu-open' : 'mdi-menu' }}</v-icon>
         </button>
         <div class="cheat-shell__titles">
-            <div class="cheat-shell__title">{{ navigation.getActiveLabel() }}</div>
-            <div class="cheat-shell__subtitle">{{ navigation.getActiveGroupLabel() || 'Cheat engine' }}</div>
+            <div class="cheat-shell__title">{{ $cheatT(navigation.getActiveLabel()) }}</div>
+            <div class="cheat-shell__subtitle">{{ navigation.getActiveGroupLabel() ? $cheatT(navigation.getActiveGroupLabel()) : $cheatT('Cheat engine') }}</div>
         </div>
         <span class="cheat-shell__spacer"></span>
         <button
             type="button"
             class="cheat-bar__action"
-            title="Find a feature"
-            aria-label="Find a feature"
+            :title="$cheatT('Find a feature')"
+            :aria-label="$cheatT('Find a feature')"
             @click="openFinder">
             <v-icon small>mdi-magnify</v-icon>
-            <span>Find</span>
+            <span>{{ $cheatT("Find") }}</span>
             <kbd v-if="finderShortcut" class="ml-2">{{ finderShortcut }}</kbd>
         </button>
     </header>
     <div class="cheat-body">
-        <nav v-if="isSidebarVisible" class="cheat-nav" aria-label="Cheat panels">
+        <nav v-if="isSidebarVisible" class="cheat-nav" :aria-label="$cheatT('Cheat panels')">
             <div v-for="group in navigation.getNavGroups()" :key="group.label" class="cheat-nav__group">
-                <div class="cheat-nav__heading">{{ group.label }}</div>
+                <div class="cheat-nav__heading">{{ $cheatT(group.label) }}</div>
                 <template v-for="item in group.items">
                     <button
                         v-if="!item.children"
@@ -119,7 +119,7 @@ export default {
                         :aria-current="navigation.isNavItemActive(item) ? 'page' : null"
                         @click="selectNavItem(item)">
                         <v-icon small>{{ item.icon }}</v-icon>
-                        <span>{{ item.name }}</span>
+                        <span>{{ $cheatT(item.name) }}</span>
                     </button>
                     <div v-else :key="item.name" class="cheat-nav__subgroup">
                         <button
@@ -128,7 +128,7 @@ export default {
                             :aria-expanded="navigation.isGroupOpen(item) ? 'true' : 'false'"
                             @click="navigation.toggleGroup(item)">
                             <v-icon small>{{ item.icon }}</v-icon>
-                            <span>{{ item.name }}</span>
+                            <span>{{ $cheatT(item.name) }}</span>
                             <v-icon small class="cheat-nav__chevron">mdi-chevron-down</v-icon>
                         </button>
                         <div v-show="navigation.isGroupOpen(item)" class="cheat-nav__children">
@@ -141,7 +141,7 @@ export default {
                                 :aria-current="navigation.isNavItemActive(child) ? 'page' : null"
                                 @click="selectNavItem(child)">
                                 <v-icon small>{{ child.icon }}</v-icon>
-                                <span>{{ child.name }}</span>
+                                <span>{{ $cheatT(child.name) }}</span>
                             </button>
                         </div>
                     </div>

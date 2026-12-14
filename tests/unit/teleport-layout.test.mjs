@@ -12,7 +12,7 @@ test("Teleport presents a searchable list and inline destination inspector, not 
   assert.match(source, /destination-rail/);
   assert.match(source, /destination-inspector/);
   assert.doesNotMatch(source, /<v-data-table/);
-  assert.match(source, /label="Find a map"/);
+  assert.match(source, /Find a map/);
   assert.match(source, /@click="selectMap\(item\)"/);
 });
 test("Coordinates remain compact numeric fields associated with the selected destination", () => {
@@ -32,7 +32,7 @@ test("Coordinates remain compact numeric fields associated with the selected des
   assert.match(source, /selectMapCenter/);
 });
 test("Reload remains accessible, while the map and save form have separate roles", () => {
-  assert.match(source, /aria-label="Reload maps and translations"/);
+  assert.match(source, /Reload maps and translations/);
   assert.match(source, /@click="manualRefresh"/);
   assert.match(source, /<map-preview[^>]*interactive/);
   assert.match(source, /<save-map-point/);

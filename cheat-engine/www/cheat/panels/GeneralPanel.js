@@ -23,39 +23,39 @@ export default {
 <v-card flat class="cheat-panel">
     <div class="cheat-panel__head">
         <div>
-            <div class="cheat-panel__title">Gameplay</div>
-            <div class="cheat-panel__meta">{{ gameReady ? 'Changes apply to the running game immediately' : 'Waiting for a game session' }}</div>
+            <div class="cheat-panel__title">{{ $cheatT('Gameplay') }}</div>
+            <div class="cheat-panel__meta">{{ gameReady ? $cheatT('Changes apply to the running game immediately') : $cheatT('Waiting for a game session') }}</div>
         </div>
         <v-btn
             small
             text
-            title="Reload values from game data"
-            aria-label="Reload values from game data"
+            :title="$cheatT('Reload values from game data')"
+            :aria-label="$cheatT('Reload values from game data')"
             @click="initializeVariables">
             <v-icon left small>mdi-refresh</v-icon>
-            Refresh
+            {{ $cheatT('Refresh') }}
         </v-btn>
     </div>
 
     <v-alert v-if="!gameReady" dense text type="info" class="mb-3">
-        Start or load a game to use gameplay controls. Other cheat panels remain available.
+        {{ $cheatT('Start or load a game to use gameplay controls. Other cheat panels remain available.') }}
     </v-alert>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Toggles</div>
+        <div class="cheat-section__title">{{ $cheatT('Toggles') }}</div>
         <div class="cheat-filter-bar">
             <v-checkbox
                 data-feature="no-clip"
                 v-model="noClip"
                 :disabled="!gameReady"
-                label="No clip"
+                :label="$cheatT('No clip')"
                 hide-details
                 dense
                 @change="onNoClipChange" />
             <v-checkbox
                 v-model="forceSave"
                 :disabled="!gameReady"
-                label="Force save"
+                :label="$cheatT('Force save')"
                 hide-details
                 dense
                 @change="onForceSaveChange" />
@@ -63,7 +63,7 @@ export default {
                 data-feature="mouse-controls"
                 v-model="mouseMove"
                 :disabled="!gameReady"
-                label="Mouse controls"
+                :label="$cheatT('Mouse controls')"
                 hide-details
                 dense
                 @change="onMouseMoveChange" />
@@ -71,7 +71,7 @@ export default {
                 data-feature="mouse-teleport"
                 v-model="mouseTeleport"
                 :disabled="!gameReady"
-                label="Click to teleport"
+                :label="$cheatT('Click to teleport')"
                 hide-details
                 dense
                 @change="onMouseTeleportChange" />
@@ -79,13 +79,13 @@ export default {
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Gold</div>
+        <div class="cheat-section__title">{{ $cheatT('Gold') }}</div>
         <div class="cheat-inline">
             <v-text-field
                 data-feature="gold"
                 v-model="gold"
                 :disabled="!gameReady"
-                label="Party gold"
+                :label="$cheatT('Party gold')"
                 outlined
                 dense
                 hide-details
@@ -98,16 +98,16 @@ export default {
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Speeds</div>
+        <div class="cheat-section__title">{{ $cheatT('Speeds') }}</div>
 
         <div class="cheat-slider__head">
-            <span class="cheat-slider__label">Move speed</span>
+            <span class="cheat-slider__label">{{ $cheatT('Move speed') }}</span>
             <span class="cheat-stepper-group">
-                <button type="button" class="cheat-stepper" aria-label="Decrease move speed" @click="addSpeed(-stepSpeed)">
+                <button type="button" class="cheat-stepper" :aria-label="$cheatT('Decrease move speed')" @click="addSpeed(-stepSpeed)">
                     <v-icon small>mdi-minus</v-icon>
                 </button>
                 <span class="cheat-value cheat-value--centre">{{ speed.toFixed(1) }}</span>
-                <button type="button" class="cheat-stepper" aria-label="Increase move speed" @click="addSpeed(stepSpeed)">
+                <button type="button" class="cheat-stepper" :aria-label="$cheatT('Increase move speed')" @click="addSpeed(stepSpeed)">
                     <v-icon small>mdi-plus</v-icon>
                 </button>
             </span>
@@ -129,20 +129,20 @@ export default {
             class="cheat-checkbox"
             hide-details
             dense
-            label="Keep move speed fixed"
+            :label="$cheatT('Keep move speed fixed')"
             @change="onSpeedChange" />
 
         <div class="cheat-slider__head cheat-slider__head--spaced">
-            <span class="cheat-slider__label">Game speed</span>
+            <span class="cheat-slider__label">{{ $cheatT('Game speed') }}</span>
             <span class="cheat-stepper-group">
-                <button type="button" class="cheat-stepper" aria-label="Decrease game speed" @click="addGameSpeed(-stepGameSpeed)">
+                <button type="button" class="cheat-stepper" :aria-label="$cheatT('Decrease game speed')" @click="addGameSpeed(-stepGameSpeed)">
                     <v-icon small>mdi-minus</v-icon>
                 </button>
-                <span class="cheat-value cheat-value--centre">x{{ gameSpeed.toFixed(1) }}</span>
-                <button type="button" class="cheat-stepper" aria-label="Increase game speed" @click="addGameSpeed(stepGameSpeed)">
+                <span class="cheat-value cheat-value--centre">{{ $cheatT('x') }}{{ gameSpeed.toFixed(1) }}</span>
+                <button type="button" class="cheat-stepper" :aria-label="$cheatT('Increase game speed')" @click="addGameSpeed(stepGameSpeed)">
                     <v-icon small>mdi-plus</v-icon>
                 </button>
-                <button type="button" class="cheat-stepper cheat-stepper--reset" aria-label="Reset game speed to normal" title="Reset to normal speed" @click="setGameSpeed(1)">
+                <button type="button" class="cheat-stepper cheat-stepper--reset" :aria-label="$cheatT('Reset game speed to normal')" :title="$cheatT('Reset to normal speed')" @click="setGameSpeed(1)">
                     <v-icon small>mdi-restore</v-icon>
                 </button>
             </span>
@@ -165,7 +165,7 @@ export default {
                 class="cheat-checkbox"
                 hide-details
                 dense
-                label="All scenes"
+                :label="$cheatT('All scenes')"
                 @change="onApplyAllForGameSpeedChange" />
             <v-checkbox
                 v-model="applyBattleForGameSpeed"
@@ -173,7 +173,7 @@ export default {
                 class="cheat-checkbox"
                 hide-details
                 dense
-                label="Battle scenes"
+                :label="$cheatT('Battle scenes')"
                 @change="onApplyBattleForGameSpeedChange" />
         </div>
         <v-checkbox
@@ -183,46 +183,46 @@ export default {
             class="cheat-checkbox"
             hide-details
             dense
-            label="Hold left Ctrl for x2 speed"
+            :label="$cheatT('Hold left Ctrl for x2 speed')"
             @change="onHoldSpeedBoostChange" />
-        <div class="caption cheat-muted">Releasing Ctrl restores the previous game speed. You can keep moving while boosted.</div>
+        <div class="caption cheat-muted">{{ $cheatT('Releasing Ctrl restores the previous game speed. You can keep moving while boosted.') }}</div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Screens</div>
+        <div class="cheat-section__title">{{ $cheatT('Screens') }}</div>
         <div class="cheat-actions">
-            <v-btn small outlined :disabled="!gameReady" @click="toggleSaveScene">Open Save</v-btn>
-            <v-btn small outlined @click="toggleLoadScene">Open Load</v-btn>
-            <v-btn small outlined @click="gotoTitle">To Title</v-btn>
+            <v-btn small outlined :disabled="!gameReady" @click="toggleSaveScene">{{ $cheatT('Open Save') }}</v-btn>
+            <v-btn small outlined @click="toggleLoadScene">{{ $cheatT('Open Load') }}</v-btn>
+            <v-btn small outlined @click="gotoTitle">{{ $cheatT('To Title') }}</v-btn>
         </div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Developer</div>
+        <div class="cheat-section__title">{{ $cheatT('Developer') }}</div>
         <div class="cheat-actions">
             <v-btn
                 small
                 outlined
                 :disabled="!gameReady"
-                title="Open RPG Maker Debug Menu (F9)"
+                :title="$cheatT('Open RPG Maker Debug Menu (F9)')"
                 @click="openDebugMenu">
-                Debug Menu
+                {{ $cheatT('Debug Menu') }}
             </v-btn>
             <v-btn
                 v-if="canOpenConsole"
                 small
                 outlined
-                title="Open NW.js Developer Console"
+                :title="$cheatT('Open NW.js Developer Console')"
                 @click="openConsole">
-                Open Console
+                {{ $cheatT('Open Console') }}
             </v-btn>
             <v-btn
                 v-if="canOpenConsole"
                 small
                 color="primary"
-                title="Pop out Cheat Engine to a separate window"
+                :title="$cheatT('Pop out Cheat Engine to a separate window')"
                 @click="openCheatWindow">
-                Pop Out
+                {{ $cheatT('Pop Out') }}
             </v-btn>
         </div>
     </section>

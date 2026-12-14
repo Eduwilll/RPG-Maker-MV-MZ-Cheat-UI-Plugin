@@ -7,8 +7,10 @@ from datetime import datetime
 
 try:
     from core import GameType, detect_game, get_available_backup_path
+    from i18n import t
 except ModuleNotFoundError:
     from .core import GameType, detect_game, get_available_backup_path
+    from .i18n import t
 
 
 SAVE_EDITOR_BACKUP_DIR = "save-editor"
@@ -34,6 +36,7 @@ def list_save_files(game_path):
                 "name": name,
                 "path": path,
                 "slot": get_slot_label(name),
+                "sortKey": get_slot_sort_key(name),
                 "size": stat.st_size,
                 "modified": datetime.fromtimestamp(stat.st_mtime).strftime(
                     "%Y-%m-%d %H:%M:%S"
@@ -42,7 +45,7 @@ def list_save_files(game_path):
             }
         )
 
-    saves.sort(key=get_save_sort_key)
+    saves.sort(key=lambda save: (*save["sortKey"], save["name"].lower()))
     return saves
 
 
@@ -89,8 +92,7 @@ def verify_saved_json(game_path, save_path, expected_data):
     saved_data = json.loads(read_save_json(game_path, save_path))
     if saved_data != expected_data:
         raise RuntimeError(
-            "The save file was written, but verification failed when reading it back. "
-            "Close the game if it is running and try again."
+            t("The save file was written, but verification failed when reading it back. Close the game if it is running and try again.")
         )
 
 
@@ -131,13 +133,13 @@ def normalize_save_path(target, save_path):
     expected_extension = ".rpgsave" if target.game_type == GameType.MV else ".rmmzsave"
 
     if save_path != save_dir and not save_path.startswith(save_dir + os.sep):
-        raise RuntimeError(f"Save file is outside the detected save folder: {save_path}")
+        raise RuntimeError(t("Save file is outside the detected save folder: {path}", path=save_path))
 
     if not save_path.lower().endswith(expected_extension):
-        raise RuntimeError(f"Unsupported save extension for {target.game_type.value}: {save_path}")
+        raise RuntimeError(t("Unsupported save extension for {engine}: {path}", engine=target.game_type.value, path=save_path))
 
     if not os.path.isfile(save_path):
-        raise FileNotFoundError(f"Save file not found: {save_path}")
+        raise FileNotFoundError(t("Save file not found: {path}", path=save_path))
 
     return save_path
 
@@ -146,23 +148,24 @@ def get_slot_label(name):
     lowered = name.lower()
     match = re.match(r"file(\d+)\.", lowered)
     if match:
-        return f"Slot {int(match.group(1))}"
+        return t("Slot {number}", number=int(match.group(1)))
     if lowered.startswith("global."):
-        return "Global"
+        return t("Global")
     if lowered.startswith("config."):
-        return "Config"
-    return "Other"
+        return t("Config")
+    return t("Other")
 
 
-def get_save_sort_key(save):
-    slot = save["slot"]
-    if slot.startswith("Slot "):
-        return (0, int(slot.replace("Slot ", "")), save["name"].lower())
-    if slot == "Global":
-        return (1, 0, save["name"].lower())
-    if slot == "Config":
-        return (2, 0, save["name"].lower())
-    return (3, 0, save["name"].lower())
+def get_slot_sort_key(name):
+    lowered = name.lower()
+    match = re.match(r"file(\d+)\.", lowered)
+    if match:
+        return (0, int(match.group(1)))
+    if lowered.startswith("global."):
+        return (1, 0)
+    if lowered.startswith("config."):
+        return (2, 0)
+    return (3, 0)
 
 
 def decode_mv_save(path):
@@ -170,7 +173,7 @@ def decode_mv_save(path):
         encoded = rf.read()
     decoded = lz_decompress_from_base64(encoded)
     if decoded is None:
-        raise RuntimeError(f"Could not decode MV save file: {path}")
+        raise RuntimeError(t("Could not decode MV save file: {path}", path=path))
     return decoded
 
 

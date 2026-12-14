@@ -15,6 +15,7 @@ import {
   getCommandIcon,
   formatPageConditions,
 } from "../js/panels/event-analyzer/EventAnalyzerCommands.js";
+import { t } from "../js/i18n/I18n.js";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Vuetify v-treeview icon/colour helpers
@@ -41,47 +42,47 @@ export default {
   components: { EventContext, EventReferenceTable, VirtualList },
 
   template: `
-<section class="event-workspace" aria-label="Event explorer">
+<section class="event-workspace" :aria-label="$cheatT('Event explorer')">
   <aside class="event-finder">
-    <div class="workspace-rail-heading"><strong>Find an event</strong><button type="button" class="workspace-icon" title="Refresh game data" aria-label="Reload game data" @click="reload"><v-icon small>mdi-refresh</v-icon></button></div>
-    <div class="workspace-segments" role="group" aria-label="Event source">
-      <button v-for="mode in [{id:'facing',label:'Facing'},{id:'nearby',label:'Nearby'},{id:'browse',label:'Browse'}]" :key="mode.id" type="button" :class="{'is-selected':entryMode===mode.id}" :aria-pressed="String(entryMode===mode.id)" @click="setEntryMode(mode.id)">{{mode.label}}</button>
+    <div class="workspace-rail-heading"><strong>{{ $cheatT('Find an event') }}</strong><button type="button" class="workspace-icon" :title="$cheatT('Refresh game data')" :aria-label="$cheatT('Reload game data')" @click="reload"><v-icon small>mdi-refresh</v-icon></button></div>
+    <div class="workspace-segments" role="group" :aria-label="$cheatT('Event source')">
+      <button v-for="mode in [{id:'facing',label:'Facing'},{id:'nearby',label:'Nearby'},{id:'browse',label:'Browse'}]" :key="mode.id" type="button" :class="{'is-selected':entryMode===mode.id}" :aria-pressed="String(entryMode===mode.id)" @click="setEntryMode(mode.id)">{{$cheatT(mode.label)}}</button>
     </div>
     <event-context v-if="entryMode!=='browse'" :mode="entryMode" :selected-event-id="selectedEventId" :selected-map-id="selectedMapId" @nearby="setEntryMode('nearby')" @inspect="selectEvent($event.mapId,$event.eventId)"/>
     <div v-else class="event-browser">
-      <v-select v-model="rootType" :items="[{text:'Map events',value:'map'},{text:'Common events',value:'common'},{text:'Battle events',value:'battle'}]" label="Event type" dense outlined hide-details @keydown.stop/>
-      <v-autocomplete v-if="rootType==='map'" v-model="selectedMapId" :items="availableMaps" item-text="name" item-value="id" label="Map" dense outlined hide-details @change="onMapChange" @keydown.stop/>
-      <v-text-field v-model="eventSearch" label="Name or event ID" dense outlined hide-details clearable @keydown.stop/>
-      <div v-if="loadingMaps" class="workspace-rail-note" role="status">Loading events...</div>
+      <v-select v-model="rootType" :items="[{text:$cheatT('Map events'),value:'map'},{text:$cheatT('Common events'),value:'common'},{text:$cheatT('Battle events'),value:'battle'}]" :label="$cheatT('Event type')" dense outlined hide-details @keydown.stop/>
+      <v-autocomplete v-if="rootType==='map'" v-model="selectedMapId" :items="availableMaps" item-text="name" item-value="id" :label="$cheatT('Map')" dense outlined hide-details @change="onMapChange" @keydown.stop/>
+      <v-text-field v-model="eventSearch" :label="$cheatT('Name or event ID')" dense outlined hide-details clearable @keydown.stop/>
+      <div v-if="loadingMaps" class="workspace-rail-note" role="status">{{ $cheatT('Loading events...') }}</div>
       <virtual-list :items="browseRows" :item-size="56" :height="250"><template v-slot:default="{item}"><button type="button" class="workspace-choice event-choice" :class="{'is-selected':selectedRecordId===item.id}" @click="chooseBrowseRecord(item)"><strong>{{item.name}}</strong><small>#{{item.id}}</small></button></template></virtual-list>
-      <p v-if="!loadingMaps && !browseRows.length" class="workspace-empty">No events match this source.</p>
-      <details class="workspace-advanced"><summary>Data tools</summary><p class="caption">Other maps load when you select them.</p><v-btn x-small outlined :loading="loadingMaps" @click="loadAllMaps">Preload all maps</v-btn><span v-if="loadProgress.total" class="workspace-rail-note">{{loadProgress.loaded}} / {{loadProgress.total}}</span></details>
+      <p v-if="!loadingMaps && !browseRows.length" class="workspace-empty">{{ $cheatT('No events match this source.') }}</p>
+      <details class="workspace-advanced"><summary>{{ $cheatT('Data tools') }}</summary><p class="caption">{{ $cheatT('Other maps load when you select them.') }}</p><v-btn x-small outlined :loading="loadingMaps" @click="loadAllMaps">{{ $cheatT('Preload all maps') }}</v-btn><span v-if="loadProgress.total" class="workspace-rail-note">{{loadProgress.loaded}} / {{loadProgress.total}}</span></details>
     </div>
   </aside>
   <main class="event-inspector">
     <v-alert v-if="traceError" type="error" dense>{{traceError}}</v-alert>
     <template v-if="hasSelection">
-      <header class="workspace-inspector-heading"><div><span class="workspace-eyebrow">{{rootType==='map'?'Map event':rootType==='common'?'Common event':'Battle event'}} #{{selectedRecordId}}</span><h3>{{selectedTitle}}</h3></div><button v-if="rootType==='map' && selectedIsLive" type="button" class="workspace-icon" title="Show event on map" aria-label="Show event on map" @click="showOnMap"><v-icon small>mdi-map-outline</v-icon></button></header>
-      <div class="event-page-bar"><span>{{rootType==='map'?'Map '+selectedMapId:rootType==='common'?'Reusable event':'Troop event'}}</span><v-select v-if="rootType==='map' && mapPageItems.length>1" v-model="selectedPageIndex" :items="mapPageItems" item-text="label" item-value="value" label="Event page" dense outlined hide-details @keydown.stop/><v-select v-else-if="rootType==='battle' && battlePageItems.length>1" v-model="selectedBattlePageIndex" :items="battlePageItems" item-text="label" item-value="value" label="Battle page" dense outlined hide-details @keydown.stop/><span v-else-if="rootType!=='common'">Page 1</span></div>
-      <div class="inspector-views" role="group" aria-label="Event detail view">
-        <button type="button" :class="{'is-selected':detailTab==='overview'}" :aria-pressed="String(detailTab==='overview')" @click="openDetail('overview')">Details</button>
-        <button type="button" :class="{'is-selected':detailTab==='references'}" :aria-pressed="String(detailTab==='references')" @click="openDetail('references')">Switches &amp; variables</button>
-        <button type="button" :class="{'is-selected':detailTab==='tree'}" :aria-pressed="String(detailTab==='tree')" @click="openDetail('tree')">Commands</button>
+      <header class="workspace-inspector-heading"><div><span class="workspace-eyebrow">{{rootType==='map'?$cheatT('Map event'):rootType==='common'?$cheatT('Common event'):$cheatT('Battle event')}} #{{selectedRecordId}}</span><h3>{{selectedTitle}}</h3></div><button v-if="rootType==='map' && selectedIsLive" type="button" class="workspace-icon" :title="$cheatT('Show event on map')" :aria-label="$cheatT('Show event on map')" @click="showOnMap"><v-icon small>mdi-map-outline</v-icon></button></header>
+      <div class="event-page-bar"><span>{{rootType==='map'?$cheatT('Map ')+selectedMapId:rootType==='common'?$cheatT('Reusable event'):$cheatT('Troop event')}}</span><v-select v-if="rootType==='map' && mapPageItems.length>1" v-model="selectedPageIndex" :items="mapPageItems" item-text="label" item-value="value" :label="$cheatT('Event page')" dense outlined hide-details @keydown.stop/><v-select v-else-if="rootType==='battle' && battlePageItems.length>1" v-model="selectedBattlePageIndex" :items="battlePageItems" item-text="label" item-value="value" :label="$cheatT('Battle page')" dense outlined hide-details @keydown.stop/><span v-else-if="rootType!=='common'">{{ $cheatT('Page 1') }}</span></div>
+      <div class="inspector-views" role="group" :aria-label="$cheatT('Event detail view')">
+        <button type="button" :class="{'is-selected':detailTab==='overview'}" :aria-pressed="String(detailTab==='overview')" @click="openDetail('overview')">{{ $cheatT('Details') }}</button>
+        <button type="button" :class="{'is-selected':detailTab==='references'}" :aria-pressed="String(detailTab==='references')" @click="openDetail('references')">{{ $cheatT('Switches & variables') }}</button>
+        <button type="button" :class="{'is-selected':detailTab==='tree'}" :aria-pressed="String(detailTab==='tree')" @click="openDetail('tree')">{{ $cheatT('Commands') }}</button>
       </div>
       <section v-if="detailTab==='overview'" class="event-overview">
-        <div class="event-facts"><div><span>Starts by</span><strong>{{selectedTrigger}}</strong></div><div><span>Commands</span><strong>{{selectedCommandCount}}</strong></div></div>
-        <h4>What makes this event available?</h4>
+        <div class="event-facts"><div><span>{{ $cheatT('Starts by') }}</span><strong>{{selectedTrigger}}</strong></div><div><span>{{ $cheatT('Commands') }}</span><strong>{{selectedCommandCount}}</strong></div></div>
+        <h4>{{ $cheatT('What makes this event available?') }}</h4>
         <ul v-if="selectedConditions.length" class="event-conditions"><li v-for="(line,i) in selectedConditions" :key="i">{{line}}</li></ul>
-        <p v-else class="workspace-secondary">No page conditions. This page does not require a switch or variable to be enabled.</p>
-        <button type="button" class="workspace-next-action" @click="openDetail('references')"><span><strong>Inspect its switches and variables</strong><small>See current values and change them here.</small></span><v-icon small>mdi-chevron-right</v-icon></button>
-        <p class="workspace-safe-note"><v-icon x-small>mdi-eye-outline</v-icon>Inspecting does not run this event.</p>
+        <p v-else class="workspace-secondary">{{ $cheatT('No page conditions. This page does not require a switch or variable to be enabled.') }}</p>
+        <button type="button" class="workspace-next-action" @click="openDetail('references')"><span><strong>{{ $cheatT('Inspect its switches and variables') }}</strong><small>{{ $cheatT('See current values and change them here.') }}</small></span><v-icon small>mdi-chevron-right</v-icon></button>
+        <p class="workspace-safe-note"><v-icon x-small>mdi-eye-outline</v-icon>{{ $cheatT('Inspecting does not run this event.') }}</p>
       </section>
       <section v-if="detailTab==='references'" class="event-values">
-        <p class="workspace-secondary">{{rootType==='map'?'References from all pages of this event.':'References on the selected event page.'}} Edits change the live game values.</p>
+        <p class="workspace-secondary">{{rootType==='map'?$cheatT('References from all pages of this event.'):$cheatT('References on the selected event page.')}} {{ $cheatT('Edits change the live game values.') }}</p>
         <event-reference-table compact :rows="referenceRows" @change="refreshReferences"/>
       </section>
       <section v-show="detailTab==='tree'" class="event-commands">
-        <div class="event-command-tools"><span>{{nodeCount}} commands and branches</span><v-btn x-small text :loading="tracing" @click="trace">Refresh</v-btn><v-btn x-small text :disabled="!treeItems.length" @click="expandAll">Expand</v-btn><v-btn x-small text :disabled="!treeItems.length" @click="collapseAll">Collapse</v-btn></div>
+        <div class="event-command-tools"><span>{{nodeCount}} {{ $cheatT('commands and branches') }}</span><v-btn x-small text :loading="tracing" @click="trace">{{ $cheatT('Refresh') }}</v-btn><v-btn x-small text :disabled="!treeItems.length" @click="expandAll">{{ $cheatT('Expand') }}</v-btn><v-btn x-small text :disabled="!treeItems.length" @click="collapseAll">{{ $cheatT('Collapse') }}</v-btn></div>
                 <v-treeview
             v-if="treeItems.length > 0"
             :items="treeItems"
@@ -125,7 +126,7 @@ export default {
                         x-small text class="ml-2 pa-0 cheat-text-success event-analyzer__run"
                         @click.stop="confirmExecution(item)">
                         <v-icon x-small color="success" left>mdi-play</v-icon>
-                        <span class="caption">Run</span>
+                        <span class="caption">{{ $cheatT('Run') }}</span>
                     </v-btn>
 
                     <!-- Jump-to button for battle refs -->
@@ -134,19 +135,19 @@ export default {
                         x-small text class="ml-1 pa-0 event-analyzer__run"
                         @click.stop="jumpToBattleEvent(item.troopId)">
                         <v-icon x-small>mdi-arrow-right-circle-outline</v-icon>
-                        <span class="caption">Jump →</span>
+                        <span class="caption">{{ $cheatT('Jump →') }}</span>
                     </v-btn>
                 </div>
             </template>
 
         </v-treeview>
-        <p v-if="!tracing && !treeItems.length" class="workspace-secondary">No commands on this page.</p>
-        <details class="workspace-advanced"><summary>Advanced: run game commands</summary><p class="caption">Running commands can change progress or start a battle. Reading the tree is safe.</p><v-checkbox v-model="executionUnlocked" label="Show Run actions" dense hide-details/></details>
+        <p v-if="!tracing && !treeItems.length" class="workspace-secondary">{{ $cheatT('No commands on this page.') }}</p>
+        <details class="workspace-advanced"><summary>{{ $cheatT('Advanced: run game commands') }}</summary><p class="caption">{{ $cheatT('Running commands can change progress or start a battle. Reading the tree is safe.') }}</p><v-checkbox v-model="executionUnlocked" :label="$cheatT('Show Run actions')" dense hide-details/></details>
       </section>
     </template>
-    <div v-else class="workspace-empty event-inspector-empty" role="status"><v-icon large>mdi-magnify-scan</v-icon><h3>{{selectingEvent?'Loading event...':'Choose an event to understand it'}}</h3><p v-if="!selectingEvent">Face an object in the game, choose a nearby event, or browse another map.</p><v-btn v-if="!selectingEvent" small outlined @click="setEntryMode('nearby')">Explore nearby events</v-btn></div>
+    <div v-else class="workspace-empty event-inspector-empty" role="status"><v-icon large>mdi-magnify-scan</v-icon><h3>{{selectingEvent?$cheatT('Loading event...'):$cheatT('Choose an event to understand it')}}</h3><p v-if="!selectingEvent">{{ $cheatT('Face an object in the game, choose a nearby event, or browse another map.') }}</p><v-btn v-if="!selectingEvent" small outlined @click="setEntryMode('nearby')">{{ $cheatT('Explore nearby events') }}</v-btn></div>
   </main>
-  <v-dialog :value="!!pendingRun" @input="pendingRun=null" max-width="420"><v-card><v-card-title class="subtitle-1">Run game commands?</v-card-title><v-card-text>This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.</v-card-text><v-card-actions><v-btn text @click="pendingRun=null">Cancel</v-btn><v-btn text color="warning" @click="runConfirmed">Run commands</v-btn></v-card-actions></v-card></v-dialog>
+  <v-dialog :value="!!pendingRun" @input="pendingRun=null" max-width="420"><v-card><v-card-title class="subtitle-1">{{ $cheatT('Run game commands?') }}</v-card-title><v-card-text>{{ $cheatT('This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.') }}</v-card-text><v-card-actions><v-btn text @click="pendingRun=null">{{ $cheatT('Cancel') }}</v-btn><v-btn text color="warning" @click="runConfirmed">{{ $cheatT('Run commands') }}</v-btn></v-card-actions></v-card></v-dialog>
 </section>
   `,
   data() {
@@ -356,11 +357,10 @@ export default {
         const record = this.selectedCommon;
         return record && record.trigger > 0 && record.switchId
           ? [
-              "Switch " +
-                record.switchId +
-                ": " +
-                this.getSwitchName(record.switchId) +
-                " must be ON",
+              t("Switch {id}: {name} must be ON", {
+                id: record.switchId,
+                name: this.getSwitchName(record.switchId),
+              }),
             ]
           : [];
       }
@@ -1092,7 +1092,9 @@ export default {
 
     getSwitchName(id) {
       const sys = window.$dataSystem;
-      return (sys && sys.switches && sys.switches[id]) || `Switch ${id}`;
+      return (
+        (sys && sys.switches && sys.switches[id]) || t("Switch {id}", { id })
+      );
     },
   },
 };

@@ -1,5 +1,7 @@
 // @ts-check
 
+import { t } from "../i18n/I18n.js";
+
 /**
  * Shared read-only trait summary for actor and enemy profile sheets.
  * Every engine read is defensive: preview mocks, plugin overrides and games
@@ -142,30 +144,38 @@ function formatSigned(value) {
 }
 
 function traitStateName(id) {
-  return safeName("$dataStates", id, "State " + id);
+  return safeName("$dataStates", id, t("State {id}", { id: id }));
 }
 
 function traitSkillName(id) {
-  return safeName("$dataSkills", id, "Skill " + id);
+  return safeName("$dataSkills", id, t("Skill {id}", { id: id }));
 }
 
 function traitParamName(id) {
-  return listName(paramNames(), id, "Param " + id);
+  return listName(paramNames(), id, t("Param {id}", { id: id }));
 }
 
 function traitElementName(id) {
-  return listName(systemList("elements", [""]), id, "Element " + id);
+  return listName(
+    systemList("elements", [""]),
+    id,
+    t("Element {id}", { id: id }),
+  );
 }
 
 function traitSkillTypeName(id) {
-  return listName(systemList("skillTypes", [""]), id, "Skill type " + id);
+  return listName(
+    systemList("skillTypes", [""]),
+    id,
+    t("Skill type {id}", { id: id }),
+  );
 }
 
 function traitWeaponTypeName(id) {
   return listName(
     systemList("weaponTypes", DEFAULT_WEAPON_TYPES),
     id,
-    "Weapon type " + id,
+    t("Weapon type {id}", { id: id }),
   );
 }
 
@@ -173,7 +183,7 @@ function traitArmorTypeName(id) {
   return listName(
     systemList("armorTypes", DEFAULT_ARMOR_TYPES),
     id,
-    "Armor type " + id,
+    t("Armor type {id}", { id: id }),
   );
 }
 
@@ -181,16 +191,24 @@ function traitEquipTypeName(id) {
   return listName(
     systemList("equipTypes", DEFAULT_EQUIP_TYPES),
     id,
-    "Slot " + id,
+    t("Slot {id}", { id: id }),
   );
 }
 
 function traitXparamName(id) {
-  return listName(termList("xparams", DEFAULT_XPARAMS), id, "Ex-param " + id);
+  return listName(
+    termList("xparams", DEFAULT_XPARAMS),
+    id,
+    t("Ex-param {id}", { id: id }),
+  );
 }
 
 function traitSparamName(id) {
-  return listName(termList("sparams", DEFAULT_SPARAMS), id, "Sp-param " + id);
+  return listName(
+    termList("sparams", DEFAULT_SPARAMS),
+    id,
+    t("Sp-param {id}", { id: id }),
+  );
 }
 
 function traitText(code, dataId, value) {
@@ -233,18 +251,27 @@ function traitText(code, dataId, value) {
     case 54:
       return traitEquipTypeName(dataId);
     case 55:
-      return SLOT_TYPES[dataId] || "Slot type " + dataId;
+      return SLOT_TYPES[dataId]
+        ? t(SLOT_TYPES[dataId])
+        : t("Slot type {id}", { id: dataId });
     case 61:
       return formatPercent(value);
     case 62:
-      return SPECIAL_FLAGS[dataId] || "Special flag " + dataId;
+      return SPECIAL_FLAGS[dataId]
+        ? t(SPECIAL_FLAGS[dataId])
+        : t("Special flag {id}", { id: dataId });
     case 63:
-      return COLLAPSE_TYPES[dataId] || "Collapse type " + dataId;
+      return COLLAPSE_TYPES[dataId]
+        ? t(COLLAPSE_TYPES[dataId])
+        : t("Collapse type {id}", { id: dataId });
     case 64:
-      return PARTY_ABILITIES[dataId] || "Party ability " + dataId;
+      return PARTY_ABILITIES[dataId]
+        ? t(PARTY_ABILITIES[dataId])
+        : t("Party ability {id}", { id: dataId });
     default:
       return (
-        "Trait " + code + " · " + dataId + (value ? " (" + value + ")" : "")
+        t("Trait {code} · {dataId}", { code: code, dataId: dataId }) +
+        (value ? " (" + value + ")" : "")
       );
   }
 }
@@ -283,7 +310,7 @@ function traitGroup(code) {
       return TRAIT_GROUPS[i];
     }
   }
-  return { id: "other", label: "Other traits" };
+  return { id: "other", label: t("Other traits") };
 }
 
 function traitIcon(code, dataId) {
@@ -354,7 +381,7 @@ export function readTraitRows(traits) {
     if (!buckets[group.id]) {
       buckets[group.id] = {
         id: group.id,
-        label: group.label,
+        label: t(group.label),
         items: [],
         itemIcons: [],
       };

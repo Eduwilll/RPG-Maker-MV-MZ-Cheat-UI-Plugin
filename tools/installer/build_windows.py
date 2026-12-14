@@ -168,6 +168,8 @@ def run_pyinstaller(project_root, dist_dir, work_dir, spec_dir):
         "--hidden-import",
         "installer_ui",
         "--hidden-import",
+        "i18n",
+        "--hidden-import",
         "presentation",
         "--hidden-import",
         "ui_theme",
@@ -193,6 +195,10 @@ def run_pyinstaller(project_root, dist_dir, work_dir, spec_dir):
 
     if os.path.exists(logo_path):
         command.extend(["--add-data", f"{logo_path}{add_data_separator}docs/public"])
+
+    locales_path = os.path.join(installer_dir, "locales")
+    if os.path.isdir(locales_path):
+        command.extend(["--add-data", f"{locales_path}{add_data_separator}tools/installer/locales"])
 
     command.append(gui_path)
     subprocess.run(command, cwd=project_root, check=True)

@@ -1,6 +1,7 @@
 // @ts-check
 
 import { TRANSLATE_PROGRESS } from "./TranslateProgress.js";
+import { t } from "../i18n/I18n.js";
 
 /**
  * @param {Map<string, string[]>} uncachedSets
@@ -27,7 +28,7 @@ export async function translateUncachedSets(
     TRANSLATE_PROGRESS.update(
       true,
       Math.round((completed / totalUncached) * 100),
-      `${type} (${completed}/${totalUncached})`,
+      `${t(type)} (${completed}/${totalUncached})`,
     );
 
     if (isJpToKr || !useBatch) {

@@ -29,7 +29,7 @@ class InstallerWindowTests(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text("// cheat/init/import.js")
         self.game = self.make_game("MV")
-        self.app = installer_ui.InstallerApp(search_dirs=[], source_root=self.source, source_version="1.8.0", visible=False)
+        self.app = installer_ui.InstallerApp(search_dirs=[], source_root=self.source, source_version="1.8.0", visible=False, locale="en")
         self.app.withdraw()
         self.addCleanup(self.close_app)
         self.tk_errors = []
@@ -341,7 +341,7 @@ class InstallerWindowTests(unittest.TestCase):
     def test_frozen_app_searches_beside_exe_and_does_not_use_repository_source(self):
         from tools.installer import installer_ui as module
         with mock.patch.object(module.sys, "frozen", True, create=True), mock.patch.object(module.sys, "executable", str(self.root / "Installer.exe")):
-            frozen = module.InstallerApp(visible=False)
+            frozen = module.InstallerApp(visible=False, locale="en")
             try:
                 self.assertIsNone(frozen.source_root)
                 self.assertEqual(frozen.search_dirs[0], str(self.root))

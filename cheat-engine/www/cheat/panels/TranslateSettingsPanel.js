@@ -24,6 +24,7 @@ import {
 } from "../js/panels/translation-settings/TranslateSettingsPanelState.js";
 import { applyPanelSnapshot } from "../js/panels/PanelGameState.js";
 import { fetchLibreLanguages } from "../js/translation/TranslationLibreRequest.js";
+import { t } from "../js/i18n/I18n.js";
 
 export default {
   name: "TranslateSettingsPanel",
@@ -32,13 +33,13 @@ export default {
 <v-card flat class="ma-0 pa-0 translation-panel">
     <header class="translation-hero">
         <div class="translation-hero__copy">
-            <span class="translation-hero__eyebrow">Tools · Translation</span>
-            <h2 class="translation-hero__title">In-game translation</h2>
-            <p class="translation-hero__text">Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.</p>
+            <span class="translation-hero__eyebrow">{{ $cheatT('Tools · Translation') }}</span>
+            <h2 class="translation-hero__title">{{ $cheatT('In-game translation') }}</h2>
+            <p class="translation-hero__text">{{ $cheatT('Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.') }}</p>
         </div>
         <v-switch
             v-model="enabled"
-            label="Enabled"
+            :label="$cheatT('Enabled')"
             class="translation-hero__switch"
             dense
             hide-details
@@ -60,11 +61,11 @@ export default {
             :loading="isTestingTranslation"
             :disabled="!enabled"
             @click="testTranslationEndpoint">
-            <v-icon small left>mdi-flask</v-icon>Test
+            <v-icon small left>mdi-flask</v-icon>{{ $cheatT('Test') }}
         </v-btn>
     </div>
 
-    <div class="workspace-segments translation-tabs" role="tablist" aria-label="Translation sections">
+    <div class="workspace-segments translation-tabs" role="tablist" :aria-label="$cheatT('Translation sections')">
         <button
             v-for="item in tabs"
             :key="item.value"
@@ -73,19 +74,19 @@ export default {
             :class="{ 'is-selected': tab === item.value }"
             :aria-selected="tab === item.value ? 'true' : 'false'"
             @click="tab = item.value">
-            {{ item.label }}
+            {{ $cheatT(item.label) }}
         </button>
     </div>
 
     <div class="translation-body">
-        <section v-show="tab === 'setup'" class="translation-section" aria-label="Translation setup">
-            <h3 class="record-section-title">Connection</h3>
+        <section v-show="tab === 'setup'" class="translation-section" :aria-label="$cheatT('Translation setup')">
+            <h3 class="record-section-title">{{ $cheatT('Connection') }}</h3>
             <v-select
                 v-model="endPointSelection"
                 :items="endPointList"
                 item-text="name"
                 item-value="id"
-                label="Translation provider"
+                :label="$cheatT('Translation provider')"
                 dense
                 outlined
                 hide-details
@@ -94,22 +95,22 @@ export default {
             </v-select>
             <p class="translation-help">
                 <template v-if="selectedDefaultEndPoint">
-                    {{ selectedDefaultEndPoint.name }} must be running before translation.
-                    <a v-if="selectedDefaultEndPoint.helpUrl" :href="selectedDefaultEndPoint.helpUrl" target="_blank" rel="noopener">Setup guide</a>
+                    {{ selectedDefaultEndPoint.name }} {{ $cheatT('must be running before translation.') }}
+                    <a v-if="selectedDefaultEndPoint.helpUrl" :href="selectedDefaultEndPoint.helpUrl" target="_blank" rel="noopener">{{ $cheatT('Setup guide') }}</a>
                 </template>
                 <template v-else>
-                    Your custom server must be running before translation.
+                    {{ $cheatT('Your custom server must be running before translation.') }}
                 </template>
             </p>
 
             <div v-if="isLibreEndPoint" class="translation-config">
-                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>Output language</div>
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>{{ $cheatT('Output language') }}</div>
                 <v-autocomplete
                     v-model="libreTargetLang"
                     :items="libreTargetLanguages"
                     item-text="name"
                     item-value="value"
-                    label="Translate into"
+                    :label="$cheatT('Translate into')"
                     dense
                     outlined
                     hide-details
@@ -118,20 +119,20 @@ export default {
                     :loading="isLoadingLibreLanguages"
                     @change="onChangeLibreTargetLang">
                     <template v-slot:append-outer>
-                        <v-btn icon small :disabled="!enabled || isLoadingLibreLanguages" title="Refresh installed languages" @click="loadLibreLanguages">
+                        <v-btn icon small :disabled="!enabled || isLoadingLibreLanguages" :title="$cheatT('Refresh installed languages')" @click="loadLibreLanguages">
                             <v-icon small>mdi-refresh</v-icon>
                         </v-btn>
                     </template>
                 </v-autocomplete>
-                <p class="translation-help">LibreTranslate translates game text into {{ libreTargetLanguageName }}. Local nodes only list languages installed with LT_LOAD_ONLY.</p>
-                <p v-if="libreTargetUnavailable" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>{{ libreTargetLanguageName }} is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.</p>
+                <p class="translation-help">{{ $cheatT('LibreTranslate translates game text into') }} {{ libreTargetLanguageName }}{{ $cheatT('. Local nodes only list languages installed with LT_LOAD_ONLY.') }}</p>
+                <p v-if="libreTargetUnavailable" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>{{ libreTargetLanguageName }} {{ $cheatT('is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.') }}</p>
                 <v-text-field
                     class="mt-3"
                     v-model="libreApiKey"
                     dense
                     outlined
                     hide-details
-                    label="API key"
+                    :label="$cheatT('API key')"
                     type="password"
                     :hint="libreApiKeyHint"
                     persistent-hint
@@ -142,7 +143,7 @@ export default {
             </div>
 
             <div v-if="isCustomEndPoint" class="translation-config">
-                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>Custom endpoint</div>
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>{{ $cheatT('Custom endpoint') }}</div>
                 <v-row dense>
                     <v-col cols="12" md="3">
                         <v-select
@@ -153,7 +154,7 @@ export default {
                             :items="restApiMethods"
                             item-value="value"
                             item-text="name"
-                            label="Method"
+                            :label="$cheatT('Method')"
                             :disabled="!enabled"
                             @change="onChangeCustomEndPointMethod">
                         </v-select>
@@ -164,7 +165,7 @@ export default {
                             dense
                             outlined
                             hide-details
-                            label="URL pattern"
+                            :label="$cheatT('URL pattern')"
                             :disabled="!enabled"
                             @keydown.self.stop
                             @change="onChangeCustomEndPointUrlPattern">
@@ -179,7 +180,7 @@ export default {
                     hide-details
                     row-height="1"
                     auto-grow
-                    label="Request body"
+                    :label="$cheatT('Request body')"
                     :disabled="!enabled"
                     @keydown.self.stop
                     @change="onChangeCustomEndPointBody">
@@ -187,14 +188,14 @@ export default {
             </div>
 
             <div v-if="isLLMEndPoint" class="translation-config">
-                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>AI model</div>
+                <div class="translation-config__title"><v-icon small aria-hidden="true">mdi-cog</v-icon>{{ $cheatT('AI model') }}</div>
                 <v-text-field
                     v-model="llmConfig.model"
                     dense
                     outlined
                     hide-details
-                    label="Model name"
-                    hint="For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat."
+                    :label="$cheatT('Model name')"
+                    :hint="$cheatT('For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.')"
                     persistent-hint
                     :disabled="!enabled"
                     @keydown.self.stop
@@ -207,7 +208,7 @@ export default {
                     dense
                     outlined
                     hide-details
-                    label="API key"
+                    :label="$cheatT('API key')"
                     type="password"
                     :disabled="!enabled"
                     @keydown.self.stop
@@ -220,20 +221,20 @@ export default {
                     dense
                     outlined
                     hide-details
-                    label="API URL"
-                    hint="OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions."
+                    :label="$cheatT('API URL')"
+                    :hint="$cheatT('OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.')"
                     persistent-hint
                     :disabled="!enabled"
                     @keydown.self.stop
                     @change="onChangeLLMConfig">
                 </v-text-field>
-                <p class="translation-help">Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.</p>
+                <p class="translation-help">{{ $cheatT('Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.') }}</p>
             </div>
 
             <v-expansion-panels flat class="translation-advanced">
                 <v-expansion-panel>
                     <v-expansion-panel-header>
-                        <span class="translation-config__title"><v-icon small aria-hidden="true">mdi-tune</v-icon>Performance and batching</span>
+                        <span class="translation-config__title"><v-icon small aria-hidden="true">mdi-tune</v-icon>{{ $cheatT('Performance and batching') }}</span>
                     </v-expansion-panel-header>
                     <v-expansion-panel-content>
                         <v-text-field
@@ -241,53 +242,53 @@ export default {
                             dense
                             outlined
                             hide-details
-                            label="Chunk size"
+                            :label="$cheatT('Chunk size')"
                             :disabled="!enabled"
                             @keydown.self.stop
                             @change="onChnageBulkTranslateChunkSize">
                         </v-text-field>
                         <p class="translation-help">
-                            Number of strings combined into one request. Higher values use fewer calls but longer requests.
+                            {{ $cheatT('Number of strings combined into one request. Higher values use fewer calls but longer requests.') }}
                             <strong v-if="recommendChunkSizeDesc" class="cheat-text-success">{{ recommendChunkSizeDesc }}</strong>
                         </p>
                         <p v-if="chunkSizeWarning.message" :class="chunkSizeWarning.class">{{ chunkSizeWarning.message }}</p>
 
                         <v-switch
                             v-model="useBatchTranslation"
-                            label="Batch requests"
+                            :label="$cheatT('Batch requests')"
                             :disabled="!enabled"
                             dense
                             hide-details
                             class="mt-2"
                             @change="onChangeBatchTranslation">
                         </v-switch>
-                        <p class="translation-help">Combines several strings per request, so large databases need far fewer calls.</p>
-                        <p v-if="isJpToKrEndpoint" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>JP→KR endpoints keep the original request method.</p>
+                        <p class="translation-help">{{ $cheatT('Combines several strings per request, so large databases need far fewer calls.') }}</p>
+                        <p v-if="isJpToKrEndpoint" class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>{{ $cheatT('JP→KR endpoints keep the original request method.') }}</p>
                     </v-expansion-panel-content>
                 </v-expansion-panel>
             </v-expansion-panels>
         </section>
 
-        <section v-show="tab === 'content'" class="translation-section" aria-label="Translation content">
+        <section v-show="tab === 'content'" class="translation-section" :aria-label="$cheatT('Translation content')">
             <div class="translation-content-head">
                 <div>
-                    <h3 class="record-section-title">What to translate</h3>
-                    <p class="translation-help">Database records and full game text are translated in the same pass. Everything is selected by default.</p>
+                    <h3 class="record-section-title">{{ $cheatT('What to translate') }}</h3>
+                    <p class="translation-help">{{ $cheatT('Database records and full game text are translated in the same pass. Everything is selected by default.') }}</p>
                 </div>
-                <span class="translation-count">{{ selectedTargetCount }} of {{ targetCount }} selected</span>
+                <span class="translation-count">{{ selectedTargetCount }} {{ $cheatT('of') }} {{ targetCount }} {{ $cheatT('selected') }}</span>
             </div>
 
             <div class="translation-target-actions">
-                <v-btn x-small outlined :disabled="!enabled" @click="selectAllTargets">Select all</v-btn>
-                <v-btn x-small text :disabled="!enabled" @click="selectDatabaseTargets">Database only</v-btn>
-                <v-btn x-small text :disabled="!enabled" @click="clearAllTargets">None</v-btn>
+                <v-btn x-small outlined :disabled="!enabled" @click="selectAllTargets">{{ $cheatT('Select all') }}</v-btn>
+                <v-btn x-small text :disabled="!enabled" @click="selectDatabaseTargets">{{ $cheatT('Database only') }}</v-btn>
+                <v-btn x-small text :disabled="!enabled" @click="clearAllTargets">{{ $cheatT('None') }}</v-btn>
             </div>
 
             <div v-for="group in targetGroups" :key="group.id" class="translation-target-group">
                 <div class="translation-target-group__head">
                     <v-icon small aria-hidden="true">{{ group.icon }}</v-icon>
-                    <strong>{{ group.title }}</strong>
-                    <span v-if="group.note" class="translation-help">{{ group.note }}</span>
+                    <strong>{{ $cheatT(group.title) }}</strong>
+                    <span v-if="group.note" class="translation-help">{{ $cheatT(group.note) }}</span>
                 </div>
                 <div class="translation-targets">
                     <v-checkbox
@@ -300,22 +301,22 @@ export default {
                         :disabled="!enabled"
                         @change="onChangeTargetsValue">
                         <template v-slot:label>
-                            <span class="translation-target__label"><v-icon small aria-hidden="true">{{ target.icon }}</v-icon>{{ target.label }}</span>
+                            <span class="translation-target__label"><v-icon small aria-hidden="true">{{ target.icon }}</v-icon>{{ $cheatT(target.label) }}</span>
                         </template>
                     </v-checkbox>
                 </div>
             </div>
 
-            <p class="translation-help">Full game text scans every map and common event. The first run can take longer.</p>
+            <p class="translation-help">{{ $cheatT('Full game text scans every map and common event. The first run can take longer.') }}</p>
         </section>
 
-        <section v-show="tab === 'run'" class="translation-section" aria-label="Run translation">
+        <section v-show="tab === 'run'" class="translation-section" :aria-label="$cheatT('Run translation')">
             <div class="translation-run">
                 <div class="translation-run__copy">
-                    <span class="translation-run__eyebrow">Translation pass</span>
-                    <h3>Translate selected content</h3>
-                    <p v-if="selectedTargetCount">{{ selectedTargetCount }} content types selected. Cached strings are reused automatically.</p>
-                    <p v-else class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>Choose at least one content type in Content.</p>
+                    <span class="translation-run__eyebrow">{{ $cheatT('Translation pass') }}</span>
+                    <h3>{{ $cheatT('Translate selected content') }}</h3>
+                    <p v-if="selectedTargetCount">{{ selectedTargetCount }} {{ $cheatT('content types selected. Cached strings are reused automatically.') }}</p>
+                    <p v-else class="translation-warning"><v-icon small aria-hidden="true">mdi-alert</v-icon>{{ $cheatT('Choose at least one content type in Content.') }}</p>
                 </div>
                 <v-btn
                     color="success"
@@ -323,7 +324,7 @@ export default {
                     :disabled="!enabled || isTranslatingGlobals || !selectedTargetCount"
                     :loading="isTranslatingGlobals"
                     @click="startGlobalTranslation">
-                    <v-icon left>mdi-play</v-icon>Start translation
+                    <v-icon left>mdi-play</v-icon>{{ $cheatT('Start translation') }}
                 </v-btn>
             </div>
 
@@ -334,47 +335,47 @@ export default {
 
             <div class="translation-cards">
                 <div class="translation-card">
-                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>In-game text</div>
+                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-translate</v-icon>{{ $cheatT('In-game text') }}</div>
                     <div class="translation-chip-row">
                         <v-chip small outlined :color="isDataPatched ? 'success' : 'secondary'">
                             <v-icon small left>{{ isDataPatched ? 'mdi-check-circle' : 'mdi-close-circle' }}</v-icon>
-                            Game data: {{ isDataPatched ? 'Translated' : 'Original' }}
+                            {{ $cheatT('Game data:') }} {{ isDataPatched ? $cheatT('Translated') : $cheatT('Original') }}
                         </v-chip>
                         <v-chip small outlined color="info">
                             <v-icon small left>mdi-translate</v-icon>
-                            {{ inGamePatchCount }} strings patched
+                            {{ inGamePatchCount }} {{ $cheatT('strings patched') }}
                         </v-chip>
                     </div>
-                    <p class="translation-help">Translations apply to menus, dialogue and battles automatically after a run.</p>
+                    <p class="translation-help">{{ $cheatT('Translations apply to menus, dialogue and battles automatically after a run.') }}</p>
                     <div class="translation-actions">
                         <v-btn small color="success" :disabled="!enabled || bankStats.totalEntries === 0" @click="reapplyInGameTranslation">
-                            <v-icon small left>mdi-refresh</v-icon>Re-apply
+                            <v-icon small left>mdi-refresh</v-icon>{{ $cheatT('Re-apply') }}
                         </v-btn>
                         <v-btn small color="warning" :disabled="!isDataPatched" @click="revertInGameTranslation">
-                            <v-icon small left>mdi-undo</v-icon>Revert
+                            <v-icon small left>mdi-undo</v-icon>{{ $cheatT('Revert') }}
                         </v-btn>
                     </div>
                 </div>
 
                 <div class="translation-card">
-                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-database</v-icon>Translation bank</div>
+                    <div class="translation-card__title"><v-icon small aria-hidden="true">mdi-database</v-icon>{{ $cheatT('Translation bank') }}</div>
                     <div class="translation-chip-row">
                         <v-chip small outlined color="success">
                             <v-icon small left>mdi-database</v-icon>
-                            {{ bankStats.totalEntries }} cached
+                            {{ bankStats.totalEntries }} {{ $cheatT('cached') }}
                         </v-chip>
                         <v-chip small outlined color="info">
                             <v-icon small left>mdi-timer-sand</v-icon>
                             {{ bankStats.ageText }}
                         </v-chip>
                     </div>
-                    <p class="translation-help">Cached strings load instantly and skip API calls.</p>
+                    <p class="translation-help">{{ $cheatT('Cached strings load instantly and skip API calls.') }}</p>
                     <div class="translation-actions">
                         <v-btn small color="info" :disabled="!enabled" @click="exportTranslationBank">
-                            <v-icon small left>mdi-export</v-icon>Export
+                            <v-icon small left>mdi-export</v-icon>{{ $cheatT('Export') }}
                         </v-btn>
                         <v-btn small color="warning" :disabled="!enabled" @click="clearTranslationBank">
-                            <v-icon small left>mdi-delete</v-icon>Clear
+                            <v-icon small left>mdi-delete</v-icon>{{ $cheatT('Clear') }}
                         </v-btn>
                     </div>
                 </div>
@@ -512,6 +513,12 @@ export default {
       this.inGamePatchCount = e.detail ? e.detail.patchCount : 0;
     };
     window.addEventListener("cheat-data-patched", this._dataPatchListener);
+
+    this._localeListener = () => {
+      this.updateBankStats();
+      this.checkChunkSize();
+    };
+    window.addEventListener("cheat-ui-locale-change", this._localeListener);
   },
 
   beforeDestroy() {
@@ -521,36 +528,43 @@ export default {
     if (this._dataPatchListener) {
       window.removeEventListener("cheat-data-patched", this._dataPatchListener);
     }
+    if (this._localeListener) {
+      window.removeEventListener(
+        "cheat-ui-locale-change",
+        this._localeListener,
+      );
+    }
   },
 
   computed: {
     providerName() {
       return this.selectedDefaultEndPoint
         ? this.selectedDefaultEndPoint.name
-        : "Custom server";
+        : t("Custom server");
     },
 
     translatorStatusTitle() {
-      if (!this.enabled) return "Translation disabled";
-      if (this.translatorChecking) return "Checking provider";
-      if (this.translatorRunning) return "Provider ready";
-      return "Provider offline";
+      if (!this.enabled) return t("Translation disabled");
+      if (this.translatorChecking) return t("Checking provider");
+      if (this.translatorRunning) return t("Provider ready");
+      return t("Provider offline");
     },
 
     translatorStatusDetail() {
       if (!this.enabled) {
-        return "Turn on translation to choose a provider and start.";
+        return t("Turn on translation to choose a provider and start.");
       }
       if (this.translatorChecking) {
-        return "Testing " + this.providerName + "…";
+        return t("Testing {provider}…", { provider: this.providerName });
       }
       if (this.translatorRunning) {
-        return this.providerName + " is reachable and ready to translate.";
+        return t("{provider} is reachable and ready to translate.", {
+          provider: this.providerName,
+        });
       }
-      return (
-        "Start " +
-        this.providerName +
-        " before translating, then test the connection."
+      return t(
+        "Start {provider} before translating, then test the connection.",
+        { provider: this.providerName },
       );
     },
 
@@ -635,8 +649,12 @@ export default {
     libreApiKeyHint() {
       const ep = this.selectedDefaultEndPoint;
       return ep && ep.data && ep.data.requiresApiKey
-        ? "Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com."
-        : "Optional. Only needed if you enabled API keys on your local server.";
+        ? t(
+            "Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.",
+          )
+        : t(
+            "Optional. Only needed if you enabled API keys on your local server.",
+          );
     },
 
     selectedDefaultEndPoint() {
@@ -845,11 +863,11 @@ export default {
     },
 
     clearTranslationBank() {
-      if (confirm("Clear all cached translations? This cannot be undone.")) {
+      if (confirm(t("Clear all cached translations? This cannot be undone."))) {
         TRANSLATION_BANK.cache = {};
         TRANSLATION_BANK.saveCache();
         this.updateBankStats();
-        Alert.success("Translation bank cleared");
+        Alert.success(t("Translation bank cleared"));
       }
     },
 
@@ -867,9 +885,9 @@ export default {
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
 
-        Alert.success("Translation bank exported");
+        Alert.success(t("Translation bank exported"));
       } catch (error) {
-        Alert.error("Failed to export translation bank");
+        Alert.error(t("Failed to export translation bank"));
         console.error("Export error:", error);
       }
     },
@@ -877,17 +895,21 @@ export default {
     async testTranslationEndpoint() {
       this.isTestingTranslation = true;
       try {
-        Alert.success("Testing translation... Please wait.");
+        Alert.success(t("Testing translation... Please wait."));
         const result = await TRANSLATOR.__translate("テスト");
         if (result && result !== "テスト") {
-          Alert.success('Success! Translated "テスト" to "' + result + '"');
+          Alert.success(
+            t('Success! Translated "テスト" to "{result}"', { result }),
+          );
         } else {
           Alert.error(
-            "Failed: End point returned original text or empty. Check F8 console.",
+            t(
+              "Failed: End point returned original text or empty. Check F8 console.",
+            ),
           );
         }
       } catch (err) {
-        Alert.error("Connection error: " + err.message);
+        Alert.error(t("Connection error: {message}", { message: err.message }));
         console.error("Test Translation Error:", err);
       } finally {
         this.isTestingTranslation = false;
@@ -906,14 +928,14 @@ export default {
     reapplyInGameTranslation() {
       IN_GAME_TRANSLATOR.applyTranslationsToGameData();
       this.isDataPatched = IN_GAME_TRANSLATOR.isDataPatched();
-      Alert.success("In-game translation re-applied!");
+      Alert.success(t("In-game translation re-applied!"));
     },
 
     revertInGameTranslation() {
       IN_GAME_TRANSLATOR.revertGameData();
       this.isDataPatched = false;
       this.inGamePatchCount = 0;
-      Alert.success("Game text reverted to original!");
+      Alert.success(t("Game text reverted to original!"));
     },
   },
 };

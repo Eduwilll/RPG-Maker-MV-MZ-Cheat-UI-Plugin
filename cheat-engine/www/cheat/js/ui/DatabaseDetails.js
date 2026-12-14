@@ -1,3 +1,5 @@
+import { t } from "../i18n/I18n.js";
+
 const TABLES = {
   item: "$dataItems",
   weapon: "$dataWeapons",
@@ -125,7 +127,9 @@ export function formatTrait(game, row) {
   }
   const rate = [11, 12, 13, 21, 22, 23, 32, 61].includes(row.code);
   return (
-    (TRAIT_LABELS[row.code] || "Trait " + row.code) +
+    (TRAIT_LABELS[row.code]
+      ? t(TRAIT_LABELS[row.code])
+      : t("Trait {code}", { code: row.code })) +
     ": " +
     target +
     " = " +
@@ -141,7 +145,7 @@ export function formatEffect(game, row) {
       (game.$dataStates && game.$dataStates[row.dataId]
         ? game.$dataStates[row.dataId].name
         : row.dataId === 0
-          ? "Normal attack states"
+          ? t("Normal attack states")
           : "#" + row.dataId) +
       " " +
       percent(row.value1);
@@ -161,7 +165,13 @@ export function formatEffect(game, row) {
       " " +
       row.value1;
   else details = String(row.value1 || 0);
-  return (EFFECT_LABELS[row.code] || "Effect " + row.code) + ": " + details;
+  return (
+    (EFFECT_LABELS[row.code]
+      ? t(EFFECT_LABELS[row.code])
+      : t("Effect {code}", { code: row.code })) +
+    ": " +
+    details
+  );
 }
 /** All output is text-only view data; the live record never enters Vue. */
 export function readDatabaseDetails(game, kind, id) {
@@ -182,14 +192,14 @@ export function readDatabaseDetails(game, kind, id) {
     ["item", "weapon", "armor"].includes(kind) &&
     typeof record.price === "number"
   )
-    add("Price", [
+    add(t("Price"), [
       record.price +
         " " +
         ((game.$dataSystem && game.$dataSystem.currencyUnit) || "Gold"),
     ]);
   if (Array.isArray(record.params))
     add(
-      "Parameters",
+      t("Parameters"),
       record.params.map((value, i) => {
         const label = databaseParamNames(game)[i] || PARAMS[i];
         return Array.isArray(value)
@@ -204,64 +214,66 @@ export function readDatabaseDetails(game, kind, id) {
       }),
     );
   if (kind === "skill") {
-    add("Skill", [
+    add(t("Skill"), [
       "MP " + (record.mpCost || 0) + " / TP " + (record.tpCost || 0),
-      "Success " + record.successRate + "% / Repeats " + (record.repeats || 1),
+      t("Success {rate}% / Repeats {repeats}", {
+        rate: record.successRate,
+        repeats: record.repeats || 1,
+      }),
     ]);
     if (record.damage && record.damage.type)
-      add("Damage", [
-        "Type " +
-          record.damage.type +
-          " / Element " +
-          (game.$dataSystem && game.$dataSystem.elements
-            ? game.$dataSystem.elements[record.damage.elementId] ||
-              record.damage.elementId
-            : record.damage.elementId),
-        "Formula: " + record.damage.formula,
-        "Variance " + record.damage.variance + "%",
+      add(t("Damage"), [
+        t("Type {type} / Element {element}", {
+          type: record.damage.type,
+          element:
+            game.$dataSystem && game.$dataSystem.elements
+              ? game.$dataSystem.elements[record.damage.elementId] ||
+                record.damage.elementId
+              : record.damage.elementId,
+        }),
+        t("Formula: {formula}", { formula: record.damage.formula }),
+        t("Variance {variance}%", { variance: record.damage.variance }),
       ]);
   }
   if (record.expParams)
-    add("EXP Curve", [
-      "Base " +
-        record.expParams[0] +
-        ", Extra " +
-        record.expParams[1] +
-        ", Acceleration " +
-        record.expParams[2] +
-        "/" +
-        record.expParams[3],
+    add(t("EXP Curve"), [
+      t("Base {base}, Extra {extra}, Acceleration {a}/{b}", {
+        base: record.expParams[0],
+        extra: record.expParams[1],
+        a: record.expParams[2],
+        b: record.expParams[3],
+      }),
     ]);
   if (record.learnings)
     add(
-      "Level-up Skills",
-      record.learnings.map(
-        (row) =>
-          "Lv" +
-          row.level +
-          ": " +
-          (game.$dataSkills && game.$dataSkills[row.skillId]
-            ? game.$dataSkills[row.skillId].name
-            : "#" + row.skillId),
+      t("Level-up Skills"),
+      record.learnings.map((row) =>
+        t("Lv{level}: {skill}", {
+          level: row.level,
+          skill:
+            game.$dataSkills && game.$dataSkills[row.skillId]
+              ? game.$dataSkills[row.skillId].name
+              : "#" + row.skillId,
+        }),
       ),
     );
   if (record.traits)
     add(
-      "Traits",
+      t("Traits"),
       record.traits.map((row) => formatTrait(game, row)),
     );
   if (record.effects)
     add(
-      "Effects",
+      t("Effects"),
       record.effects.map((row) => formatEffect(game, row)),
     );
   if (kind === "enemy") {
-    add("Base Rewards", [
+    add(t("Base Rewards"), [
       "EXP " + (record.exp || 0),
-      "Gold " + (record.gold || 0),
+      t("Gold {gold}", { gold: record.gold || 0 }),
     ]);
     add(
-      "Base Drops",
+      t("Base Drops"),
       (record.dropItems || [])
         .filter((drop) => drop.kind > 0)
         .map((drop) => {
@@ -272,35 +284,36 @@ export function readDatabaseDetails(game, kind, id) {
           };
           const item = tables[drop.kind] && tables[drop.kind][drop.dataId];
           return (
-            (item ? item.name : "Unknown #" + drop.dataId) +
+            (item ? item.name : t("Unknown #{id}", { id: drop.dataId })) +
             " - " +
             (drop.denominator > 0
               ? (100 / drop.denominator).toFixed(1) + "%"
-              : "Unknown chance")
+              : t("Unknown chance"))
           );
         }),
     );
     if (record.actions)
       add(
-        "Actions",
+        t("Actions"),
         record.actions.map(
           (row) =>
             (game.$dataSkills && game.$dataSkills[row.skillId]
               ? game.$dataSkills[row.skillId].name
-              : "Skill #" + row.skillId) +
-            " / Rating " +
-            row.rating,
+              : t("Skill #{id}", { id: row.skillId })) +
+            " / " +
+            t("Rating {rating}", { rating: row.rating }),
         ),
       );
   }
   if (kind === "state")
-    add("Status", [
-      "Duration " +
-        (record.minTurns || 0) +
-        ".." +
-        (record.maxTurns || 0) +
-        " turns",
-      "Restriction " + (record.restriction || 0),
+    add(t("Status"), [
+      t("Duration {min}..{max} turns", {
+        min: record.minTurns || 0,
+        max: record.maxTurns || 0,
+      }),
+      t("Restriction {restriction}", {
+        restriction: record.restriction || 0,
+      }),
     ]);
   return {
     title: String(record.name || "#" + id),

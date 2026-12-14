@@ -2,6 +2,7 @@
 
 import { getGameRootDir } from "../../runtime/RuntimeEnv.js";
 import { KeyValueStorage } from "../../storage/KeyValueStorage.js";
+import { t } from "../../i18n/I18n.js";
 
 const WATCHER_STORAGE_KEY = "cheat.variableSwitchWatcher.items";
 const WATCHER_OVERLAY_STORAGE_KEY =
@@ -602,7 +603,10 @@ function buildSelfSwitchRow(mapId, eventId, selfSwitchKey, options = {}) {
     eventId,
     selfSwitchKey,
     name: `Self Switch ${selfSwitchKey}`,
-    label: `Self Switch ${selfSwitchKey} (Event ${eventId})`,
+    label: t("Self Switch {key} (Event {event})", {
+      key: selfSwitchKey,
+      event: eventId,
+    }),
     value,
     valueText: formatTargetValue("switch", value),
     source: options.source || "",

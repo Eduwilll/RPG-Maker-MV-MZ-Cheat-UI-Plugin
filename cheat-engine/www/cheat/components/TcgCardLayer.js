@@ -236,7 +236,7 @@ export default {
     :style="[style, { '--tcg-card-height': cardHeight }]"
     role="dialog"
     aria-modal="false"
-    :aria-label="'Trading card: ' + card.title"
+    :aria-label="$cheatT('Trading card: ') + card.title"
     @mouseenter="keepOpen"
     @mouseleave="onPointerLeave"
     @focusout="onFocusOut"

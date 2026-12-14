@@ -21,8 +21,8 @@ export default {
                 icon
                 small
                 class="stats-party-recruitment__add"
-                aria-label="Add party member"
-                title="Add party member"
+                :aria-label="$cheatT('Add party member')"
+                :title="$cheatT('Add party member')"
                 data-testid="stats-recruitment-add"
                 v-bind="attrs"
                 v-on="on"
@@ -39,12 +39,12 @@ export default {
                 <game-asset kind="actor" :record-id="candidate.id" :label="candidate.name" :size="28" :navigate="false" class="mr-2"/>
                 <v-list-item-content>
                     <v-list-item-title>{{ candidate.name }}</v-list-item-title>
-                    <v-list-item-subtitle>Actor #{{ candidate.id }}</v-list-item-subtitle>
+                    <v-list-item-subtitle>{{ $cheatT('Actor #') }}{{ candidate.id }}</v-list-item-subtitle>
                 </v-list-item-content>
             </v-list-item>
             <v-list-item v-if="!candidates.length" disabled>
                 <v-list-item-content>
-                    <v-list-item-title>All actors are already in the party</v-list-item-title>
+                    <v-list-item-title>{{ $cheatT('All actors are already in the party') }}</v-list-item-title>
                 </v-list-item-content>
             </v-list-item>
         </v-list>
@@ -54,12 +54,12 @@ export default {
     </v-snackbar>
     <v-dialog v-model="partyConfirmation" max-width="440">
         <v-card>
-            <v-card-title>Confirm recruitment</v-card-title>
-            <v-card-text>Recruit {{ pendingActorName }}? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.</v-card-text>
+            <v-card-title>{{ $cheatT('Confirm recruitment') }}</v-card-title>
+            <v-card-text>{{ $cheatT('Recruit') }} {{ pendingActorName }}{{ $cheatT('? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.') }}</v-card-text>
             <v-card-actions>
                 <v-spacer/>
-                <v-btn text @click="cancelRecruitment">Cancel</v-btn>
-                <v-btn text color="warning" data-testid="stats-recruitment-confirm" @click="confirmRecruitment">Confirm recruitment</v-btn>
+                <v-btn text @click="cancelRecruitment">{{ $cheatT('Cancel') }}</v-btn>
+                <v-btn text color="warning" data-testid="stats-recruitment-confirm" @click="confirmRecruitment">{{ $cheatT('Confirm recruitment') }}</v-btn>
             </v-card-actions>
         </v-card>
     </v-dialog>

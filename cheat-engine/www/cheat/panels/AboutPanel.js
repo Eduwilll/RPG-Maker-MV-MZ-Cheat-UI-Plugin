@@ -1,4 +1,5 @@
 import { Alert } from "../js/AlertHelper.js";
+import { t } from "../js/i18n/I18n.js";
 import {
   buildAboutPanelSummary,
   readAboutPanelState,
@@ -11,19 +12,19 @@ export default {
 <v-card flat class="cheat-panel about-panel">
     <div class="cheat-panel__head">
         <div>
-            <div class="cheat-panel__title">About</div>
-            <div class="cheat-panel__meta">Runtime and game diagnostics</div>
+            <div class="cheat-panel__title">{{ $cheatT('About') }}</div>
+            <div class="cheat-panel__meta">{{ $cheatT('Runtime and game diagnostics') }}</div>
         </div>
-        <v-btn small text title="Refresh environment info" aria-label="Refresh environment info" @click="initializeVariables">
-            <v-icon left small>mdi-refresh</v-icon>Refresh
+        <v-btn small text :title="$cheatT('Refresh environment info')" :aria-label="$cheatT('Refresh environment info')" @click="initializeVariables">
+            <v-icon left small>mdi-refresh</v-icon>{{ $cheatT('Refresh') }}
         </v-btn>
     </div>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Overview</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Overview') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-chip small outlined color="success" class="mr-2 mb-2">
             <v-icon small left>mdi-information-outline</v-icon>
-            Cheat {{ info.cheatVersion }}
+            {{ $cheatT('Cheat') }} {{ info.cheatVersion }}
         </v-chip>
         <v-chip small outlined color="info" class="mr-2 mb-2">
             <v-icon small left>mdi-controller-classic-outline</v-icon>
@@ -42,87 +43,87 @@ export default {
     <v-card-text class="pt-0 pb-2">
         <v-btn small color="primary" @click="copySummary">
             <v-icon small left>mdi-content-copy</v-icon>
-            Copy Summary
+            {{ $cheatT('Copy Summary') }}
         </v-btn>
         <v-btn small color="secondary" class="ml-2" @click="copyDiagnostics">
             <v-icon small left>mdi-file-document-outline</v-icon>
-            Copy Diagnostics
+            {{ $cheatT('Copy Diagnostics') }}
         </v-btn>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Cheat</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Cheat') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in cheatRows" :key="'cheat-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Game</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Game') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in gameRows" :key="'game-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Runtime</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Runtime') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in runtimeRows" :key="'runtime-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Translation</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Translation') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in translationRows" :key="'translation-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Diagnostics</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Diagnostics') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in diagnosticsRows" :key="'diagnostics-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Paths</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Paths') }}</v-card-subtitle>
     <v-card-text class="pt-0 pb-2">
         <v-simple-table dense>
             <tbody>
                 <tr v-for="row in pathRows" :key="'path-' + row.label">
-                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{row.label}}</td>
+                    <td class="caption font-weight-bold pr-4 about-panel__cell-label">{{ $cheatT(row.label) }}</td>
                     <td class="caption about-panel__cell-value">{{row.value}}</td>
                 </tr>
             </tbody>
         </v-simple-table>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Summary</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Summary') }}</v-card-subtitle>
     <v-card-text class="pt-0">
         <v-textarea
             :value="summaryText"
@@ -134,7 +135,7 @@ export default {
         </v-textarea>
     </v-card-text>
 
-    <v-card-subtitle class="pb-0 font-weight-bold">Recent Diagnostics</v-card-subtitle>
+    <v-card-subtitle class="pb-0 font-weight-bold">{{ $cheatT('Recent Diagnostics') }}</v-card-subtitle>
     <v-card-text class="pt-0">
         <v-textarea
             :value="diagnosticsText"
@@ -173,7 +174,7 @@ export default {
         { label: "Engine", value: this.info.engineName },
         { label: "Current Scene", value: this.info.currentScene },
         { label: "Current Map", value: this.info.currentMapText },
-        { label: "Playtest", value: this.info.isPlaytest ? "Yes" : "No" },
+        { label: "Playtest", value: this.info.isPlaytest ? t("Yes") : t("No") },
       ];
     },
 
@@ -193,7 +194,7 @@ export default {
       return [
         {
           label: "Translation Enabled",
-          value: this.info.translationEnabled ? "Yes" : "No",
+          value: this.info.translationEnabled ? t("Yes") : t("No"),
         },
         { label: "Endpoint", value: this.info.translationEndpointName },
         {
@@ -207,7 +208,7 @@ export default {
         },
         {
           label: "Enabled Targets",
-          value: this.info.enabledTranslationTargets.join(", ") || "None",
+          value: this.info.enabledTranslationTargets.join(", ") || t("None"),
         },
       ];
     },

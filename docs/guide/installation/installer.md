@@ -38,6 +38,16 @@ The main action stays at the bottom of the window while the content scrolls. Fil
 
 The default view is compact. Extra explanations are behind **Help** buttons: hover, focus, click or press `F1` to read them, and press `Esc` to dismiss them. Errors and important confirmations remain visible without opening help.
 
+### Language
+
+The installer interface is available in English, Brazilian Portuguese, Spanish,
+Simplified Chinese, Japanese and Korean. On first run it follows the Windows UI
+language; choose another language from the selector at the bottom of the sidebar
+at any time.
+The choice is remembered and also applies to the save editor. It is separate from
+the plugin's translation output language, so the installer and the game text can
+use different languages.
+
 ### Advanced Options
 
 **Show advanced options** reveals an optional release package picker, displayed-version override and **Reset cheat preferences**.

@@ -10,6 +10,7 @@ import {
 import MinimapPanel from "../panels/MinimapPanel.js";
 import { getGameWindow } from "../js/runtime/FeatureRuntime.js";
 import { KEY_VALUE_STORAGE } from "../js/storage/KeyValueStorage.js";
+import { t } from "../js/i18n/I18n.js";
 import { readMapLayers } from "../js/panels/map/MapLayersState.js";
 import { markerVisible } from "../js/panels/map/MapMarkers.js";
 import {
@@ -80,7 +81,7 @@ export default {
       hoverInfo: "",
       mapName: "Map",
       currentMapId: 0,
-      renderStatus: "Loading map artwork...",
+      renderStatus: t("Loading map artwork..."),
       onMap: false,
       surfaceHeight: 380,
       width: 600,
@@ -115,52 +116,52 @@ export default {
   template: `
 <section class="interactive-map" :class="{ 'interactive-map--compact': compact, 'interactive-map--locked': !interactionEnabled }" :style="{height: compact ? '100%' : surfaceHeight + 'px'}"
  @keydown.stop @keyup.stop @mousedown.stop @mouseup.stop @touchstart.stop @touchend.stop @click.stop @contextmenu.prevent.stop>
-  <canvas ref="mapCanvas" class="interactive-map__canvas" :width="width" :height="height" tabindex="0" aria-label="Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location."
+  <canvas ref="mapCanvas" class="interactive-map__canvas" :width="width" :height="height" tabindex="0" :aria-label="$cheatT('Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.')"
    :style="{pointerEvents: interactionEnabled ? 'auto' : 'none'}" @pointerdown.stop.prevent="startPan" @wheel.stop.prevent="wheelZoom" @click="onCanvasClick" @mousemove="onCanvasMouseMove" @mouseleave="hoverInfo = ''" @keydown.prevent="mapKey"/>
-  <div class="interactive-map__heading"><v-icon small>mdi-map-outline</v-icon><span>{{mapName}}</span><span class="interactive-map__live" v-if="onMap">LIVE</span></div>
-  <div class="interactive-map__tools" role="toolbar" aria-label="Map controls" @pointerdown.stop>
-    <button v-if="compact" type="button" class="map-tool" :class="{'is-active': interactionEnabled}" :aria-pressed="String(interactionEnabled)" aria-label="Interact with minimap" title="Enable pan and selection; off lets clicks reach the game" @click="interactionEnabled = !interactionEnabled"><v-icon small>mdi-cursor-default-outline</v-icon></button>
-    <button type="button" class="map-tool" :class="{'is-active': drawer === 'find'}" aria-label="Find map event" title="Find NPC, enemy, item or event" @click="openDrawer('find')"><v-icon small>mdi-magnify</v-icon></button>
-    <button type="button" class="map-tool" :class="{'is-active': drawer === 'layers'}" aria-label="Map layers" title="Layers and markers" @click="openDrawer('layers')"><v-icon small>mdi-layers-outline</v-icon></button>
-    <button type="button" class="map-tool" :class="{'is-active': drawer === 'display'}" aria-label="Map settings" title="Map and minimap settings" @click="openDrawer('display')"><v-icon small>mdi-tune</v-icon></button>
+  <div class="interactive-map__heading"><v-icon small>mdi-map-outline</v-icon><span>{{mapName}}</span><span class="interactive-map__live" v-if="onMap">{{ $cheatT('LIVE') }}</span></div>
+  <div class="interactive-map__tools" role="toolbar" :aria-label="$cheatT('Map controls')" @pointerdown.stop>
+    <button v-if="compact" type="button" class="map-tool" :class="{'is-active': interactionEnabled}" :aria-pressed="String(interactionEnabled)" :aria-label="$cheatT('Interact with minimap')" :title="$cheatT('Enable pan and selection; off lets clicks reach the game')" @click="interactionEnabled = !interactionEnabled"><v-icon small>mdi-cursor-default-outline</v-icon></button>
+    <button type="button" class="map-tool" :class="{'is-active': drawer === 'find'}" :aria-label="$cheatT('Find map event')" :title="$cheatT('Find NPC, enemy, item or event')" @click="openDrawer('find')"><v-icon small>mdi-magnify</v-icon></button>
+    <button type="button" class="map-tool" :class="{'is-active': drawer === 'layers'}" :aria-label="$cheatT('Map layers')" :title="$cheatT('Layers and markers')" @click="openDrawer('layers')"><v-icon small>mdi-layers-outline</v-icon></button>
+    <button type="button" class="map-tool" :class="{'is-active': drawer === 'display'}" :aria-label="$cheatT('Map settings')" :title="$cheatT('Map and minimap settings')" @click="openDrawer('display')"><v-icon small>mdi-tune</v-icon></button>
   </div>
-  <div class="interactive-map__navigation" role="toolbar" aria-label="Map navigation" @pointerdown.stop>
-    <button type="button" class="map-tool" aria-label="Zoom in" title="Zoom in (+)" @click="zoomBy(1.3)"><v-icon small>mdi-plus</v-icon></button>
-    <button type="button" class="map-tool" aria-label="Zoom out" title="Zoom out (-)" @click="zoomBy(1/1.3)"><v-icon small>mdi-minus</v-icon></button>
+  <div class="interactive-map__navigation" role="toolbar" :aria-label="$cheatT('Map navigation')" @pointerdown.stop>
+    <button type="button" class="map-tool" :aria-label="$cheatT('Zoom in')" :title="$cheatT('Zoom in (+)')" @click="zoomBy(1.3)"><v-icon small>mdi-plus</v-icon></button>
+    <button type="button" class="map-tool" :aria-label="$cheatT('Zoom out')" :title="$cheatT('Zoom out (-)')" @click="zoomBy(1/1.3)"><v-icon small>mdi-minus</v-icon></button>
     <span class="map-tool__divider"></span>
-    <button type="button" class="map-tool" :class="{'is-active': follow}" :aria-pressed="String(follow)" aria-label="Follow player" title="Follow player (F)" @click="followPlayer"><v-icon small>mdi-navigation</v-icon></button>
-    <button type="button" class="map-tool" aria-label="Fit whole map" title="Fit whole map (0)" @click="fitMap"><v-icon small>mdi-fit-to-screen-outline</v-icon></button>
+    <button type="button" class="map-tool" :class="{'is-active': follow}" :aria-pressed="String(follow)" :aria-label="$cheatT('Follow player')" :title="$cheatT('Follow player (F)')" @click="followPlayer"><v-icon small>mdi-navigation</v-icon></button>
+    <button type="button" class="map-tool" :aria-label="$cheatT('Fit whole map')" :title="$cheatT('Fit whole map (0)')" @click="fitMap"><v-icon small>mdi-fit-to-screen-outline</v-icon></button>
   </div>
-  <aside v-if="drawer" class="interactive-map__drawer" :aria-label="drawer === 'layers' ? 'Map layers' : drawer === 'find' ? 'Find on map' : 'Map settings'" @pointerdown.stop @wheel.stop>
-    <header><strong>{{drawer === 'layers' ? 'Layers & markers' : drawer === 'find' ? 'Find on map' : drawer === 'floating' ? 'Floating minimap settings' : 'Map settings'}}</strong><button type="button" class="map-tool" aria-label="Close map settings" @click="drawer = ''"><v-icon small>mdi-close</v-icon></button></header>
+  <aside v-if="drawer" class="interactive-map__drawer" :aria-label="drawer === 'layers' ? $cheatT('Map layers') : drawer === 'find' ? $cheatT('Find on map') : $cheatT('Map settings')" @pointerdown.stop @wheel.stop>
+    <header><strong>{{drawer === 'layers' ? $cheatT('Layers & markers') : drawer === 'find' ? $cheatT('Find on map') : drawer === 'floating' ? $cheatT('Floating minimap settings') : $cheatT('Map settings')}}</strong><button type="button" class="map-tool" :aria-label="$cheatT('Close map settings')" @click="drawer = ''"><v-icon small>mdi-close</v-icon></button></header>
     <map-layers v-if="drawer === 'layers'" inline @change="renderMap"/>
     <div v-else-if="drawer === 'find'" class="map-settings">
-      <v-text-field v-model="search" label="Name or event ID" dense outlined hide-details @input="updateSearch"/>
-      <button v-for="row in searchRows" :key="row.id" type="button" class="map-result" @click="selectEvent(row)"><span class="map-result__kind" :style="{color: markerStyles[row.kind].color}">{{markerStyles[row.kind].label}}</span><strong>{{row.name}}</strong><small>#{{row.id}} · {{Math.floor(row.x)}}, {{Math.floor(row.y)}}</small></button>
-      <p v-if="!searchRows.length" class="caption">No visible events match. Hidden layers are excluded.</p>
+      <v-text-field v-model="search" :label="$cheatT('Name or event ID')" dense outlined hide-details @input="updateSearch"/>
+      <button v-for="row in searchRows" :key="row.id" type="button" class="map-result" @click="selectEvent(row)"><span class="map-result__kind" :style="{color: markerStyles[row.kind].color}">{{ $cheatT(markerStyles[row.kind].label) }}</span><strong>{{row.name}}</strong><small>#{{row.id}} · {{Math.floor(row.x)}}, {{Math.floor(row.y)}}</small></button>
+      <p v-if="!searchRows.length" class="caption">{{ $cheatT('No visible events match. Hidden layers are excluded.') }}</p>
     </div>
     <minimap-panel v-else-if="drawer === 'floating'" embedded/>
     <div v-else class="map-settings">
-      <v-select v-model="renderMode" :items="[{text:'Game artwork',value:'realistic'},{text:'Radar / passability',value:'radar'}]" label="Map display" outlined dense hide-details @change="saveView"/>
-      <button type="button" class="map-settings__link" @click="drawer = 'floating'" data-feature="floating-minimap"><v-icon small>mdi-picture-in-picture-bottom-right-outline</v-icon> Floating minimap settings <v-icon small>mdi-chevron-right</v-icon></button>
-      <button type="button" class="map-settings__link" @click="legend = !legend"><v-icon small>mdi-map-legend</v-icon> {{legend ? 'Hide' : 'Show'}} marker legend</button>
-      <button type="button" class="map-settings__link" @click="refreshArtwork"><v-icon small>mdi-refresh</v-icon> Refresh artwork</button>
-      <p class="caption">Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.</p>
+      <v-select v-model="renderMode" :items="[{text:$cheatT('Game artwork'),value:'realistic'},{text:$cheatT('Radar / passability'),value:'radar'}]" :label="$cheatT('Map display')" outlined dense hide-details @change="saveView"/>
+      <button type="button" class="map-settings__link" @click="drawer = 'floating'" data-feature="floating-minimap"><v-icon small>mdi-picture-in-picture-bottom-right-outline</v-icon> {{ $cheatT('Floating minimap settings') }} <v-icon small>mdi-chevron-right</v-icon></button>
+      <button type="button" class="map-settings__link" @click="legend = !legend"><v-icon small>mdi-map-legend</v-icon> {{legend ? $cheatT('Hide') : $cheatT('Show')}} {{ $cheatT('marker legend') }}</button>
+      <button type="button" class="map-settings__link" @click="refreshArtwork"><v-icon small>mdi-refresh</v-icon> {{ $cheatT('Refresh artwork') }}</button>
+      <p class="caption">{{ $cheatT('Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.') }}</p>
       <p class="caption" role="status">{{renderStatus}}</p>
     </div>
   </aside>
-  <div v-if="legend && !drawer" class="interactive-map__legend"><span v-for="(style,kind) in markerStyles" :key="kind"><i :style="{background:style.color}"></i>{{style.label}}</span></div>
+  <div v-if="legend && !drawer" class="interactive-map__legend"><span v-for="(style,kind) in markerStyles" :key="kind"><i :style="{background:style.color}"></i>{{ $cheatT(style.label) }}</span></div>
   <div v-if="selection && !drawer" class="interactive-map__selection" @pointerdown.stop>
-    <div class="interactive-map__selection-header"><div><span class="map-result__kind">{{selection.kind === 'location' ? 'Location' : markerStyles[selection.kind].label}}</span><strong>{{selection.name}}</strong><small>X {{selection.x}} · Y {{selection.y}}<template v-if="selection.id"> · #{{selection.id}}</template></small></div><button type="button" class="map-tool" aria-label="Clear map selection" @click="selection = null"><v-icon small>mdi-close</v-icon></button></div>
-    <div class="interactive-map__selection-actions" role="toolbar" aria-label="Selected map character actions">
-    <button type="button" class="map-teleport" @click="teleportSelection" aria-label="Teleport to selected location"><v-icon small>mdi-map-marker</v-icon> Teleport</button>
-    <button v-if="selection.actorId || (selection.id && selection.kind !== 'saved')" type="button" class="map-teleport" @click="openActor"><v-icon small>mdi-account</v-icon> {{selection.actorId ? 'Open actor' : 'Actors...'}}</button>
-    <button v-if="selection.id && selection.kind !== 'actor' && selection.kind !== 'saved'" type="button" class="map-teleport" @click="analyzeSelection"><v-icon small>mdi-magnify-scan</v-icon> Analyze</button>
-    <button type="button" class="map-teleport" @click="savingPoint = !savingPoint"><v-icon small>mdi-map-marker-plus</v-icon> Save point</button>
+    <div class="interactive-map__selection-header"><div><span class="map-result__kind">{{selection.kind === 'location' ? $cheatT('Location') : $cheatT(markerStyles[selection.kind].label)}}</span><strong>{{selection.name}}</strong><small>{{ $cheatT('X') }} {{selection.x}} {{ $cheatT('· Y') }} {{selection.y}}<template v-if="selection.id"> · #{{selection.id}}</template></small></div><button type="button" class="map-tool" :aria-label="$cheatT('Clear map selection')" @click="selection = null"><v-icon small>mdi-close</v-icon></button></div>
+    <div class="interactive-map__selection-actions" role="toolbar" :aria-label="$cheatT('Selected map character actions')">
+    <button type="button" class="map-teleport" @click="teleportSelection" :aria-label="$cheatT('Teleport to selected location')"><v-icon small>mdi-map-marker</v-icon> {{ $cheatT('Teleport') }}</button>
+    <button v-if="selection.actorId || (selection.id && selection.kind !== 'saved')" type="button" class="map-teleport" @click="openActor"><v-icon small>mdi-account</v-icon> {{selection.actorId ? $cheatT('Open actor') : $cheatT('Actors...')}}</button>
+    <button v-if="selection.id && selection.kind !== 'actor' && selection.kind !== 'saved'" type="button" class="map-teleport" @click="analyzeSelection"><v-icon small>mdi-magnify-scan</v-icon> {{ $cheatT('Analyze') }}</button>
+    <button type="button" class="map-teleport" @click="savingPoint = !savingPoint"><v-icon small>mdi-map-marker-plus</v-icon> {{ $cheatT('Save point') }}</button>
     </div>
   </div>
-  <v-dialog v-model="actorPicker" max-width="440" scrollable><v-card><v-card-title class="subtitle-1">All actors</v-card-title><v-card-text class="map-actor-picker"><p class="caption">Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.</p><v-text-field v-model="actorSearch" label="Search actors by name or ID" dense outlined hide-details @keydown.stop/><v-list dense class="map-actor-picker__list"><v-list-item v-for="actor in filteredActors" :key="actor.id" @click="openActorRecord(actor.id)"><game-asset kind="actor" :record-id="actor.id" :label="actor.name" :size="28" :navigate="false" class="mr-2"/><v-list-item-content><v-list-item-title>{{actor.name}}</v-list-item-title></v-list-item-content><v-list-item-action>#{{actor.id}}</v-list-item-action></v-list-item><div v-if="!filteredActors.length" class="caption pa-2">No actor records match.</div></v-list></v-card-text><v-card-actions><v-btn text @click="actorPicker=false">Close</v-btn></v-card-actions></v-card></v-dialog>
-  <div class="interactive-map__status" aria-live="off"><span>{{onMap ? (hoverInfo || playerLabel) : 'No active map'}}</span><span v-if="!compact">{{Math.round(zoom*100)}}%</span></div>
+  <v-dialog v-model="actorPicker" max-width="440" scrollable><v-card><v-card-title class="subtitle-1">{{ $cheatT('All actors') }}</v-card-title><v-card-text class="map-actor-picker"><p class="caption">{{ $cheatT('Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.') }}</p><v-text-field v-model="actorSearch" :label="$cheatT('Search actors by name or ID')" dense outlined hide-details @keydown.stop/><v-list dense class="map-actor-picker__list"><v-list-item v-for="actor in filteredActors" :key="actor.id" @click="openActorRecord(actor.id)"><game-asset kind="actor" :record-id="actor.id" :label="actor.name" :size="28" :navigate="false" class="mr-2"/><v-list-item-content><v-list-item-title>{{actor.name}}</v-list-item-title></v-list-item-content><v-list-item-action>#{{actor.id}}</v-list-item-action></v-list-item><div v-if="!filteredActors.length" class="caption pa-2">{{ $cheatT('No actor records match.') }}</div></v-list></v-card-text><v-card-actions><v-btn text @click="actorPicker=false">{{ $cheatT('Close') }}</v-btn></v-card-actions></v-card></v-dialog>
+  <div class="interactive-map__status" aria-live="off"><span>{{onMap ? (hoverInfo || playerLabel) : $cheatT('No active map')}}</span><span v-if="!compact">{{Math.round(zoom*100)}}%</span></div>
   <div v-if="selection && savingPoint && !drawer" class="interactive-map__point-form" @pointerdown.stop @wheel.stop><save-map-point :point="selection" @saved="pointSaved" @cancel="savingPoint=false"/></div>
   <div v-if="message" class="interactive-map__message" role="status">{{message}}</div>
 </section>`,

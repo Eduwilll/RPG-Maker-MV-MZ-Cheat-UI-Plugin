@@ -1,5 +1,6 @@
 """Regression tests for the dev-sync bundle-only flag."""
 
+import json
 import pathlib
 import sys
 import tempfile
@@ -70,12 +71,17 @@ class BundleOnlySyncTests(unittest.TestCase):
     def target_cheat(self):
         return self.game / "www/cheat"
 
-    def run_sync(self, bundle_only):
+    def run_sync(self, bundle_only, locale="en"):
         dev.setup_dev_sync(
             str(self.game),
             version="vTEST",
             bundle_only=bundle_only,
+            locale=locale,
         )
+
+    def read_locale(self):
+        settings = self.game / "www/cheat-settings/kv-storage.json"
+        return json.loads(settings.read_text(encoding="utf-8"))["ui.locale"]
 
     def test_default_sync_junctions_the_source_entry(self):
         self.run_sync(bundle_only=False)
@@ -118,6 +124,54 @@ class BundleOnlySyncTests(unittest.TestCase):
         (self.target_cheat() / "init/setup.js").unlink()
         with self.assertRaises(FileNotFoundError):
             dev.validate_dev_sync_install(dev.DevPaths(str(self.game)))
+
+    def test_sync_seeds_english_ui_by_default(self):
+        self.run_sync(bundle_only=False)
+        self.assertEqual(self.read_locale(), "en")
+
+    def test_sync_seeds_the_requested_ui_locale(self):
+        self.run_sync(bundle_only=False, locale="pt-BR")
+        self.assertEqual(self.read_locale(), "pt-BR")
+
+        self.run_sync(bundle_only=True, locale="es")
+        self.assertEqual(self.read_locale(), "es")
+
+        self.run_sync(bundle_only=True, locale="zh-CN")
+        self.assertEqual(self.read_locale(), "zh-CN")
+
+        self.run_sync(bundle_only=True, locale="ja")
+        self.assertEqual(self.read_locale(), "ja")
+
+        self.run_sync(bundle_only=True, locale="ko")
+        self.assertEqual(self.read_locale(), "ko")
+
+    def test_locale_seed_preserves_unrelated_settings(self):
+        settings = self.game / "www/cheat-settings/kv-storage.json"
+        settings.parent.mkdir(parents=True)
+        settings.write_text(
+            json.dumps({"other": "kept", "ui.locale": "es"}),
+            encoding="utf-8",
+        )
+        dev.write_ui_locale(dev.DevPaths(str(self.game)), "en")
+        self.assertEqual(
+            json.loads(settings.read_text(encoding="utf-8")),
+            {"other": "kept", "ui.locale": "en"},
+        )
+
+    def test_cli_language_tags_default_to_english(self):
+        parser = dev.build_parser()
+        self.assertEqual(parser.parse_args(["--game-path", "game"]).locale, "en")
+        self.assertEqual(parser.parse_args(["-pt"]).locale, "pt-BR")
+        self.assertEqual(parser.parse_args(["--pt"]).locale, "pt-BR")
+        self.assertEqual(parser.parse_args(["-es"]).locale, "es")
+        self.assertEqual(parser.parse_args(["--es"]).locale, "es")
+        self.assertEqual(parser.parse_args(["-zh"]).locale, "zh-CN")
+        self.assertEqual(parser.parse_args(["--zh"]).locale, "zh-CN")
+        self.assertEqual(parser.parse_args(["-ja"]).locale, "ja")
+        self.assertEqual(parser.parse_args(["--ja"]).locale, "ja")
+        self.assertEqual(parser.parse_args(["-ko"]).locale, "ko")
+        self.assertEqual(parser.parse_args(["--ko"]).locale, "ko")
+        self.assertEqual(parser.parse_args(["-en"]).locale, "en")
 
 
 if __name__ == "__main__":

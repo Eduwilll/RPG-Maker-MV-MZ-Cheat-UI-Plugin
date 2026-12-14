@@ -11,11 +11,11 @@ export default {
     return { name: "", flags: [], error: "", busy: false, tags: LOCATION_TAGS };
   },
   template: `<form v-if="point" class="save-map-point" @submit.prevent="save" @keydown.stop>
-    <div class="caption">Save point · Map {{point.mapId}} · X {{point.x}}, Y {{point.y}}</div>
-    <v-text-field v-model="name" label="Point name" dense outlined hide-details maxlength="120"/>
+    <div class="caption">{{ $cheatT('Save point · Map') }} {{point.mapId}} {{ $cheatT('· X') }} {{point.x}}{{ $cheatT(', Y') }} {{point.y}}</div>
+    <v-text-field v-model="name" :label="$cheatT('Point name')" dense outlined hide-details maxlength="120"/>
     <div class="cheat-chip-row"><v-chip v-for="tag in tags" :key="tag.value" small :outlined="flags.indexOf(tag.value) < 0" :color="flags.indexOf(tag.value) >= 0 ? tag.color : undefined" @click="toggle(tag.value)"><v-icon left small>{{tag.icon}}</v-icon>{{tag.value}}</v-chip></div>
-    <v-combobox v-model="flags" :items="tags.map(t => t.value)" label="Tags (or type your own)" multiple small-chips dense outlined hide-details/>
-    <div class="cheat-inline"><v-btn type="submit" small color="primary" :loading="busy" :disabled="busy">Save point</v-btn><v-btn type="button" small text @click="$emit('cancel')">Cancel</v-btn><span class="caption error--text" role="alert">{{error}}</span></div>
+    <v-combobox v-model="flags" :items="tags.map(t => t.value)" :label="$cheatT('Tags (or type your own)')" multiple small-chips dense outlined hide-details/>
+    <div class="cheat-inline"><v-btn type="submit" small color="primary" :loading="busy" :disabled="busy">{{ $cheatT('Save point') }}</v-btn><v-btn type="button" small text @click="$emit('cancel')">{{ $cheatT('Cancel') }}</v-btn><span class="caption error--text" role="alert">{{error}}</span></div>
   </form>`,
   watch: {
     point() {

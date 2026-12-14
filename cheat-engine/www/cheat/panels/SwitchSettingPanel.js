@@ -13,6 +13,7 @@ import { addWatcherTarget } from "../js/panels/watcher/WatcherPanelState.js";
 import LockFavoriteControls from "../components/LockFavoriteControls.js";
 import { sortWithFavorites } from "../js/panels/locks/LockPanelState.js";
 import { deepFreeze } from "../js/ui/StaticData.js";
+import { t } from "../js/i18n/I18n.js";
 
 const TABLE_HEADERS = deepFreeze([
   { text: "", value: "controls", sortable: false, width: 76 },
@@ -50,7 +51,7 @@ export default {
         <template v-slot:top>
             <div class="cheat-table-top">
                 <v-text-field
-                    label="Search..."
+                    :label="$cheatT('Search...')"
                     solo
                     v-model="search"
                     dense
@@ -59,18 +60,18 @@ export default {
                     @focus="$event.target.select()">
                 </v-text-field>
                 <v-tooltip bottom>
-                    <span>Reload switches and translations</span>
+                    <span>{{ $cheatT('Reload switches and translations') }}</span>
                     <template v-slot:activator="{ on, attrs }">
                         <v-btn
                             small
                             text
                             class="cheat-table-top__action"
-                            aria-label="Reload switches and translations"
+                            :aria-label="$cheatT('Reload switches and translations')"
                             v-bind="attrs"
                             v-on="on"
                             @click="manualRefresh">
                             <v-icon small left>mdi-refresh</v-icon>
-                            Reload
+                            {{ $cheatT('Reload') }}
                         </v-btn>
                     </template>
                 </v-tooltip>
@@ -80,12 +81,12 @@ export default {
                     v-model="excludeNameless"
                     dense
                     hide-details
-                    label="Hide Nameless Switches">
+                    :label="$cheatT('Hide Nameless Switches')">
                 </v-checkbox>
                 <v-spacer></v-spacer>
                 <v-tooltip
                     bottom>
-                    <span>{{ allSwitchOn ? 'Turn off all filtered switches' : 'Turn on all filtered switches' }}</span>
+                    <span>{{ allSwitchOn ? $cheatT('Turn off all filtered switches') : $cheatT('Turn on all filtered switches') }}</span>
                     <template v-slot:activator="{ on, attrs }">
                         <v-btn
                             color="primary"
@@ -119,7 +120,7 @@ export default {
             <v-btn
                 x-small
                 icon
-                title="Add switch to Watch"
+                :title="$cheatT('Add switch to Watch')"
                 @click="addToWatchList(item)">
                 <v-icon small>mdi-eye-plus</v-icon>
             </v-btn>
@@ -135,7 +136,6 @@ export default {
 
       switchNames: [],
 
-      tableHeaders: TABLE_HEADERS,
       tableItems: [],
     };
   },
@@ -152,6 +152,11 @@ export default {
   },
 
   computed: {
+    tableHeaders() {
+      return TABLE_HEADERS.map((header) =>
+        Object.assign({}, header, { text: t(header.text) }),
+      );
+    },
     filteredTableItems() {
       return this.tableItems.filter((item) => {
         if (
@@ -220,7 +225,7 @@ export default {
       const translateEnabled = TRANSLATE_SETTINGS.isSwitchTranslateEnabled();
 
       return getTranslatedPanelText(
-        hasName ? name : `Switch ${idx}`,
+        hasName ? name : t("Switch {id}", { id: idx }),
         translateEnabled,
       );
     },
@@ -258,20 +263,21 @@ export default {
         width: 450,
         message:
           (this.allSwitchOn
-            ? "Turn off all filtered switches?"
-            : "Turn on all filtered switches?") +
-          "\n(CAUTION: Potential to give fatal errors to save data)",
+            ? t("Turn off all filtered switches?")
+            : t("Turn on all filtered switches?")) +
+          "\n" +
+          t("(CAUTION: Potential to give fatal errors to save data)"),
         actions: [
           {
             icon: "mdi-close",
-            label: "cancel",
+            label: t("Cancel"),
             color: "white",
             action: ConfirmDialog.close,
           },
           {
             icon: this.allSwitchIcon,
             color: "green",
-            label: this.allSwitchOn ? "Turn Off" : "Turn On",
+            label: this.allSwitchOn ? t("Turn Off") : t("Turn On"),
             async action() {
               const value = !self.allSwitchOn;
               self.filteredTableItems.forEach((item) => {

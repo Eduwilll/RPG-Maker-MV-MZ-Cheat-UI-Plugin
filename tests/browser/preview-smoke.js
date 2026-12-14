@@ -307,7 +307,11 @@ async function run() {
   reopenedAppearance.selectColor(savedAccent);
   const setStyle = async (value) => {
     const panel = child(app, "AppearancePanel");
-    panel.$el.querySelector(".v-select .v-input__slot").click();
+    const field = [...panel.$el.querySelectorAll(".v-select")].find((node) =>
+      node.textContent.includes("Color theme"),
+    );
+    assert(!!field, "Color theme select is present");
+    field.querySelector(".v-input__slot").click();
     await delay();
     await delay();
     const item = [

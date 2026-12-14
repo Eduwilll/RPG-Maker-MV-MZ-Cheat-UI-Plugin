@@ -9,11 +9,11 @@ export const HEALTH_SETTING_TABLE_HEADERS = deepFreeze([
     value: "name",
   },
   {
-    text: "Hp",
+    text: "HP",
     value: "hp",
   },
   {
-    text: "Mp",
+    text: "MP",
     value: "mp",
   },
 ]);

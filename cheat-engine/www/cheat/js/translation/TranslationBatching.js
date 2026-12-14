@@ -7,6 +7,7 @@ import {
 } from "./TranslationConfig.js";
 import { TRANSLATE_PROGRESS } from "./TranslateProgress.js";
 import { TRANSLATION_BANK, TRANSLATION_METRICS } from "./TranslationBank.js";
+import { t } from "../i18n/I18n.js";
 
 /**
  * @param {boolean} usesBatchedEndpoint
@@ -246,7 +247,10 @@ export async function translateBatchedChunk(
           TRANSLATE_PROGRESS.update(
             true,
             progress,
-            `Translating... (${completedStrings}/${totalStrings})`,
+            t("Translating... ({done}/{total})", {
+              done: completedStrings,
+              total: totalStrings,
+            }),
           );
         }
       } catch (error) {

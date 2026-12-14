@@ -20,6 +20,7 @@ import {
   readNumberSetting,
   writeNumberSetting,
 } from "./js/ui/CheatUiSettings.js";
+import { t } from "./js/i18n/I18n.js";
 
 export default {
   name: "MainComponent",
@@ -253,7 +254,9 @@ export default {
 
     openCheatWindow(componentName = null) {
       if (!Utils.isNwjs()) {
-        Alert.error("Separate window mode only works in NW.js (PC version).");
+        Alert.error(
+          t("Separate window mode only works in NW.js (PC version)."),
+        );
         this.openCheatModal(componentName);
         return;
       }

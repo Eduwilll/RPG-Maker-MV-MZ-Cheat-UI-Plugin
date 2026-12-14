@@ -34,7 +34,7 @@ export default {
                     <v-icon
                         x-small
                         class="ml-2"
-                        title="Edit name"
+                        :title="$cheatT('Edit name')"
                         @click.stop.prevent="startNameEdit(actor, actorIdx)">
                         mdi-pencil
                     </v-icon>
@@ -70,12 +70,12 @@ export default {
                 class="ma-0">
                 <v-card-actions
                     class="pa-0 ">
-                    <v-btn x-small text @click="manageActor(actor.id)">Party / Skills / Status</v-btn>
+                    <v-btn x-small text @click="manageActor(actor.id)">{{ $cheatT('Party / Skills / Status') }}</v-btn>
                     
                     <v-spacer></v-spacer>
                     <v-tooltip
                         bottom>
-                        <span>Reload from game data</span>
+                        <span>{{ $cheatT('Reload from game data') }}</span>
                         <template v-slot:activator="{ on, attrs }">
                             <v-btn
                                 small
@@ -92,16 +92,16 @@ export default {
                 <div class="cheat-filter-bar">
                       <v-checkbox
                           v-model="actor.godMode"
-                          label="God Mode"
+                          :label="$cheatT('God Mode')"
                           @change="onGodModeChange(actor)">
                       </v-checkbox>
                     </div>    
                     
-                <v-card-subtitle class="pa-0">Level / EXP</v-card-subtitle>
+                <v-card-subtitle class="pa-0">{{ $cheatT('Level / EXP') }}</v-card-subtitle>
                 <v-row class="mt-0">
                     <v-col>
                         <v-text-field
-                            label="Lv"
+                            :label="$cheatT('Lv')"
                             v-model="actor.level"
                             type="number"
                             outlined
@@ -113,7 +113,7 @@ export default {
                     </v-col>
                     <v-col>
                         <v-text-field
-                            label="EXP"
+                            :label="$cheatT('EXP')"
                             v-model="actor.exp"
                             outlined
                             dense
@@ -124,7 +124,7 @@ export default {
                     </v-col>
                 </v-row>
                 
-                <v-card-subtitle class="pa-0 mt-4">Stats</v-card-subtitle>
+                <v-card-subtitle class="pa-0 mt-4">{{ $cheatT('Stats') }}</v-card-subtitle>
                 <v-row class="mt-0">
                     <v-col
                         v-for="(_, paramIdx) in actor.param.length"

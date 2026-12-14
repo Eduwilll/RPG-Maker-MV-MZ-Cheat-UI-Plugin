@@ -35,7 +35,7 @@ export default {
         <template v-slot:top>
             <div class="cheat-table-top">
                 <v-text-field
-                    label="Search..."
+                    :label="$cheatT('Search...')"
                     solo
                     v-model="search"
                     dense
@@ -44,23 +44,23 @@ export default {
                     @focus="$event.target.select()">
                 </v-text-field>
                 <v-tooltip bottom>
-                    <span>Reload from game data</span>
+                    <span>{{ $cheatT('Reload from game data') }}</span>
                     <template v-slot:activator="{ on, attrs }">
                         <v-btn
                             small
                             text
                             class="cheat-table-top__action"
-                            aria-label="Reload from game data"
+                            :aria-label="$cheatT('Reload from game data')"
                             v-bind="attrs"
                             v-on="on"
                             @click="initializeVariables">
                             <v-icon small left>mdi-refresh</v-icon>
-                            Reload
+                            {{ $cheatT('Reload') }}
                         </v-btn>
                     </template>
                 </v-tooltip>
             </div>
-            <div class="cheat-filter-bar" role="group" aria-label="Table display options">
+            <div class="cheat-filter-bar" role="group" :aria-label="$cheatT('Table display options')">
                 <v-select
                     v-if="hasTypeFilter"
                     v-model="typeFilter"
@@ -78,14 +78,14 @@ export default {
                     v-model="excludeNameless"
                     dense
                     hide-details
-                    label="Hide Nameless Items"
+                    :label="$cheatT('Hide Nameless Items')"
                     @change="onTableFilterChange">
                 </v-checkbox>
                 <v-checkbox
                     v-model="onlyOwnedItems"
                     dense
                     hide-details
-                    label="Only Owned Items"
+                    :label="$cheatT('Only Owned Items')"
                     @change="onTableFilterChange">
                 </v-checkbox>
                 <v-checkbox
@@ -93,7 +93,7 @@ export default {
                     v-model="showPriceColumn"
                     dense
                     hide-details
-                    label="Show Price">
+                    :label="$cheatT('Show Price')">
                 </v-checkbox>
                 <v-checkbox
                     v-if="hasDetailColumn"
@@ -170,7 +170,7 @@ export default {
                 hide-details
                 solo
                 :value="item.amount"
-                label="Amount"
+                :label="$cheatT('Amount')"
                 dense
                 @keydown.self.stop
                 @click.native.stop
@@ -234,19 +234,19 @@ export default {
     },
 
     typeFilterLabel() {
-      if (this.tableKind === "weapon") return "Weapon type";
-      if (this.tableKind === "armor") return "Armor type";
-      return "Item type";
+      if (this.tableKind === "weapon") return this.$cheatT("Weapon type");
+      if (this.tableKind === "armor") return this.$cheatT("Armor type");
+      return this.$cheatT("Item type");
     },
 
     typeFilterOptions() {
       if (this.tableKind === "item") {
         return [
-          { text: "All item types", value: "all" },
-          { text: "Regular items", value: 1 },
-          { text: "Key items", value: 2 },
-          { text: "Hidden items A", value: 3 },
-          { text: "Hidden items B", value: 4 },
+          { text: this.$cheatT("All item types"), value: "all" },
+          { text: this.$cheatT("Regular items"), value: 1 },
+          { text: this.$cheatT("Key items"), value: 2 },
+          { text: this.$cheatT("Hidden items A"), value: 3 },
+          { text: this.$cheatT("Hidden items B"), value: 4 },
         ];
       }
 
@@ -255,14 +255,17 @@ export default {
           (this.tableKind === "weapon"
             ? $dataSystem && $dataSystem.weaponTypes
             : $dataSystem && $dataSystem.armorTypes) || [];
-        const options = [{ text: "All types", value: "all" }];
+        const options = [{ text: this.$cheatT("All types"), value: "all" }];
         list.forEach((name, id) => {
           if (id > 0 && name) {
-            options.push({ text: String(name), value: id });
+            options.push({ text: this.$cheatT(String(name)), value: id });
           }
         });
         if (this.tableKind === "armor") {
-          options.push({ text: "Accessories", value: "accessory" });
+          options.push({
+            text: this.$cheatT("Accessories"),
+            value: "accessory",
+          });
         }
         return options;
       }
@@ -313,28 +316,34 @@ export default {
 
     detailColumnToggleLabel() {
       if (this.hasEffectsColumn) {
-        return "Show Effects";
+        return this.$cheatT("Show Effects");
       }
 
       if (this.hasParamsColumn) {
-        return "Show Params";
+        return this.$cheatT("Show Params");
       }
 
-      return "Show Details";
+      return this.$cheatT("Show Details");
     },
 
     visibleTableHeaders() {
-      return this.tableHeaders.filter((header) => {
-        if (header.value === "price") {
-          return this.showPriceColumn;
-        }
+      return this.tableHeaders
+        .filter((header) => {
+          if (header.value === "price") {
+            return this.showPriceColumn;
+          }
 
-        if (header.value === "effects" || header.value === "params") {
-          return this.showDetailColumn;
-        }
+          if (header.value === "effects" || header.value === "params") {
+            return this.showDetailColumn;
+          }
 
-        return true;
-      });
+          return true;
+        })
+        .map((header) =>
+          Object.assign({}, header, {
+            text: this.$cheatT(header.text),
+          }),
+        );
     },
   },
 

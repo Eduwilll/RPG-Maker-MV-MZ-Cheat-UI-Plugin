@@ -33,6 +33,17 @@ class Inspection:
     status: dict
     source: InstallSource | None
     package_error: str = ""
+    package_error_key: str = ""
+    package_error_params: tuple = ()
+
+
+class PackageError(ValueError):
+    """User-facing package problem stored as a catalog key plus parameters."""
+
+    def __init__(self, key, params=None):
+        super().__init__(key)
+        self.key = key
+        self.params = dict(params or {})
 
 
 def normalize_game_path(value):
@@ -46,7 +57,9 @@ def archive_source(path, engine, edition=None):
         data = inspect_archive(path, engine, edition)
         version = normalize_version_string(data.get("version"))
     except (tarfile.TarError, OSError, EOFError, ValueError, AttributeError) as error:
-        raise ValueError(f"Could not use this package: {error}") from error
+        raise PackageError(
+            "Could not use this package: {error}", {"error": str(error)}
+        ) from error
     return InstallSource("archive", path, version, data["edition"], data["layout"])
 
 
@@ -76,8 +89,8 @@ def select_source(engine, archive_path, search_dirs, source_root, source_version
         validate_source_root(str(source_root))
         return InstallSource("source", os.path.abspath(source_root), normalize_version_string(source_version), metadata["edition"], metadata["layout"])
     if edition == "online":
-        raise FileNotFoundError("No matching Online package found. Keep the Online MV/MZ package beside the installer.")
-    raise FileNotFoundError("No matching package found. Extract the full installer ZIP and keep the MV/MZ packages beside the EXE, or choose a package in Advanced options.")
+        raise PackageError("No matching Online package found. Keep the Online MV/MZ package beside the installer.")
+    raise PackageError("No matching package found. Extract the full installer ZIP and keep the MV/MZ packages beside the EXE, or choose a package in Advanced options.")
 
 
 def inspect_game(game_path, archive_path="", *, search_dirs=(), source_root=None, source_version="unknown", edition="offline"):
@@ -99,7 +112,10 @@ def inspect_game(game_path, archive_path="", *, search_dirs=(), source_root=None
         source = select_source(status["game_type"], archive_path, search_dirs, source_root, source_version, edition)
         return Inspection(title, status, source)
     except (OSError, ValueError) as error:
-        return Inspection(title, status, None, str(error))
+        key = getattr(error, "key", "")
+        params = getattr(error, "params", {})
+        message = key.format(**params) if key else str(error)
+        return Inspection(title, status, None, message, key, tuple(params.items()))
 
 
 def explain_error(error):

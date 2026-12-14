@@ -28,7 +28,7 @@ export default {
             class="mr-1">
             {{action.icon}}
           </v-icon>
-          <span>{{action.label}}</span>
+          <span>{{ $cheatT(action.label) }}</span>
           <v-icon
             v-if="action.iconRight"
             class="ml-1">
@@ -69,7 +69,7 @@ export default {
           {
             icon: "mdi-close",
             iconRight: false,
-            label: "취소",
+            label: "Cancel",
             color: "red",
             action: this.close,
           },

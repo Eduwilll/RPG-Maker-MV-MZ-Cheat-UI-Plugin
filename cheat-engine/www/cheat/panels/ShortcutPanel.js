@@ -39,7 +39,7 @@ export default {
             cols="12"
             md="8">
             <v-text-field
-                label="Search..."
+                :label="$cheatT('Search...')"
                 solo
                 v-model="search"
                 dense
@@ -54,7 +54,7 @@ export default {
             md="4">
             <key-input-field
                 v-model="shortcutSearch"
-                label="Shortcut"
+                :label="$cheatT('Shortcut')"
                 solo
                 dense
                 hide-details
@@ -68,11 +68,11 @@ export default {
         <v-checkbox
             class="d-inline-flex"
             v-model="hideDesc"
-            label="Hide Description Field">
+            :label="$cheatT('Hide Description Field')">
         </v-checkbox>
         <v-tooltip
             bottom>
-            <span>Restore to default settings</span>
+            <span>{{ $cheatT('Restore to default settings') }}</span>
             <template v-slot:activator="{ on, attrs }">
                 <v-btn
                     color="success"
@@ -104,7 +104,7 @@ export default {
                 class="cheat-field-w170"
                 v-model="item.shortcut"
                 :deletable="!item.necessary"
-                label="No Shortcut"
+                :label="$cheatT('No Shortcut')"
                 solo
                 dense
                 :combining-key-alone="item.combiningKeyAlone"
@@ -132,7 +132,7 @@ export default {
                     v-if="Object.keys(item.paramDesc).length > 0">
                     <v-card-subtitle
                         class="py-0 mb-1">
-                        Parameters
+                        {{ $cheatT('Parameters') }}
                     </v-card-subtitle>
                     <v-card-text
                         class="py-0 my-0 mb-1"

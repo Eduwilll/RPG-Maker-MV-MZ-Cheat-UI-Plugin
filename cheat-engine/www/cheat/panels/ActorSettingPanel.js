@@ -39,29 +39,29 @@ export default {
   template: `
 <v-card flat class="ma-0 pa-0">
     <section class="record-workspace">
-        <aside class="record-finder" aria-label="Actor roster">
-            <div class="workspace-rail-heading"><strong>Actors</strong><span>{{ actorRows.length }} / {{ actors.length }}</span><button type="button" class="workspace-icon" title="Reload actors" aria-label="Reload actors" @click="initializeVariables"><v-icon small>mdi-refresh</v-icon></button></div>
-            <v-text-field v-model="actorSearch" label="Search actors or ID" dense outlined hide-details clearable prepend-inner-icon="mdi-magnify" @keydown.stop/>
-            <div class="workspace-segments mt-2" role="group" aria-label="Actor filter"><button type="button" :class="{'is-selected': actorFilter === 'all'}" :aria-pressed="actorFilter === 'all'" @click="actorFilter = 'all'">All</button><button type="button" :class="{'is-selected': actorFilter === 'party'}" :aria-pressed="actorFilter === 'party'" @click="actorFilter = 'party'">Party</button></div>
+        <aside class="record-finder" :aria-label="$cheatT('Actor roster')">
+            <div class="workspace-rail-heading"><strong>{{ $cheatT('Actors') }}</strong><span>{{ actorRows.length }} / {{ actors.length }}</span><button type="button" class="workspace-icon" :title="$cheatT('Reload actors')" :aria-label="$cheatT('Reload actors')" @click="initializeVariables"><v-icon small>mdi-refresh</v-icon></button></div>
+            <v-text-field v-model="actorSearch" :label="$cheatT('Search actors or ID')" dense outlined hide-details clearable prepend-inner-icon="mdi-magnify" @keydown.stop/>
+            <div class="workspace-segments mt-2" role="group" :aria-label="$cheatT('Actor filter')"><button type="button" :class="{'is-selected': actorFilter === 'all'}" :aria-pressed="actorFilter === 'all'" @click="actorFilter = 'all'">{{ $cheatT('All') }}</button><button type="button" :class="{'is-selected': actorFilter === 'party'}" :aria-pressed="actorFilter === 'party'" @click="actorFilter = 'party'">{{ $cheatT('Party') }}</button></div>
             <virtual-list v-if="actorRows.length" :items="actorRows" :height="Math.min(350, actorRows.length * 68)" :item-size="68">
               <template v-slot="{item: actor}"><button type="button" class="workspace-choice record-choice" :class="{'is-selected': actor.id === selectedActorId}" :aria-pressed="actor.id === selectedActorId" @click="selectActor(actor.id)">
                 <game-asset kind="actor" :record-id="actor.id" :label="actor.name" :size="34" :navigate="false"/>
-                <span class="record-choice__body"><strong>{{ actor.name }}</strong><small>#{{ actor.id }} · Lv{{ actor.level }} · {{ actor.className }}</small><small>{{ actor.isLeader ? 'Controlled' : actor.isInParty ? 'Party member' : 'Not in party' }}</small></span>
+                <span class="record-choice__body"><strong>{{ actor.name }}</strong><small>#{{ actor.id }} {{ $cheatT('· Lv') }}{{ actor.level }} · {{ actor.className }}</small><small>{{ actor.isLeader ? $cheatT('Controlled') : actor.isInParty ? $cheatT('Party member') : $cheatT('Not in party') }}</small></span>
               </button></template>
             </virtual-list>
-            <p v-else class="workspace-empty">{{ actors.length ? 'No matching actors. Try another name or ID.' : 'Load a game to see actors.' }}</p>
+            <p v-else class="workspace-empty">{{ actors.length ? $cheatT('No matching actors. Try another name or ID.') : $cheatT('Load a game to see actors.') }}</p>
         </aside>
         <div class="record-inspector" v-if="detail">
-            <header class="record-heading"><game-asset kind="actor" :record-id="detail.id" :label="detail.name" :size="52" :navigate="false" aria-hidden="true"/><div class="record-heading__body"><h3>{{ detail.name }}</h3><small>Actor #{{ detail.id }} · {{ selectedInParty ? 'Party member' : 'Not in party' }}</small></div></header>
-            <div class="record-actions"><v-btn small outlined title="Open character sheet" :aria-label="'Open character sheet for ' + detail.name" @click="openProfile"><v-icon small left>mdi-file-document-outline</v-icon>Profile</v-btn><v-btn small :color="selectedInParty ? undefined : 'primary'" @click="partyConfirmation = true">{{ selectedInParty ? 'Remove from Party' : 'Add to Party' }}</v-btn><v-btn v-if="selectedMapActor" small text @click="showOnMap"><v-icon small left>mdi-map-marker</v-icon>Show on map</v-btn></div>
-            <p class="workspace-hint">Changes apply immediately. Save the game to keep them.</p>
-            <div class="inspector-views" role="group" aria-label="Actor sections"><button v-for="view in actorViews" :key="view.value" type="button" :class="{'is-selected': detailView === view.value}" :aria-pressed="detailView === view.value" @click="detailView = view.value">{{ view.label }}</button></div>
-            <section v-show="detailView === 'overview'" aria-label="Identity and vitals">
-            <h4 class="record-section-title">Identity &amp; progression</h4>
+            <header class="record-heading"><game-asset kind="actor" :record-id="detail.id" :label="detail.name" :size="52" :navigate="false" aria-hidden="true"/><div class="record-heading__body"><h3>{{ detail.name }}</h3><small>{{ $cheatT('Actor #') }}{{ detail.id }} · {{ selectedInParty ? $cheatT('Party member') : $cheatT('Not in party') }}</small></div></header>
+            <div class="record-actions"><v-btn small outlined :title="$cheatT('Open character sheet')" :aria-label="$cheatT('Open character sheet for ') + detail.name" @click="openProfile"><v-icon small left>mdi-file-document-outline</v-icon>{{ $cheatT('Profile') }}</v-btn><v-btn small :color="selectedInParty ? undefined : 'primary'" @click="partyConfirmation = true">{{ selectedInParty ? $cheatT('Remove from Party') : $cheatT('Add to Party') }}</v-btn><v-btn v-if="selectedMapActor" small text @click="showOnMap"><v-icon small left>mdi-map-marker</v-icon>{{ $cheatT('Show on map') }}</v-btn></div>
+            <p class="workspace-hint">{{ $cheatT('Changes apply immediately. Save the game to keep them.') }}</p>
+            <div class="inspector-views" role="group" :aria-label="$cheatT('Actor sections')"><button v-for="view in actorViews" :key="view.value" type="button" :class="{'is-selected': detailView === view.value}" :aria-pressed="detailView === view.value" @click="detailView = view.value">{{ $cheatT(view.label) }}</button></div>
+            <section v-show="detailView === 'overview'" :aria-label="$cheatT('Identity and vitals')">
+            <h4 class="record-section-title">{{ $cheatT('Identity & progression') }}</h4>
             <v-row dense class="ma-0">
                 <v-col cols="12" md="6">
                     <v-text-field
-                        label="Name"
+                        :label="$cheatT('Name')"
                         v-model="detail.name"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -70,7 +70,7 @@ export default {
                 </v-col>
                 <v-col cols="12" md="6">
                     <v-text-field
-                        label="Nickname"
+                        :label="$cheatT('Nickname')"
                         v-model="detail.nickname"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -79,7 +79,7 @@ export default {
                 </v-col>
                 <v-col cols="6">
                     <v-text-field
-                        label="Lv"
+                        :label="$cheatT('Lv')"
                         v-model="detail.level"
                         type="number" outlined dense hide-details
                         @keydown.self.stop
@@ -88,7 +88,7 @@ export default {
                 </v-col>
                 <v-col cols="6">
                     <v-text-field
-                        label="EXP"
+                        :label="$cheatT('EXP')"
                         v-model="detail.exp"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -97,7 +97,7 @@ export default {
                 </v-col>
                 <v-col cols="12">
                     <v-select
-                        label="Class"
+                        :label="$cheatT('Class')"
                         v-model="detail.classId"
                         :items="classes"
                         item-text="name"
@@ -108,17 +108,17 @@ export default {
                 <v-col cols="12">
                     <v-checkbox
                         v-model="detail.godMode"
-                        label="God Mode"
+                        :label="$cheatT('God Mode')"
                         dense hide-details class="my-0"
                         @change="onGodModeChange"></v-checkbox>
                 </v-col>
             </v-row>
 
-            <v-card-subtitle class="pa-1 mt-2">Vitals</v-card-subtitle>
+            <v-card-subtitle class="pa-1 mt-2">{{ $cheatT('Vitals') }}</v-card-subtitle>
             <v-row dense class="ma-0">
                 <v-col cols="4">
                     <v-text-field
-                        :label="'HP / ' + detail.mhp"
+                        :label="$cheatT('HP / ') + detail.mhp"
                         v-model="detail.hp"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -127,7 +127,7 @@ export default {
                 </v-col>
                 <v-col cols="4">
                     <v-text-field
-                        :label="'MP / ' + detail.mmp"
+                        :label="$cheatT('MP / ') + detail.mmp"
                         v-model="detail.mp"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -136,7 +136,7 @@ export default {
                 </v-col>
                 <v-col cols="4">
                     <v-text-field
-                        label="TP"
+                        :label="$cheatT('TP')"
                         v-model="detail.tp"
                         outlined dense hide-details
                         @keydown.self.stop
@@ -144,21 +144,21 @@ export default {
                         @focus="$event.target.select()"></v-text-field>
                 </v-col>
                 <v-col cols="12">
-                    <v-btn x-small @click="onRecoverAll">Recover All</v-btn>
+                    <v-btn x-small @click="onRecoverAll">{{ $cheatT('Recover All') }}</v-btn>
                 </v-col>
             </v-row>
 
             </section>
-            <section v-show="detailView === 'parameters'" aria-label="Actor parameters">
-            <h4 class="record-section-title">Parameters</h4>
-            <p class="workspace-hint">Adjust this actor's values, including equipment and bonuses.</p>
+            <section v-show="detailView === 'parameters'" :aria-label="$cheatT('Actor parameters')">
+            <h4 class="record-section-title">{{ $cheatT('Parameters') }}</h4>
+            <p class="workspace-hint">{{ $cheatT("Adjust this actor's values, including equipment and bonuses.") }}</p>
             <v-row dense class="ma-0">
                 <v-col
                     v-for="(_, paramIdx) in detail.param.length"
                     :key="paramIdx"
                     cols="6">
                     <v-text-field
-                        :label="paramNames[paramIdx] || ('Param ' + paramIdx)"
+                        :label="paramNames[paramIdx] || ($cheatT('Param ') + paramIdx)"
                         v-model="detail.param[paramIdx]"
                         type="number" outlined dense hide-details
                         @keydown.self.stop
@@ -168,12 +168,12 @@ export default {
             </v-row>
 
             </section>
-            <section v-show="detailView === 'skills'" aria-label="Actor skills">
+            <section v-show="detailView === 'skills'" :aria-label="$cheatT('Actor skills')">
             <actor-skills-editor :actor-id="detail.id" :skills="allSkills" :learned="detail.learnedSkills" @learn="onLearnSkill" @forget="onForgetSkill"/>
 
             </section>
-            <section v-show="detailView === 'status'" aria-label="Actor status effects">
-            <h4 class="record-section-title"><v-icon small left aria-hidden="true">mdi-alert-circle</v-icon>Active effects · {{ detail.activeStates.length }}</h4>
+            <section v-show="detailView === 'status'" :aria-label="$cheatT('Actor status effects')">
+            <h4 class="record-section-title"><v-icon small left aria-hidden="true">mdi-alert-circle</v-icon>{{ $cheatT('Active effects ·') }} {{ detail.activeStates.length }}</h4>
             <div class="cheat-chip-row">
                 <v-chip
                     v-for="st in favoriteStates"
@@ -183,12 +183,12 @@ export default {
                     <database-tooltip kind="state" :record-id="st.id" :label="st.name"/>
                     <lock-favorite-controls :target="{kind:'state',actorId:detail.id,id:st.id}" :value="true" @change="initializeVariables"/>
                 </v-chip>
-                <span v-if="detail.activeStates.length === 0" class="caption cheat-muted">No active states</span>
+                <span v-if="detail.activeStates.length === 0" class="caption cheat-muted">{{ $cheatT('No active states') }}</span>
             </div>
             <v-row dense class="ma-0 mt-1">
                 <v-col cols="12">
                     <v-select
-                        label="Add state"
+                        :label="$cheatT('Add state')"
                         v-model="stateToAdd"
                         :items="allStates"
                         item-text="name"
@@ -199,17 +199,17 @@ export default {
                     </v-select>
                 </v-col>
                 <v-col cols="12">
-                    <v-btn x-small :disabled="!stateToAdd" @click="onAddState">Add</v-btn>
-                    <v-btn x-small class="ml-2" @click="clearStatesConfirmation = true">Clear All</v-btn>
+                    <v-btn x-small :disabled="!stateToAdd" @click="onAddState">{{ $cheatT('Add') }}</v-btn>
+                    <v-btn x-small class="ml-2" @click="clearStatesConfirmation = true">{{ $cheatT('Clear All') }}</v-btn>
                 </v-col>
             </v-row>
             </section>
         </div>
-        <div class="record-inspector workspace-empty" v-else>No actor selected. Load a game to begin.</div>
+        <div class="record-inspector workspace-empty" v-else>{{ $cheatT('No actor selected. Load a game to begin.') }}</div>
     </section>
     <v-alert v-if="partyError" type="error" role="alert" dense>{{ partyError }}</v-alert>
-    <v-dialog v-model="partyConfirmation" max-width="400"><v-card><v-card-text class="pt-4">{{ selectedInParty ? 'Remove this actor from your party?' : 'Recruit this actor? This may bypass story progression and does not override battle-party limits.' }}</v-card-text><v-card-actions><v-btn text @click="partyConfirmation = false">Cancel</v-btn><v-btn text @click="changeParty">Confirm</v-btn></v-card-actions></v-card></v-dialog>
-    <v-dialog v-model="clearStatesConfirmation" max-width="360"><v-card><v-card-text class="pt-4">Remove all status effects from this actor?</v-card-text><v-card-actions><v-btn text @click="clearStatesConfirmation = false">Cancel</v-btn><v-btn text @click="clearStatesConfirmation = false; onClearStates()">Clear effects</v-btn></v-card-actions></v-card></v-dialog>
+    <v-dialog v-model="partyConfirmation" max-width="400"><v-card><v-card-text class="pt-4">{{ selectedInParty ? $cheatT('Remove this actor from your party?') : $cheatT('Recruit this actor? This may bypass story progression and does not override battle-party limits.') }}</v-card-text><v-card-actions><v-btn text @click="partyConfirmation = false">{{ $cheatT('Cancel') }}</v-btn><v-btn text @click="changeParty">{{ $cheatT('Confirm') }}</v-btn></v-card-actions></v-card></v-dialog>
+    <v-dialog v-model="clearStatesConfirmation" max-width="360"><v-card><v-card-text class="pt-4">{{ $cheatT('Remove all status effects from this actor?') }}</v-card-text><v-card-actions><v-btn text @click="clearStatesConfirmation = false">{{ $cheatT('Cancel') }}</v-btn><v-btn text @click="clearStatesConfirmation = false; onClearStates()">{{ $cheatT('Clear effects') }}</v-btn></v-card-actions></v-card></v-dialog>
     <actor-profile-dialog v-model="profileOpen" :profile="profile"/>
 </v-card>
     `,

@@ -17,42 +17,42 @@ export default {
 <v-card flat class="cheat-panel">
     <div class="cheat-panel__head">
         <div>
-            <div class="cheat-panel__title">Utilities</div>
-            <div class="cheat-panel__meta">{{ gameReady ? 'Live picture, screen, audio and timer controls' : 'Waiting for a game session' }}</div>
+            <div class="cheat-panel__title">{{ $cheatT('Utilities') }}</div>
+            <div class="cheat-panel__meta">{{ gameReady ? $cheatT('Live picture, screen, audio and timer controls') : $cheatT('Waiting for a game session') }}</div>
         </div>
         <v-btn
             small
             text
-            title="Reload utilities from the game"
-            aria-label="Reload utilities from the game"
+            :title="$cheatT('Reload utilities from the game')"
+            :aria-label="$cheatT('Reload utilities from the game')"
             @click="refresh">
             <v-icon left small>mdi-refresh</v-icon>
-            Refresh
+            {{ $cheatT('Refresh') }}
         </v-btn>
     </div>
 
     <v-alert v-if="!gameReady" dense text type="info" class="mb-3">
-        Start or load a game to use these utilities.
+        {{ $cheatT('Start or load a game to use these utilities.') }}
     </v-alert>
     <v-alert v-if="error" dense text type="error" class="mb-3">{{ error }}</v-alert>
 
     <section data-feature="pictures" class="cheat-section">
-        <div class="cheat-section__title">Pictures</div>
-        <p class="caption cheat-muted mb-2">Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.</p>
-        <p v-if="!pictures.length" class="caption cheat-muted">No pictures are showing.</p>
+        <div class="cheat-section__title">{{ $cheatT('Pictures') }}</div>
+        <p class="caption cheat-muted mb-2">{{ $cheatT('Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.') }}</p>
+        <p v-if="!pictures.length" class="caption cheat-muted">{{ $cheatT('No pictures are showing.') }}</p>
         <div v-for="picture in pictures" :key="picture.realId" class="cheat-row">
             <v-icon small class="mr-2">mdi-image</v-icon>
             <div class="cheat-row__main">
                 <div class="body-2 cheat-break-word">{{ picture.name }}</div>
                 <div class="caption cheat-muted">
-                    {{ picture.battle ? 'Battle' : 'Map' }} #{{ picture.id }} &middot; {{ picture.originLabel }} &middot; {{ picture.x }}, {{ picture.y }} &middot; {{ picture.opacityPercent }}%
+                    {{ picture.battle ? $cheatT('Battle') : $cheatT('Map') }} #{{ picture.id }} &middot; {{ picture.originLabel }} &middot; {{ picture.x }}, {{ picture.y }} &middot; {{ picture.opacityPercent }}%
                 </div>
             </div>
             <v-btn
                 icon
                 x-small
-                title="Erase this picture"
-                :aria-label="'Erase ' + picture.name"
+                :title="$cheatT('Erase this picture')"
+                :aria-label="$cheatT('Erase ') + picture.name"
                 @click="erase(picture)">
                 <v-icon small>mdi-delete</v-icon>
             </v-btn>
@@ -60,59 +60,59 @@ export default {
         <div class="cheat-actions mt-2">
             <v-btn small outlined :disabled="!gameReady || !pictures.length" @click="eraseAll">
                 <v-icon left small>mdi-delete</v-icon>
-                Erase all pictures
+                {{ $cheatT('Erase all pictures') }}
             </v-btn>
         </div>
     </section>
 
     <section data-feature="screen-effects" class="cheat-section">
-        <div class="cheat-section__title">Screen effects</div>
-        <p class="caption cheat-muted mb-2">Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.</p>
+        <div class="cheat-section__title">{{ $cheatT('Screen effects') }}</div>
+        <p class="caption cheat-muted mb-2">{{ $cheatT('Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.') }}</p>
         <div class="cheat-actions">
-            <v-btn small outlined :disabled="!gameReady" title="Clear fade" @click="clearEffect('fade')">Fade</v-btn>
-            <v-btn small outlined :disabled="!gameReady" title="Clear tone" @click="clearEffect('tone')">Tone</v-btn>
-            <v-btn small outlined :disabled="!gameReady" title="Clear flash" @click="clearEffect('flash')">Flash</v-btn>
-            <v-btn small outlined :disabled="!gameReady" title="Clear shake" @click="clearEffect('shake')">Shake</v-btn>
-            <v-btn small outlined :disabled="!gameReady" title="Clear weather" @click="clearEffect('weather')">Weather</v-btn>
-            <v-btn small outlined :disabled="!gameReady" title="Clear every screen effect" @click="clearEffects">Clear all</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear fade')" @click="clearEffect('fade')">{{ $cheatT('Fade') }}</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear tone')" @click="clearEffect('tone')">{{ $cheatT('Tone') }}</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear flash')" @click="clearEffect('flash')">{{ $cheatT('Flash') }}</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear shake')" @click="clearEffect('shake')">{{ $cheatT('Shake') }}</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear weather')" @click="clearEffect('weather')">{{ $cheatT('Weather') }}</v-btn>
+            <v-btn small outlined :disabled="!gameReady" :title="$cheatT('Clear every screen effect')" @click="clearEffects">{{ $cheatT('Clear all') }}</v-btn>
         </div>
     </section>
 
     <section data-feature="audio" class="cheat-section">
-        <div class="cheat-section__title">Audio</div>
-        <p class="caption cheat-muted mb-2">Stop a channel or silence everything that is currently playing.</p>
+        <div class="cheat-section__title">{{ $cheatT('Audio') }}</div>
+        <p class="caption cheat-muted mb-2">{{ $cheatT('Stop a channel or silence everything that is currently playing.') }}</p>
         <div v-for="channel in audioChannels" :key="channel.id" class="cheat-row">
             <div class="cheat-row__main">
                 <div class="body-2">{{ channel.label }}</div>
-                <div class="caption cheat-muted cheat-break-word">{{ channel.name || 'Not playing' }}</div>
+                <div class="caption cheat-muted cheat-break-word">{{ channel.name || $cheatT('Not playing') }}</div>
             </div>
-            <v-btn small text :disabled="!channel.name" @click="stopAudio(channel.id)">Stop</v-btn>
+            <v-btn small text :disabled="!channel.name" @click="stopAudio(channel.id)">{{ $cheatT('Stop') }}</v-btn>
         </div>
         <div class="cheat-row">
             <div class="cheat-row__main">
-                <div class="body-2">Sound effects</div>
-                <div class="caption cheat-muted">{{ seCount }} playing</div>
+                <div class="body-2">{{ $cheatT('Sound effects') }}</div>
+                <div class="caption cheat-muted">{{ seCount }} {{ $cheatT('playing') }}</div>
             </div>
-            <v-btn small text :disabled="!seCount" @click="stopAudio('se')">Stop</v-btn>
+            <v-btn small text :disabled="!seCount" @click="stopAudio('se')">{{ $cheatT('Stop') }}</v-btn>
         </div>
         <div class="cheat-actions mt-2">
             <v-btn small outlined :disabled="!gameReady" @click="stopAudio('all')">
                 <v-icon left small>mdi-close</v-icon>
-                Stop all audio
+                {{ $cheatT('Stop all audio') }}
             </v-btn>
         </div>
     </section>
 
     <section data-feature="timer" class="cheat-section">
-        <div class="cheat-section__title">Game Timer</div>
-        <div class="caption cheat-muted mb-2">Current: {{ timerSeconds }} seconds, {{ timerWorking ? 'running' : 'stopped' }}</div>
+        <div class="cheat-section__title">{{ $cheatT('Game Timer') }}</div>
+        <div class="caption cheat-muted mb-2">{{ $cheatT('Current:') }} {{ timerSeconds }} {{ $cheatT('seconds,') }} {{ timerWorking ? $cheatT('running') : $cheatT('stopped') }}</div>
         <div class="cheat-inline">
             <v-text-field
                 v-model.number="seconds"
                 type="number"
                 min="0"
                 max="35791394"
-                label="Seconds"
+                :label="$cheatT('Seconds')"
                 dense
                 outlined
                 hide-details
@@ -120,11 +120,11 @@ export default {
                 @keydown.stop />
             <v-checkbox
                 v-model="timerRunning"
-                label="Running"
+                :label="$cheatT('Running')"
                 dense
                 hide-details
                 class="mt-0" />
-            <v-btn small text :disabled="!gameReady" @click="setTimer">Set timer</v-btn>
+            <v-btn small text :disabled="!gameReady" @click="setTimer">{{ $cheatT('Set timer') }}</v-btn>
         </div>
     </section>
 </v-card>

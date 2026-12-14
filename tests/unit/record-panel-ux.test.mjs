@@ -8,7 +8,7 @@ const source = (path) => readFileSync(new URL(path, root), "utf8");
 test("actors expose a searchable roster and focused live-edit sections", () => {
   const actor = source("panels/ActorSettingPanel.js");
   assert.match(actor, /record-workspace/);
-  assert.match(actor, /label="Search actors/);
+  assert.match(actor, /Search actors/);
   assert.match(actor, /actorFilter/);
   assert.match(actor, /detailView/);
   assert.match(actor, /Changes apply immediately/);
@@ -27,7 +27,7 @@ test("actor Profile button opens a read-only character sheet", () => {
   assert.match(dialog, /aria-labelledby/);
   assert.match(dialog, /role="document"/);
   assert.match(dialog, /class="profile-sheet"/);
-  assert.match(dialog, /aria-label="Close character sheet"/);
+  assert.match(dialog, /Close character sheet/);
   assert.match(dialog, /addEventListener\("keydown"/);
   assert.match(dialog, /event\.keyCode !== 27/);
   assert.match(dialog, /role="progressbar"/);
@@ -67,7 +67,7 @@ test("enemy Profile button opens a read-only profile sheet", () => {
   assert.match(panel, /readEnemyProfile/);
   assert.match(dialog, /aria-labelledby/);
   assert.match(dialog, /role="document"/);
-  assert.match(dialog, /aria-label="Close enemy profile"/);
+  assert.match(dialog, /Close enemy profile/);
   assert.match(dialog, /addEventListener\("keydown"/);
   assert.match(dialog, /event\.keyCode !== 27/);
   assert.match(dialog, /Read-only summary/);

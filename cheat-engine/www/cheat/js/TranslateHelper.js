@@ -32,6 +32,7 @@ import {
   TRANSLATION_BANK,
   TRANSLATION_METRICS,
 } from "./translation/TranslationBank.js";
+import { t } from "./i18n/I18n.js";
 
 export {
   BATCH_TRANSLATION,
@@ -255,7 +256,11 @@ class Translator {
         const batch = batches[index];
 
         try {
-          const result = await translateWithLibreEndpointBatch(epData, batch, this._rrIndex);
+          const result = await translateWithLibreEndpointBatch(
+            epData,
+            batch,
+            this._rrIndex,
+          );
           this._rrIndex = result.rrIndex;
           const translatedBatch = result.translated;
           allResults[index] = translatedBatch;
@@ -278,7 +283,10 @@ class Translator {
             TRANSLATE_PROGRESS.update(
               true,
               progress,
-              `Translating... (${completedStrings}/${totalStrings})`,
+              t("Translating... ({done}/{total})", {
+                done: completedStrings,
+                total: totalStrings,
+              }),
             );
           }
         } catch (error) {
@@ -314,8 +322,8 @@ class Translator {
       buildUncachedTranslationPool(toTranslate, TRANSLATION_BANK);
 
     if (totalUncached === 0) {
-      TRANSLATE_PROGRESS.update(false, 100, "All Cached");
-      Alert.success("All text already translated! Applying to game...");
+      TRANSLATE_PROGRESS.update(false, 100, t("All Cached"));
+      Alert.success(t("All text already translated! Applying to game..."));
       window.dispatchEvent(new CustomEvent("cheat-translate-finish"));
       setTimeout(() => TRANSLATE_PROGRESS.update(false, 0, ""), 2000);
       return;
@@ -328,7 +336,14 @@ class Translator {
       console.log(`  ${type}: ${list.length} strings`);
     });
 
-    TRANSLATE_PROGRESS.update(true, 0, `Translating Pool (0/${totalUncached})`);
+    TRANSLATE_PROGRESS.update(
+      true,
+      0,
+      t("Translating Pool ({done}/{total})", {
+        done: 0,
+        total: totalUncached,
+      }),
+    );
     TRANSLATION_METRICS.reset();
     TRANSLATION_METRICS.totalStrings = totalUncached;
 
@@ -353,9 +368,11 @@ class Translator {
     TRANSLATION_METRICS.printReport();
     TRANSLATION_BANK.flushCache();
 
-    TRANSLATE_PROGRESS.update(false, 100, "Complete - Applying to game...");
+    TRANSLATE_PROGRESS.update(false, 100, t("Complete - Applying to game..."));
     Alert.success(
-      `Translation Complete! Translated ${totalUncached} unique strings.`,
+      t("Translation Complete! Translated {count} unique strings.", {
+        count: totalUncached,
+      }),
     );
     window.dispatchEvent(new CustomEvent("cheat-translate-finish"));
     setTimeout(() => TRANSLATE_PROGRESS.update(false, 0, ""), 3000);

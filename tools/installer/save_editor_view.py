@@ -4,12 +4,20 @@ import tkinter as tk
 from tkinter import ttk
 
 if __package__:
+    from .i18n import t
     from .ui_theme import COLORS, ScrollableContent, help_button, wrapped_label
 else:
+    from i18n import t
     from ui_theme import COLORS, ScrollableContent, help_button, wrapped_label
 
 
 class SaveEditorView:
+    inventory_categories = (("items", "Items"), ("weapons", "Weapons"), ("armors", "Armors"))
+
+    def _selected_category(self):
+        labels = {t(label): key for key, label in self.inventory_categories}
+        return labels.get(self.inventory_category_var.get(), "items")
+
     def create_widgets(self):
         outer = ttk.Frame(self, padding=12)
         outer.pack(fill="both", expand=True)
@@ -24,11 +32,11 @@ class SaveEditorView:
         self.panes.add(files, weight=0)
         heading = ttk.Frame(files)
         heading.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 8))
-        ttk.Label(heading, text="Save files", font=(self.parent.family, 11, "bold")).pack(side="left")
-        help_button(heading, self.selected_file_info, label="Info").pack(side="right")
+        ttk.Label(heading, text=t("Save files"), font=(self.parent.family, 11, "bold")).pack(side="left")
+        help_button(heading, self.selected_file_info, label=t("Info")).pack(side="right")
         columns = ("slot", "name", "size", "modified", "codec")
         self.save_tree = ttk.Treeview(files, columns=columns, displaycolumns=("slot", "name"), show="headings", height=8, selectmode="browse")
-        for name, title, width in [("slot", "Slot", 50), ("name", "File", 150), ("size", "Bytes", 60), ("modified", "Modified", 130), ("codec", "Engine", 50)]:
+        for name, title, width in [("slot", t("Slot"), 50), ("name", t("File"), 150), ("size", t("Bytes"), 60), ("modified", t("Modified"), 130), ("codec", t("Engine"), 50)]:
             self.save_tree.heading(name, text=title)
             self.save_tree.column(name, width=width, minwidth=40 if name == "slot" else 60, stretch=name == "name", anchor="w")
         self.save_tree.grid(row=1, column=0, sticky="nsew")
@@ -42,8 +50,8 @@ class SaveEditorView:
         self.save_tree.bind("<<TreeviewSelect>>", lambda _event: self._selection_changed())
         actions = ttk.Frame(files)
         actions.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(8, 0))
-        ttk.Button(actions, text="Refresh", command=self.refresh_saves).pack(side="left")
-        self.load_button = ttk.Button(actions, text="Load", command=self.load_selected_save)
+        ttk.Button(actions, text=t("Refresh"), command=self.refresh_saves).pack(side="left")
+        self.load_button = ttk.Button(actions, text=t("Load"), command=self.load_selected_save)
         self.load_button.pack(side="right")
         right = ttk.Frame(self.panes, padding=(8, 0, 0, 0))
         self.panes.add(right, weight=1)
@@ -51,8 +59,8 @@ class SaveEditorView:
         self.editor_tabs.pack(fill="both", expand=True)
         self.structured_tab = ttk.Frame(self.editor_tabs, padding=4)
         raw_tab = ttk.Frame(self.editor_tabs, padding=4)
-        self.editor_tabs.add(self.structured_tab, text="Structured")
-        self.editor_tabs.add(raw_tab, text="Raw JSON")
+        self.editor_tabs.add(self.structured_tab, text=t("Structured"))
+        self.editor_tabs.add(raw_tab, text=t("Raw JSON"))
         self.create_structured_editor(self.structured_tab)
         self.json_text = tk.Text(raw_tab, width=1, height=1, wrap="none", undo=True,
                                  font=("Consolas", 10), relief="flat", borderwidth=0,
@@ -70,11 +78,11 @@ class SaveEditorView:
         wrapped_label(footer, textvariable=self.status_text).pack(fill="x", pady=(0, 6))
         row = ttk.Frame(footer)
         row.pack(fill="x")
-        self.backup_button = ttk.Button(row, text="Backup selected", command=self.backup_selected_save)
+        self.backup_button = ttk.Button(row, text=t("Backup selected"), command=self.backup_selected_save)
         self.backup_button.pack(side="left")
-        help_button(row, "Load a save, edit fields or Raw JSON, then choose Save changes. Each write creates a timestamped backup and is verified by reading the file back. Keep the game closed while editing.").pack(side="left", padx=(8, 0))
-        ttk.Button(row, text="Close", command=self.destroy).pack(side="right")
-        self.save_button = ttk.Button(row, text="Save changes", style="Primary.TButton", command=self.save_loaded_json)
+        help_button(row, t("Load a save, edit fields or Raw JSON, then choose Save changes. Each write creates a timestamped backup and is verified by reading the file back. Keep the game closed while editing.")).pack(side="left", padx=(8, 0))
+        ttk.Button(row, text=t("Close"), command=self.destroy).pack(side="right")
+        self.save_button = ttk.Button(row, text=t("Save changes"), style="Primary.TButton", command=self.save_loaded_json)
         self.save_button.pack(side="right", padx=(0, 8))
         self._pane_positioned = False
         self.panes.bind("<Configure>", self._position_panes)
@@ -92,18 +100,18 @@ class SaveEditorView:
         self.section_tabs.pack(fill="both", expand=True)
         party_tab = ttk.Frame(self.section_tabs)
         self.inventory_tab = ttk.Frame(self.section_tabs, padding=8)
-        self.section_tabs.add(party_tab, text="Party & actors")
-        self.section_tabs.add(self.inventory_tab, text="Inventory")
+        self.section_tabs.add(party_tab, text=t("Party & actors"))
+        self.section_tabs.add(self.inventory_tab, text=t("Inventory"))
         self.party_scroll = ScrollableContent(party_tab, padding=(8, 8, 8, 8))
         self.party_scroll.pack(fill="both", expand=True)
         body = self.party_scroll.body
         gold = ttk.Frame(body)
         gold.pack(fill="x", pady=(0, 10))
-        ttk.Label(gold, text="Gold").pack(side="left", padx=(0, 8))
+        ttk.Label(gold, text=t("Gold")).pack(side="left", padx=(0, 8))
         ttk.Entry(gold, textvariable=self.gold_var, width=12).pack(side="left")
         actor = ttk.Frame(body)
         actor.pack(fill="x", pady=(0, 8))
-        ttk.Label(actor, text="Actor").pack(side="left", padx=(0, 8))
+        ttk.Label(actor, text=t("Actor")).pack(side="left", padx=(0, 8))
         self.actor_combo = ttk.Combobox(actor, textvariable=self.actor_var, values=[], state="readonly", width=1)
         self.actor_combo.pack(side="left", fill="x", expand=True)
         self.actor_combo.bind("<<ComboboxSelected>>", lambda _event: self.populate_actor_fields())
@@ -111,7 +119,7 @@ class SaveEditorView:
         fields.pack(fill="x")
         for column in range(2):
             fields.columnconfigure(column, weight=1, uniform="actor-fields")
-        for index, (key, label) in enumerate([("_name", "Name"), ("_nickname", "Nickname"), ("_level", "Level"), ("_hp", "HP"), ("_mp", "MP"), ("_tp", "TP")]):
+        for index, (key, label) in enumerate([("_name", t("Name")), ("_nickname", t("Nickname")), ("_level", t("Level")), ("_hp", "HP"), ("_mp", "MP"), ("_tp", "TP")]):
             cell = ttk.Frame(fields)
             cell.grid(row=index // 2, column=index % 2, sticky="ew", padx=(0, 8) if index % 2 == 0 else 0, pady=(0, 8))
             ttk.Label(cell, text=label).pack(anchor="w", pady=(0, 3))
@@ -120,8 +128,8 @@ class SaveEditorView:
             ttk.Entry(cell, textvariable=var, width=1).pack(fill="x")
         header = ttk.Frame(body)
         header.pack(fill="x", pady=(2, 6))
-        ttk.Label(header, text="Parameter bonuses").pack(side="left")
-        help_button(header, "These are added parameter bonuses (_paramPlus), not the actor's total/base stats. MHP: max HP; MMP: max MP; ATK: attack; DEF: defense; MAT: magic attack; MDF: magic defense; AGI: agility; LUK: luck.").pack(side="right")
+        ttk.Label(header, text=t("Parameter bonuses")).pack(side="left")
+        help_button(header, t("These are added parameter bonuses (_paramPlus), not the actor's total/base stats. MHP: max HP; MMP: max MP; ATK: attack; DEF: defense; MAT: magic attack; MDF: magic defense; AGI: agility; LUK: luck.")).pack(side="right")
         parameters = ttk.Frame(body)
         parameters.pack(fill="x")
         for column in range(4):
@@ -140,13 +148,13 @@ class SaveEditorView:
         parent.rowconfigure(1, weight=1)
         controls = ttk.Frame(parent)
         controls.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 8))
-        ttk.Label(controls, text="Category").pack(side="left", padx=(0, 8))
-        category = ttk.Combobox(controls, textvariable=self.inventory_category_var, values=["items", "weapons", "armors"], state="readonly", width=10)
+        ttk.Label(controls, text=t("Category")).pack(side="left", padx=(0, 8))
+        category = ttk.Combobox(controls, textvariable=self.inventory_category_var, values=[t(label) for _key, label in self.inventory_categories], state="readonly", width=12)
         category.pack(side="left")
         category.bind("<<ComboboxSelected>>", lambda _event: self.populate_inventory())
-        ttk.Checkbutton(controls, text="All items", variable=self.inventory_show_all_var, command=self.populate_inventory).pack(side="right")
+        ttk.Checkbutton(controls, text=t("All items"), variable=self.inventory_show_all_var, command=self.populate_inventory).pack(side="right")
         self.inventory_tree = ttk.Treeview(parent, columns=("id", "name", "quantity"), show="headings", height=6, selectmode="browse")
-        for name, title, width, stretch in [("id", "ID", 45, False), ("name", "Name", 200, True), ("quantity", "Qty", 55, False)]:
+        for name, title, width, stretch in [("id", "ID", 45, False), ("name", t("Name"), 200, True), ("quantity", t("Qty"), 55, False)]:
             self.inventory_tree.heading(name, text=title)
             self.inventory_tree.column(name, width=width, minwidth=40, stretch=stretch, anchor="w")
         self.inventory_tree.grid(row=1, column=0, sticky="nsew")
@@ -158,9 +166,9 @@ class SaveEditorView:
         self.inventory_tree.bind("<<TreeviewSelect>>", lambda _event: self.populate_inventory_quantity())
         actions = ttk.Frame(parent)
         actions.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(8, 0))
-        ttk.Label(actions, text="Quantity").pack(side="left", padx=(0, 8))
+        ttk.Label(actions, text=t("Quantity")).pack(side="left", padx=(0, 8))
         ttk.Entry(actions, textvariable=self.inventory_quantity_var, width=10).pack(side="left")
-        help_button(actions, "Select an item, edit its quantity, then choose Save changes. Set quantity to zero to remove it. All items also lists database items that you don't currently own.").pack(side="right")
+        help_button(actions, t("Select an item, edit its quantity, then choose Save changes. Set quantity to zero to remove it. All items also lists database items that you don't currently own.")).pack(side="right")
 
     def _set_editor_enabled(self, enabled, *, can_save=None):
         state = ["!disabled"] if enabled else ["disabled"]
@@ -181,9 +189,16 @@ class SaveEditorView:
     def selected_file_info(self):
         selected = self.save_tree.selection()
         if not selected:
-            return "Select a save and choose Load, or double-click it. File details appear here after selection."
+            return t("Select a save and choose Load, or double-click it. File details appear here after selection.")
         values = self.save_tree.item(selected[0], "values")
-        return f"{values[1]}\nModified: {values[3]}\nSize: {values[2]} bytes\nEngine: {values[4]}\n\n{self.get_selected_save_path()}"
+        return t(
+            "{name}\nModified: {modified}\nSize: {size} bytes\nEngine: {codec}\n\n{path}",
+            name=values[1],
+            modified=values[3],
+            size=values[2],
+            codec=values[4],
+            path=self.get_selected_save_path(),
+        )
 
     def _reveal_editor_focus(self, event):
         ancestor = event.widget

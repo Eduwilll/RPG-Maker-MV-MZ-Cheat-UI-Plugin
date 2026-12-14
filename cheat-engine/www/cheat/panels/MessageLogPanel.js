@@ -48,10 +48,22 @@ export default {
       error: "",
       confirmClear: false,
       preferences: readMessageLogPreferences(),
-      fontModes: FONT_MODES,
-      sizeModes: SIZE_MODES,
       followLatest: true,
     };
+  },
+  computed: {
+    fontModes() {
+      return FONT_MODES.map((mode) => ({
+        text: this.$cheatT(mode.text),
+        value: mode.value,
+      }));
+    },
+    sizeModes() {
+      return SIZE_MODES.map((mode) => ({
+        text: this.$cheatT(mode.text),
+        value: mode.value,
+      }));
+    },
   },
   watch: {
     search() {
@@ -77,21 +89,21 @@ export default {
   template: `<v-card flat class="cheat-panel message-log">
     <div class="cheat-panel__head message-log__head">
       <div class="message-log__heading">
-        <div class="cheat-panel__title">Message Log</div>
-        <div class="cheat-panel__meta message-log__meta" title="Latest 1,000 entries in this session. Loading or starting a game clears history.">Latest 1,000 entries; a new session clears the log.</div>
+        <div class="cheat-panel__title">{{ $cheatT('Message Log') }}</div>
+        <div class="cheat-panel__meta message-log__meta" :title="$cheatT('Latest 1,000 entries in this session. Loading or starting a game clears history.')">{{ $cheatT('Latest 1,000 entries; a new session clears the log.') }}</div>
       </div>
       <div class="message-log__actions">
-        <v-btn x-small text title="Refresh" aria-label="Refresh log" @click="refresh"><v-icon small>mdi-refresh</v-icon></v-btn>
-        <v-btn x-small text title="Export as text" aria-label="Export log" @click="exportLog"><v-icon small>mdi-download</v-icon></v-btn>
-        <v-btn x-small text title="Clear log" aria-label="Clear log" @click="confirmClear = true"><v-icon small>mdi-delete-outline</v-icon></v-btn>
+        <v-btn x-small text :title="$cheatT('Refresh')" :aria-label="$cheatT('Refresh log')" @click="refresh"><v-icon small>mdi-refresh</v-icon></v-btn>
+        <v-btn x-small text :title="$cheatT('Export as text')" :aria-label="$cheatT('Export log')" @click="exportLog"><v-icon small>mdi-download</v-icon></v-btn>
+        <v-btn x-small text :title="$cheatT('Clear log')" :aria-label="$cheatT('Clear log')" @click="confirmClear = true"><v-icon small>mdi-delete-outline</v-icon></v-btn>
       </div>
     </div>
     <div class="message-log__toolbar">
-      <v-text-field v-model="search" class="message-log__search" dense outlined hide-details label="Search dialogue, speaker or map" @keydown.stop/>
-      <v-select v-model="preferences.fontMode" class="message-log__select" :items="fontModes" label="Log font" dense outlined hide-details data-testid="message-log-font" @change="savePreferences"/>
-      <v-select v-model="preferences.sizeMode" class="message-log__select" :items="sizeModes" label="Text size" dense outlined hide-details data-testid="message-log-size-mode" @change="savePreferences"/>
-      <v-text-field v-if="preferences.sizeMode === 'custom'" v-model="preferences.fontSize" class="message-log__size" label="Size (px)" type="number" min="12" max="40" step="1" dense outlined hide-details data-testid="message-log-font-size" @keydown.stop @change="savePreferences"/>
-      <v-btn x-small text class="message-log__reset" title="Reset text display" aria-label="Reset text display" @click="resetPreferences"><v-icon small>mdi-restore</v-icon></v-btn>
+      <v-text-field v-model="search" class="message-log__search" dense outlined hide-details :label="$cheatT('Search dialogue, speaker or map')" @keydown.stop/>
+      <v-select v-model="preferences.fontMode" class="message-log__select" :items="fontModes" :label="$cheatT('Log font')" dense outlined hide-details data-testid="message-log-font" @change="savePreferences"/>
+      <v-select v-model="preferences.sizeMode" class="message-log__select" :items="sizeModes" :label="$cheatT('Text size')" dense outlined hide-details data-testid="message-log-size-mode" @change="savePreferences"/>
+      <v-text-field v-if="preferences.sizeMode === 'custom'" v-model="preferences.fontSize" class="message-log__size" :label="$cheatT('Size (px)')" type="number" min="12" max="40" step="1" dense outlined hide-details data-testid="message-log-font-size" @keydown.stop @change="savePreferences"/>
+      <v-btn x-small text class="message-log__reset" :title="$cheatT('Reset text display')" :aria-label="$cheatT('Reset text display')" @click="resetPreferences"><v-icon small>mdi-restore</v-icon></v-btn>
     </div>
     <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
     <div class="message-log__history" ref="history" @scroll="onHistoryScroll">
@@ -99,17 +111,17 @@ export default {
         <message-portrait v-if="row.faceName || row.speaker || row.pictureName" :face-name="row.faceName" :face-index="row.faceIndex" :speaker="row.speaker" :actor-id="row.actorId" :picture-name="row.pictureName"/>
         <div class="message-log__body">
           <div class="caption cheat-muted">{{ row.timestamp }} | {{ row.mapName }} #{{ row.mapId }}</div>
-          <div v-if="row.type === 'choice'" class="caption cheat-muted">Chosen response</div>
+          <div v-if="row.type === 'choice'" class="caption cheat-muted">{{ $cheatT('Chosen response') }}</div>
           <div class="cheat-message-copy message-log__copy" :style="textStyle(row.textStyle)">
             <div class="font-weight-bold cheat-message-speaker message-log__speaker" v-if="row.speaker" :aria-label="row.speaker" :title="row.speaker"><game-asset v-if="row.speakerIcon && !row.speakerDisplay" :descriptor="{type:'icon',index:row.speakerIcon}" :size="22" :navigate="false"/><message-text-content :text="row.speakerDisplay || row.speaker"/></div>
-            <div v-else class="caption cheat-muted">{{ row.type === 'message' ? 'Narration / unknown speaker' : row.type }}</div>
+            <div v-else class="caption cheat-muted">{{ row.type === 'message' ? $cheatT('Narration / unknown speaker') : row.type }}</div>
             <message-text-content :text="row.text"/>
           </div>
         </div>
       </div>
-      <p v-if="!rows.length" class="pa-2">No dialogue captured yet, or no search matches.</p>
+      <p v-if="!rows.length" class="pa-2">{{ $cheatT('No dialogue captured yet, or no search matches.') }}</p>
     </div>
-    <v-dialog v-model="confirmClear" max-width="360"><v-card><v-card-text class="pt-4">Clear captured dialogue? The game's message is not affected.</v-card-text><v-card-actions><v-btn text @click="confirmClear = false">Cancel</v-btn><v-btn text color="error" @click="clearLog">Clear</v-btn></v-card-actions></v-card></v-dialog>
+    <v-dialog v-model="confirmClear" max-width="360"><v-card><v-card-text class="pt-4">{{ $cheatT("Clear captured dialogue? The game's message is not affected.") }}</v-card-text><v-card-actions><v-btn text @click="confirmClear = false">{{ $cheatT('Cancel') }}</v-btn><v-btn text color="error" @click="clearLog">{{ $cheatT('Clear') }}</v-btn></v-card-actions></v-card></v-dialog>
   </v-card>`,
   methods: {
     textStyle(serialized) {

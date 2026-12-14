@@ -7,6 +7,7 @@ import {
 } from "../js/panels/map/MapCamera.js";
 import { startPointerDrag } from "../js/ui/LayoutGeometry.js";
 import { drawLocationPin } from "../js/panels/map/LocationPins.js";
+import { t } from "../js/i18n/I18n.js";
 export default {
   name: "MapPreview",
   inject: { cheatRuntime: { default: null } },
@@ -19,7 +20,7 @@ export default {
   },
   data() {
     return {
-      status: "Loading destination...",
+      status: t("Loading destination..."),
       width: 0,
       height: 0,
       zoom: 1,
@@ -28,11 +29,11 @@ export default {
     };
   },
   template: `<section class="destination-preview" :class="{'destination-preview--ready':ready}">
-    <canvas ref="preview" class="map-preview__canvas" :class="{'map-preview__canvas--interactive':interactive}" width="480" height="300" :tabindex="interactive ? 0 : -1" :aria-label="interactive ? 'Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.' : 'Destination map preview'" @pointerdown="startPan" @wheel.stop.prevent="wheel" @click="choose" @keydown="key"/>
-    <div v-if="!ready" class="preview-state" :role="failed?'alert':'status'"><v-icon>{{failed?'mdi-map-outline':'mdi-timer-sand'}}</v-icon><strong>{{failed?'Preview unavailable':'Loading map'}}</strong><span>{{status}}</span><button v-if="failed" type="button" class="map-teleport" @click="load">Retry</button></div>
-    <div v-if="ready" class="destination-preview__toolbar" role="toolbar" aria-label="Preview map controls"><button type="button" class="map-tool" title="Zoom in" aria-label="Zoom in preview" @click="zoomBy(1.5)"><v-icon small>mdi-plus</v-icon></button><button type="button" class="map-tool" title="Zoom out" aria-label="Zoom out preview" @click="zoomBy(1/1.5)"><v-icon small>mdi-minus</v-icon></button><button type="button" class="map-tool" title="Fit whole map" aria-label="Fit preview map" @click="fit"><v-icon small>mdi-fit-to-screen-outline</v-icon></button><button type="button" class="map-tool" title="Focus selected point" aria-label="Focus destination" @click="focusPoint"><v-icon small>mdi-crosshairs-gps</v-icon></button></div>
-    <div v-if="ready" class="preview-hud"><span>{{width}} x {{height}} tiles <span class="preview-hud__zoom">{{Math.round(zoom*100)}}%</span></span><strong v-if="validPoint">X {{x}} &nbsp; Y {{y}}</strong></div>
-    <div class="preview-help" title="Static destination artwork. Event pages, plugin lighting and screen effects are not executed."><v-icon x-small>mdi-information-outline</v-icon>{{interactive?'Click to choose · Drag to pan · Scroll to zoom':'Destination preview'}}</div>
+    <canvas ref="preview" class="map-preview__canvas" :class="{'map-preview__canvas--interactive':interactive}" width="480" height="300" :tabindex="interactive ? 0 : -1" :aria-label="interactive ? $cheatT('Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.') : $cheatT('Destination map preview')" @pointerdown="startPan" @wheel.stop.prevent="wheel" @click="choose" @keydown="key"/>
+    <div v-if="!ready" class="preview-state" :role="failed?'alert':'status'"><v-icon>{{failed?'mdi-map-outline':'mdi-timer-sand'}}</v-icon><strong>{{failed?$cheatT('Preview unavailable'):$cheatT('Loading map')}}</strong><span>{{status}}</span><button v-if="failed" type="button" class="map-teleport" @click="load">{{ $cheatT('Retry') }}</button></div>
+    <div v-if="ready" class="destination-preview__toolbar" role="toolbar" :aria-label="$cheatT('Preview map controls')"><button type="button" class="map-tool" :title="$cheatT('Zoom in')" :aria-label="$cheatT('Zoom in preview')" @click="zoomBy(1.5)"><v-icon small>mdi-plus</v-icon></button><button type="button" class="map-tool" :title="$cheatT('Zoom out')" :aria-label="$cheatT('Zoom out preview')" @click="zoomBy(1/1.5)"><v-icon small>mdi-minus</v-icon></button><button type="button" class="map-tool" :title="$cheatT('Fit whole map')" :aria-label="$cheatT('Fit preview map')" @click="fit"><v-icon small>mdi-fit-to-screen-outline</v-icon></button><button type="button" class="map-tool" :title="$cheatT('Focus selected point')" :aria-label="$cheatT('Focus destination')" @click="focusPoint"><v-icon small>mdi-crosshairs-gps</v-icon></button></div>
+    <div v-if="ready" class="preview-hud"><span>{{width}} {{ $cheatT('x') }} {{height}} {{ $cheatT('tiles') }} <span class="preview-hud__zoom">{{Math.round(zoom*100)}}%</span></span><strong v-if="validPoint">{{ $cheatT('X') }} {{x}} &nbsp; Y {{y}}</strong></div>
+    <div class="preview-help" :title="$cheatT('Static destination artwork. Event pages, plugin lighting and screen effects are not executed.')"><v-icon x-small>mdi-information-outline</v-icon>{{interactive?$cheatT('Click to choose · Drag to pan · Scroll to zoom'):$cheatT('Destination preview')}}</div>
   </section>`,
   computed: {
     validPoint() {
@@ -85,7 +86,7 @@ export default {
       this.failed = false;
       this.width = 0;
       this.height = 0;
-      this.status = "Loading destination...";
+      this.status = t("Loading destination...");
       if (this.$refs.preview)
         this.$refs.preview.getContext("2d").clearRect(0, 0, 480, 300);
       try {
@@ -117,8 +118,8 @@ export default {
       const base = renderer.render(this._map, this.mapId);
       const state = renderer.status();
       this.status = base
-        ? "Destination preview."
-        : String(state.detail || "Loading map artwork...").replace(
+        ? t("Destination preview.")
+        : String(state.detail || t("Loading map artwork...")).replace(
             /; radar shown[^.]*/g,
             "",
           );

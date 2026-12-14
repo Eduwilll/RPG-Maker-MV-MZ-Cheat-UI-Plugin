@@ -27,7 +27,7 @@ export default {
                 hide-details
                 solo
                 v-model="item.hp.hp"
-                label="Curr Hp"
+                :label="$cheatT('Curr Hp')"
                 dense
                 @keydown.self.stop
                 @change="onDataChange"
@@ -42,7 +42,7 @@ export default {
                 hide-details
                 solo
                 v-model="item.mp.mp"
-                label="Curr Mp"
+                :label="$cheatT('Curr Mp')"
                 dense
                 @keydown.self.stop
                 @change="onDataChange"
@@ -56,10 +56,16 @@ export default {
 
   data() {
     return {
-      tableHeaders: HEALTH_SETTING_TABLE_HEADERS,
-
       editingItems: [],
     };
+  },
+  computed: {
+    tableHeaders() {
+      return HEALTH_SETTING_TABLE_HEADERS.map((header) => ({
+        ...header,
+        text: this.$cheatT(header.text),
+      }));
+    },
   },
 
   props: {

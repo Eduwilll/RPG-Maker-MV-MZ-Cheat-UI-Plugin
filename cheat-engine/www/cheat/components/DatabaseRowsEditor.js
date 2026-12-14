@@ -1,4 +1,5 @@
 import { TRAIT_LABELS, EFFECT_LABELS } from "../js/ui/DatabaseDetails.js";
+import { t } from "../js/i18n/I18n.js";
 const CONDITIONS = [
   "Always",
   "Turn (first / interval)",
@@ -19,8 +20,8 @@ export default {
     <v-row dense class="ma-0"><v-col v-for="field in fields(row)" :key="field.key" cols="6" sm="4">
       <v-select v-if="field.items" :value="row[field.key]" :items="field.items" item-text="text" item-value="value" :label="field.label" dense outlined hide-details @change="change(i, field.key, $event)"/>
       <v-text-field v-else :value="row[field.key]" :label="field.label" dense outlined hide-details type="number" @keydown.stop @input="change(i, field.key, $event)"/>
-    </v-col><v-col cols="auto"><v-btn icon x-small title="Remove row" @click="remove(i)"><v-icon small>mdi-delete</v-icon></v-btn></v-col></v-row>
-  </div><v-btn x-small text @click="add"><v-icon x-small left>mdi-plus</v-icon>Add {{ type === 'learnings' ? 'level-up skill' : type.slice(0,-1) }}</v-btn></div>`,
+    </v-col><v-col cols="auto"><v-btn icon x-small :title="$cheatT('Remove row')" @click="remove(i)"><v-icon small>mdi-delete</v-icon></v-btn></v-col></v-row>
+  </div><v-btn x-small text @click="add"><v-icon x-small left>mdi-plus</v-icon>{{ $cheatT('Add') }} {{ type === 'learnings' ? $cheatT('level-up skill') : type.slice(0,-1) }}</v-btn></div>`,
   methods: {
     change(index, field, value) {
       const rows = JSON.parse(JSON.stringify(this.value));
@@ -65,8 +66,8 @@ export default {
       const field = (key, label, items) => ({ key, label, items });
       if (this.type === "learnings")
         return [
-          field("level", "Level"),
-          field("skillId", "Skill", refs("skills")),
+          field("level", t("Level")),
+          field("skillId", t("Skill"), refs("skills")),
         ];
       if (this.type === "actions") {
         const condition = Number(row.conditionType);
@@ -77,29 +78,29 @@ export default {
               ? refs("switches")
               : null;
         return [
-          field("skillId", "Skill", refs("skills")),
-          field("rating", "Rating (1..9)"),
+          field("skillId", t("Skill"), refs("skills")),
+          field("rating", t("Rating (1..9)")),
           field(
             "conditionType",
-            "Condition",
-            CONDITIONS.map((text, value) => ({ text, value })),
+            t("Condition"),
+            CONDITIONS.map((text, value) => ({ text: t(text), value })),
           ),
           field(
             "conditionParam1",
             condition === 2 || condition === 3
-              ? "Minimum ratio (0..1)"
+              ? t("Minimum ratio (0..1)")
               : condition === 4
-                ? "State"
+                ? t("State")
                 : condition === 6
-                  ? "Switch"
-                  : "First / minimum",
+                  ? t("Switch")
+                  : t("First / minimum"),
             firstRefs,
           ),
           field(
             "conditionParam2",
             condition === 2 || condition === 3
-              ? "Maximum ratio (0..1)"
-              : "Interval / second",
+              ? t("Maximum ratio (0..1)")
+              : t("Interval / second"),
           ),
         ];
       }
@@ -129,24 +130,26 @@ export default {
       const name = (this.type === "traits" ? traitRefs : effectRefs)[code];
       let choices = name ? refs(name) : null;
       if (this.type === "effects" && code === 21 && choices)
-        choices = [{ text: "Normal attack states", value: 0 }].concat(choices);
+        choices = [{ text: t("Normal attack states"), value: 0 }].concat(
+          choices,
+        );
       const fields = [
         field(
           "code",
-          "Type",
+          t("Type"),
           Object.keys(labels).map((value) => ({
-            text: labels[value],
+            text: t(labels[value]),
             value: Number(value),
           })),
         ),
-        field("dataId", name ? "Target" : "Parameter / target ID", choices),
+        field("dataId", t(name ? "Target" : "Parameter / target ID"), choices),
       ];
       if (this.type === "traits")
-        fields.push(field("value", "Value (rates: 1 = 100%)"));
+        fields.push(field("value", t("Value (rates: 1 = 100%)")));
       else
         fields.push(
-          field("value1", "Value / ratio (1 = 100%)"),
-          field("value2", "Flat amount / second value"),
+          field("value1", t("Value / ratio (1 = 100%)")),
+          field("value2", t("Flat amount / second value")),
         );
       return fields;
     },

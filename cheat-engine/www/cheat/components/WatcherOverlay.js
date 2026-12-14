@@ -19,7 +19,7 @@ export default {
     dense
     class="pa-2 watcher-overlay">
     <div class="caption font-weight-bold mb-1">
-        Watch List
+        {{ $cheatT('Watch List') }}
     </div>
     <div
         v-for="item in rows"

@@ -19,7 +19,7 @@ export default {
   template: `
 <div v-show="visible" :style="canvasStyle" @pointerdown.stop.prevent @mousedown.stop.prevent @mouseup.stop.prevent @touchstart.stop.prevent @touchend.stop.prevent @click.stop @contextmenu.stop.prevent>
 <interactive-map ref="view" compact :active="visible" @tools-open="configuring = $event; tick()"/>
-<button v-if="moveMode" type="button" class="minimap-move-handle" aria-label="Move minimap; arrow keys move, Escape finishes" title="Drag to move. Arrow keys move, Escape finishes." @pointerdown="startMove" @mousedown.stop.prevent @touchstart.stop @click.stop @keydown="moveKey">Move minimap · Esc to finish</button>
+<button v-if="moveMode" type="button" class="minimap-move-handle" :aria-label="$cheatT('Move minimap; arrow keys move, Escape finishes')" :title="$cheatT('Drag to move. Arrow keys move, Escape finishes.')" @pointerdown="startMove" @mousedown.stop.prevent @touchstart.stop @click.stop @keydown="moveKey">{{ $cheatT('Move minimap · Esc to finish') }}</button>
 </div>
     `,
 

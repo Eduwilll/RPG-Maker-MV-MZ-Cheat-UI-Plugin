@@ -21,15 +21,15 @@ export default {
 <v-card flat class="cheat-panel">
     <div class="cheat-panel__head">
         <div>
-            <div class="cheat-panel__title">HP / MP / Battle</div>
+            <div class="cheat-panel__title">{{ $cheatT('HP / MP / Battle') }}</div>
         </div>
-        <v-btn small text title="Reload from game data" aria-label="Reload from game data" @click="initializeVariables">
-            <v-icon left small>mdi-refresh</v-icon>Refresh
+        <v-btn small text :title="$cheatT('Reload from game data')" :aria-label="$cheatT('Reload from game data')" @click="initializeVariables">
+            <v-icon left small>mdi-refresh</v-icon>{{ $cheatT('Refresh') }}
         </v-btn>
     </div>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Battle</div>
+        <div class="cheat-section__title">{{ $cheatT('Battle') }}</div>
         <div class="cheat-filter-bar">
             <v-checkbox
                 data-feature="random-encounters"
@@ -40,7 +40,7 @@ export default {
                 class="my-0 py-0"
                 @change="onDisableRandomEncounterChange">
                 <template v-slot:label>
-                    <span class="caption">Disable Random Encounter</span>
+                    <span class="caption">{{ $cheatT('Disable Random Encounter') }}</span>
                 </template>
             </v-checkbox>
             <v-checkbox
@@ -52,44 +52,44 @@ export default {
                 class="my-0 py-0"
                 @change="onOneHitKillChange">
                 <template v-slot:label>
-                    <span class="caption">One-Hit Kill</span>
+                    <span class="caption">{{ $cheatT('One-Hit Kill') }}</span>
                 </template>
             </v-checkbox>
         </div>
         <div class="cheat-actions">
-            <v-btn small @click.prevent="encounterBattle">Encounter</v-btn>
-            <v-btn small @click.prevent="victory">Victory</v-btn>
-            <v-btn small @click.prevent="defeat">Defeat</v-btn>
-            <v-btn small @click.prevent="escape">Escape</v-btn>
-            <v-btn small @click.prevent="abort">Abort</v-btn>
+            <v-btn small @click.prevent="encounterBattle">{{ $cheatT('Encounter') }}</v-btn>
+            <v-btn small @click.prevent="victory">{{ $cheatT('Victory') }}</v-btn>
+            <v-btn small @click.prevent="defeat">{{ $cheatT('Defeat') }}</v-btn>
+            <v-btn small @click.prevent="escape">{{ $cheatT('Escape') }}</v-btn>
+            <v-btn small @click.prevent="abort">{{ $cheatT('Abort') }}</v-btn>
         </div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Enemy</div>
+        <div class="cheat-section__title">{{ $cheatT('Enemy') }}</div>
         <div class="cheat-actions">
-            <v-btn small @click.prevent="changeAllEnemyHealth(0)">Set 0</v-btn>
-            <v-btn small @click.prevent="changeAllEnemyHealth(1)">Set 1</v-btn>
-            <v-btn small @click.prevent="recoverAllEnemy">Recovery</v-btn>
-            <v-btn small @click.prevent="fillTpAllEnemy">Fill TP</v-btn>
-            <v-btn small @click.prevent="clearStatesAllEnemy">Clear States</v-btn>
+            <v-btn small @click.prevent="changeAllEnemyHealth(0)">{{ $cheatT('Set 0') }}</v-btn>
+            <v-btn small @click.prevent="changeAllEnemyHealth(1)">{{ $cheatT('Set 1') }}</v-btn>
+            <v-btn small @click.prevent="recoverAllEnemy">{{ $cheatT('Recovery') }}</v-btn>
+            <v-btn small @click.prevent="fillTpAllEnemy">{{ $cheatT('Fill TP') }}</v-btn>
+            <v-btn small @click.prevent="clearStatesAllEnemy">{{ $cheatT('Clear States') }}</v-btn>
         </div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Party</div>
+        <div class="cheat-section__title">{{ $cheatT('Party') }}</div>
         <div class="cheat-actions">
-            <v-btn small @click.prevent="changeAllPartyHealth(0)">Set 0</v-btn>
-            <v-btn small @click.prevent="changeAllPartyHealth(1)">Set 1</v-btn>
-            <v-btn small @click.prevent="recoverAllParty">Recovery</v-btn>
-            <v-btn small @click.prevent="fillTpAllParty">Fill TP</v-btn>
-            <v-btn small @click.prevent="clearStatesAllParty">Clear States</v-btn>
+            <v-btn small @click.prevent="changeAllPartyHealth(0)">{{ $cheatT('Set 0') }}</v-btn>
+            <v-btn small @click.prevent="changeAllPartyHealth(1)">{{ $cheatT('Set 1') }}</v-btn>
+            <v-btn small @click.prevent="recoverAllParty">{{ $cheatT('Recovery') }}</v-btn>
+            <v-btn small @click.prevent="fillTpAllParty">{{ $cheatT('Fill TP') }}</v-btn>
+            <v-btn small @click.prevent="clearStatesAllParty">{{ $cheatT('Clear States') }}</v-btn>
         </div>
     </section>
 
     <template v-if="enemy && enemy.length > 0">
         <section class="cheat-section">
-            <div class="cheat-section__title">Enemy Details</div>
+            <div class="cheat-section__title">{{ $cheatT('Enemy Details') }}</div>
             <health-setting-tab
                 :items="enemy"
                 @change="onDetailChange($event, 'enemy')">
@@ -99,7 +99,7 @@ export default {
 
     <template v-if="party && party.length > 0">
         <section class="cheat-section">
-            <div class="cheat-section__title">Party Details</div>
+            <div class="cheat-section__title">{{ $cheatT('Party Details') }}</div>
             <health-setting-tab
                 :items="party"
                 @change="onDetailChange($event, 'party')">

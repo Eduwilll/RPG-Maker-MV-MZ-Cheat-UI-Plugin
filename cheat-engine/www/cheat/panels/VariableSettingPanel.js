@@ -18,6 +18,7 @@ import {
 import LockFavoriteControls from "../components/LockFavoriteControls.js";
 import { sortWithFavorites } from "../js/panels/locks/LockPanelState.js";
 import { deepFreeze } from "../js/ui/StaticData.js";
+import { t } from "../js/i18n/I18n.js";
 
 const VALUE_FILTER_OPTIONS = deepFreeze([
   { text: "All Values", value: "all" },
@@ -64,7 +65,7 @@ export default {
         <template v-slot:top>
             <div class="cheat-table-top">
                 <v-text-field
-                    label="Search..."
+                    :label="$cheatT('Search...')"
                     solo
                     v-model="search"
                     dense
@@ -73,18 +74,18 @@ export default {
                     @focus="$event.target.select()">
                 </v-text-field>
                 <v-tooltip bottom>
-                    <span>Reload variables and translations</span>
+                    <span>{{ $cheatT('Reload variables and translations') }}</span>
                     <template v-slot:activator="{ on, attrs }">
                         <v-btn
                             small
                             text
                             class="cheat-table-top__action"
-                            aria-label="Reload variables and translations"
+                            :aria-label="$cheatT('Reload variables and translations')"
                             v-bind="attrs"
                             v-on="on"
                             @click="manualRefresh">
                             <v-icon small left>mdi-refresh</v-icon>
-                            Reload
+                            {{ $cheatT('Reload') }}
                         </v-btn>
                     </template>
                 </v-tooltip>
@@ -94,7 +95,7 @@ export default {
                       v-model="excludeNameless"
                       dense
                       hide-details
-                      label="Hide Nameless Variables">
+                      :label="$cheatT('Hide Nameless Variables')">
                   </v-checkbox>
                   <v-spacer></v-spacer>
                   <v-select
@@ -104,7 +105,7 @@ export default {
                       hide-details
                       solo
                       class="cheat-field-filter"
-                      label="Value Filter">
+                      :label="$cheatT('Value Filter')">
                   </v-select>
                 </div>
         </template>
@@ -116,7 +117,7 @@ export default {
                 hide-details
                 solo
                 v-model="item.value"
-                label="Value"
+                :label="$cheatT('Value')"
                 dense
                 @keydown.self.stop
                 @change="onItemChange(item)"
@@ -132,7 +133,7 @@ export default {
             <v-btn
                 x-small
                 icon
-                title="Add variable to Watch"
+                :title="$cheatT('Add variable to Watch')"
                 @click="addToWatchList(item)">
                 <v-icon small>mdi-eye-plus</v-icon>
             </v-btn>
@@ -146,13 +147,11 @@ export default {
       search: "",
       excludeNameless: false,
       valueFilter: "all",
-      valueFilterOptions: VALUE_FILTER_OPTIONS,
 
       // Store original data separately from display data
       originalVariableNames: [],
       isInitialized: false,
 
-      tableHeaders: TABLE_HEADERS,
       tableItems: [],
     };
   },
@@ -169,6 +168,18 @@ export default {
   },
 
   computed: {
+    valueFilterOptions() {
+      return VALUE_FILTER_OPTIONS.map((option) => ({
+        text: this.$cheatT(option.text),
+        value: option.value,
+      }));
+    },
+    tableHeaders() {
+      return TABLE_HEADERS.map((header) => ({
+        ...header,
+        text: this.$cheatT(header.text),
+      }));
+    },
     filteredTableItems() {
       return this.tableItems.filter((item) => {
         if (this.excludeNameless && !item.hasName) {
@@ -219,7 +230,9 @@ export default {
         this.tableItems = this.originalVariableNames
           .map((varName, idx) => {
             const hasName = !!(varName && varName.trim());
-            let displayName = hasName ? varName : `Variable ${idx}`;
+            let displayName = hasName
+              ? varName
+              : t("Variable {id}", { id: idx });
             let val = 0;
             try {
               val = $gameVariables.value(idx);

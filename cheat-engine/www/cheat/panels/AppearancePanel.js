@@ -16,6 +16,7 @@ import {
   readThemeStyle,
 } from "../js/ui/CheatTheme.js";
 import { deepFreeze } from "../js/ui/StaticData.js";
+import { getLocale, setLocale, SUPPORTED_LOCALES, t } from "../js/i18n/I18n.js";
 
 const WINDOW_OPACITY_SETTING = "cheatModal.windowOpacity";
 const THEME_DARK_MODE_SETTING = THEME_DARK_MODE;
@@ -31,18 +32,33 @@ export default {
 <v-card flat class="cheat-panel">
     <div class="cheat-panel__head">
         <div>
-            <div class="cheat-panel__title">Appearance</div>
-            <div class="cheat-panel__meta">Window size, opacity and color theme</div>
+            <div class="cheat-panel__title">{{ $cheatT("Appearance") }}</div>
+            <div class="cheat-panel__meta">{{ $cheatT("Window size, opacity and color theme") }}</div>
         </div>
     </div>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Window</div>
+        <div class="cheat-section__title">{{ $cheatT("Interface language") }}</div>
+        <v-select
+            v-model="uiLocale"
+            :items="languageOptions"
+            item-text="label"
+            item-value="id"
+            :label="$cheatT('Language')"
+            dense
+            outlined
+            hide-details
+            @change="onLocaleChange" />
+        <div class="caption mt-2">{{ $cheatT("Choose the language used by the cheat UI. This does not change the game translation output.") }}</div>
+    </section>
+
+    <section class="cheat-section">
+        <div class="cheat-section__title">{{ $cheatT("Window") }}</div>
         <div class="cheat-grid cheat-grid--two">
             <v-text-field
                 v-model="overlayWidth"
                 type="number"
-                label="Width (px)"
+                :label="$cheatT('Width (px)')"
                 dense
                 outlined
                 hide-details
@@ -51,7 +67,7 @@ export default {
             <v-text-field
                 v-model="overlayHeight"
                 type="number"
-                label="Height (px)"
+                :label="$cheatT('Height (px)')"
                 dense
                 outlined
                 hide-details
@@ -59,14 +75,14 @@ export default {
                 @change="onLayoutChange" />
         </div>
         <div class="cheat-inline cheat-inline--top">
-            <v-btn small outlined @click="resetOverlaySize">Reset to 880 x 660</v-btn>
-            <span class="caption">Size is clamped to the game window.</span>
+            <v-btn small outlined @click="resetOverlaySize">{{ $cheatT("Reset to 880 x 660") }}</v-btn>
+            <span class="caption">{{ $cheatT("Size is clamped to the game window.") }}</span>
         </div>
     </section>
 
     <section class="cheat-section">
         <div class="cheat-slider__head">
-            <span class="cheat-slider__label">Window opacity</span>
+            <span class="cheat-slider__label">{{ $cheatT("Window opacity") }}</span>
             <span class="cheat-value">{{ Math.round(windowOpacity * 100) }}%</span>
         </div>
         <v-slider
@@ -78,12 +94,12 @@ export default {
             color="primary"
             hide-details
             @change="onOpacityChange" />
-        <div class="caption">The overlay becomes fully opaque while the pointer is over it.</div>
+        <div class="caption">{{ $cheatT("The overlay becomes fully opaque while the pointer is over it.") }}</div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Accent color</div>
-        <div class="cheat-swatches" role="radiogroup" aria-label="Accent colors">
+        <div class="cheat-section__title">{{ $cheatT("Accent color") }}</div>
+        <div class="cheat-swatches" role="radiogroup" :aria-label="$cheatT('Accent colors')">
             <button
                 v-for="option in colorOptions"
                 :key="option.value"
@@ -92,22 +108,22 @@ export default {
                 class="cheat-swatch"
                 :class="{ 'is-selected': primaryColor === option.value, 'cheat-swatch--default': option.isDefault }"
                 :style="{ backgroundColor: option.value }"
-                :aria-label="option.text"
+                :aria-label="$cheatT(option.text)"
                 :aria-checked="primaryColor === option.value ? 'true' : 'false'"
-                :title="option.text"
-                @click="selectColor(option.value)"><span v-if="option.isDefault">Default</span></button>
+                :title="$cheatT(option.text)"
+                @click="selectColor(option.value)"><span v-if="option.isDefault">{{ $cheatT("Default") }}</span></button>
         </div>
-        <div class="caption mt-1">Used for selection, focus rings and primary actions.</div>
+        <div class="caption mt-1">{{ $cheatT("Used for selection, focus rings and primary actions.") }}</div>
     </section>
 
     <section class="cheat-section">
-        <div class="cheat-section__title">Theme</div>
-        
+        <div class="cheat-section__title">{{ $cheatT("Theme") }}</div>
+
         <div class="cheat-grid cheat-grid--toggles">
             <v-select
             v-model="themeStyle"
             :items="themeStyles"
-            label="Color theme"
+            :label="$cheatT('Color theme')"
             class="mb-2"
             dense
             outlined
@@ -117,20 +133,20 @@ export default {
                 icon
                 dense
                 outlined
-                :title="isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'"
-                :aria-label="isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'"
+                :title="isDarkMode ? $cheatT('Switch to light mode') : $cheatT('Switch to dark mode')"
+                :aria-label="isDarkMode ? $cheatT('Switch to light mode') : $cheatT('Switch to dark mode')"
                 @click="toggleTheme">
                 <v-icon>{{ isDarkMode ? 'mdi-weather-sunny' : 'mdi-weather-night' }}</v-icon>
             </v-btn>
         </div>
           <v-checkbox
                   v-model="useGameFont"
-                  label="Game font"
+                  :label="$cheatT('Game font')"
                   class="cheat-checkbox"
                   hide-details
                   dense
                   @change="onLayoutChange" />
-        <div class="caption">The game font falls back to a readable system font when unavailable.</div>
+        <div class="caption">{{ $cheatT("The game font falls back to a readable system font when unavailable.") }}</div>
     </section>
 </v-card>
     `,
@@ -152,8 +168,18 @@ export default {
       primaryColor: primaryColor,
       colorOptions: ACCENT_COLOR_OPTIONS,
       themeStyle: readThemeStyle(),
-      themeStyles: THEME_STYLES,
+      uiLocale: getLocale(),
+      languageOptions: SUPPORTED_LOCALES,
     };
+  },
+
+  computed: {
+    themeStyles() {
+      return THEME_STYLES.map((style) => ({
+        text: t(style.text),
+        value: style.value,
+      }));
+    },
   },
 
   mounted() {
@@ -161,6 +187,10 @@ export default {
   },
 
   methods: {
+    onLocaleChange(value) {
+      setLocale(value);
+    },
+
     onLayoutChange() {
       writeBooleanSetting("cheatModal.gameFont", this.useGameFont);
       writeNumberSetting(

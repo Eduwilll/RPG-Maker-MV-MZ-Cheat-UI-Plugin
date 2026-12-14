@@ -26,25 +26,25 @@ export default {
       deleteTarget: null,
     };
   },
-  template: `<section class="destination-workspace" aria-label="Saved locations">
+  template: `<section class="destination-workspace" :aria-label="$cheatT('Saved locations')">
     <aside class="destination-rail">
-      <div class="workspace-rail-heading"><strong>Saved places</strong><span>{{locations.length}}</span></div>
-      <v-text-field v-model="search" label="Find a saved place" dense outlined hide-details clearable @keydown.stop/>
+      <div class="workspace-rail-heading"><strong>{{ $cheatT('Saved places') }}</strong><span>{{locations.length}}</span></div>
+      <v-text-field v-model="search" :label="$cheatT('Find a saved place')" dense outlined hide-details clearable @keydown.stop/>
       <virtual-list v-if="filteredRows.length" :items="filteredRows" :item-size="64" :height="306"><template v-slot:default="{item}"><button type="button" class="workspace-choice saved-place-choice" :class="{'is-selected':selected && selected.id===item.id}" :aria-pressed="String(!!selected && selected.id===item.id)" @click="select(item)" :title="item.name+' | '+item.mapName"><v-icon small :color="tagStyle(item.flags).color">{{tagStyle(item.flags).icon}}</v-icon><span><strong>{{item.name}}</strong><small>{{item.mapName}} · {{item.x}}, {{item.y}}</small></span></button></template></virtual-list>
-      <div v-else class="workspace-empty"><v-icon>mdi-map-marker-plus</v-icon><strong>{{locations.length?'No matching places':'No saved places yet'}}</strong><p>{{locations.length?'Try another name, map or tag.':'Save your position to return to it later.'}}</p></div>
-      <v-btn small outlined block :disabled="!currentPosition" @click="saveCurrent"><v-icon small left>mdi-map-marker-plus</v-icon>Save current position</v-btn>
+      <div v-else class="workspace-empty"><v-icon>mdi-map-marker-plus</v-icon><strong>{{locations.length?$cheatT('No matching places'):$cheatT('No saved places yet')}}</strong><p>{{locations.length?$cheatT('Try another name, map or tag.'):$cheatT('Save your position to return to it later.')}}</p></div>
+      <v-btn small outlined block :disabled="!currentPosition" @click="saveCurrent"><v-icon small left>mdi-map-marker-plus</v-icon>{{ $cheatT('Save current position') }}</v-btn>
     </aside>
     <main class="destination-inspector">
       <template v-if="selected">
-        <header class="workspace-inspector-heading"><div><span class="workspace-eyebrow">{{selected.id?'Saved place':'New point · not saved'}} · Map #{{selected.mapId}}</span><h3>{{selected.name}}</h3></div><button v-if="selected.id" type="button" class="workspace-icon" title="Delete saved place" aria-label="Delete saved place" @click="deleteTarget=selected"><v-icon small>mdi-delete-outline</v-icon></button></header>
+        <header class="workspace-inspector-heading"><div><span class="workspace-eyebrow">{{selected.id?$cheatT('Saved place'):$cheatT('New point · not saved')}} {{ $cheatT('· Map #') }}{{selected.mapId}}</span><h3>{{selected.name}}</h3></div><button v-if="selected.id" type="button" class="workspace-icon" :title="$cheatT('Delete saved place')" :aria-label="$cheatT('Delete saved place')" @click="deleteTarget=selected"><v-icon small>mdi-delete-outline</v-icon></button></header>
         <map-preview ref="mapPreview" :map-id="selected.mapId" :x="selected.x" :y="selected.y" :points="locations" interactive @select="choosePoint" @loaded="dimensions=$event"/>
-        <div class="saved-place-summary"><strong>X {{selected.x}} &nbsp; Y {{selected.y}}</strong><span class="workspace-tags"><span v-for="tag in selected.flags || []" :key="tag" :title="tag">{{tag}}</span></span></div>
-        <div class="workspace-validation">{{selected.id?'Click another tile to create a new point. Your saved place stays unchanged.':'This point is not saved yet. Save it to return here later.'}}</div>
-        <footer class="destination-actions"><v-btn small color="primary" :disabled="!validDestination" @click="teleport(selected)"><v-icon small left>mdi-map-marker</v-icon>Teleport here</v-btn><v-btn small outlined :disabled="!validDestination" @click="saveSelected"><v-icon small left>mdi-map-marker-plus</v-icon>{{selected.id?'Save a copy':'Save point'}}</v-btn></footer>
-      </template><div v-else class="workspace-empty"><v-icon>mdi-map-marker-plus</v-icon><h3>Your places, one click away</h3><p>Start or load a game to save your position, or select a saved place from the list.</p></div>
+        <div class="saved-place-summary"><strong>{{ $cheatT('X') }} {{selected.x}} &nbsp; Y {{selected.y}}</strong><span class="workspace-tags"><span v-for="tag in selected.flags || []" :key="tag" :title="tag">{{tag}}</span></span></div>
+        <div class="workspace-validation">{{selected.id?$cheatT('Click another tile to create a new point. Your saved place stays unchanged.'):$cheatT('This point is not saved yet. Save it to return here later.')}}</div>
+        <footer class="destination-actions"><v-btn small color="primary" :disabled="!validDestination" @click="teleport(selected)"><v-icon small left>mdi-map-marker</v-icon>{{ $cheatT('Teleport here') }}</v-btn><v-btn small outlined :disabled="!validDestination" @click="saveSelected"><v-icon small left>mdi-map-marker-plus</v-icon>{{selected.id?$cheatT('Save a copy'):$cheatT('Save point')}}</v-btn></footer>
+      </template><div v-else class="workspace-empty"><v-icon>mdi-map-marker-plus</v-icon><h3>{{ $cheatT('Your places, one click away') }}</h3><p>{{ $cheatT('Start or load a game to save your position, or select a saved place from the list.') }}</p></div>
     </main>
-    <v-dialog v-model="saving" max-width="460"><v-card><v-card-title class="subtitle-1">Save a place</v-card-title><v-card-text><save-map-point v-if="saving" :point="draft" @saved="onSaved" @cancel="saving=false"/></v-card-text></v-card></v-dialog>
-    <v-dialog :value="!!deleteTarget" @input="deleteTarget=null" max-width="380"><v-card><v-card-title class="subtitle-1">Delete saved place?</v-card-title><v-card-text>{{deleteTarget ? deleteTarget.name : ''}} will be removed from your list. Game data is not changed.</v-card-text><v-card-actions><v-btn text @click="deleteTarget=null">Keep place</v-btn><v-btn text color="error" @click="remove(deleteTarget.id);deleteTarget=null">Delete</v-btn></v-card-actions></v-card></v-dialog>
+    <v-dialog v-model="saving" max-width="460"><v-card><v-card-title class="subtitle-1">{{ $cheatT('Save a place') }}</v-card-title><v-card-text><save-map-point v-if="saving" :point="draft" @saved="onSaved" @cancel="saving=false"/></v-card-text></v-card></v-dialog>
+    <v-dialog :value="!!deleteTarget" @input="deleteTarget=null" max-width="380"><v-card><v-card-title class="subtitle-1">{{ $cheatT('Delete saved place?') }}</v-card-title><v-card-text>{{deleteTarget ? deleteTarget.name : ''}} {{ $cheatT('will be removed from your list. Game data is not changed.') }}</v-card-text><v-card-actions><v-btn text @click="deleteTarget=null">{{ $cheatT('Keep place') }}</v-btn><v-btn text color="error" @click="remove(deleteTarget.id);deleteTarget=null">{{ $cheatT('Delete') }}</v-btn></v-card-actions></v-card></v-dialog>
   </section>`,
   created() {
     this.refresh();
