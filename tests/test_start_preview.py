@@ -1,6 +1,7 @@
 """Stdlib-only integration tests for the standalone preview launcher."""
 
 import contextlib
+import gc
 import http.client
 import importlib.util
 import io
@@ -17,6 +18,14 @@ SCRIPT = Path(__file__).resolve().parents[1] / "start-preview.py"
 spec = importlib.util.spec_from_file_location("start_preview", SCRIPT)
 launcher = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(launcher)
+
+
+def setUpModule():
+    # Earlier Tk test modules leave widget/Variable cycles for the cyclic GC.
+    # If those are collected inside the preview server/client threads, Tk's
+    # Variable.__del__ raises "main thread is not in main loop" and can stall
+    # the handler thread. Flush them here on the main thread first.
+    gc.collect()
 
 
 class PreviewHTTPTests(unittest.TestCase):
@@ -262,7 +271,7 @@ class LauncherTests(unittest.TestCase):
                     except Exception as error:  # pragma: no cover - surfaced below
                         result["error"] = error
 
-                thread = threading.Thread(target=request)
+                thread = threading.Thread(target=request, daemon=True)
                 thread.start()
                 try:
                     server.handle_request()
