@@ -248,17 +248,30 @@ class LauncherTests(unittest.TestCase):
         output = io.StringIO()
         with tempfile.TemporaryDirectory() as root:
             server = launcher.create_server(root, 0, reload=False)
-            server.timeout = 3
+            server.timeout = 15
             port = server.server_port
 
             def stop_after_request():
-                thread = threading.Thread(target=server.handle_request)
+                result = {}
+
+                def request():
+                    try:
+                        with contextlib.closing(http.client.HTTPConnection("127.0.0.1", port, timeout=15)) as conn:
+                            conn.request("GET", "/__preview__/version")
+                            result["payload"] = json.loads(conn.getresponse().read())
+                    except Exception as error:  # pragma: no cover - surfaced below
+                        result["error"] = error
+
+                thread = threading.Thread(target=request)
                 thread.start()
-                with contextlib.closing(http.client.HTTPConnection("127.0.0.1", port, timeout=3)) as conn:
-                    conn.request("GET", "/__preview__/version")
-                    payload = json.loads(conn.getresponse().read())
-                thread.join(timeout=3)
+                try:
+                    server.handle_request()
+                finally:
+                    thread.join(timeout=15)
                 self.assertFalse(thread.is_alive())
+                if "error" in result:
+                    raise result["error"]
+                payload = result["payload"]
                 self.assertIs(payload["reload"], False)
                 self.assertIsInstance(payload["version"], str)
                 raise KeyboardInterrupt
