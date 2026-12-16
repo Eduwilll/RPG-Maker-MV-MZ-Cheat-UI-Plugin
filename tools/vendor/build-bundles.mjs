@@ -80,11 +80,10 @@ function verifyBundle(config, text) {
       `[A-Za-z_$][\\w$]*\\(["']${escapeRegExp(moduleName)}["']\\)`,
     );
     if (!runtimeRequire.test(text))
-      problems.push(
-        `runtime require("${moduleName}") call was not preserved`,
-      );
+      problems.push(`runtime require("${moduleName}") call was not preserved`);
   }
-  if (text.includes("import.meta")) problems.push("bundle relies on import.meta");
+  if (text.includes("import.meta"))
+    problems.push("bundle relies on import.meta");
   if (/(cdn\.jsdelivr\.net|fonts\.googleapis\.com|unpkg\.com)/.test(text))
     problems.push("bundle references a CDN asset");
   if (config.singleFile) {
@@ -93,13 +92,12 @@ function verifyBundle(config, text) {
     if (/\bimport\s*\(\s*["']\.{1,2}\//.test(text))
       problems.push("dynamic import survived the single-file bundle");
   }
-  if (text.length < 200_000 || text.length > 1_200_000)
+  if (text.length < 200_000 || text.length > 1_800_000)
     problems.push(`unexpected bundle size ${text.length} bytes`);
 
   if (problems.length) {
     throw new Error(
-      `${config.label} bundle verification failed:\n- ` +
-        problems.join("\n- "),
+      `${config.label} bundle verification failed:\n- ` + problems.join("\n- "),
     );
   }
 }

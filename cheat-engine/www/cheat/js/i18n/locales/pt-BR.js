@@ -526,6 +526,7 @@ export default {
   "Destination preview": "Visualização do destino",
   "Destination preview.": "Pré-visualização do destino.",
   Details: "Detalhes",
+  Deutsch: "Deutsch",
   Developer: "Desenvolvedor",
   Diagnostics: "Diagnóstico",
   "Diagnostics already initialized": "Diagnóstico já inicializado",
@@ -788,6 +789,7 @@ export default {
   "Formulas are code. They are not executed as a preview; invalid code can fail during battle.":
     "Fórmulas são códigos. Eles não são executados como pré-visualização; código inválido pode falhar durante a batalha.",
   "Four EXP parameters are required": "Quatro parâmetros EXP são necessários",
+  Français: "Français",
   French: "Francês",
   "Full game text scans every map and common event. The first run can take longer.":
     "O texto completo do jogo examina todos os mapas e eventos comuns. A primeira execução pode demorar mais.",

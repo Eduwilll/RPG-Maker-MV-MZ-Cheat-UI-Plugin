@@ -521,6 +521,7 @@ export default {
   "Destination preview": "目的地のプレビュー",
   "Destination preview.": "目的地のプレビュー。",
   Details: "詳細",
+  Deutsch: "Deutsch",
   Developer: "開発者",
   Diagnostics: "診断",
   "Diagnostics already initialized": "診断はすでに初期化されています",
@@ -783,6 +784,7 @@ export default {
   "Formulas are code. They are not executed as a preview; invalid code can fail during battle.":
     "数式はコードです。これらはプレビューとして実行されません。無効なコードは戦闘中に失敗する可能性があります。",
   "Four EXP parameters are required": "4 つの EXP パラメータが必要です",
+  Français: "Français",
   French: "フランス語",
   "Full game text scans every map and common event. The first run can take longer.":
     "ゲームテキスト全体をすべてのマップとコモンイベントをスキャンします。最初の実行にはさらに時間がかかる場合があります。",

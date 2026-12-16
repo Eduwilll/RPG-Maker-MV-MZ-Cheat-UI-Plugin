@@ -205,6 +205,51 @@ class LayoutTests(unittest.TestCase):
 
         for locale, expected in (
             (
+                "fr",
+                {
+                    "title": "Éditeur de sauvegarde",
+                    "editing": "Modification de file1.rmmzsave",
+                    "notice": "Commencez par le dossier de votre jeu",
+                    "status": "Prêt quand vous l'êtes",
+                },
+            ),
+            (
+                "de",
+                {
+                    "title": "Spielstand-Editor",
+                    "editing": "Bearbeiten: file1.rmmzsave",
+                    "notice": "Beginnen Sie mit Ihrem Spielordner",
+                    "status": "Bereit, wenn Sie es sind",
+                },
+            ),
+            (
+                "ru",
+                {
+                    "title": "Редактор сохранений",
+                    "editing": "Редактирование file1.rmmzsave",
+                    "notice": "Начните с папки игры",
+                    "status": "Всё готово, когда будете готовы",
+                },
+            ),
+            (
+                "pl",
+                {
+                    "title": "Edytor zapisów",
+                    "editing": "Edytowanie file1.rmmzsave",
+                    "notice": "Zacznij od folderu gry",
+                    "status": "Gotowe, gdy chcesz zacząć",
+                },
+            ),
+            (
+                "tr",
+                {
+                    "title": "Kayıt Düzenleyici",
+                    "editing": "file1.rmmzsave düzenleniyor",
+                    "notice": "Oyun klasörünüzle başlayın",
+                    "status": "Siz hazır olduğunuzda hazır",
+                },
+            ),
+            (
                 "zh-CN",
                 {
                     "title": "存档编辑器",

@@ -13,6 +13,11 @@ import {
 } from "../../cheat-engine/www/cheat/js/i18n/I18n.js";
 import ptBR from "../../cheat-engine/www/cheat/js/i18n/locales/pt-BR.js";
 import es from "../../cheat-engine/www/cheat/js/i18n/locales/es.js";
+import fr from "../../cheat-engine/www/cheat/js/i18n/locales/fr.js";
+import de from "../../cheat-engine/www/cheat/js/i18n/locales/de.js";
+import ru from "../../cheat-engine/www/cheat/js/i18n/locales/ru.js";
+import pl from "../../cheat-engine/www/cheat/js/i18n/locales/pl.js";
+import tr from "../../cheat-engine/www/cheat/js/i18n/locales/tr.js";
 import zhCN from "../../cheat-engine/www/cheat/js/i18n/locales/zh-CN.js";
 import ja from "../../cheat-engine/www/cheat/js/i18n/locales/ja.js";
 import ko from "../../cheat-engine/www/cheat/js/i18n/locales/ko.js";
@@ -26,6 +31,11 @@ test("normalizeLocale maps host tags onto the supported locales", () => {
   assert.equal(normalizeLocale("pt_BR"), "pt-BR");
   assert.equal(normalizeLocale("pt-PT"), "pt-BR");
   assert.equal(normalizeLocale("ES-mx"), "es");
+  assert.equal(normalizeLocale("fr-FR"), "fr");
+  assert.equal(normalizeLocale("de-DE"), "de");
+  assert.equal(normalizeLocale("ru-RU"), "ru");
+  assert.equal(normalizeLocale("pl-PL"), "pl");
+  assert.equal(normalizeLocale("tr-TR"), "tr");
   assert.equal(normalizeLocale("en-US"), "en");
   assert.equal(normalizeLocale("zh"), "zh-CN");
   assert.equal(normalizeLocale("zh_CN"), "zh-CN");
@@ -35,7 +45,6 @@ test("normalizeLocale maps host tags onto the supported locales", () => {
   assert.equal(normalizeLocale("ko-KR"), "ko");
   assert.equal(normalizeLocale("zh-TW"), null);
   assert.equal(normalizeLocale("zh-Hant"), null);
-  assert.equal(normalizeLocale("fr-FR"), null);
   assert.equal(normalizeLocale(""), null);
   assert.equal(normalizeLocale(null), null);
 });
@@ -70,7 +79,24 @@ test("setLocale switches catalogs and normalizes unsupported values", () => {
   assert.equal(t("Party member"), "파티원");
 
   setLocale("fr", { persist: false });
-  assert.equal(t("Interface language"), "Interface language");
+  assert.equal(t("Interface language"), "Langue de l'interface");
+  assert.equal(t("Party member"), "Membre de l'équipe");
+
+  setLocale("de", { persist: false });
+  assert.equal(t("Interface language"), "Oberflächensprache");
+  assert.equal(t("Party member"), "Gruppenmitglied");
+
+  setLocale("ru", { persist: false });
+  assert.equal(t("Interface language"), "Язык интерфейса");
+  assert.equal(t("Party member"), "Член отряда");
+
+  setLocale("pl", { persist: false });
+  assert.equal(t("Interface language"), "Język interfejsu");
+  assert.equal(t("Party member"), "Członek drużyny");
+
+  setLocale("tr", { persist: false });
+  assert.equal(t("Interface language"), "Arayüz dili");
+  assert.equal(t("Party member"), "Grup üyesi");
 
   setLocale(DEFAULT_LOCALE, { persist: false });
 });
@@ -92,11 +118,47 @@ test("tp selects singular or plural keys and keeps the count", () => {
     "2 coincidencias",
   );
 
+  setLocale("de", { persist: false });
+  assert.equal(
+    tp("{count} match", "{count} matches", 2, { count: 2 }),
+    "2 Übereinstimmungen",
+  );
+
+  setLocale("ru", { persist: false });
+  assert.equal(
+    tp("{count} feature", "{count} features", 1, { count: 1 }),
+    "1 функция",
+  );
+  assert.equal(
+    tp("{count} feature", "{count} features", 2, { count: 2 }),
+    "Функций: 2",
+  );
+
+  setLocale("pl", { persist: false });
+  assert.equal(
+    tp("{count} feature", "{count} features", 1, { count: 1 }),
+    "1 funkcja",
+  );
+  assert.equal(
+    tp("{count} feature", "{count} features", 2, { count: 2 }),
+    "Funkcje: 2",
+  );
+
+  setLocale("tr", { persist: false });
+  assert.equal(
+    tp("{count} feature", "{count} features", 1, { count: 1 }),
+    "1 özellik",
+  );
+  assert.equal(
+    tp("{count} feature", "{count} features", 2, { count: 2 }),
+    "2 özellik",
+  );
+
   setLocale(DEFAULT_LOCALE, { persist: false });
 });
 
 test("all catalogs share the same keys and placeholder sets", () => {
-  const catalogs = { "pt-BR": ptBR, es, "zh-CN": zhCN, ja, ko };
+  const catalogs = { "pt-BR": ptBR, es, fr, de, ru, pl, tr, "zh-CN": zhCN, ja, ko };
   const englishKeys = Object.keys(ptBR).sort();
 
   for (const [locale, catalog] of Object.entries(catalogs)) {

@@ -364,8 +364,8 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
         json.dump({'version': version}, wf, indent=2)
 
     # 6. Deterministic UI language for development. English is the default so
-    # test runs do not depend on the host language; -pt/-es/-zh/-ja/-ko opt into
-    # the translated catalogs.
+    # test runs do not depend on the host language; -pt/-es/-fr/-de/-ru/-pl/-tr/-zh/-ja/-ko
+    # opt into the translated catalogs.
     write_ui_locale(paths, locale)
 
     validate_dev_sync_install(paths, require_source_entry=not bundle_only)
@@ -373,7 +373,7 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
     print("\n" + "="*40)
     print("[SUCCESS] Dev-Sync setup complete!")
     print("="*40)
-    print(f"UI language: {locale} (English by default; use -pt, -es, -zh, -ja or -ko for translations)")
+    print(f"UI language: {locale} (English by default; use -pt, -es, -fr, -de, -ru, -pl, -tr, -zh, -ja or -ko for translations)")
     if bundle_only:
         print("1. Copies only the runtime bundles and their assets.")
         print("2. Source modules (panels, components, setup.js) are excluded.")
@@ -398,6 +398,11 @@ def build_parser():
     language.add_argument('-en', '--en', dest='locale', action='store_const', const='en', help='Use English in the synced game (default)')
     language.add_argument('-pt', '--pt', dest='locale', action='store_const', const='pt-BR', help='Use Brazilian Portuguese in the synced game')
     language.add_argument('-es', '--es', dest='locale', action='store_const', const='es', help='Use Spanish in the synced game')
+    language.add_argument('-fr', '--fr', dest='locale', action='store_const', const='fr', help='Use French in the synced game')
+    language.add_argument('-de', '--de', dest='locale', action='store_const', const='de', help='Use German in the synced game')
+    language.add_argument('-ru', '--ru', dest='locale', action='store_const', const='ru', help='Use Russian in the synced game')
+    language.add_argument('-pl', '--pl', dest='locale', action='store_const', const='pl', help='Use Polish in the synced game')
+    language.add_argument('-tr', '--tr', dest='locale', action='store_const', const='tr', help='Use Turkish in the synced game')
     language.add_argument('-zh', '--zh', dest='locale', action='store_const', const='zh-CN', help='Use Simplified Chinese in the synced game')
     language.add_argument('-ja', '--ja', dest='locale', action='store_const', const='ja', help='Use Japanese in the synced game')
     language.add_argument('-ko', '--ko', dest='locale', action='store_const', const='ko', help='Use Korean in the synced game')

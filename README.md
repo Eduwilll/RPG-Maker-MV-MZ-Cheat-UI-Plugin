@@ -28,7 +28,7 @@
   </a>
 </p>
 
-**English** · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [한국어](README_ko-kr.md)
+**English** · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [한국어](README_ko-kr.md)
 
 A compact, local-first cheat overlay for RPG Maker MV and MZ, with live database
 editors, an interactive map, a searchable dialogue log and optional real-time
@@ -91,8 +91,9 @@ games. Manual steps are in the [install guides](https://eduwilll.github.io/RPG-M
 - Interactive map, minimap, teleport and saved locations.
 - Message Log with speaker portraits, search and export.
 - Utilities for pictures, screen effects, audio channels and the game timer.
-- Interface in English, Brazilian Portuguese, Spanish, Simplified Chinese,
-  Japanese and Korean, switchable in Appearance.
+- Interface in English, Brazilian Portuguese, Spanish, French, German, Russian,
+  Polish, Turkish, Simplified Chinese, Japanese and Korean, switchable in
+  Appearance.
 - Optional LibreTranslate, Ollama or ezTrans translation with a local bank.
 
 [Full feature reference →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

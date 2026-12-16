@@ -514,6 +514,7 @@ export default {
   "Destination preview": "목적지 미리보기",
   "Destination preview.": "목적지 미리보기.",
   Details: "세부",
+  Deutsch: "Deutsch",
   Developer: "개발자",
   Diagnostics: "진단",
   "Diagnostics already initialized": "진단이 이미 초기화되었습니다.",
@@ -773,6 +774,7 @@ export default {
   "Formulas are code. They are not executed as a preview; invalid code can fail during battle.":
     "수식은 코드입니다. 미리보기로 실행되지 않습니다. 잘못된 코드는 전투 중에 실패할 수 있습니다.",
   "Four EXP parameters are required": "4개의 EXP 매개변수가 필요합니다.",
+  Français: "Français",
   French: "프랑스어",
   "Full game text scans every map and common event. The first run can take longer.":
     "전체 게임 텍스트는 모든 지도와 일반적인 이벤트를 검사합니다. 첫 번째 실행에는 시간이 더 오래 걸릴 수 있습니다.",

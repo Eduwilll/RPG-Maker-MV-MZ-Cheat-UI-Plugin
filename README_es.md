@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[English](README.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [Português (Brasil)](README_pt-br.md) · **Español** · [한국어](README_ko-kr.md)
+[English](README.md) · [Português (Brasil)](README_pt-br.md) · **Español** · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [한국어](README_ko-kr.md)
 
 Un overlay de trucos compacto y local-first para RPG Maker MV y MZ, con editores
 de base de datos en vivo, mapa interactivo, registro de diálogos con búsqueda y
@@ -99,8 +99,8 @@ y admite juegos FOSSIL. Los pasos manuales están en las
 - Registro de mensajes con retratos de los hablantes, búsqueda y exportación.
 - Utilidades para imágenes, efectos de pantalla, canales de audio y el
   temporizador del juego.
-- Interfaz en inglés, portugués de Brasil, español, chino simplificado, japonés
-  y coreano, que se puede cambiar en
+- Interfaz en inglés, portugués de Brasil, español, francés, alemán, ruso,
+  polaco, turco, chino simplificado, japonés y coreano, que se puede cambiar en
   Apariencia.
 - Traducción opcional con LibreTranslate, Ollama o ezTrans y un banco local.
 

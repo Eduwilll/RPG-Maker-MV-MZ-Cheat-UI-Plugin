@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[English](README.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · **Português (Brasil)** · [Español](README_es.md) · [한국어](README_ko-kr.md)
+[English](README.md) · **Português (Brasil)** · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [한국어](README_ko-kr.md)
 
 Um overlay de cheat compacto e local-first para RPG Maker MV e MZ, com editores
 de banco de dados ao vivo, mapa interativo, histórico de diálogos pesquisável e
@@ -97,8 +97,9 @@ jogos FOSSIL. As etapas manuais estão nos
 - Histórico de mensagens com retratos dos falantes, busca e exportação.
 - Utilitários para imagens, efeitos de tela, canais de áudio e o cronômetro do
   jogo.
-- Interface em inglês, português do Brasil, espanhol, chinês simplificado,
-  japonês e coreano, alternável em Aparência.
+- Interface em inglês, português do Brasil, espanhol, francês, alemão, russo,
+  polonês, turco, chinês simplificado, japonês e coreano, alternável em
+  Aparência.
 - Tradução opcional com LibreTranslate, Ollama ou ezTrans e um banco local.
 
 [Referência completa de recursos →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

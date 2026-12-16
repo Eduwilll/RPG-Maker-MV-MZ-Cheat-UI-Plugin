@@ -193,13 +193,14 @@ re-run `pnpm run build:cheat` before each bundle-only sync.
 
 Dev-sync writes `cheat-settings/kv-storage.json` so the synced game starts in a
 deterministic interface language instead of following the host. English is the
-default. Pass `-pt`, `-es`, `-zh`, `-ja` or `-ko` for Brazilian Portuguese,
-Spanish, Simplified Chinese, Japanese or Korean; `-en` is the explicit default:
+default. Pass `-pt`, `-es`, `-fr`, `-de`, `-ru`, `-pl`, `-tr`, `-zh`, `-ja` or
+`-ko` for Brazilian Portuguese, Spanish, French, German, Russian, Polish,
+Turkish, Simplified Chinese, Japanese or Korean; `-en` is the explicit default:
 
 ::: code-group
 ```sh [.py]
 .venv\Scripts\python.exe deploy\dev.py --mv -pt
-.venv\Scripts\python.exe deploy\dev.py --mz -es
+.venv\Scripts\python.exe deploy\dev.py --mz -de
 ```
 :::
 
@@ -250,7 +251,7 @@ Use this when you want to confirm that a game still has the expected cheat boots
 - Merges support files into the target game
 - Links the source `cheat/` folder into the game
 - Writes a development version descriptor
-- Seeds the interface language (English by default, or `-pt`/`-es`/`-zh`/`-ja`/`-ko`)
+- Seeds the interface language (English by default, or `-pt`/`-es`/`-fr`/`-de`/`-ru`/`-pl`/`-tr`/`-zh`/`-ja`/`-ko`)
 - Validates that the cheat bootstrap files are reachable after sync
 
 ### Typical edit loop
@@ -279,8 +280,9 @@ Games load the generated bundles (`cheat/init/setup.bundle.js` for the overlay, 
 
 ## UI localization
 
-The overlay ships English, Brazilian Portuguese, Spanish, Simplified Chinese,
-Japanese and Korean catalogs under `cheat-engine/www/cheat/js/i18n/locales/`.
+The overlay ships English, Brazilian Portuguese, Spanish, French, German,
+Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean catalogs under
+`cheat-engine/www/cheat/js/i18n/locales/`.
 English source strings are the dictionary keys, so an unknown key falls back to
 the English text. Templates use `$cheatT("English text")`; plain JavaScript uses
 `t(...)`, and `tp(...)` picks between singular and plural keys. Add or update all

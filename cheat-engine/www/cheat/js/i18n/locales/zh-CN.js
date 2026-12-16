@@ -504,6 +504,7 @@ export default {
   "Destination preview": "目的地预览",
   "Destination preview.": "目的地预览。",
   Details: "细节",
+  Deutsch: "Deutsch",
   Developer: "开发商",
   Diagnostics: "诊断",
   "Diagnostics already initialized": "诊断已初始化",
@@ -762,6 +763,7 @@ export default {
   "Formulas are code. They are not executed as a preview; invalid code can fail during battle.":
     "公式就是代码。它们不是作为预览执行的；无效的代码可能会在战斗中失败。",
   "Four EXP parameters are required": "需要四个 EXP 参数",
+  Français: "Français",
   French: "法语",
   "Full game text scans every map and common event. The first run can take longer.":
     "完整的游戏文本扫描每张地图和常见事件。第一次运行可能需要更长的时间。",

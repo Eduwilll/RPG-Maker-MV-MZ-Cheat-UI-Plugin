@@ -3,10 +3,10 @@
 ## Unreleased
 
 ### Localization
-- [Feat] **Localized Interface**: The cheat UI and the Windows installer are available in English, Brazilian Portuguese, Spanish, Simplified Chinese, Japanese and Korean. Both follow the host language on first run, offer a selector in Appearance (plugin) or the sidebar (installer), and remember the choice. Interface language stays independent from the translation feature's output language, so the UI and the translated game text can use different languages.
+- [Feat] **Localized Interface**: The cheat UI and the Windows installer are available in English, Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean. Both follow the host language on first run, offer a selector in Appearance (plugin) or the sidebar (installer), and remember the choice. Interface language stays independent from the translation feature's output language, so the UI and the translated game text can use different languages.
 - [Tweak] **Live Language Switch**: Changing the language re-renders the open overlay, separate window, installer and save editor immediately; no restart or reinstall is needed. The installer's language picker sits in the sidebar footer with a globe icon, native language names and a theme-matched menu, and keeps your place while switching.
-- [Tweak] **Deterministic Dev-Sync Language**: Dev-sync now starts synced test games in English by default. Pass `-pt`, `-es`, `-zh`, `-ja` or `-ko` to exercise the Brazilian Portuguese, Spanish, Simplified Chinese, Japanese or Korean catalogs.
-- [Docs] **Translated READMEs**: The project README is now available in Brazilian Portuguese, Spanish, Simplified Chinese, Japanese and Korean, with language links across all README files.
+- [Tweak] **Deterministic Dev-Sync Language**: Dev-sync now starts synced test games in English by default. Pass `-pt`, `-es`, `-fr`, `-de`, `-ru`, `-pl`, `-tr`, `-zh`, `-ja` or `-ko` to exercise the Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese or Korean catalogs.
+- [Docs] **Translated READMEs**: The project README is now available in Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean, with language links across all README files.
 
 ## v1.13.0 - Latest
 

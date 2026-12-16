@@ -1792,7 +1792,17 @@ async function run() {
   };
   const englishTitle = panelTitle();
   const translatedTitles = {};
-  for (const locale of ["pt-BR", "zh-CN", "ja", "ko"]) {
+  for (const locale of [
+    "pt-BR",
+    "fr",
+    "de",
+    "ru",
+    "pl",
+    "tr",
+    "zh-CN",
+    "ja",
+    "ko",
+  ]) {
     setLocale(locale, { persist: false });
     await tick();
     translatedTitles[locale] = panelTitle();
@@ -1802,6 +1812,11 @@ async function run() {
   assert(
     englishTitle === "Gameplay" &&
       translatedTitles["pt-BR"] === "Jogabilidade" &&
+      translatedTitles.fr === "Jouabilité" &&
+      translatedTitles.de === "Gameplay" &&
+      translatedTitles.ru === "Геймплей" &&
+      translatedTitles.pl === "Rozgrywka" &&
+      translatedTitles.tr === "Oynanış" &&
       translatedTitles["zh-CN"] === "游戏玩法" &&
       translatedTitles.ja === "ゲームプレイ" &&
       translatedTitles.ko === "게임플레이",

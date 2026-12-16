@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[English](README.md) · [简体中文](README_zh-cn.md) · **日本語** · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [한국어](README_ko-kr.md)
+[English](README.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · **日本語** · [한국어](README_ko-kr.md)
 
 RPG Maker MV/MZ 向けのコンパクトでローカル優先のチートオーバーレイです。リアルタイムの
 データベース編集、インタラクティブマップ、検索可能な会話ログ、任意のリアルタイム翻訳を
@@ -95,8 +95,8 @@ MZ ゲームでも動作します。オーバーレイはゲーム自身の NW.j
 - インタラクティブマップ、ミニマップ、テレポート、保存した場所。
 - 話者ポートレート、検索、エクスポートを備えたメッセージログ。
 - ピクチャ、画面効果、オーディオチャンネル、ゲームタイマー用のユーティリティ。
-- 英語、ブラジルポルトガル語、スペイン語、簡体字中国語、日本語、韓国語の UI
-  （外観で切り替え可能）。
+- 英語、ブラジルポルトガル語、スペイン語、フランス語、ドイツ語、ロシア語、
+  ポーランド語、トルコ語、簡体字中国語、日本語、韓国語の UI（外観で切り替え可能）。
 - 任意の LibreTranslate、Ollama、ezTrans 翻訳とローカル翻訳バンク。
 
 [機能リファレンス全体 →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

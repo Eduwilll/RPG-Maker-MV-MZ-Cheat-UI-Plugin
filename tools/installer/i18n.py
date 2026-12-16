@@ -14,6 +14,11 @@ SUPPORTED_LOCALES = (
     ("en", "English"),
     ("pt-BR", "Português (Brasil)"),
     ("es", "Español"),
+    ("fr", "Français"),
+    ("de", "Deutsch"),
+    ("ru", "Русский"),
+    ("pl", "Polski"),
+    ("tr", "Türkçe"),
     ("zh-CN", "简体中文"),
     ("ja", "日本語"),
     ("ko", "한국어"),
@@ -61,6 +66,16 @@ def normalize_locale(value):
         return "pt-BR"
     if tag.startswith("es"):
         return "es"
+    if tag.startswith("fr"):
+        return "fr"
+    if tag.startswith("de"):
+        return "de"
+    if tag.startswith("ru"):
+        return "ru"
+    if tag.startswith("pl"):
+        return "pl"
+    if tag.startswith("tr"):
+        return "tr"
     if tag.startswith("en"):
         return "en"
     if tag in {"zh", "zh-cn", "zh-hans"} or tag.startswith("zh-hans-"):

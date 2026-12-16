@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[English](README.md) · **简体中文** · [日本語](README_ja.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [한국어](README_ko-kr.md)
+[English](README.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · **简体中文** · [日本語](README_ja.md) · [한국어](README_ko-kr.md)
 
 一款紧凑的本地优先 RPG Maker MV 与 MZ 修改器覆盖层，提供实时数据库编辑、
 交互式地图、可搜索的对话记录以及可选的实时翻译。
@@ -86,7 +86,7 @@
 - 交互式地图、小地图、传送和已保存位置。
 - 带说话者头像、搜索和导出的消息记录。
 - 用于图片、画面效果、音频通道和游戏计时器的实用工具。
-- 英语、巴西葡萄牙语、西班牙语、简体中文、日语和韩语界面，可在外观中切换。
+- 英语、巴西葡萄牙语、西班牙语、法语、德语、俄语、波兰语、土耳其语、简体中文、日语和韩语界面，可在外观中切换。
 - 可选的 LibreTranslate、Ollama 或 ezTrans 翻译，并带本地翻译库。
 
 [完整功能参考 →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

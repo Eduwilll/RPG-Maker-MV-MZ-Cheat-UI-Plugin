@@ -14,6 +14,11 @@
 import { KEY_VALUE_STORAGE } from "../storage/KeyValueStorage.js";
 import ptBR from "./locales/pt-BR.js";
 import es from "./locales/es.js";
+import fr from "./locales/fr.js";
+import de from "./locales/de.js";
+import ru from "./locales/ru.js";
+import pl from "./locales/pl.js";
+import tr from "./locales/tr.js";
 import zhCN from "./locales/zh-CN.js";
 import ja from "./locales/ja.js";
 import ko from "./locales/ko.js";
@@ -26,6 +31,11 @@ export const SUPPORTED_LOCALES = Object.freeze([
   { id: "en", label: "English", shortLabel: "EN" },
   { id: "pt-BR", label: "Português (Brasil)", shortLabel: "PT" },
   { id: "es", label: "Español", shortLabel: "ES" },
+  { id: "fr", label: "Français", shortLabel: "FR" },
+  { id: "de", label: "Deutsch", shortLabel: "DE" },
+  { id: "ru", label: "Русский", shortLabel: "RU" },
+  { id: "pl", label: "Polski", shortLabel: "PL" },
+  { id: "tr", label: "Türkçe", shortLabel: "TR" },
   { id: "zh-CN", label: "简体中文", shortLabel: "ZH" },
   { id: "ja", label: "日本語", shortLabel: "JA" },
   { id: "ko", label: "한국어", shortLabel: "KO" },
@@ -35,6 +45,11 @@ export const SUPPORTED_LOCALES = Object.freeze([
 const CATALOGS = Object.freeze({
   "pt-BR": ptBR,
   es,
+  fr,
+  de,
+  ru,
+  pl,
+  tr,
   "zh-CN": zhCN,
   ja,
   ko,
@@ -87,6 +102,21 @@ export function normalizeLocale(value) {
   }
   if (tag === "es" || tag.startsWith("es-")) {
     return "es";
+  }
+  if (tag === "fr" || tag.startsWith("fr-")) {
+    return "fr";
+  }
+  if (tag === "de" || tag.startsWith("de-")) {
+    return "de";
+  }
+  if (tag === "ru" || tag.startsWith("ru-")) {
+    return "ru";
+  }
+  if (tag === "pl" || tag.startsWith("pl-")) {
+    return "pl";
+  }
+  if (tag === "tr" || tag.startsWith("tr-")) {
+    return "tr";
   }
   if (tag === "en" || tag.startsWith("en-")) {
     return "en";

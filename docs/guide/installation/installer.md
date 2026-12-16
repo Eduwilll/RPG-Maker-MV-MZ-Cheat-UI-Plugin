@@ -41,9 +41,9 @@ The default view is compact. Extra explanations are behind **Help** buttons: hov
 ### Language
 
 The installer interface is available in English, Brazilian Portuguese, Spanish,
-Simplified Chinese, Japanese and Korean. On first run it follows the Windows UI
-language; choose another language from the selector at the bottom of the sidebar
-at any time.
+French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and
+Korean. On first run it follows the Windows UI language; choose another language
+from the selector at the bottom of the sidebar at any time.
 The choice is remembered and also applies to the save editor. It is separate from
 the plugin's translation output language, so the installer and the game text can
 use different languages.

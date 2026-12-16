@@ -88,7 +88,7 @@ test("the shipped overlay bundle keeps Vue, Vuetify and NW.js as externals", () 
   assert.ok(!bundle.includes("import.meta"));
   assertNoRemoteAssets(bundle);
   assert.ok(
-    bundle.length < 1_400_000,
+    bundle.length < 1_800_000,
     "Vue/Vuetify were probably bundled instead of left external",
   );
 });
@@ -124,7 +124,7 @@ test("the shipped pop-out bundle is one self-contained ES module", () => {
   assert.ok(!popoutBundle.includes("import.meta"));
   assertNoRemoteAssets(popoutBundle);
   assert.ok(
-    popoutBundle.length > 200_000 && popoutBundle.length < 1_400_000,
+    popoutBundle.length > 200_000 && popoutBundle.length < 1_800_000,
     `unexpected pop-out bundle size ${popoutBundle.length} bytes`,
   );
 });

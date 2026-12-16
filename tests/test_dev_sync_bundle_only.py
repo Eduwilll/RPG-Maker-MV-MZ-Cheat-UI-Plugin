@@ -136,6 +136,21 @@ class BundleOnlySyncTests(unittest.TestCase):
         self.run_sync(bundle_only=True, locale="es")
         self.assertEqual(self.read_locale(), "es")
 
+        self.run_sync(bundle_only=True, locale="fr")
+        self.assertEqual(self.read_locale(), "fr")
+
+        self.run_sync(bundle_only=True, locale="de")
+        self.assertEqual(self.read_locale(), "de")
+
+        self.run_sync(bundle_only=True, locale="ru")
+        self.assertEqual(self.read_locale(), "ru")
+
+        self.run_sync(bundle_only=True, locale="pl")
+        self.assertEqual(self.read_locale(), "pl")
+
+        self.run_sync(bundle_only=True, locale="tr")
+        self.assertEqual(self.read_locale(), "tr")
+
         self.run_sync(bundle_only=True, locale="zh-CN")
         self.assertEqual(self.read_locale(), "zh-CN")
 
@@ -165,6 +180,16 @@ class BundleOnlySyncTests(unittest.TestCase):
         self.assertEqual(parser.parse_args(["--pt"]).locale, "pt-BR")
         self.assertEqual(parser.parse_args(["-es"]).locale, "es")
         self.assertEqual(parser.parse_args(["--es"]).locale, "es")
+        self.assertEqual(parser.parse_args(["-fr"]).locale, "fr")
+        self.assertEqual(parser.parse_args(["--fr"]).locale, "fr")
+        self.assertEqual(parser.parse_args(["-de"]).locale, "de")
+        self.assertEqual(parser.parse_args(["--de"]).locale, "de")
+        self.assertEqual(parser.parse_args(["-ru"]).locale, "ru")
+        self.assertEqual(parser.parse_args(["--ru"]).locale, "ru")
+        self.assertEqual(parser.parse_args(["-pl"]).locale, "pl")
+        self.assertEqual(parser.parse_args(["--pl"]).locale, "pl")
+        self.assertEqual(parser.parse_args(["-tr"]).locale, "tr")
+        self.assertEqual(parser.parse_args(["--tr"]).locale, "tr")
         self.assertEqual(parser.parse_args(["-zh"]).locale, "zh-CN")
         self.assertEqual(parser.parse_args(["--zh"]).locale, "zh-CN")
         self.assertEqual(parser.parse_args(["-ja"]).locale, "ja")

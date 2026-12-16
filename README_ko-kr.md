@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[English](README.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · **한국어**
+[English](README.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · **한국어**
 
 RPG Maker MV/MZ 게임을 위한 로컬 우선 치트 오버레이입니다. 실시간 데이터 편집,
 인터랙티브 맵, 검색 가능한 대화 로그, 선택형 실시간 번역을 제공합니다.
@@ -90,7 +90,7 @@ MZ 게임에서 동작합니다. 오버레이는 게임의 NW.js 프로세스 �
 - 인터랙티브 맵, 미니맵, 텔레포트, 저장 위치.
 - 화자 초상화와 검색/내보내기를 지원하는 메시지 로그.
 - 그림, 화면 효과, 오디오 채널, 게임 타이머 유틸리티.
-- 영어, 브라질 포르투갈어, 스페인어, 중국어 간체, 일본어, 한국어 인터페이스(Appearance에서 전환).
+- 영어, 브라질 포르투갈어, 스페인어, 프랑스어, 독일어, 러시아어, 폴란드어, 터키어, 중국어 간체, 일본어, 한국어 인터페이스(Appearance에서 전환).
 - LibreTranslate, Ollama, ezTrans와 로컬 번역 뱅크를 지원하는 선택형 번역.
 
 [전체 기능 보기 →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

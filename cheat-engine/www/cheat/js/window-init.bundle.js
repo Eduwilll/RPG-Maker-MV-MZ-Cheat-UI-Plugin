@@ -1844,6 +1844,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Destination preview": "Visualização do destino",
 		"Destination preview.": "Pré-visualização do destino.",
 		Details: "Detalhes",
+		Deutsch: "Deutsch",
 		Developer: "Desenvolvedor",
 		Diagnostics: "Diagnóstico",
 		"Diagnostics already initialized": "Diagnóstico já inicializado",
@@ -2087,6 +2088,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Formula: {formula}": "Fórmula: {formula}",
 		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Fórmulas são códigos. Eles não são executados como pré-visualização; código inválido pode falhar durante a batalha.",
 		"Four EXP parameters are required": "Quatro parâmetros EXP são necessários",
+		Français: "Français",
 		French: "Francês",
 		"Full game text scans every map and common event. The first run can take longer.": "O texto completo do jogo examina todos os mapas e eventos comuns. A primeira execução pode demorar mais.",
 		"Gain TP": "Ganhe TP",
@@ -3765,6 +3767,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Destination preview": "Vista previa del destino",
 		"Destination preview.": "Vista previa del destino.",
 		Details: "Detalles",
+		Deutsch: "Deutsch",
 		Developer: "Desarrollador",
 		Diagnostics: "Diagnóstico",
 		"Diagnostics already initialized": "Diagnóstico ya inicializado",
@@ -4008,6 +4011,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Formula: {formula}": "Fórmula: {formula}",
 		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Las fórmulas son código. No se ejecutan como vista previa; El código no válido puede fallar durante la batalla.",
 		"Four EXP parameters are required": "Se requieren cuatro parámetros EXP",
+		Français: "Français",
 		French: "francés",
 		"Full game text scans every map and common event. The first run can take longer.": "El texto completo del juego escanea cada mapa y evento común. La primera ejecución puede llevar más tiempo.",
 		"Gain TP": "Ganar TP",
@@ -5221,6 +5225,9621 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 	};
 })), bt, xt = t((() => {
 	bt = {
+		" · command ": " · commande ",
+		" · Edited": " · Edité",
+		" · Edited in this save": " · Modifié dans cette sauvegarde",
+		" (game)": " (jeu)",
+		" at Lv": " au Niv",
+		" battler": " combattant",
+		" character sprite": " lutin de personnage",
+		" members that start hidden": " membres qui commencent masqués",
+		" records": " enregistrements",
+		" sections": " rubriques",
+		", currently ": ", actuellement ",
+		", Y": ", Oui",
+		"? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.": "? Le recrutement forcé contourne la progression de l'histoire et ne outrepasse pas les limites des groupes de combat. Enregistrez d'abord une sauvegarde.",
+		"? This may bypass story progression. It affects the game globally, not just this actor. Save a backup first.": "? Cela peut contourner la progression de l’histoire. Cela affecte le jeu dans son ensemble, pas seulement cet acteur. Enregistrez d'abord une sauvegarde.",
+		". Local nodes only list languages installed with LT_LOAD_ONLY.": ". Local nodes only list languages installed with LT_LOAD_ONLY.",
+		". Trading card.": ". Trading card.",
+		"· Change": "· Changement",
+		"· Lv": "· Niveau",
+		"· Map #": "· Numéro de carte",
+		"· Rating": "· Évaluation",
+		"· switch review": "· examen du changement",
+		"· Total EXP:": "· EXP totale\xA0:",
+		"· X": "·X",
+		"· Y": "· O",
+		"(CAUTION: Potential to give fatal errors to save data)": "(ATTENTION\xA0: possibilité de générer des erreurs fatales lors de la sauvegarde des données)",
+		"{count} days old": "Ancien de {count}\xA0jours",
+		"{count} feature": "Fonctionnalité {count}",
+		"{count} features": "Fonctionnalités {count}",
+		"{count} match": "{count} correspondance",
+		"{count} matches": "{count} correspondances",
+		"{name} #{id} (troop {troop})": "{name} #{id} (troupe {troop})",
+		"{name} #{id} (troop {troops})": "{name} #{id} (troupe {troops})",
+		"{provider} is reachable and ready to translate.": "{provider} est accessible et prêt à être traduit.",
+		"A battle is already running.": "Une bataille est déjà en cours.",
+		"A map event is running.": "Un événement cartographique est en cours.",
+		"A map transfer is in progress.": "Un transfert de carte est en cours.",
+		"a member that starts hidden": "un membre qui commence caché",
+		"A message is open.": "Un message est ouvert.",
+		Abort: "Abandonner",
+		"Abort Battle": "Abandonner le combat",
+		About: "À propos",
+		"About / Diagnostics": "À propos / Diagnostic",
+		"Accelerate game speed": "Accélérer la vitesse de jeu",
+		"Accelerate game speed while skipping message": "Accélérez la vitesse du jeu tout en sautant le message",
+		Acceleration: "Accélération",
+		"Accent color": "Couleur d'accent",
+		"Accent colors": "Couleurs d'accent",
+		"Accept-Encoding": "Accepter-Encodage",
+		Accessories: "Accessoires",
+		Accessory: "Accessoire",
+		actions: "actes",
+		Actions: "Actions",
+		"Actions ·": "Actions ·",
+		"Actions & traits": "Actions et traits",
+		"Active effects ·": "Effets actifs ·",
+		"Active states ·": "États actifs ·",
+		Actor: "Acteur",
+		"actor ": "acteur ",
+		"Actor ": "Acteur ",
+		"Actor #": "Acteur #",
+		"Actor artwork": "Oeuvre d'acteur",
+		"Actor filter": "Filtre d'acteur",
+		"Actor is missing": "L'acteur a disparu",
+		"Actor is unavailable": "L'acteur n'est pas disponible",
+		"Actor parameters": "Paramètres de l'acteur",
+		"Actor roster": "Liste des acteurs",
+		"Actor sections": "Sections d'acteur",
+		"Actor skills": "Compétences d'acteur",
+		"Actor status effects": "Effets du statut d'acteur",
+		ActorCommand: "ActeurCommand",
+		Actors: "Acteurs",
+		"Actors...": "Acteurs...",
+		Add: "Ajouter",
+		"Add Buff": "Ajouter un buff",
+		"Add Debuff": "Ajouter un débuff",
+		"Add party member": "Ajouter un membre à l'équipe",
+		"Add selected enemy to roster": "Ajouter l'ennemi sélectionné à la liste",
+		"Add Skill": "Ajouter une compétence",
+		"Add Skill Type": "Ajouter un type de compétence",
+		"Add state": "Ajouter un état",
+		"Add State": "Ajouter un état",
+		"Add switch to Watch": "Ajouter un interrupteur à la montre",
+		"Add this enemy to the current battle?": "Ajouter cet ennemi à la bataille en cours ?",
+		"Add to favorites": "Ajouter aux favoris",
+		"Add to Party": "Ajouter à l'équipe",
+		"Add variable to Watch": "Ajouter une variable à Watch",
+		"Adjust this actor's values, including equipment and bonuses.": "Ajustez les valeurs de cet acteur, y compris l'équipement et les bonus.",
+		"Advanced: run game commands": "Avancé\xA0: exécuter les commandes du jeu",
+		"Affected by state": "Affecté par l'état",
+		AGI: "AGI",
+		Agility: "Agilité",
+		"AI model": "Modèle d'IA",
+		Albanian: "albanais",
+		AlertSnackbar: "AlerteSnackbar",
+		All: "Tout",
+		"All actors": "Tous les acteurs",
+		"All actors are already in the party": "Tous les acteurs sont déjà de la partie",
+		"All Allies": "Tous les alliés",
+		"All Allies (alive or dead)": "Tous les alliés (vivants ou morts)",
+		"All Allies (Dead)": "Tous les alliés (morts)",
+		"All Allies or User": "Tous les alliés ou utilisateurs",
+		"All Cached": "Tout mis en cache",
+		"All Dead Allies": "Tous les alliés morts",
+		"All eight parameters are required": "Les huit paramètres sont requis",
+		"All Enemies": "Tous les ennemis",
+		"All item types": "Tous les types d'articles",
+		"All scenes": "Toutes les scènes",
+		"All text already translated! Applying to game...": "Tout le texte est déjà traduit ! Candidature au jeu...",
+		"All types": "Tous types",
+		"All Values": "Toutes les valeurs",
+		"alt a": "alt un",
+		"alt d": "alt d",
+		"alt m": "altm",
+		"alt n": "alt n",
+		"alt s": "alts",
+		"alt w": "alt w",
+		"alt z": "altz",
+		Always: "Toujours",
+		"Always Dash": "Toujours Dash",
+		Amber: "Ambre",
+		"Ambient (BGS)": "Ambiante (BGS)",
+		Amount: "Quantité",
+		Analyze: "Analyser",
+		Animation: "Animations",
+		"API key": "Clé API",
+		"API URL": "URL de l'API",
+		AppData: "Données d'application",
+		Appearance: "Apparence",
+		"Applied {applied} settings; skipped {skipped}; errors {errors}.": "Paramètres {applied} appliqués\xA0; ignoré {skipped}\xA0; erreurs {errors}.",
+		"Applied. Save the game to keep these changes.": "Appliqué. Enregistrez le jeu pour conserver ces modifications.",
+		Apply: "Appliquer",
+		"Apply changes, then save the game. Original game files are never changed.": "Appliquez les modifications, puis sauvegardez la partie. Les fichiers du jeu originaux ne sont jamais modifiés.",
+		Arabic: "arabe",
+		Arcane: "Arcane",
+		Armor: "Armure",
+		"Armor type": "Type d'armure",
+		"Armor Type": "Type d'armure",
+		"Armor type {id}": "Type d'armure {id}",
+		"Armor types": "Types d'armures",
+		Armors: "Armures",
+		ArrowLeft: "FlècheGauche",
+		ArrowRight: "FlècheDroite",
+		"At the end of a turn": "Au bout d'un tour",
+		ATK: "ATK",
+		Attack: "Attaque",
+		"Attack Element": "Élément d'attaque",
+		"Attack elements": "Éléments d'attaque",
+		"Attack skills": "Compétences d'attaque",
+		"Attack speed": "Vitesse d'attaque",
+		"Attack Speed": "Vitesse d'attaque",
+		"Attack State": "État d'attaque",
+		"Attack states": "États d'attaque",
+		"Attack Times": "Nombre d'attaques",
+		Attributes: "Attributs",
+		Audio: "Audio",
+		"Audio controls are unavailable": "Les commandes audio ne sont pas disponibles",
+		"Audio is unavailable": "Le son n'est pas disponible",
+		AudioManager: "Gestionnaire audio",
+		"Authored positions, hidden members and battle event pages are preserved. Normal rewards and defeat apply. Save first.": "Les positions créées, les membres cachés et les pages d'événements de bataille sont préservés. Les récompenses et les défaites normales s'appliquent. Enregistrez d'abord.",
+		Authorization: "Autorisation",
+		"Auto Battle": "Combat automatique",
+		"Automatic trigger ON (not required by explicit calls)": "Déclenchement automatique activé (non requis par les appels explicites)",
+		Autorun: "Exécution automatique",
+		Available: "Disponible",
+		Azerbaijani: "azerbaïdjanais",
+		Back: "Retour",
+		Base: "Socle",
+		"Base ": "Socle ",
+		"Base {base}, Extra {extra}, Acceleration {a}/{b}": "Base {base}, Extra {extra}, Accélération {a}/{b}",
+		"Base Drops": "Butin de base",
+		"Base parameters": "Paramètres de base",
+		"Base Rewards": "Récompenses de base",
+		Basque: "basque",
+		"Batch failed, splitting in half:": "Le lot a échoué, divisé en deux\xA0:",
+		"Batch requests": "Demandes par lots",
+		"Batch timeout: splitting in half": "Délai d'expiration du lot\xA0: division en deux",
+		"Batch too large (431/414): splitting in half": "Lot trop important (431/414)\xA0: fractionné en deux",
+		Battle: "Combat",
+		"battle encounter": "rencontre de bataille",
+		"Battle event": "Événement de bataille",
+		"battle event pages": "pages d'événements de bataille",
+		"Battle events": "Événements de bataille",
+		"Battle Only": "Combat uniquement",
+		"battle options": "options de combat",
+		"Battle page": "Page de bataille",
+		"Battle Processing": "Traitement de combat",
+		"Battle Processing (Random Encounter)": "Traitement de combat (rencontre aléatoire)",
+		"Battle scenes": "Scènes de bataille",
+		"Battle setup is not supported by this engine.": "La configuration de combat n'est pas prise en charge par ce moteur.",
+		BattleManager: "Gestionnaire de bataille",
+		Battler: "Combattant",
+		Bengali: "bengali",
+		BGM: "BGM",
+		"bgm bgs me se music sound": "bgm bgs me se musique son",
+		BGS: "BGS",
+		Biography: "Biographie",
+		Blue: "Bleu",
+		Body: "Corps",
+		Boss: "Boss",
+		"Boss Area": "Zone de boss",
+		"Break Loop": "Couper la boucle",
+		"Browse nearby events": "Parcourir les événements à proximité",
+		Browser: "Navigateur",
+		"Browser localStorage": "Navigateur localStorage",
+		"Browser memory only": "Mémoire du navigateur uniquement",
+		Buff: "Chamois",
+		Bulgarian: "Bulgare",
+		"Cache Entries:": "Entrées du cache\xA0:",
+		"Cache Entries: ": "Entrées du cache\xA0: ",
+		cached: "mis en cache",
+		"Cached strings load instantly and skip API calls.": "Les chaînes mises en cache se chargent instantanément et ignorent les appels d'API.",
+		Caches: "Caches",
+		"Call Common Event": "Appeler un événement commun",
+		"Can't initialize shortcut settings file. Use internal data instead.\\n(You can use cheat plugin anyway)": "Impossible d'initialiser le fichier de paramètres de raccourci. Utilisez plutôt les données internes.\\n(Vous pouvez quand même utiliser le plugin de triche)",
+		"Can't parse shortcut settings. Cheat plugin will not work properly": "Impossible d'analyser les paramètres de raccourci. Le plugin de triche ne fonctionnera pas correctement",
+		"Can't parse shortcut settings. Use default settings instead.\\n(You can use cheat plugin anyway)": "Impossible d'analyser les paramètres de raccourci. Utilisez plutôt les paramètres par défaut.\\n(Vous pouvez quand même utiliser le plugin de triche)",
+		Cancel: "Annuler",
+		"Cancel Surprise": "Annuler la surprise",
+		"Cannot remove the last party member.": "Impossible de supprimer le dernier membre du groupe.",
+		"Canvas 2D unavailable": "Toile 2D indisponible",
+		"Card reference ·": "Référence de la carte ·",
+		Catalan: "catalan",
+		Center: "Centre",
+		Certain: "Certain",
+		"Certain Hit": "Toucher garanti",
+		"Certain HP": "Certains HP",
+		"Certain MP": "Certains députés",
+		"Change Actor Images": "Changer les images d'acteur",
+		"Change Armors": "Changer d'armure",
+		"Change Battle Back": "Changer le fond de combat",
+		"Change Battle BGM": "Changer la musique de combat",
+		"Change Class": "Changer de classe",
+		"Change Defeat ME": "Changer Vaincre MOI",
+		"Change Encounter": "Rencontre de changement",
+		"Change Enemy HP": "Changer les HP de l'ennemi",
+		"Change Enemy MP": "Changer les députés ennemis",
+		"Change Enemy State": "Changer l'état de l'ennemi",
+		"Change Enemy TP": "Changer le TP ennemi",
+		"Change Equipment": "Changer d'équipement",
+		"Change EXP": "Changer d'EXP",
+		"Change Formation Access": "Modifier l'accès à la formation",
+		"Change Gold": "Changer l'or",
+		"Change HP": "Changer de PV",
+		"Change Items": "Modifier les éléments",
+		"Change Level": "Changer de niveau",
+		"Change Map Name Display": "Modifier l'affichage du nom de la carte",
+		"Change Menu Access": "Modifier l'accès au menu",
+		"Change MP": "Changer de député",
+		"Change Name": "Changer le nom",
+		"Change Nickname": "Changer de pseudo",
+		"Change Parallax": "Changer la parallaxe",
+		"Change Parameter": "Modifier le paramètre",
+		"Change Party Member": "Changer de membre du groupe",
+		"Change Player Followers": "Changer les abonnés des joueurs",
+		"Change Profile": "Changer de profil",
+		"Change Save Access": "Modifier l'accès à l'enregistrement",
+		"Change Skill": "Changer de compétence",
+		"Change switch": "Changer de interrupteur",
+		"Change switch ": "Changer de interrupteur ",
+		"Change Tileset": "Changer l'ensemble de tuiles",
+		"Change TP": "Changer de TP",
+		"Change Transparency": "Changer la transparence",
+		"Change Vehicle BGM": "Changer la musique de fond du véhicule",
+		"Change Vehicle Image": "Changer l'image du véhicule",
+		"Change Victory ME": "Changer la victoire ME",
+		"Change Weapons": "Changer d'arme",
+		"Change Window Color": "Changer la couleur de la fenêtre",
+		"Changes apply immediately. Save the game to keep them.": "Les modifications s'appliquent immédiatement. Enregistrez le jeu pour les conserver.",
+		"Changes apply to future level-ups, not skills already learned.": "Les changements s'appliquent aux futurs niveaux, et non aux compétences déjà acquises.",
+		"Changes apply to the running game immediately": "Les modifications s'appliquent immédiatement au jeu en cours",
+		Character: "Caractère",
+		"Character Class": "Classe de personnage",
+		"Character sheet · Actor #": "Fiche de personnage · Acteur #",
+		Cheat: "Cheat",
+		"Cheat engine": "Cheat engine",
+		"Cheat Engine": "Cheat engine",
+		"Cheat panels": "Panneaux de triche",
+		"Cheat temporary encounter": "Tricher une rencontre temporaire",
+		"Cheat Version File:": "Fichier de version de triche\xA0:",
+		"Cheat Version File: ": "Fichier de version de triche\xA0: ",
+		"Cheat Window Initialized & Linked to Game Context": "Fenêtre de triche initialisée et liée au contexte du jeu",
+		"cheat/": "tricher/",
+		CheatModal: "TricheModal",
+		"Checking provider": "Fournisseur de vérification",
+		Checkpoint: "Point de contrôle",
+		"Checks OFF": "Chèques OFF",
+		"Checks ON": "Chèques activés",
+		"Chinese (Simplified)": "Chinois (simplifié)",
+		"Chinese (Traditional)": "Chinois (traditionnel)",
+		"Choose a map": "Choisissez une carte",
+		"Choose a point": "Choisissez un point",
+		"Choose a point inside the map.": "Choisissez un point à l'intérieur de la carte.",
+		"Choose an event to understand it": "Choisissez un événement pour le comprendre",
+		"Choose at least one content type in Content.": "Choisissez au moins un type de contenu dans Contenu.",
+		"Choose between 1 and 32 enemies.": "Choisissez entre 1 et 32 ​​ennemis.",
+		"Choose the language used by the cheat UI. This does not change the game translation output.": "Choisissez la langue utilisée par l'interface utilisateur de triche. Cela ne change pas la sortie de traduction du jeu.",
+		"Choose whole-number X/Y coordinates inside this map.": "Choisissez des coordonnées X/Y en nombre entier à l'intérieur de cette carte.",
+		"Chosen response": "Réponse choisie",
+		"Chromium:": "Chrome\xA0:",
+		"Chromium: ": "Chrome\xA0: ",
+		"Chunk size": "Taille du morceau",
+		"Chunk size must be greater than 0": "La taille du fragment doit être supérieure à 0",
+		"Chunk Size:": "Taille du morceau\xA0:",
+		"Chunk Size: ": "Taille du morceau\xA0: ",
+		Class: "Classe",
+		"Class ": "Classe ",
+		"Class Description": "Description de la classe",
+		Classes: "Classes",
+		Clear: "Effacer",
+		"Clear ": "Effacer ",
+		"Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.": "Supprimez un fondu, une tonalité, un flash, un tremblement ou un effet météo sans attendre la fin de l'événement.",
+		"Clear all": "Tout effacer",
+		"Clear All": "Tout effacer",
+		"Clear all cached translations? This cannot be undone.": "Effacer toutes les traductions mises en cache\xA0? Cela ne peut pas être annulé.",
+		"Clear Buff": "Effacer le buff",
+		"Clear captured dialogue? The game's message is not affected.": "Effacer les dialogues capturés\xA0? Le message du jeu n'est pas affecté.",
+		"Clear Debuff": "Effacer le débuff",
+		"Clear effects": "Effacer les effets",
+		"Clear every screen effect": "Effacez tous les effets d'écran",
+		"Clear fade": "Fondu clair",
+		"Clear flash": "Effacer le flash",
+		"Clear log": "Effacer le journal",
+		"Clear map selection": "Effacer la sélection de carte",
+		"Clear Screen Effects": "Effacer les effets d'écran",
+		"Clear shake": "Secouer clairement",
+		"Clear States": "Effacer les états",
+		"Clear states all enemies": "Effacer tous les ennemis",
+		"Clear states all party members": "Effacer indique tous les membres du équipe",
+		"Clear tone": "Ton clair",
+		"Clear weather": "Temps clair",
+		"Click another tile to create a new point. Your saved place stays unchanged.": "Cliquez sur une autre tuile pour créer un nouveau point. Votre place enregistrée reste inchangée.",
+		"click movement": "mouvement de clic",
+		"Click to choose · Drag to pan · Scroll to zoom": "Cliquez pour choisir · Faites glisser pour faire un panoramique · Faites défiler pour zoomer",
+		"Click to teleport": "Cliquez pour vous téléporter",
+		Close: "Fermer",
+		"Close character sheet": "Fermer la feuille de personnage",
+		"Close enemy profile": "Fermer le profil de l'ennemi",
+		"Close feature finder": "Fermer l'outil de recherche de fonctionnalités",
+		"Close map settings": "Fermer les paramètres de la carte",
+		"Close switch review": "Fermer l'examen du interrupteur",
+		"Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.": "Fermez la superposition de triche, déplacez la mini-carte, puis appuyez sur Échap sur sa poignée pour terminer. Le mode normal est le clic.",
+		"Closest first · Select to inspect": "Le plus proche en premier · Sélectionnez pour inspecter",
+		Collapse: "Réduire",
+		"Collapse Type": "Type d'effondrement",
+		"Collapse type {id}": "Type de réduction {id}",
+		"Color theme": "Thème de couleurs",
+		"Combines several strings per request, so large databases need far fewer calls.": "Combine plusieurs chaînes par requête, de sorte que les grandes bases de données nécessitent beaucoup moins d'appels.",
+		Commands: "Commandes",
+		"commands and branches": "commandes et branches",
+		Comment: "Commentaire",
+		"Comment (cont.)": "Commentaire (suite)",
+		Common: "Commun",
+		"Common event": "Événement commun",
+		"Common Event": "Événement commun",
+		"Common event #": "Événement commun #",
+		"Common events": "Événements communs",
+		"Common Events": "Événements courants",
+		"Complete - Applying to game...": "Terminé\xA0–\xA0Candidature au jeu...",
+		"Complete encounters, not detached parts.": "Des rencontres complètes, pas des parties détachées.",
+		"Composite face exceeds preview size limit.": "Le visage composite dépasse la limite de taille d’aperçu.",
+		"composite:": "composite\xA0:",
+		Condition: "État",
+		"Conditional Branch": "Branche conditionnelle",
+		ConfigManager: "Gestionnaire de configuration",
+		Confirm: "Confirmer",
+		"Confirm global switch change": "Confirmer le changement de interrupteur global",
+		"Confirm recruitment": "Confirmer le recrutement",
+		Connection: "Connexion",
+		"Connection error: {message}": "Erreur de connexion\xA0: {message}",
+		Consumable: "Consommable",
+		"content types selected. Cached strings are reused automatically.": "types de contenu sélectionnés. Les chaînes mises en cache sont réutilisées automatiquement.",
+		"Content-Type": "Type de contenu",
+		Continue: "Continuer",
+		"Control Self Switch": "Contrôle automatique",
+		"Control Switches": "Interrupteurs de commande",
+		"Control Timer": "Minuterie de contrôle",
+		"Control Variables": "Variables de contrôle",
+		Controlled: "Contrôlé",
+		Copy: "Copier",
+		"Copy Diagnostics": "Copier les diagnostics",
+		"Copy Summary": "Copier le résumé",
+		"Costs & performance": "Coûts et performances",
+		"Costs & targeting": "Coûts et ciblage",
+		"Could not load local AlertHelper, trying to use opener's": "Impossible de charger AlertHelper local, tentative d'utilisation de l'ouvreur",
+		"Could not read map preview.": "Impossible de lire l'aperçu de la carte.",
+		"Could not read settings profile": "Impossible de lire le profil des paramètres",
+		Counter: "Compteur",
+		"Counter Attack": "Contre-attaque",
+		Critical: "Critique",
+		"Critical Evasion": "Esquive critique",
+		"Critical Hits": "Coups critiques",
+		"ctrl [": "ctrl [",
+		"ctrl ]": "Ctrl]",
+		"ctrl c": "ctrlc",
+		"ctrl d": "ctrld",
+		"ctrl e": "ctrl e",
+		"ctrl h": "ctrl h",
+		"ctrl m": "CtrlM",
+		"ctrl p": "ctrlp",
+		"ctrl q": "ctrlq",
+		"ctrl s": "ctrls",
+		"ctrl t": "ctrlt",
+		"ctrl v": "ctrlv",
+		"Cure ": "Guérir ",
+		"Curr Hp": "Courant HP",
+		"Curr Mp": "Courant Mp",
+		Current: "Actuel",
+		"Current map and common events scanned. Other maps have not been scanned.": "Carte actuelle et événements courants numérisés. Les autres cartes n'ont pas été numérisées.",
+		"Current:": "Actuel\xA0:",
+		Custom: "Personnalisé",
+		"Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.": "Les plugins de combat personnalisés peuvent restreindre ces actions. Les définitions d'ennemis existantes utilisent vos modifications appliquées.",
+		"Custom endpoint": "Point de terminaison personnalisé",
+		"Custom option has no safe setter": "L'option personnalisée n'a pas de paramètre sécurisé",
+		"Custom server": "Serveur personnalisé",
+		Czech: "tchèque",
+		Damage: "Dégâts",
+		"Damage ": "Dommages ",
+		"damage element": "élément de dommage",
+		"Damage Formula (RPG Maker JavaScript)": "Formule de dégâts (RPG Maker JavaScript)",
+		"damage formula must be text and critical must be boolean.": "la formule de dommage doit être du texte et la critique doit être booléenne.",
+		"damage type": "type de dommage",
+		"Damage Type": "Type de dommage",
+		"damage variance": "variation des dommages",
+		"Danger Zone": "Zone dangereuse",
+		Danish: "Danois",
+		"Data tools": "Outils de données",
+		"Database entry not available": "Entrée de base de données non disponible",
+		"Database is unavailable": "La base de données n'est pas disponible",
+		"Database only": "Base de données uniquement",
+		"Database record is no longer available.": "L'enregistrement de la base de données n'est plus disponible.",
+		"Database records and full game text are translated in the same pass. Everything is selected by default.": "Les enregistrements de la base de données et le texte complet du jeu sont traduits en une seule fois. Tout est sélectionné par défaut.",
+		"dataId (": "identifiant de données (",
+		DataManager: "Gestionnaire de données",
+		Debuff: "Débuff",
+		"Debuff Rate": "Taux d'affaiblissement",
+		"Debuff rates": "Taux de débuff",
+		"Debug Menu": "Menu de débogage",
+		"Debug Menu not available in this game": "Menu de débogage non disponible dans ce jeu",
+		"Decrease game speed": "Diminuer la vitesse de jeu",
+		"Decrease move speed": "Diminuer la vitesse de déplacement",
+		DEF: "DEF",
+		Default: "Par défaut",
+		"Default (16 px)": "Par défaut (16 px)",
+		Defeat: "Défaite",
+		Defense: "Défense",
+		"deg)": "degrés)",
+		Delete: "Supprimer",
+		"Delete saved place": "Supprimer le lieu enregistré",
+		"Delete saved place?": "Supprimer le lieu enregistré\xA0?",
+		"Dependency CSS cannot import external files": "Dépendance CSS ne peut pas importer de fichiers externes",
+		"Dependency download failed: HTTP ": "Échec du téléchargement de la dépendance\xA0: HTTP ",
+		"Dependency download interrupted": "Téléchargement de la dépendance interrompu",
+		"Dependency download timed out": "Le téléchargement de la dépendance a expiré",
+		"Dependency exceeds declared size": "La dépendance dépasse la taille déclarée",
+		"Dependency integrity check failed: ": "La vérification de l'intégrité des dépendances a échoué\xA0: ",
+		"Dependency manifest identity mismatch": "Inadéquation de l'identité du manifeste de dépendance",
+		"Dependency preparation timed out": "La préparation des dépendances a expiré",
+		Desc: "Description",
+		Description: "Description",
+		"Destination · Map #": "Destination · Numéro de carte",
+		"Destination map preview": "Aperçu de la carte des destinations",
+		"Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.": "Carte des destinations. Cliquez sur une vignette pour la sélectionner. Faites glisser pour effectuer un panoramique, faites défiler pour zoomer\xA0; les flèches ajustent la destination.",
+		"Destination preview": "Aperçu de la destination",
+		"Destination preview.": "Aperçu de la destination.",
+		Details: "Détails",
+		Deutsch: "Deutsch",
+		Developer: "Développeur",
+		Diagnostics: "Diagnostic",
+		"Diagnostics already initialized": "Diagnostics déjà initialisés",
+		"Diagnostics initialized (": "Diagnostic initialisé (",
+		"Dialogue portrait": "Portrait dialogué",
+		Dialogues: "Dialogues",
+		"Disable Random Encounter": "Désactiver les rencontres aléatoires",
+		"Disable Random Encounter: Disabled": "Désactiver les rencontres aléatoires\xA0: désactivé",
+		"Disable Random Encounter: Enabled": "Désactiver les rencontres aléatoires\xA0: activé",
+		"Disable Random Encounters": "Désactiver les rencontres aléatoires",
+		Disabled: "Désactivé",
+		"Disabled by the game": "Désactivé par le jeu",
+		"Discard Draft": "Abandonner le brouillon",
+		"Discard the current draft and reload?": "Supprimer le brouillon actuel et recharger\xA0?",
+		"Discard the current draft and select another record?": "Discard the current draft and select another record?",
+		"Dist.": "Dist.",
+		"Does not count. ": "Cela ne compte pas. ",
+		Done: "Terminé",
+		"Double Attack": "Attaque double",
+		Down: "Vers le bas",
+		"Downloading dependency: ": "Dépendance de téléchargement\xA0: ",
+		"Drag to move. Arrow keys move, Escape finishes.": "Faites glisser pour vous déplacer. Les touches fléchées se déplacent, Escape se termine.",
+		"Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.": "Faites glisser pour faire un panoramique · Faites défiler pour zoomer · F pour suivre · 0 pour ajuster. Cliquez pour inspecter\xA0; utilisez la téléportation pour vous déplacer.",
+		"Drag to resize; use arrow keys for small adjustments": "Faites glisser pour redimensionner\xA0; utilisez les touches fléchées pour de petits ajustements",
+		"Drop Item Double": "Butin doublé",
+		drops: "butin",
+		"Drops ·": "Butin ·",
+		"Dual Wield": "Double maniement",
+		"Duration ": "Durée ",
+		"Duration {min}..{max} turns": "Durée {min}..{max} tours",
+		Dutch: "Néerlandais",
+		EACCES: "EACCES",
+		"Each authored troop is listed once. Its artwork combines all members at their battle positions, including separate torso, head and limb records.": "Chaque troupe créée est répertoriée une fois. Ses illustrations combinent tous les membres à leurs positions de combat, y compris des enregistrements séparés du torse, de la tête et des membres.",
+		ECONNABORTED: "ECONNABORTED",
+		Edit: "Modifier",
+		"Edit data is too deeply nested": "Les données de modification sont trop profondément imbriquées",
+		"Edit enemy": "Modifier l'ennemi",
+		"Edit first enemy": "Modifier le premier ennemi",
+		"Edit is too large": "La modification est trop volumineuse",
+		"Edit name": "Modifier le nom",
+		"Edit values at level": "Modifier les valeurs au niveau",
+		"Edits change the live game values.": "Les modifications modifient les valeurs du jeu en direct.",
+		"Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin": "Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin",
+		EEXIST: "EEXIST",
+		Effect: "Effet",
+		"Effect {code}": "Effet {code}",
+		Effects: "Effets",
+		Element: "Élément",
+		"Element ": "Élément ",
+		"Element {id}": "Élément {id}",
+		"Element not found": "Élément introuvable",
+		"Element Rate": "Taux d'élément",
+		"Element rates": "Tarifs des éléments",
+		Else: "Sinon",
+		Empty: "Vide",
+		"Empty image.": "Image vide.",
+		"Enable Mouse Controls": "Activer les contrôles de la souris",
+		"Enable pan and selection; off lets clicks reach the game": "Activer le panoramique et la sélection\xA0; désactivé, permet aux clics d'accéder au jeu",
+		Enabled: "Activé",
+		"Enabled:": "Activé\xA0:",
+		"Enabled: ": "Activé\xA0: ",
+		Encounter: "Rencontre",
+		"Encounter Half": "Moitié des rencontres",
+		"Encounter None": "Aucune rencontre",
+		"Encrypted image unavailable.": "Image cryptée indisponible.",
+		End: "Fin",
+		"End Branch": "Fin de branche",
+		"End Choices": "Fin des choix",
+		"End Loop": "Fin de la boucle",
+		"Endpoint:": "Point final\xA0:",
+		"Endpoint: ": "Point final\xA0: ",
+		Enemies: "Ennemis",
+		"Enemies in this troop": "Ennemis dans cette troupe",
+		Enemy: "Ennemi",
+		"Enemy #": "Ennemi #",
+		"Enemy Appear": "L'ennemi apparaît",
+		"Enemy artwork": "Illustration de l'ennemi",
+		"enemy damage kill": "dégâts ennemis tuer",
+		"Enemy Details": "Détails de l'ennemi",
+		"Enemy profile · Enemy #": "Profil de l'ennemi · Numéro de l'ennemi",
+		"Enemy records": "Fiches d'ennemis",
+		"Enemy Recover All": "L'ennemi récupère tout",
+		"Enemy slot ": "Emplacement ennemi ",
+		"Enemy Transform": "Transformation de l'ennemi",
+		"Enemy view": "Vue des ennemis",
+		"Engine availability check failed: ": "Échec de la vérification de la disponibilité du moteur\xA0: ",
+		"Engine:": "Moteur\xA0:",
+		"Engine: ": "Moteur\xA0: ",
+		English: "Anglais",
+		ENOENT: "ENOENT",
+		Enter: "Entrez",
+		"Enter a finite number": "Entrez un nombre fini",
+		"Enter flips · Esc closes": "Entrez les flips · Esc se ferme",
+		"Entry Count:": "Nombre d'entrées\xA0:",
+		"Entry Count: ": "Nombre d'entrées\xA0: ",
+		EPERM: "EPERM",
+		Epic: "Épique",
+		Equip: "Équiper",
+		"Equip ": "Équiper ",
+		"Equip Armor Type": "Type d'armure d'équipement",
+		"Equip Slot": "Emplacement d'équipement",
+		"Equip Weapon Type": "Type d'arme d'équipement",
+		EquipCommand: "EquipCommand",
+		Equipment: "Équipement",
+		"Erase ": "Effacer ",
+		"Erase all pictures": "Effacer toutes les photos",
+		"Erase Event": "Effacer l'événement",
+		"Erase Picture": "Effacer l'image",
+		"Erase Pictures": "Effacer les photos",
+		"Erase this picture": "Effacer cette photo",
+		"Error: Game window not found. Please open the cheat from within the game.": "Erreur\xA0:\xA0Fenêtre de jeu introuvable. Veuillez ouvrir le cheat depuis le jeu.",
+		Esc: "Échap",
+		Escape: "S'échapper",
+		Español: "espagnol",
+		Esperanto: "Espéranto",
+		Estonian: "estonien",
+		Evasion: "Esquive",
+		Event: "Événement",
+		"Event ": "Événement ",
+		"Event #": "Événement #",
+		"Event Analyzer": "Analyseur d'événements",
+		"Event detail view": "Vue détaillée de l'événement",
+		"Event explorer": "Explorateur d'événements",
+		"Event names / IDs": "Noms/identifiants d'événements",
+		"Event page": "Page de l'événement",
+		"Event source": "Source de l'événement",
+		"Event starting is unavailable.": "Le démarrage de l'événement n'est pas disponible.",
+		"Event type": "Type d'événement",
+		"Event: ": "Événement\xA0: ",
+		EventContext: "Contexte d'événement",
+		Everyone: "Tout le monde",
+		"Evidence ·": "Preuve ·",
+		"Ex-param {id}": "Ex-paramètre {id}",
+		"Ex-parameters": "Ex-paramètres",
+		"Exclude from Backup": "Exclure de la sauvegarde",
+		"Executable:": "Exécutable\xA0:",
+		"Executable: ": "Exécutable\xA0: ",
+		"Existing Troop": "Troupe existante",
+		"Exit Event Processing": "Quitter le traitement des événements",
+		EXP: "EXP",
+		"EXP ": "EXP ",
+		"EXP Base": "Base d'EXP",
+		"EXP curve": "Courbe EXP",
+		"EXP Curve": "Courbe d'EXP",
+		"EXP Extra": "EXP supplémentaire",
+		"EXP Rate": "Taux d'EXP",
+		"EXP Reward": "Récompense d'EXP",
+		Expand: "Développer",
+		"Expected a boolean option": "Attendu une option booléenne",
+		"Expected a finite numeric option": "Attendu une option numérique finie",
+		"Experience Rate": "Taux d'expérience",
+		"Experience to next level": "Expérience au niveau supérieur",
+		"Explore nearby events": "Explorez les événements à proximité",
+		Export: "Exporter",
+		"Export as text": "Exporter sous forme de texte",
+		"Export File": "Exporter le fichier",
+		"Export log": "Journal d'exportation",
+		Extra: "Supplémentaire",
+		"Extra action ": "Action supplémentaire ",
+		"Extra Action Chance": "Chance d'action supplémentaire",
+		"Extra actions": "Actions supplémentaires",
+		"Extra attacks": "Attaques supplémentaires",
+		"Extra Parameter": "Paramètre supplémentaire",
+		"eztrans-server (JP → KR)": "serveur eztrans (JP → KR)",
+		"ezTransWeb (JP → KR)": "ezTransWeb (JP → KR)",
+		"Face a character or object in the game, or look through nearby events.": "Affrontez un personnage ou un objet dans le jeu, ou parcourez les événements à proximité.",
+		"Face an object in the game, choose a nearby event, or browse another map.": "Affrontez un objet dans le jeu, choisissez un événement à proximité ou parcourez une autre carte.",
+		Facing: "Parement",
+		"Facing Event": "Face à l'événement",
+		Fade: "Fondu",
+		"fade tone flash shake weather": "fondu ton flash secouer météo",
+		"Faded artwork marks": "Marques d'œuvres d'art décolorées",
+		"Fadein Screen": "Écran de fondu",
+		"Fadeout BGM": "Fondu de fond de musique",
+		"Fadeout BGS": "BGS en fondu",
+		"Fadeout Screen": "Écran de fondu",
+		"Failed to export translation bank": "Échec de l'exportation de la banque de traduction",
+		"Failed to import translation data:": "Échec de l'importation des données de traduction\xA0:",
+		"Failed to load translation cache:": "Échec du chargement du cache de traduction\xA0:",
+		"Failed to load Vue components": "Échec du chargement des composants Vue",
+		"Failed to open console:": "Échec de l'ouverture de la console\xA0:",
+		"Failed to open console. Note: This only works in NW.js (PC vers).": "Échec de l'ouverture de la console. Remarque\xA0: Cela ne fonctionne que dans NW.js (version PC).",
+		"Failed to open Debug Menu:": "Échec de l'ouverture du menu de débogage\xA0:",
+		"Failed to save translation cache:": "Échec de la sauvegarde du cache de traduction\xA0:",
+		"Failed: End point returned original text or empty. Check F8 console.": "Échec\xA0: le point final a renvoyé le texte original ou vide. Vérifiez la console F8.",
+		"Fanfares (ME)": "Fanfares (ME)",
+		"Farm Spot": "Endroit à la ferme",
+		"fast forward ctrl hold x2": "avance rapide ctrl maintenir x2",
+		"fast forward slow": "avance rapide lente",
+		"Favorite (keep at top)": "Favoris (garder en haut)",
+		FeatureFinder: "Recherche de fonctionnalités",
+		"Field cannot be edited: ": "Le champ ne peut pas être modifié\xA0: ",
+		"Fight Roster": "Combattre la troupe",
+		"Fight Troop": "Combattre la troupe",
+		"Fill HP/MP to max": "Remplissez HP/MP au maximum",
+		"Fill TP": "Remplir TP",
+		"Fill TP all enemies": "Remplir les TP de tous les ennemis",
+		"Fill TP all party members": "Remplissez TP tous les membres du groupe",
+		Find: "Trouver",
+		"Find a feature": "Rechercher une fonctionnalité",
+		"Find a map": "Trouver une carte",
+		"Find a saved place": "Trouver un lieu enregistré",
+		"Find an event": "Trouver un événement",
+		"Find map event": "Rechercher un événement sur la carte",
+		"Find NPC, enemy, item or event": "Trouver un PNJ, un ennemi, un objet ou un événement",
+		"Find on map": "Trouver sur la carte",
+		Finnish: "Finnois",
+		"First / minimum": "Premier / minimum",
+		"First member. ": "Premier membre. ",
+		"Fit preview map": "Ajuster la carte d'aperçu",
+		"Fit whole map": "Ajuster toute la carte",
+		"Fit whole map (0)": "Ajuster toute la carte (0)",
+		Flash: "Flash",
+		"Flash Screen": "Écran Flash",
+		"Flat amount / second value": "Montant forfaitaire / seconde valeur",
+		"Floating Minimap": "Mini-carte flottante",
+		"Floating minimap settings": "Paramètres de la mini-carte flottante",
+		"Floor Damage": "Dommages au sol",
+		"Floor Damage Rate": "Taux de dégâts de sol",
+		"Focus destination": "Destination ciblée",
+		"Focus selected point": "Mettre au point le point sélectionné",
+		"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.": "Suivez les centres sur la flèche directionnelle du joueur. Correspond parfaitement à la carte. Utilisez le bouton curseur de la mini-carte pour effectuer un panoramique et une inspection\xA0; le mode normal permet aux clics d'atteindre le jeu. Basculez à tout moment avec Alt+N.",
+		"Follow player": "Suivre le joueur",
+		"Follow player (F)": "Suivre le joueur (F)",
+		"For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Par exemple qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash ou deepseek-chat.",
+		"Force Action": "Action forcée",
+		"Force defeat from battle": "Forcer la défaite au combat",
+		"Force escape from battle": "Forcer l'évasion de la bataille",
+		"Force save": "Forcer la sauvegarde",
+		"Force Save: Disabled": "Forcer l'enregistrement\xA0: désactivé",
+		"Force Save: Enabled": "Forcer l'enregistrement\xA0: activé",
+		"Force victory from battle": "Forcer la victoire au combat",
+		"Forced abort battle": "Bataille d'abandon forcé",
+		"Forced defeat from battle...": "Défaite forcée du combat...",
+		"Forced escape from battle": "Évasion forcée de la bataille",
+		"Forced victory from battle!": "Victoire forcée du combat\xA0!",
+		Forget: "Oublier",
+		"Forget ": "Oublier ",
+		Formula: "Formule",
+		"Formula: ": "Formule\xA0: ",
+		"Formula: {formula}": "Formule\xA0: {formula}",
+		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Les formules sont du code. Ils ne sont pas exécutés en aperçu ; un code invalide peut échouer pendant la bataille.",
+		"Four EXP parameters are required": "Quatre paramètres EXP sont requis",
+		Français: "Français",
+		French: "Français",
+		"Full game text scans every map and common event. The first run can take longer.": "Le texte complet du jeu analyse chaque carte et événement commun. La première course peut prendre plus de temps.",
+		"Gain TP": "Gagner des TP",
+		Galician: "Galicien",
+		Game: "Jeu",
+		"Game artwork": "Illustration du jeu",
+		"Game data:": "Données du jeu\xA0:",
+		"Game feature runtime is not ready. Reload this panel after the game starts.": "Le runtime des fonctionnalités du jeu n’est pas prêt. Rechargez ce panneau après le démarrage du jeu.",
+		"Game font": "Police du jeu",
+		"Game font (default)": "Police du jeu (par défaut)",
+		"Game Options": "Options du jeu",
+		"Game Over": "Jeu terminé",
+		"Game scripts did not finish loading": "Les scripts du jeu n'ont pas fini de se charger",
+		"Game speed": "Vitesse de jeu",
+		"Game Speed": "Vitesse de jeu",
+		"Game text reverted to original!": "Le texte du jeu est revenu à l'original\xA0!",
+		"Game Tilemap drawing methods unavailable": "Méthodes de dessin de Tilemap de jeu indisponibles",
+		"Game Timer": "Minuterie de jeu",
+		"Game timer is unavailable": "Le chronomètre de jeu n'est pas disponible",
+		"Game unavailable": "Jeu indisponible",
+		Game_Actor: "Jeu_Acteur",
+		Game_Enemy: "Jeu_Ennemi",
+		Game_Message: "Jeu_Message",
+		Game_Party: "Jeu_Partie",
+		Game_Switches: "Jeu_Switches",
+		Game_Timer: "Game_Timer",
+		Game_Variables: "Jeu_Variables",
+		"Game-realm encounter creation is unavailable.": "La création de rencontres dans le royaume du jeu n'est pas disponible.",
+		"Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.": "Les commandes spécifiques au jeu apparaissent en premier lorsqu'elles peuvent être découvertes en toute sécurité. Seules les options modifiées ici sont ajoutées à votre sauvegarde portable.",
+		GameAsset: "Actif de jeu",
+		GameEnd: "Fin du jeu",
+		GameFont: "Police de jeu",
+		Gameplay: "Jouabilité",
+		"Gather Followers": "Rassemblez des abonnés",
+		General: "Général",
+		German: "Allemand",
+		GET: "GET",
+		"Get Location Info": "Obtenir des informations de localisation",
+		"Get on/off Vehicle": "Monter/descendre du véhicule",
+		"Global Script Error: ": "Erreur de script globale\xA0: ",
+		"Go to title": "Aller au titre",
+		"God Mode": "Mode Dieu",
+		Gold: "Or",
+		"Gold ": "Or ",
+		"Gold {gold}": "Or {gold}",
+		"Gold Double": "Or doublé",
+		"Gold Reward": "Récompense en or",
+		"Gold unavailable": "Or indisponible",
+		"Good chunk size for reliable translation": "Bonne taille de bloc pour une traduction fiable",
+		Graphics: "Graphiques",
+		Greek: "grec",
+		Green: "Vert",
+		Grid: "Grille",
+		"Grow Parameter": "Paramètre de croissance",
+		"Growth · Lv1 → Lv99": "Croissance · Lv1 → Lv99",
+		Guard: "Garde",
+		"Guard Rate": "Taux de garde",
+		"has armor": "a une armure",
+		"has skill": "a des compétences",
+		"has state": "a un état",
+		"has weapon": "a une arme",
+		Head: "Tête",
+		Hebrew: "Hébreu",
+		"Height (px)": "Hauteur (px)",
+		"Hidden from encyclopedia. ": "Caché de l'encyclopédie. ",
+		"Hidden Item A": "Objet masqué A",
+		"Hidden Item B": "Objet masqué B",
+		"Hidden items A": "Éléments masqués A",
+		"Hidden items B": "Objets masqués B",
+		Hide: "Masquer",
+		"Hide Description Field": "Masquer le champ de description",
+		"Hide Nameless Items": "Masquer les éléments sans nom",
+		"Hide Nameless Switches": "Masquer les interrupteurs sans nom",
+		"Hide Nameless Variables": "Masquer les variables sans nom",
+		"Hide other event conditions": "Masquer les autres conditions de l'événement",
+		"Hide sidebar": "Masquer la barre latérale",
+		Hindi: "hindi",
+		Hit: "Toucher",
+		"Hit points": "Points de vie",
+		"Hit Type": "Type de coup",
+		"Hold Ctrl Speed Boost": "Maintenez Ctrl Boost de vitesse",
+		"Hold left Ctrl for x2 speed": "Maintenez Ctrl gauche pour une vitesse x2",
+		HP: "HP",
+		"HP ": "HP ",
+		"HP / ": "HP / ",
+		"HP / MP / Battle": "HP / MP / Bataille",
+		"HP Damage": "Dégâts de HP",
+		"HP Drain": "Vidange HP",
+		"HP ratio (min / max)": "Rapport HP (min/max)",
+		"HP Recovery": "Récupération HP",
+		"HP Regen": "Régénération HP",
+		"HP/MP/Battle": "HP/MP/Bataille",
+		"hue-rotate(": "rotation de teinte (",
+		Hungarian: "Hongrois",
+		IconSet: "Jeu d'icônes",
+		"Identity & progression": "Identité & progression",
+		"Identity and vitals": "Identité et signes vitaux",
+		"Image decode failed.": "Le décodage de l'image a échoué.",
+		"Image timed out": "L'image a expiré",
+		"Image timed out.": "L'image a expiré.",
+		"Image unavailable": "Image indisponible",
+		"image/png": "image/png",
+		ImageManager: "Gestionnaire d'images",
+		"img/": "img/",
+		"in party": "en équipe",
+		"In-game text": "Texte en jeu",
+		"In-game translation": "Traduction dans le jeu",
+		"In-game translation re-applied!": "Traduction dans le jeu réappliquée\xA0!",
+		"Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.": "Inclut les options de jeu modifiées, les préférences d'apparence prises en charge et les liaisons de raccourcis. Exclut les verrous, les favoris, les dialogues et les modifications de base de données. Les sauvegardes de récupération du programme d'installation sont distinctes.",
+		"Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.": "Comprend des personnages ne faisant pas partie du groupe. Choisissez l'enregistrement correspondant pour ouvrir son éditeur\xA0; cela ne change pas l'événement sélectionné.",
+		"Increase game speed": "Augmenter la vitesse de jeu",
+		"Increase move speed": "Augmenter la vitesse de déplacement",
+		Indigo: "Indigo",
+		Indonesian: "Indonésien",
+		"Inflict ": "Infliger ",
+		"Initialization Failed": "Échec de l'initialisation",
+		"Initially hidden. ": "Initialement caché. ",
+		Input: "Entrée",
+		"Input Number": "Numéro d'entrée",
+		"Inspect details": "Inspecter les détails",
+		"Inspect its switches and variables": "Inspecter ses interrupteurs et ses variables",
+		"Inspecting does not run this event.": "L'inspection n'exécute pas cet événement.",
+		Instant: "Instantané",
+		"Interact with minimap": "Interagissez avec la mini-carte",
+		"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.": "Carte de jeu interactive. Faites glisser ou utilisez les touches fléchées pour effectuer un panoramique\xA0; zoom plus et moins. Cliquez pour inspecter un emplacement.",
+		"Interface language": "Langue de l'interface",
+		"Interval / second": "Intervalle / seconde",
+		"Invalid ": "Invalide ",
+		"Invalid accent color": "Couleur d'accent invalide",
+		"Invalid action row": "Ligne d'action non valide",
+		"Invalid actor ID": "ID d'acteur invalide",
+		"Invalid actor ID.": "ID d'acteur invalide.",
+		"Invalid asset name": "Nom d'élément non valide",
+		"Invalid boolean appearance preference": "Préférence d'apparence booléenne non valide",
+		"Invalid color theme": "Thème de couleur invalide",
+		"Invalid damage definition": "Définition de dommage invalide",
+		"Invalid damage formula or critical flag": "Formule de dégâts invalide ou indicateur critique",
+		"Invalid database edit": "Modification de base de données invalide",
+		"Invalid dependency manifest": "Manifeste de dépendance invalide",
+		"Invalid drop row": "Ligne de suppression non valide",
+		"Invalid edit list": "Liste de modifications invalide",
+		"Invalid effect row": "Ligne d'effet non valide",
+		"Invalid learning row": "Ligne d'apprentissage non valide",
+		"Invalid lock kind": "Type de verrouillage invalide",
+		"Invalid map data.": "Données cartographiques invalides.",
+		"Invalid map ID.": "ID de carte invalide.",
+		"Invalid opacity": "Opacité invalide",
+		"Invalid persisted amount": "Montant persistant invalide",
+		"Invalid picture id": "Identifiant de photo invalide",
+		"Invalid profile key": "Clé de profil invalide",
+		"Invalid profile section": "Section de profil invalide",
+		"Invalid saved location.": "Emplacement enregistré non valide.",
+		"Invalid shortcut": "Raccourci invalide",
+		"Invalid shortcut keys": "Touches de raccourci invalides",
+		"Invalid switch change.": "Changement de interrupteur invalide.",
+		"Invalid target ID": "ID cible invalide",
+		"Invalid timer value": "Valeur de minuterie invalide",
+		"Invalid trait row": "Ligne de caractéristiques non valide",
+		"Inventory unavailable": "Inventaire indisponible",
+		Irish: "irlandais",
+		"is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.": "n'est pas installé sur ce serveur. Choisissez une autre langue ou ajoutez-la à LT_LOAD_ONLY.",
+		Italian: "Italien",
+		Item: "Objet",
+		"Item Effect": "Effet de l'objet",
+		"Item type": "Type d'article",
+		ItemCategory: "Catégorie d'article",
+		Items: "Objets",
+		"Items / treasure": "Objets/trésor",
+		Japanese: "Japonais",
+		"JP→KR endpoints keep the original request method.": "Les points de terminaison JP → KR conservent la méthode de requête d’origine.",
+		"Jump →": "Sauter →",
+		"Jump to Label": "Aller à l'étiquette",
+		"Keep current value, exclude it from future backups": "Conserver la valeur actuelle, l'exclure des futures sauvegardes",
+		"Keep move speed fixed": "Gardez la vitesse de déplacement fixe",
+		"Keep place": "Garder la place",
+		"Key item": "Article clé",
+		"Key Item": "Article clé",
+		"Key items": "Éléments clés",
+		"Key mapping required": "Mappage de clés requis",
+		Korean: "Coréen",
+		Kyrgyz: "Kirghize",
+		Language: "Langue",
+		"Language:": "Langue\xA0:",
+		"Language: ": "Langue\xA0: ",
+		"Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}": "Une taille de bloc importante ({size}) peut entraîner des problèmes avec {endpoint}. Maximum recommandé\xA0: {max}",
+		"Large chunk size may be slower due to rate limiting": "La taille des gros morceaux peut être plus lente en raison de la limitation du débit.",
+		"Latest 1,000 entries in this session. Loading or starting a game clears history.": "1 000 dernières entrées dans cette session. Le chargement ou le démarrage d'un jeu efface l'historique.",
+		"Latest 1,000 entries; a new session clears the log.": "1 000 dernières entrées\xA0; une nouvelle session efface le journal.",
+		"Latest Error:": "Dernière erreur\xA0:",
+		"Latest Error: ": "Dernière erreur\xA0: ",
+		Latvian: "letton",
+		"Layers & markers": "Calques et marqueurs",
+		"Layers and markers": "Calques et marqueurs",
+		Learn: "Apprendre",
+		"Learn ": "Apprendre ",
+		"Learn Skill": "Apprendre une compétence",
+		"Learnable Skills": "Compétences à apprendre",
+		learned: "appris",
+		Learned: "Appris",
+		"Learning path checks OFF": "Le parcours d'apprentissage est coché",
+		"Learning path checks ON": "Vérification du parcours d'apprentissage activée",
+		Legacy: "Classique",
+		Legendary: "Légendaire",
+		Level: "Niveau",
+		"Level / EXP": "Niveau / EXP",
+		"level-up skill": "compétence de niveau supérieur",
+		"Level-up skills": "Compétences par niveau",
+		"Level-up Skills": "Compétences de niveau supérieur",
+		Library: "Bibliothèque",
+		"LibreTranslate Public API (Auto-detect)": "API publique LibreTranslate (détection automatique)",
+		"LibreTranslate Public API (Japanese source)": "API publique LibreTranslate (source japonaise)",
+		"LibreTranslate returned no languages": "LibreTranslate n'a renvoyé aucune langue",
+		"LibreTranslate translates game text into": "LibreTranslate traduit le texte du jeu en",
+		"Linked by event commands; not necessarily required": "Lié par des commandes d'événement\xA0; pas nécessairement obligatoire",
+		Lithuanian: "lituanien",
+		Live: "En direct",
+		LIVE: "LIVE",
+		"Live map artwork": "Illustration de la carte en direct",
+		"Live picture, screen, audio and timer controls": "Commandes d'image, d'écran, d'audio et de minuterie en direct",
+		"Load a game to see actors.": "Chargez un jeu pour voir les acteurs.",
+		"Load screen": "Écran de chargement",
+		Loading: "Chargement",
+		"Loading Components...": "Chargement des composants...",
+		"Loading destination...": "Chargement de la destination...",
+		"Loading event...": "Chargement de l'événement...",
+		"Loading events...": "Chargement des événements...",
+		"Loading map": "Chargement de la carte",
+		"Loading map artwork...": "Chargement des illustrations de la carte...",
+		"Loading...": "Chargement...",
+		Local: "Locale",
+		"Local LibreTranslate Docker (localhost:5000, Auto-detect)": "Docker LibreTranslate local (localhost: 5000, détection automatique)",
+		"Local LibreTranslate Docker (localhost:5000, Japanese source)": "Docker LibreTranslate local (localhost\xA0:\xA05000, source japonaise)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Auto-detect)": "Docker LibreTranslate local (ports 5000, 5001, 5002 avec équilibrage de charge, détection automatique)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Japanese source)": "Docker LibreTranslate local (ports 5000, 5001, 5002 à charge équilibrée, source japonaise)",
+		Location: "Emplacement",
+		Lock: "Verrouiller",
+		"Lock ": "Verrouiller ",
+		"Lock Equipment": "Équipement de verrouillage",
+		"Lock the death state?": "Verrouiller l'état de mort ?",
+		"Lock this value": "Verrouiller cette valeur",
+		"Locked slots": "Emplacements verrouillés",
+		LockFavoriteControls: "Verrouiller les contrôles favoris",
+		"Locking the death state can keep an actor dead or prevent normal recovery. Continue?": "Verrouiller l’état de mort peut maintenir un acteur mort ou empêcher sa récupération normale. Continuer?",
+		"Locking the death state can prevent recovery or keep an actor dead.": "Verrouiller l’état de mort peut empêcher la récupération ou maintenir un acteur mort.",
+		"Log font": "Police de journal",
+		"Log Path:": "Chemin du journal\xA0:",
+		"Log Path: ": "Chemin du journal\xA0: ",
+		Loop: "Boucle",
+		Lose: "Perdre",
+		Luck: "Chance",
+		LUK: "LUK",
+		Lv: "Niv",
+		"Lv ": "Niv ",
+		"Lv{level}: {skill}": "Niv{level}\xA0: {skill}",
+		Magic: "Magie",
+		"Magic Damage": "Dégâts magiques",
+		"Magic Defense": "Défense magique",
+		"Magic Evasion": "Esquive magique",
+		"Magic points": "Points magiques",
+		"Magic Reflection": "Réflexion magique",
+		Magical: "Magique",
+		"Magical Damage Rate": "Taux de dégâts magiques",
+		"Magical HP": "PV magiques",
+		"Magical MP": "MP magique",
+		Malay: "Malais",
+		Map: "Carte",
+		"Map ": "Carte ",
+		"Map / Minimap": "Carte / Mini-carte",
+		"Map #": "Numéro de carte",
+		"Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.": "Les images de carte et de bataille sont répertoriées séparément. Effacer une image la supprime immédiatement\xA0; l'événement qui l'a montré ne se reproduit pas.",
+		"Map and minimap settings": "Paramètres de la carte et de la mini-carte",
+		"Map background": "Fond de carte",
+		"Map center": "Centre de la carte",
+		"Map controls": "Contrôles de carte",
+		"Map display": "Affichage de la carte",
+		"Map event": "Événement de carte",
+		"Map events": "Événements de carte",
+		"map events npc characters realistic minimap": "carte événements personnages PNJ mini-carte réaliste",
+		"Map file unavailable (": "Fichier de carte indisponible (",
+		"Map is busy.": "La carte est occupée.",
+		"Map layers": "Couches de carte",
+		"Map navigation": "Navigation par carte",
+		"Map scan finished: ": "Scan de la carte terminé\xA0: ",
+		"Map settings": "Paramètres de la carte",
+		"Map:": "Carte\xA0:",
+		"Map: ": "Carte\xA0: ",
+		MapLayers: "Couches de carte",
+		Maps: "Cartes",
+		"marker legend": "légende du marqueur",
+		"Marker size": "Taille du marqueur",
+		MAT: "MAT",
+		"Matching features": "Fonctionnalités correspondantes",
+		"Matching Original Map Event (exact troop)": "Événement de carte originale correspondant (troupe exacte)",
+		"Max HP": "PV maximum",
+		"Max level": "Niveau maximum",
+		"Max MP": "Députés maximum",
+		"Maximum ratio (0..1)": "Rapport maximal (0..1)",
+		MDF: "MDF",
+		members: "membres",
+		"Members ·": "Membres ·",
+		Menu: "Menus",
+		"Menu Only": "Menu uniquement",
+		MenuCommand: "Commande Menu",
+		"Message Log": "Journal des messages",
+		MessagePortrait: "MessagePortrait",
+		MessageTextContent: "Contenu du texte du message",
+		Method: "Méthode",
+		MHP: "MHP",
+		Might: "Pourrait",
+		"minimap map events overlay position size zoom": "mini-carte carte événements superposition position taille zoom",
+		MinimapOverlay: "Superposition de mini-cartes",
+		"Minimum ratio (0..1)": "Rapport minimum (0..1)",
+		"Missing enemy definition. ": "Définition de l'ennemi manquante. ",
+		MMP: "MMP",
+		Mode: "Mode",
+		"Model name": "Nom du modèle",
+		"money currency inventory lock": "serrure d'inventaire de monnaie d'argent",
+		"Mounting UI...": "Montage de l'interface utilisateur...",
+		"Mouse controls": "Commandes de la souris",
+		"mouse tele": "souris télé",
+		"Mouse Teleport": "Téléportation de souris",
+		"Move minimap · Esc to finish": "Déplacer la mini-carte · Échap pour terminer",
+		"Move minimap (drag handle or arrow keys)": "Déplacer la mini-carte (poignée de déplacement ou touches fléchées)",
+		"Move minimap; arrow keys move, Escape finishes": "Déplacer la mini-carte\xA0; les touches fléchées se déplacent, l'échappement se termine",
+		"Move Picture": "Déplacer l'image",
+		"Move speed": "Vitesse de déplacement",
+		"Move Speed": "Vitesse de déplacement",
+		"Movement Route Step": "Étape de l'itinéraire de déplacement",
+		MP: "MP",
+		"MP ": "MP ",
+		"MP / ": "Député / ",
+		"MP Cost": "Coût en PM",
+		"MP Cost Rate": "Taux de coût MP",
+		"MP Damage": "Dégâts MP",
+		"MP Drain": "Drainage MP",
+		"MP ratio (min / max)": "Rapport MP (min/max)",
+		"MP Recovery": "Récupération de MP",
+		"MP Regen": "Régénération MP",
+		"Music (BGM)": "Musique (BGM)",
+		"music sound bgm bgs me se": "musique son bgm bgs moi se",
+		"must be running before translation.": "doit être exécuté avant la traduction.",
+		Name: "Nom",
+		"Name Input Processing": "Traitement de la saisie du nom",
+		"Name match; relationship is unverified": "Correspondance du nom\xA0; la relation n'est pas vérifiée",
+		"Name or event ID": "Nom ou identifiant de l'événement",
+		"Narration / unknown speaker": "Narration / locuteur inconnu",
+		"Nearby events": "Événements à proximité",
+		Negative: "Négatif",
+		Never: "Jamais",
+		"New point · not saved": "Nouveau point · non enregistré",
+		Next: "Suivant",
+		Nickname: "Surnom",
+		No: "Non",
+		"No actions configured.": "Aucune action configurée.",
+		"No active game session.": "Aucune session de jeu active.",
+		"No active map": "Aucune carte active",
+		"No active map event references this exact troop.": "Aucun événement de carte actif ne fait référence à cette troupe exacte.",
+		"No active map session.": "Aucune session de carte active.",
+		"No active party.": "Pas de équipe actif.",
+		"No active states": "Aucun état actif",
+		"No active states.": "Aucun état actif.",
+		"No actor records match.": "Aucun enregistrement d'acteur ne correspond.",
+		"No actor selected. Load a game to begin.": "Aucun acteur sélectionné. Chargez un jeu pour commencer.",
+		"No base parameters recorded.": "Aucun paramètre de base enregistré.",
+		"No battle": "Pas de bataille",
+		"No biography recorded.": "Aucune biographie enregistrée.",
+		"No class": "Pas de cours",
+		"No clip": "Pas de clip",
+		"No Clip": "Pas de clip",
+		"No commands on this page.": "Aucune commande sur cette page.",
+		"No data": "Aucune donnée",
+		"No description recorded for this entry.": "Aucune description enregistrée pour cette entrée.",
+		"No description recorded.": "Aucune description enregistrée.",
+		"No dialogue captured yet, or no search matches.": "Aucun dialogue capturé pour l'instant, ou aucune recherche ne correspond.",
+		"No Disappear": "Ne pas disparaître",
+		"No drops configured.": "Aucune suppression configurée.",
+		"No equipment slots": "Aucun emplacement d'équipement",
+		"No events match this source.": "Aucun événement ne correspond à cette source.",
+		"No game": "Pas de jeu",
+		"No learned skills.": "Aucune compétence acquise.",
+		"No map events found here.": "Aucun événement cartographique trouvé ici.",
+		"No map is loaded.": "Aucune carte n'est chargée.",
+		"No maps match your search.": "Aucune carte ne correspond à votre recherche.",
+		"No matching active event found on this map. You can still use Start Battle Here.": "Aucun événement actif correspondant trouvé sur cette carte. Vous pouvez toujours utiliser Start Battle Here.",
+		"No matching actors. Try another name or ID.": "Aucun acteur correspondant. Essayez un autre nom ou identifiant.",
+		"No matching features. Try a shorter word.": "Aucune fonctionnalité correspondante. Essayez un mot plus court.",
+		"No matching places": "Aucun lieu correspondant",
+		"No matching records. Try another name or ID.": "Aucun enregistrement correspondant. Essayez un autre nom ou identifiant.",
+		"No matching skills. Try another name, ID, or filter.": "Aucune compétence correspondante. Essayez un autre nom, identifiant ou filtre.",
+		"No matching troops. Try an enemy name or troop ID.": "Aucune troupe correspondante. Essayez un nom d'ennemi ou un identifiant de troupe.",
+		"No page conditions. This page does not require a switch or variable to be enabled.": "Aucune condition de page. Cette page ne nécessite pas l'activation d'un interrupteur ou d'une variable.",
+		"No pending changes": "Aucune modification en attente",
+		"No pictures are showing.": "Aucune photo ne s'affiche.",
+		"No related switches found in this scope. Try scanning other maps. Plugin scripts and dynamically chosen IDs may not be traceable.": "Aucun interrupteur associé trouvé dans cette étendue. Essayez de numériser d'autres cartes. Les scripts de plug-in et les identifiants choisis dynamiquement peuvent ne pas être traçables.",
+		"No saved places yet": "Aucun lieu enregistré pour l'instant",
+		"No Shortcut": "Aucun raccourci",
+		"No switch or variable references detected.": "Aucune référence de interrupteur ou de variable détectée.",
+		"No traits from the actor, class, equipment or active states.": "Aucun trait de l'acteur, de la classe, de l'équipement ou des états actifs.",
+		"No traits on this enemy record.": "Aucun trait sur ce record d'ennemi.",
+		"No visible events match. Hidden layers are excluded.": "Aucun événement visible ne correspond. Les calques masqués sont exclus.",
+		"No watched values. Add them from Variables or Switches.": "Aucune valeur surveillée. Ajoutez-les à partir de variables ou de interrupteurs.",
+		"No. ": "Non. ",
+		"Node:": "Nœud\xA0:",
+		"Node: ": "Nœud\xA0: ",
+		"Non-zero": "Non nul",
+		None: "Aucun",
+		Normal: "Normal",
+		"Normal attack elements": "Éléments d'attaque normaux",
+		"Normal attack states": "États d'attaque normaux",
+		Norwegian: "norvégien",
+		"Not in party": "Hors de l'équipe",
+		"Not learned": "Non appris",
+		"Not on map": "Pas sur la carte",
+		"Not playing": "Aucune lecture",
+		"Nothing in front": "Rien devant",
+		NPC: "NPC",
+		NPCs: "PNJ",
+		NULL: "NULL",
+		"Number must be ": "Le numéro doit être ",
+		"Number of strings combined into one request. Higher values use fewer calls but longer requests.": "Nombre de chaînes combinées en une seule requête. Des valeurs plus élevées utilisent moins d’appels mais des requêtes plus longues.",
+		"Numpad-": "Pavé numérique-",
+		"Numpad.": "Pavé numérique.",
+		"Numpad*": "Pavé numérique*",
+		"Numpad/": "Pavé numérique/",
+		"Numpad+": "Pavé numérique+",
+		"NW.js Desktop": "Bureau NW.js",
+		"NW.js:": "NW.js\xA0:",
+		"NW.js: ": "NW.js\xA0: ",
+		Occasion: "Occasion",
+		of: "de",
+		OFF: "OFF",
+		OK: "OK",
+		ON: "ON",
+		"One Ally": "Un allié",
+		"One Ally (alive or dead)": "Un allié (vivant ou mort)",
+		"One Ally (Dead)": "Un allié (mort)",
+		"One Ally or User": "Un allié ou un utilisateur",
+		"One Dead Ally": "Un allié mort",
+		"One Enemy": "Un ennemi",
+		"One-Hit Kill": "Tuer en un seul coup",
+		"Online caching requires the game's NW.js runtime": "La mise en cache en ligne nécessite le runtime NW.js du jeu",
+		"Only Owned Items": "Uniquement les objets possédés",
+		Opacity: "Opacité",
+		Open: "Ouvrir",
+		"Open ": "Ouvert ",
+		"Open actor": "Acteur ouvert",
+		"Open actor stats": "Ouvrir les statistiques des acteurs",
+		"Open character sheet": "Ouvrir la feuille de personnage",
+		"Open character sheet for ": "Ouvrir la feuille de personnage pour ",
+		"Open Chromium dev tool": "Ouvrir l'outil de développement Chromium",
+		"Open Console": "Ouvrir la console",
+		"Open Debug Menu only works on Map screen": "Ouvrir le menu de débogage ne fonctionne que sur l'écran Carte",
+		"Open dev tool": "Ouvrir l'outil de développement",
+		"Open enemy profile for ": "Ouvrir le profil ennemi pour ",
+		"Open File": "Ouvrir le fichier",
+		"Open in Event Analyzer": "Ouvrir dans l'analyseur d'événements",
+		"Open Load": "Ouvrir l'écran de chargement",
+		"Open load scene": "Ouvrir l'écran de chargement",
+		"Open Menu Screen": "Écran du menu ouvert",
+		"Open message log": "Ouvrir le journal des messages",
+		"Open NW.js Developer Console": "Ouvrez la console du développeur NW.js",
+		"Open read-only enemy profile": "Ouvrir le profil ennemi en lecture seule",
+		"Open RPG Maker Debug Menu (F9)": "Ouvrez le menu de débogage de RPG Maker (F9)",
+		"Open Save": "Ouvrir l'écran de sauvegarde",
+		"Open save scene": "Ouvrir l'écran de sauvegarde",
+		"Open Save Screen": "Ouvrir l'écran de sauvegarde",
+		"Open stats for ": "Ouvrir les statistiques pour ",
+		"OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.": "Point de terminaison compatible OpenAI, par exemple http://localhost:11434/v1/chat/completions.",
+		"Opening Debug Menu (F9)": "Ouverture du menu de débogage (F9)",
+		"Option is not available for editing": "L'option n'est pas disponible pour la modification",
+		"Option values must be boolean or finite numeric values": "Les valeurs des options doivent être des valeurs booléennes ou numériques finies",
+		"Optional. Only needed if you enabled API keys on your local server.": "Facultatif. Nécessaire uniquement si vous avez activé les clés API sur votre serveur local.",
+		Options: "Possibilités",
+		Orange: "Orange",
+		Original: "Originale",
+		"Original battle events on this map": "Événements de bataille originaux sur cette carte",
+		"Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.": "Les événements originaux peuvent modifier les quêtes, les drapeaux, les objets ou l'emplacement. Les branches conditionnelles ne peuvent pas entrer en combat. Les batailles avec script uniquement ne peuvent pas être jouées automatiquement.",
+		"Original map events": "Événements de la carte originale",
+		"Original values": "Valeurs d'origine",
+		"Other events": "Autres événements",
+		"Other maps load when you select them.": "D'autres cartes se chargent lorsque vous les sélectionnez.",
+		"Other traits": "Autres traits",
+		"Output language": "Langue de sortie",
+		Overlay: "Superposition",
+		OverlayResize: "SuperpositionRedimensionner",
+		Overview: "Aperçu",
+		"Page 1": "Page 1",
+		"Page requires ON": "La page nécessite ON",
+		Parallel: "Parallèle",
+		Param: "Paramètre",
+		"Param ": "Paramètre ",
+		"Param {id}": "Param {id}",
+		"Parameter ": "Paramètre ",
+		"Parameter curves": "Courbes de paramètres",
+		"Parameter curves must retain all existing levels": "Les courbes de paramètres doivent conserver tous les niveaux existants",
+		"Parameter Rate": "Paramètre Taux",
+		"Parameter rates": "Taux de paramètres",
+		Parameters: "Paramètres",
+		Params: "Paramètres",
+		"params curve ": "courbe de paramètres ",
+		Party: "Équipe",
+		"Party / Skills / Status": "Groupe / Compétences / Statut",
+		"Party abilities": "Capacités d'équipe",
+		"Party Ability": "Capacité d'équipe",
+		"Party ability {id}": "Capacité de groupe {id}",
+		"Party Details": "Détails de l'équipe",
+		"Party editing is unavailable.": "L'édition de groupe n'est pas disponible.",
+		"Party gold": "Or de l'équipe",
+		"Party level ": "Niveau du groupe ",
+		"Party level at least": "Au niveau du équipe au moins",
+		"Party member": "Membre de l'équipe",
+		PartyCommand: "Commande de équipe",
+		PartyRecruitment: "FêteRecrutement",
+		Paths: "Chemins",
+		"Pause/Break": "Pause/Pause",
+		"Performance and batching": "Performances et traitement par lots",
+		Persian: "persan",
+		Pharmacology: "Pharmacologie",
+		Physical: "Physique",
+		"Physical Damage": "Dégâts physiques",
+		"Physical Damage Rate": "Taux de dégâts physiques",
+		"Physical HP": "PV physiques",
+		"Physical MP": "MP physique",
+		"Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.": "Choisissez un fournisseur, choisissez ce que vous souhaitez traduire, puis exécutez une seule passe. Les paramètres sont enregistrés automatiquement.",
+		"picture image erase clear": "image image effacer effacer",
+		Pictures: "Photos",
+		"Pictures are unavailable": "Les photos ne sont pas disponibles",
+		Pink: "Rose",
+		Play: "Jouer",
+		"Play BGM": "Jouer la musique de fond",
+		"Play BGS": "Jouer à BGS",
+		"Play ME": "Joue-MOI",
+		"Play Movie": "Lire le film",
+		"Play SE": "Jouer à SE",
+		Player: "Joueur",
+		"Player marker": "Marqueur de joueur",
+		playing: "jouer",
+		"Playtest:": "Test de jeu\xA0:",
+		"Playtest: ": "Test de jeu\xA0: ",
+		"Plugin Command": "Commande de plug-in",
+		"Plugin Command (args)": "Commande de plugin (args)",
+		"Plugin Command (MV)": "Commande de plugin (MV)",
+		"Plugin font (fallback)": "Police du plugin (de secours)",
+		"Point name": "Nom du point",
+		Polish: "Polonais",
+		"Pop Out": "Sortir",
+		"Pop out Cheat Engine to a separate window": "Sortez Cheat Engine dans une fenêtre séparée",
+		"Portable Settings Backup": "Sauvegarde des paramètres portables",
+		Portrait: "Portrait",
+		"Portrait unavailable": "Portrait indisponible",
+		"Português (Brasil)": "Portugais (Brésil)",
+		Portuguese: "Portugais",
+		"Portuguese (Brazil)": "Portugais (Brésil)",
+		Position: "Position",
+		"Position:": "Poste\xA0:",
+		Positive: "Positif",
+		POST: "POST",
+		"Preload all maps": "Précharger toutes les cartes",
+		"Preserve TP": "Conserver TP",
+		"Preview Import": "Aperçu de l'importation",
+		"Preview map controls": "Aperçu des contrôles de carte",
+		"Preview unavailable": "Aperçu indisponible",
+		Price: "Prix",
+		Profile: "Profil",
+		"profile import export restore": "profil importer exporter restaurer",
+		"Profile is too large (maximum 1 MiB)": "Le profil est trop volumineux (maximum 1\xA0Mio)",
+		"Profile must be JSON text": "Le profil doit être du texte JSON",
+		Progression: "Progression",
+		"Provider offline": "Fournisseur hors ligne",
+		"Provider ready": "Fournisseur prêt",
+		Purple: "Violet",
+		"px 0 ": "pixels 0 ",
+		"Quick facts": "En bref",
+		"Quick load": "Chargement rapide",
+		"Quick load from certain slot": "Chargement rapide à partir de certains emplacements",
+		"Quick save": "Sauvegarde rapide",
+		"Quick save to certain slot": "Sauvegarde rapide sur certains emplacements",
+		"Radar / passability": "Radar / Passabilité",
+		"Raise Preemptive": "Augmenter l'initiative",
+		Rare: "Rare",
+		"Rating (1..9)": "Note (1..9)",
+		"Rating {rating}": "Note {rating}",
+		"Re-apply": "Réappliquer",
+		"Read and search captured dialogue": "Lire et rechercher les dialogues capturés",
+		"Read-only summary · Edit values in the Actors panel.": "Résumé en lecture seule · Modifiez les valeurs dans le panneau Acteurs.",
+		"Read-only summary · Edit values in the Enemy records panel.": "Résumé en lecture seule · Modifiez les valeurs dans le panneau des enregistrements ennemis.",
+		"Realistic Minimap": "Mini-carte réaliste",
+		Recent: "Récent",
+		"Recent Diagnostics": "Diagnostics récents",
+		"Recommended chunk size for {provider} : {size}": "Taille de bloc recommandée pour {provider}\xA0: {size}",
+		"Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Recommandé\xA0: qwen3:8b ou gemma3:12b sur Ollama, gpt-4o-mini, gemini-2.0-flash ou deepseek-chat.",
+		Record: "Enregistrer",
+		"Records are not available yet. Load a game, then try again.": "Les enregistrements ne sont pas encore disponibles. Chargez un jeu, puis réessayez.",
+		"Recover All": "Récupérer tout",
+		"Recover all enemies": "Soigner tous les ennemis",
+		"Recover all party": "Soigner toute l'équipe",
+		"Recover HP": "Récupérer des PV",
+		"Recover MP": "Récupérer des députés",
+		Recovery: "Récupération",
+		"Recovery all enemies": "Récupérer tous les ennemis",
+		"Recovery all party members": "Récupération de tous les membres du groupe",
+		"Recovery Rate": "Taux de récupération",
+		Recruit: "Recruter",
+		"Recruit this actor? This may bypass story progression and does not override battle-party limits.": "Recruter cet acteur ? Cela peut contourner la progression de l’histoire et ne outrepasse pas les limites des groupes de combat.",
+		Rectangle: "Rectangulaire",
+		Red: "Rouge",
+		reference: "référence",
+		Reference: "Référence",
+		"Referenced entry not found: ": "Entrée référencée introuvable\xA0: ",
+		"References from all pages of this event.": "Références de toutes les pages de cet événement.",
+		"References on the selected event page.": "Références sur la page de l'événement sélectionné.",
+		"references, prioritizing event links over name-only matches.": "références, en donnant la priorité aux liens d’événements par rapport aux correspondances de nom uniquement.",
+		Refresh: "Actualiser",
+		"Refresh artwork": "Actualiser l'illustration",
+		"Refresh environment info": "Actualiser les informations sur l'environnement",
+		"Refresh game data": "Actualiser les données du jeu",
+		"Refresh installed languages": "Actualiser les langues installées",
+		"Refresh log": "Actualiser le journal",
+		"Refresh map events": "Actualiser les événements de la carte",
+		"Refresh review": "Actualiser l'avis",
+		"Regular Item": "Article régulier",
+		"Regular items": "Articles réguliers",
+		"Reinforcement failed: ": "Le renforcement a échoué\xA0: ",
+		"Reinforcements require an active battle.": "Les renforts nécessitent une bataille active.",
+		"Releasing Ctrl restores the previous game speed. You can keep moving while boosted.": "Relâcher Ctrl restaure la vitesse de jeu précédente. Vous pouvez continuer à bouger tout en étant boosté.",
+		Relic: "Relique",
+		Reload: "Recharger",
+		"Reload ": "Recharger ",
+		"Reload actors": "Recharger les acteurs",
+		"Reload from game data": "Recharger à partir des données du jeu",
+		"Reload game data": "Recharger les données du jeu",
+		"Reload maps and translations": "Recharger les cartes et les traductions",
+		"Reload switches and translations": "Recharger les interrupteurs et les traductions",
+		"Reload troops": "Recharger les troupes",
+		"Reload utilities from the game": "Recharger les utilitaires du jeu",
+		"Reload values from game data": "Recharger les valeurs à partir des données du jeu",
+		"Reload variables and translations": "Recharger les variables et les traductions",
+		"Remember Commands": "Mémoriser les commandes",
+		Remove: "Retirer",
+		"Remove all status effects from this actor?": "Supprimer tous les effets de statut de cet acteur\xA0?",
+		"Remove Buff": "Supprimer le buff",
+		"Remove Debuff": "Supprimer le débuff",
+		"Remove favorite": "Supprimer le favori",
+		"Remove from Party": "Retirer de l'équipe",
+		"Remove from watch list": "Supprimer de la liste de surveillance",
+		"Remove row": "Supprimer la ligne",
+		"Remove State": "Supprimer l'état",
+		"Remove this actor from your party?": "Supprimer cet acteur de votre groupe\xA0?",
+		Repeats: "Répétitions",
+		"Request body": "Corps de la demande",
+		"request failed": "la demande a échoué",
+		"Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.": "Requis pour l’API publique libretranslate.com. Obtenez une clé gratuite sur portal.libretranslate.com.",
+		Requires: "Nécessite",
+		Reset: "Réinitialiser",
+		"Reset game speed to normal": "Réinitialiser la vitesse du jeu à la normale",
+		"Reset map layers": "Réinitialiser les couches de carte",
+		"Reset position": "Réinitialiser la position",
+		"Reset text display": "Réinitialiser l'affichage du texte",
+		"Reset this record to its original values?": "Réinitialiser cet enregistrement à ses valeurs d'origine\xA0?",
+		"Reset to 880 x 660": "Réinitialiser à 880 x 660",
+		"Reset to normal speed": "Revenir à la vitesse normale",
+		"Reset to Original": "Réinitialiser à l'original",
+		"Reset to original. Save the game to keep this reset.": "Réinitialiser à l'original. Enregistrez le jeu pour conserver cette réinitialisation.",
+		"Resist ": "Résister ",
+		"Resize cheat overlay; arrow keys also resize": "Redimensionner la superposition de triche\xA0; les touches fléchées redimensionnent également",
+		Restorative: "Réparateur",
+		"Restore Settings?": "Restaurer les paramètres\xA0?",
+		"Restore to default settings": "Restaurer les paramètres par défaut",
+		"Restriction ": "Restriction ",
+		"Restriction {restriction}": "Restriction {restriction}",
+		"Resume BGM": "Reprendre la musique de fond",
+		Retry: "Réessayer",
+		"Retry loading": "Réessayez le chargement",
+		"Return to the map to start an encounter.": "Revenez à la carte pour commencer une rencontre.",
+		"Return to Title Screen": "Revenir à l'écran titre",
+		"Reusable event": "Événement réutilisable",
+		Revert: "Revenir",
+		"Revert this record's saved overrides, not just the current draft.": "Annulez les remplacements enregistrés de cet enregistrement, pas seulement le brouillon actuel.",
+		"Review switches": "Examiner les interrupteurs",
+		"Review switches for ": "Examinez les interrupteurs pour ",
+		Rewards: "Récompenses",
+		"rgba(0,0,0,0.5)": "rgba(0,0,0,0.5)",
+		"rgba(15,23,42,0.9)": "rgba(15,23,42,0.9)",
+		"rgba(255,255,255,0.18)": "rgba(255,255,255,0.18)",
+		"rgba(255,255,255,0.25)": "rgba(255,255,255,0.25)",
+		"rgba(56,189,248,": "rgba(56 189 248,",
+		Romanian: "Roumain",
+		"Roofs / upper tiles": "Toits / tuiles supérieures",
+		"Rotate Picture": "Faire pivoter l'image",
+		RPGMakerCheatUI: "RPGMakerCheatUI",
+		Run: "Courir",
+		"Run commands": "Exécuter des commandes",
+		"Run game commands?": "Exécuter des commandes de jeu\xA0?",
+		"Run Map Event": "Exécuter un événement de carte",
+		"run sprint options": "exécuter les options de sprint",
+		"Run the original event? It may change story flags, quests, items and player location. Save first.": "Exécuter l'événement d'origine\xA0? Cela peut changer les drapeaux de l'histoire, les quêtes, les objets et l'emplacement du joueur. Enregistrez d'abord.",
+		"Run the original map event for troop #{id}? It may change story flags, quests, items and player location. Conditional branches may skip this battle. Save first.": "Exécuter l'événement de carte d'origine pour la troupe n°{id}\xA0? Cela peut changer les drapeaux de l'histoire, les quêtes, les objets et l'emplacement du joueur. Les branches conditionnelles peuvent ignorer cette bataille. Enregistrez d'abord.",
+		"Run translation": "Exécuter la traduction",
+		running: "courir",
+		Running: "En cours",
+		"Running commands can change progress or start a battle. Reading the tree is safe.": "L'exécution de commandes peut modifier la progression ou démarrer une bataille. La lecture de l’arbre est sécuritaire.",
+		"Runs the original event, which may affect story flags, quests, items or location. Conditional branches may skip combat. Script-only battles cannot be matched automatically.": "Exécute l'événement d'origine, qui peut affecter les drapeaux de l'histoire, les quêtes, les objets ou l'emplacement. Les branches conditionnelles peuvent sauter le combat. Les batailles avec script uniquement ne peuvent pas être jouées automatiquement.",
+		Runtime: "Durée d'exécution",
+		"Runtime and game diagnostics": "Diagnostics d'exécution et de jeu",
+		"Runtime Mode:": "Mode d'exécution\xA0:",
+		"Runtime Mode: ": "Mode d'exécution\xA0: ",
+		Russian: "Russe",
+		Save: "Enregistrer",
+		"Save a copy": "Enregistrer une copie",
+		"Save a place": "Enregistrer un lieu",
+		"Save BGM": "Enregistrer la musique de fond",
+		"Save current position": "Enregistrer la position actuelle",
+		"Save destination": "Enregistrer la destination",
+		"Save Locations": "Emplacements enregistrés",
+		"Save point": "Enregistrer un point",
+		"Save point · Map": "Point de sauvegarde · Carte",
+		"Save screen": "Écran de sauvegarde",
+		"Save your position to return to it later.": "Enregistrez votre position pour y revenir plus tard.",
+		"Saved locations": "Emplacements enregistrés",
+		"Saved place": "Lieu enregistré",
+		"Saved places": "Lieux enregistrés",
+		"Saved point": "Point enregistré",
+		"Saved points": "Points économisés",
+		SaveMapPoint: "Enregistrer le point de la carte",
+		"Scan all maps": "Scannez toutes les cartes",
+		"Scan maps again": "Scannez à nouveau les cartes",
+		"Scan stopped: ": "Analyse arrêtée\xA0: ",
+		"Scanning map files...": "Analyse des fichiers de cartes...",
+		"Scanning maps ": "Numérisation de cartes ",
+		"Scene:": "Scène\xA0:",
+		"Scene: ": "Scène\xA0: ",
+		SceneManager: "Gestionnaire de scènes",
+		Scope: "Portée",
+		"Screen controls are unavailable": "Les commandes d'écran ne sont pas disponibles",
+		"Screen effects": "Effets d'écran",
+		"Screen effects are unavailable": "Les effets d'écran ne sont pas disponibles",
+		Screens: "Écrans",
+		Script: "Scénario",
+		"Scripts and plugin-specific conditions are not executed or inferred. A switch may be intended to stay OFF.": "Les scripts et les conditions spécifiques au plugin ne sont ni exécutés ni déduits. Un interrupteur peut être destiné à rester éteint.",
+		"Scroll Map": "Faire défiler la carte",
+		"Seal ": "Sceau ",
+		"Seal Equipment": "Équipement de scellement",
+		"Seal Skill": "Sceller une compétence",
+		"Seal Skill Type": "Type de compétence de sceau",
+		"Sealed slots": "Fentes scellées",
+		"Search actors by name or ID": "Rechercher des acteurs par nom ou identifiant",
+		"Search actors or ID": "Rechercher des acteurs ou des identifiants",
+		"Search dialogue, speaker or map": "Rechercher un dialogue, un intervenant ou une carte",
+		"Search name or ID": "Rechercher un nom ou un identifiant",
+		"Search panels, settings and shortcuts": "Panneaux de recherche, paramètres et raccourcis",
+		"Search panels, settings, shortcuts": "Panneaux de recherche, paramètres, raccourcis",
+		"Search skills by name or ID": "Rechercher des compétences par nom ou identifiant",
+		"Search troop, enemy or ID": "Rechercher une troupe, un ennemi ou une pièce d'identité",
+		"Search...": "Rechercher...",
+		Seconds: "Secondes",
+		"seconds,": "secondes,",
+		"See current values and change them here.": "Consultez les valeurs actuelles et modifiez-les ici.",
+		"Select a database record first.": "Sélectionnez d'abord un enregistrement de base de données.",
+		"Select a map from the list to explore its destination.": "Sélectionnez une carte dans la liste pour explorer sa destination.",
+		"Select a record to edit.": "Sélectionnez un enregistrement à modifier.",
+		"Select a tile on the map. Nothing moves until you teleport.": "Sélectionnez une tuile sur la carte. Rien ne bouge jusqu'à ce que vous vous téléportiez.",
+		"Select a troop to inspect its members and battle actions.": "Sélectionnez une troupe pour inspecter ses membres et mener les actions de combat.",
+		"Select a valid database record.": "Sélectionnez un enregistrement de base de données valide.",
+		"Select all": "Tout sélectionner",
+		"Select Item": "Sélectionner un article",
+		selected: "sélectionné",
+		Selected: "Sélectionné",
+		"Selected location": "Emplacement sélectionné",
+		"Selected map character actions": "Actions des personnages de la carte sélectionnés",
+		"Self Switch {key} (Event {event})": "Commutation automatique {key} (Événement {event})",
+		Sell: "Vendre",
+		"Sell Value": "Valeur de vente",
+		"Separate Window": "Fenêtre séparée",
+		"Separate window mode only works in NW.js (PC version).": "Le mode fenêtre séparée ne fonctionne que dans NW.js (version PC).",
+		Serbian: "Serbe",
+		"Server error (500): splitting in half": "Erreur de serveur (500)\xA0: division en deux",
+		"Session:": "Séance\xA0:",
+		"Session: ": "Séance\xA0: ",
+		"Set #": "Définir #",
+		"Set 0": "Définir 0",
+		"Set 1": "Ensemble 1",
+		"Set enemies HP to 1": "Mettre les HP ennemis à 1",
+		"Set Event Location": "Définir l'emplacement de l'événement",
+		"Set Movement Route": "Définir l'itinéraire de déplacement",
+		"Set party HP to 1": "Mettre les HP de l'équipe à 1",
+		"Set timer": "Régler la minuterie",
+		"Set Vehicle Location": "Définir l'emplacement du véhicule",
+		"Set Weather": "Définir la météo",
+		"Set Weather Effect": "Définir l'effet météo",
+		Settings: "Paramètres",
+		"Settings Backup": "Sauvegarde des paramètres",
+		"Settings Directory:": "Répertoire des paramètres\xA0:",
+		"Settings Directory: ": "Répertoire des paramètres\xA0: ",
+		"Settings JSON (paste or open a file)": "Paramètres JSON (coller ou ouvrir un fichier)",
+		"Settings profile is too large (maximum 1 MiB)": "Le profil de paramètres est trop volumineux (maximum 1\xA0Mio)",
+		"Setup guide": "Guide de configuration",
+		Shake: "Secouer",
+		"Shake Screen": "Secouer l'écran",
+		"Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.": "Partagé avec la mini-carte flottante. Les catégories sont des indices d'événements actifs, et non un butin garanti. Les ombres intégrées aux images et l’éclairage du plugin ne peuvent pas être supprimés ici.",
+		Shield: "Bouclier",
+		Shop: "Boutique",
+		"Shop Processing": "Traitement en magasin",
+		ShopCommand: "Commande Boutique",
+		Shortcut: "Raccourci",
+		"Shortcut conflict: ": "Conflit de raccourci\xA0: ",
+		"Shortcut import unavailable": "Importation de raccourci indisponible",
+		Shortcuts: "Raccourcis",
+		"Shortcuts:": "Raccourcis\xA0:",
+		"Shortcuts: ": "Raccourcis\xA0: ",
+		Show: "Afficher",
+		"Show {kind} card for {name}": "Afficher la carte {kind} pour {name}",
+		"Show actual NPC / event sprites": "Afficher les véritables sprites des PNJ/événements",
+		"Show Animation": "Afficher l'animation",
+		"Show Balloon": "Afficher le ballon",
+		"Show Balloon Icon": "Afficher l'icône de ballon",
+		"Show Battle Animation": "Afficher l'animation de combat",
+		"Show Battle Animation (all)": "Afficher l'animation de combat (toutes)",
+		"Show characters and event markers": "Afficher les personnages et les marqueurs d'événements",
+		"Show Choices": "Afficher les choix",
+		"Show details": "Afficher les détails",
+		"Show Details": "Afficher les détails",
+		"Show Effects": "Afficher les effets",
+		"Show event on map": "Afficher l'événement sur la carte",
+		"Show front": "Afficher la façade",
+		"Show map paths": "Afficher les chemins de la carte",
+		"Show minimap": "Afficher la mini-carte",
+		"Show on map": "Afficher sur la carte",
+		"Show other event conditions": "Afficher les autres conditions de l'événement",
+		"Show Params": "Afficher les paramètres",
+		"Show Picture": "Afficher l'image",
+		"Show Price": "Afficher le prix",
+		"Show Run actions": "Afficher les actions d'exécution",
+		"Show Scrolling Text": "Afficher le texte défilant",
+		"Show Scrolling Text (cont.)": "Afficher le texte défilant (suite)",
+		"Show sidebar": "Afficher la barre latérale",
+		"Show Text": "Afficher le texte",
+		"Show Text (cont.)": "Afficher le texte (suite)",
+		"Show/hide the realistic minimap overlay": "Afficher/masquer la superposition réaliste de la mini-carte",
+		Showing: "Affichage",
+		Size: "Taille",
+		"Size (px)": "Taille (px)",
+		"Size is clamped to the game window.": "La taille est limitée à la fenêtre de jeu.",
+		Skill: "Compétence",
+		"Skill ": "Compétence ",
+		"Skill {id}": "Compétence {id}",
+		"Skill #": "Compétence #",
+		"Skill #{id}": "Compétence n°{id}",
+		"Skill filter": "Filtre de compétences",
+		"Skill is no longer available.": "La compétence n'est plus disponible.",
+		"Skill switch review": "Examen du changement de compétence",
+		"Skill type {id}": "Type de compétence {id}",
+		"Skill types added": "Types de compétences ajoutés",
+		"Skill types sealed": "Types de compétences scellés",
+		Skills: "Compétences",
+		"Skills ·": "Compétences ·",
+		"Skills added": "Compétences ajoutées",
+		"Skills sealed": "Compétences scellées",
+		SkillSwitchInspector: "SkillSwitchInspecteur",
+		SkillType: "Type de compétence",
+		"Skip Message": "Passer le message",
+		Skipped: "Sauté",
+		Sky: "Ciel",
+		Slate: "Ardoise",
+		Slot: "Fente",
+		"Slot ": "Fente ",
+		"Slot {id}": "Emplacement {id}",
+		"Slot for loaded": "Emplacement pour chargé",
+		"Slot for saved": "Emplacement pour enregistré",
+		"Slot type": "Type d'emplacement",
+		"Slot Type": "Type d'emplacement",
+		"Slot type {id}": "Type d'emplacement {id}",
+		Slovak: "slovaque",
+		Slovenian: "Slovène",
+		"Some results were limited: deep common-event chains and broad switch ranges are bounded for safety.": "Certains résultats ont été limités\xA0: des chaînes d'événements communs profondes et de larges plages de commutation sont limitées pour des raisons de sécurité.",
+		"Some tileset images are unavailable.": "Certaines images de jeux de tuiles ne sont pas disponibles.",
+		"Sound effects": "Effets sonores",
+		"Sound Effects (SE)": "Effets sonores (SE)",
+		SoundManager: "Gestionnaire de son",
+		Source: "Source",
+		"Sp-param {id}": "Sp-param {id}",
+		"Sp-parameters": "Paramètres Sp",
+		Spacebar: "Barre d'espace",
+		Spanish: "Espagnol",
+		"Special effect": "Effet spécial",
+		"Special Effect": "Effet spécial",
+		"Special Flag": "Indicateur spécial",
+		"Special flag {id}": "Indicateur spécial {id}",
+		"Special flags": "Indicateurs spéciaux",
+		"Special Parameter": "Paramètre spécial",
+		"Special: Escape": "Spécial : Évasion",
+		Speed: "Vitesse",
+		"Speed Modifier": "Modificateur de vitesse",
+		Speeds: "Vitesses",
+		Sprite_Enemy: "Sprite_Ennemi",
+		"Standalone fights do not move the player.": "Les combats autonomes ne bougent pas le joueur.",
+		"Start {name} (troop #{id})? Authored positions, hidden members and battle event pages are preserved. Troop battle events may affect the story although the map event will not run. Normal rewards and defeat apply. Save first.": "Démarrer {name} (troupe n°{id}) ? Les positions créées, les membres cachés et les pages d'événements de bataille sont préservés. Les événements de bataille de troupes peuvent affecter l'histoire même si l'événement de carte ne se déroulera pas. Les récompenses et les défaites normales s'appliquent. Enregistrez d'abord.",
+		"Start {provider} before translating, then test the connection.": "Démarrez {provider} avant de traduire, puis testez la connexion.",
+		"Start a custom encounter with this roster?": "Démarrer une rencontre personnalisée avec cette liste\xA0?",
+		"Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.": "Commencer une bataille autonome ici\xA0? La défaite et les récompenses normales s'appliquent toujours\xA0; l'événement de carte d'origine ne s'exécutera pas.",
+		"Start Battle Here": "Commencez la bataille ici",
+		"Start or load a game to save your position, or select a saved place from the list.": "Démarrez ou chargez une partie pour enregistrer votre position, ou sélectionnez un lieu enregistré dans la liste.",
+		"Start or load a game to use gameplay controls. Other cheat panels remain available.": "Démarrez ou chargez un jeu pour utiliser les commandes de jeu. D'autres panneaux de triche restent disponibles.",
+		"Start or load a game to use these utilities.": "Démarrez ou chargez un jeu pour utiliser ces utilitaires.",
+		"Start the selected troop encounter?": "Commencer la rencontre avec les troupes sélectionnées\xA0?",
+		"Start translation": "Commencer la traduction",
+		"Start Troop": "Démarrer la troupe",
+		"Starts by": "Commence par",
+		State: "État",
+		"State ": "État ",
+		"State {id}": "État {id}",
+		"State Rate": "Taux d'état",
+		"State rates": "Taux d'état",
+		"State resist": "L'État résiste",
+		"State Resist": "Résistance aux états",
+		"State: ": "État\xA0: ",
+		States: "États",
+		"Static destination artwork. Event pages, plugin lighting and screen effects are not executed.": "Illustration de destination statique. Les pages d'événements, l'éclairage du plugin et les effets d'écran ne sont pas exécutés.",
+		Stats: "Statistiques",
+		"Stats/Level": "Statistiques/Niveau",
+		Status: "Statut",
+		"Status:": "Statut\xA0:",
+		Stop: "Arrêter",
+		"Stop a channel or silence everything that is currently playing.": "Arrêtez une chaîne ou faites taire tout ce qui est en cours de lecture.",
+		"Stop all audio": "Arrêter tout le son",
+		"Stop Audio": "Arrêter le son",
+		"Stop scan": "Arrêter l'analyse",
+		"Stop SE": "Arrêter SE",
+		stopped: "arrêté",
+		"strings patched": "cordes corrigées",
+		Substitute: "Substitution",
+		Success: "Succès",
+		"Success ": "Succès ",
+		"Success {rate}% / Repeats {repeats}": "Succès {rate}% / Répétitions {repeats}",
+		"Success Rate (%)": "Taux de réussite (%)",
+		"Success! Translated \"テスト\" to \"{result}\"": "Succès ! Traduit de \"テスト\" en \"{result}\"",
+		Summary: "Résumé",
+		"Summon Selected": "Invocation sélectionnée",
+		Swahili: "Swahili",
+		Swedish: "suédois",
+		Switch: "Interrupteur",
+		"Switch ": "Changer ",
+		"Switch {id}": "Changer {id}",
+		"Switch {id}: {name} must be ON": "Interrupteur {id}\xA0: {name} doit être activé",
+		"Switch #": "Numéro de interrupteur",
+		"Switch is ON": "L'interrupteur est allumé",
+		"Switch to dark mode": "Passer en mode sombre",
+		"Switch to light mode": "Passer en mode lumière",
+		"Switch: ": "Changer\xA0: ",
+		Switches: "Interrupteurs",
+		"Switches & variables": "Interrupteurs et variables",
+		"Switches unavailable": "Interrupteurs indisponibles",
+		Sword: "Épée",
+		System: "Système",
+		"System Terms": "Conditions du système",
+		Tab: "Onglet",
+		"Table display options": "Options d'affichage du tableau",
+		"Tactical points": "Points tactiques",
+		Tagalog: "Tagalog",
+		"Tags (or type your own)": "Balises (ou tapez les vôtres)",
+		"Target ID is missing": "L'ID cible est manquant",
+		"Target is missing or unavailable": "La cible est manquante ou indisponible",
+		"Target Rate": "Taux de ciblage",
+		"Target Scope": "Portée cible",
+		Targeting: "Cible",
+		"Targets:": "Cibles\xA0:",
+		"Targets: ": "Cibles\xA0: ",
+		TcgCard: "Carte Tcg",
+		TcgCardLayer: "TcgCardLayer",
+		Teal: "Sarcelle",
+		Teleport: "Téléportation",
+		"Teleport destination": "Destination de téléportation",
+		"Teleport here": "Téléportez-vous ici",
+		"Teleport to mouse location on click when enabled": "Téléportation à l'emplacement de la souris en cliquant lorsqu'elle est activée",
+		"Teleport to selected location": "Téléportation à l'emplacement sélectionné",
+		Test: "Tester",
+		"Testing {provider}…": "Test de {provider}…",
+		"Testing translation... Please wait.": "Test de traduction... Veuillez patienter.",
+		"Text / Other": "Texte / Autre",
+		"Text is too long or invalid": "Le texte est trop long ou invalide",
+		"Text size": "Taille du texte",
+		TextManager: "Gestionnaire de texte",
+		Thai: "Thaï",
+		"The battle scene is busy.": "La scène de bataille est chargée.",
+		"The current map changed.": "La carte actuelle a changé.",
+		"The event changed or is no longer available. Refresh the list.": "L'événement a changé ou n'est plus disponible. Actualisez la liste.",
+		"The game font falls back to a readable system font when unavailable.": "La police du jeu revient à une police système lisible lorsqu'elle n'est pas disponible.",
+		"The game's party plugin rejected this change.": "Le plugin Party du jeu a rejeté cette modification.",
+		"The overlay becomes fully opaque while the pointer is over it.": "La superposition devient complètement opaque lorsque le pointeur se trouve dessus.",
+		"The scene is busy or changing.": "La scène est occupée ou changeante.",
+		"The selected enemy record is no longer available.": "L'enregistrement de l'ennemi sélectionné n'est plus disponible.",
+		"The timer cannot be stopped": "La minuterie ne peut pas être arrêtée",
+		Theme: "Thème",
+		"These are references, not an activation recipe. Switches are global and can affect story progress and other actors. Learning a skill does not change them.": "Ce sont des références, pas une recette d'activation. Les changements sont globaux et peuvent affecter la progression de l’histoire et d’autres acteurs. Apprendre une compétence ne les change pas.",
+		"This battle renderer does not support safe reinforcements.": "Ce moteur de rendu de combat ne prend pas en charge les renforts sécurisés.",
+		"This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.": "Cela peut modifier la progression du jeu, démarrer des batailles ou remplacer le flux d'événements actuel. L’inspection de l’arbre ne nécessite pas son exécution.",
+		"This point is not saved yet. Save it to return here later.": "Ce point n'est pas encore enregistré. Enregistrez-le pour revenir ici plus tard.",
+		"This record could not be read completely. The rest of the game is unaffected.": "Cet enregistrement n'a pas pu être lu entièrement. Le reste du jeu n'est pas affecté.",
+		"This record stores no further values.": "Cet enregistrement ne stocke aucune autre valeur.",
+		"This switch changed in the game. Refresh and review it again.": "Ce interrupteur a changé dans le jeu. Actualisez-le et révisez-le à nouveau.",
+		"Tile shadows / dimming": "Ombres / gradation des carreaux",
+		tiles: "tuiles",
+		"tiles away": "carreaux loin",
+		"time countdown clock": "horloge compte à rebours",
+		"Timer must be between 0 and 35791394 seconds": "La minuterie doit être comprise entre 0 et 35791394 secondes",
+		"Timer unavailable": "Minuterie indisponible",
+		"Tint Picture": "Image teintée",
+		"Tint Screen": "Écran teinté",
+		"Title:": "Titre :",
+		"Title: ": "Titre : ",
+		TitleCommand: "TitreCommande",
+		to: "à",
+		"to close": "fermer",
+		"to move": "bouger",
+		"to open": "ouvrir",
+		"To Title": "Vers le titre",
+		Toggle: "Basculer",
+		"Toggle \"Map Events\" tab": "Basculer l'onglet \"Événements de la carte\"",
+		"Toggle \"Save Locations\" tab": "Basculer l'onglet \"Enregistrer les emplacements\"",
+		"Toggle cheat window": "Basculer la fenêtre de triche",
+		"Toggle minimap": "Basculer la mini-carte",
+		"Toggle mouse teleport": "Activer la téléportation de la souris",
+		"Toggle no clip": "Basculer sans clip",
+		Toggles: "Bascule",
+		Tone: "Ton",
+		Tools: "Outils",
+		"Tools · Translation": "Outils · Traduction",
+		TouchInput: "TouchEntrée",
+		TP: "TP",
+		"TP ": "TP ",
+		"TP Charge": "Frais TP",
+		"TP Cost": "Coût TP",
+		"TP Cost Rate": "Taux de coût TP",
+		"TP Gain": "Gain TP",
+		"TP Regen": "Régénération TP",
+		Trade: "Commerce",
+		"Trading card: ": "Carte à collectionner\xA0: ",
+		"Trait {code}": "Caractéristique {code}",
+		"Trait {code} · {dataId}": "Caractère {code} · {dataId}",
+		Traits: "Traits",
+		"Traits ·": "Caractéristiques ·",
+		"Traits & effects": "Traits et effets",
+		"Traits and effects": "Caractéristiques et effets",
+		"Transfer Player": "Transfert de joueur",
+		Translate: "Traduire",
+		"Translate into": "Traduire en",
+		"Translate selected content": "Traduire le contenu sélectionné",
+		"Translate Settings:": "Paramètres de traduction\xA0:",
+		"Translate Settings: ": "Paramètres de traduction\xA0: ",
+		"translateBulk: Invalid or empty texts array": "TranslateBulk\xA0: tableau de textes invalide ou vide",
+		Translated: "Traduit",
+		"Translating Pool ({done}/{total})": "Pool de traduction ({done}/{total})",
+		"Translating... ({done}/{total})": "Traduction... ({done}/{total})",
+		Translation: "Traduction",
+		"Translation bank": "Banque de traduction",
+		"Translation bank cleared": "Banque de traduction vidée",
+		"Translation bank exported": "Banque de traduction exportée",
+		"Translation Bank:": "Banque de traduction\xA0:",
+		"Translation Bank: ": "Banque de traduction\xA0: ",
+		"Translation Complete! Translated {count} unique strings.": "Traduction terminée\xA0! Chaînes uniques {count} traduites.",
+		"Translation content": "Contenu de la traduction",
+		"Translation disabled": "Traduction désactivée",
+		"Translation pass": "Passe de traduction",
+		"Translation provider": "Fournisseur de traduction",
+		"Translation request failed:": "Échec de la demande de traduction\xA0:",
+		"Translation sections": "Sections de traduction",
+		"Translation setup": "Configuration de la traduction",
+		"Translations apply to menus, dialogue and battles automatically after a run.": "Les traductions s'appliquent automatiquement aux menus, aux dialogues et aux batailles après une partie.",
+		"transparent visibility": "visibilité transparente",
+		Treasure: "Trésor",
+		Troop: "Troupe",
+		"Troop #": "Troupe #",
+		"Troop event": "Événement de troupe",
+		"Troop finder": "Recherche de troupes",
+		"Troop members": "Membres de la troupe",
+		"Troop sections": "Sections de troupes",
+		Troops: "Troupes",
+		"Troops & Reinforcements": "Troupes et renforts",
+		"Troops.json": "Troupes.json",
+		"Try another name, map or tag.": "Essayez un autre nom, une autre carte ou une autre balise.",
+		Turkish: "Turc",
+		"Turn ": "Tourner ",
+		"Turn (first / interval)": "Tour (premier / intervalle)",
+		"Turn Off": "Éteindre",
+		"Turn off all filtered switches": "Désactivez tous les interrupteurs filtrés",
+		"Turn off all filtered switches?": "Désactiver tous les interrupteurs filtrés\xA0?",
+		"Turn On": "Allumer",
+		"Turn on all filtered switches": "Activez tous les interrupteurs filtrés",
+		"Turn on all filtered switches?": "Activer tous les interrupteurs filtrés\xA0?",
+		"Turn on translation to choose a provider and start.": "Activez la traduction pour choisir un fournisseur et commencez.",
+		Type: "Tapez",
+		"Type ": "Tapez ",
+		"Type {type} / Element {element}": "Tapez {type} / Élément {element}",
+		Ukrainian: "Ukrainien",
+		"Unapplied changes": "Modifications non appliquées",
+		Unavailable: "Indisponible",
+		"Unavailable in this game": "Indisponible dans ce jeu",
+		Uncommon: "Peu fréquent",
+		Unknown: "Inconnu",
+		"Unknown #": "Inconnu #",
+		"Unknown #{id}": "Inconnu #{id}",
+		"Unknown audio channel": "Canal audio inconnu",
+		"Unknown chance": "Chance inconnue",
+		"Unknown Map": "Carte inconnue",
+		"Unknown Scene": "Scène inconnue",
+		"Unknown screen effect": "Effet d'écran inconnu",
+		"Unlisted game settings are left unchanged.": "Unlisted game settings are left unchanged.",
+		"Unlock value": "Valeur de déverrouillage",
+		Unnamed: "Sans nom",
+		"Unsafe dependency cache directory": "Unsafe dependency cache directory",
+		"Unsafe dependency cache directory: ": "Unsafe dependency cache directory: ",
+		"Unsafe dependency cache file": "Unsafe dependency cache file",
+		"Unsafe edit key": "Clé d'édition non sécurisée",
+		"Unsupported appearance preference": "Unsupported appearance preference",
+		"Unsupported database kind.": "Unsupported database kind.",
+		"Unsupported field: ": "Champ non pris en charge\xA0: ",
+		"Unsupported profile section: ": "Unsupported profile section: ",
+		"Unsupported settings profile version": "Unsupported settings profile version",
+		"Unsupported shortcut": "Raccourci non pris en charge",
+		"Untitled Game": "Jeu sans titre",
+		"Untrusted dependency redirect": "Untrusted dependency redirect",
+		Up: "Vers le haut",
+		"Upper left": "En haut à gauche",
+		Urdu: "Ourdou",
+		"URL pattern": "Modèle d'URL",
+		Use: "Utiliser",
+		"Use a boolean value": "Utiliser une valeur booléenne",
+		"Use a finite primitive variable value": "Utiliser une valeur de variable primitive finie",
+		"Use a non-negative number": "Utilisez un nombre non négatif",
+		"Used for selection, focus rings and primary actions.": "Utilisé pour la sélection, les bagues de mise au point et les actions principales.",
+		User: "Utilisateur",
+		"User-Agent": "Agent utilisateur",
+		Utilities: "Utilitaires",
+		Utils: "Utilitaires",
+		Value: "Valeur",
+		"Value (rates: 1 = 100%)": "Valeur (taux : 1 = 100%)",
+		"Value / ratio (1 = 100%)": "Valeur / rapport (1 = 100%)",
+		"Value Filter": "Filtre de valeurs",
+		"Value must be a number": "La valeur doit être un nombre",
+		"Variable {id}": "Variable {id}",
+		Variables: "Variables",
+		"Variables unavailable": "Variables indisponibles",
+		Variance: "Écart",
+		"Variance ": "Écart ",
+		"Variance (%)": "Écart (%)",
+		"Variance {variance}%": "Écart {variance}%",
+		"Version:": "Version\xA0:",
+		"Version: ": "Version\xA0: ",
+		Victory: "Victoire",
+		Vietnamese: "Vietnamien",
+		"View Mode:": "Mode d'affichage\xA0:",
+		"View Mode: ": "Mode d'affichage\xA0: ",
+		Vitals: "Vitalité",
+		"Vitals & progression": "Vitalité et progression",
+		Volume: "Volume",
+		Wait: "Attends",
+		"Wait for the map transfer or scene change to finish.": "Attendez la fin du transfert de carte ou du changement de scène.",
+		"Wait until the battle or event has finished.": "Attendez que la bataille ou l'événement soit terminé.",
+		"Waiting for a game session": "En attente d'une session de jeu",
+		"walk run speed": "vitesse de marche et de course",
+		"walk walls collision": "marcher sur les murs, collision",
+		Watch: "Surveiller",
+		"Watch list": "Liste de surveillance",
+		"Watch List": "Liste de surveillance",
+		WatcherOverlay: "Superposition d'observateurs",
+		Weapon: "Arme",
+		"Weapon type": "Type d'arme",
+		"Weapon Type": "Type d'arme",
+		"Weapon type {id}": "Type d'arme {id}",
+		"Weapon types": "Types d'armes",
+		Weapons: "Armes",
+		Weather: "Météo",
+		"What makes this event available?": "Qu'est-ce qui rend cet événement disponible\xA0?",
+		"What to translate": "Que traduire",
+		"When [Choice]": "Quand [Choix]",
+		"When Cancel": "Quand annuler",
+		"Width (px)": "Largeur (px)",
+		"will be removed from your list. Game data is not changed.": "sera supprimé de votre liste. Les données du jeu ne sont pas modifiées.",
+		Win: "Gagner",
+		Window: "Fenêtre",
+		"Window opacity": "Opacité de la fenêtre",
+		"Window Opacity": "Opacité de la fenêtre",
+		"Window size, opacity and color theme": "Taille de la fenêtre, opacité et thème de couleur",
+		Window_Base: "Fenêtre_Base",
+		Window_BattleLog: "Window_BattleLog",
+		Window_ChoiceList: "Liste_ChoixFenêtre",
+		Window_Message: "Fenêtre_Message",
+		Window_Options: "Options_Fenêtre",
+		Window_ScrollText: "Window_ScrollText",
+		"Working Directory:": "Répertoire de travail\xA0:",
+		"Working Directory: ": "Répertoire de travail\xA0: ",
+		World: "Monde",
+		"Writes OFF": "Écrit",
+		"Writes ON": "Écrit ON",
+		"www/cheat/": "www/triche/",
+		x: "x",
+		X: "X",
+		"X (px)": "X (px)",
+		Y: "Y",
+		"Y (px)": "Oui (px)",
+		Yes: "Oui",
+		"Your custom server must be running before translation.": "Votre serveur personnalisé doit être en cours d'exécution avant la traduction.",
+		"Your places, one click away": "Vos adresses à portée de clic",
+		"Zero / Empty": "Zéro / Vide",
+		Zoom: "Zoomer",
+		"Zoom in": "Zoomer",
+		"Zoom in (+)": "Zoomer (+)",
+		"Zoom in preview": "Zoom en aperçu",
+		"Zoom out": "Zoom arrière",
+		"Zoom out (-)": "Zoom arrière (-)",
+		"Zoom out preview": "Aperçu avec zoom arrière"
+	};
+})), St, Ct = t((() => {
+	St = {
+		" · command ": " · Befehl ",
+		" · Edited": " · Bearbeitet",
+		" · Edited in this save": " · In diesem Spielstand bearbeitet",
+		" (game)": " (Spiel)",
+		" at Lv": " bei Lv",
+		" battler": " Kämpfer",
+		" character sprite": " Charakter-Sprite",
+		" members that start hidden": " Mitglieder, die versteckt beginnen",
+		" records": " Aufzeichnungen",
+		" sections": " Abschnitte",
+		", currently ": ", derzeit ",
+		", Y": ", Y",
+		"? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.": "? Die Zwangsrekrutierung umgeht den Story-Fortschritt und setzt die Grenzen der Kampfgruppe nicht außer Kraft. Speichern Sie zunächst ein Backup.",
+		"? This may bypass story progression. It affects the game globally, not just this actor. Save a backup first.": "? Dadurch kann der Story-Fortschritt umgangen werden. Es wirkt sich global auf das Spiel aus, nicht nur auf diesen Akteur. Speichern Sie zunächst ein Backup.",
+		". Local nodes only list languages installed with LT_LOAD_ONLY.": ". Local nodes only list languages installed with LT_LOAD_ONLY.",
+		". Trading card.": ". Trading card.",
+		"· Change": "· Veränderung",
+		"· Lv": "· Lv",
+		"· Map #": "· Kartennummer",
+		"· Rating": "· Bewertung",
+		"· switch review": "· Schalterüberprüfung",
+		"· Total EXP:": "· Gesamt-EXP:",
+		"· X": "· X",
+		"· Y": "· Y",
+		"(CAUTION: Potential to give fatal errors to save data)": "(ACHTUNG: Beim Speichern von Daten kann es zu schwerwiegenden Fehlern kommen.)",
+		"{count} days old": "{count} Tage alt",
+		"{count} feature": "{count}-Funktion",
+		"{count} features": "{count} Funktionen",
+		"{count} match": "{count} Übereinstimmung",
+		"{count} matches": "{count} Übereinstimmungen",
+		"{name} #{id} (troop {troop})": "{name} #{id} (Truppe {troop})",
+		"{name} #{id} (troop {troops})": "{name} #{id} (Truppe {troops})",
+		"{provider} is reachable and ready to translate.": "{provider} ist erreichbar und bereit zur Übersetzung.",
+		"A battle is already running.": "Ein Kampf ist bereits im Gange.",
+		"A map event is running.": "Ein Kartenereignis läuft.",
+		"A map transfer is in progress.": "Eine Kartenübertragung ist im Gange.",
+		"a member that starts hidden": "ein Mitglied, das versteckt beginnt",
+		"A message is open.": "Eine Nachricht ist geöffnet.",
+		Abort: "Abbruch",
+		"Abort Battle": "Kampf abbrechen",
+		About: "Über",
+		"About / Diagnostics": "Über / Diagnose",
+		"Accelerate game speed": "Beschleunigen Sie die Spielgeschwindigkeit",
+		"Accelerate game speed while skipping message": "Beschleunigen Sie die Spielgeschwindigkeit, während Sie Nachrichten überspringen",
+		Acceleration: "Beschleunigung",
+		"Accent color": "Akzentfarbe",
+		"Accent colors": "Akzentfarben",
+		"Accept-Encoding": "Akzeptieren-Kodierung",
+		Accessories: "Zubehör",
+		Accessory: "Zubehör",
+		actions: "Aktionen",
+		Actions: "Aktionen",
+		"Actions ·": "Aktionen ·",
+		"Actions & traits": "Aktionen & Merkmale",
+		"Active effects ·": "Aktive Effekte ·",
+		"Active states ·": "Aktive Zustände ·",
+		Actor: "Akteur",
+		"actor ": "Akteur ",
+		"Actor ": "Akteur ",
+		"Actor #": "Akteur #",
+		"Actor artwork": "Kunstwerk des Akteurs",
+		"Actor filter": "Akteurfilter",
+		"Actor is missing": "Akteur fehlt",
+		"Actor is unavailable": "Der Akteur ist nicht verfügbar",
+		"Actor parameters": "Akteurparameter",
+		"Actor roster": "Akteurliste",
+		"Actor sections": "Akteurabschnitte",
+		"Actor skills": "Akteur-Fähigkeiten",
+		"Actor status effects": "Auswirkungen auf den Akteursstatus",
+		ActorCommand: "ActorCommand",
+		Actors: "Akteure",
+		"Actors...": "Akteur...",
+		Add: "Hinzufügen",
+		"Add Buff": "Buff hinzufügen",
+		"Add Debuff": "Debuff hinzufügen",
+		"Add party member": "Gruppenmitglied hinzufügen",
+		"Add selected enemy to roster": "Füge den ausgewählten Feind zur Liste hinzu",
+		"Add Skill": "Fähigkeit hinzufügen",
+		"Add Skill Type": "Fertigkeitstyp hinzufügen",
+		"Add state": "Status hinzufügen",
+		"Add State": "Bundesstaat hinzufügen",
+		"Add switch to Watch": "Schalter zu Watch hinzufügen",
+		"Add this enemy to the current battle?": "Diesen Feind zum aktuellen Kampf hinzufügen?",
+		"Add to favorites": "Zu Favoriten hinzufügen",
+		"Add to Party": "Zur Gruppe hinzufügen",
+		"Add variable to Watch": "Variable zu Watch hinzufügen",
+		"Adjust this actor's values, including equipment and bonuses.": "Passen Sie die Werte dieses Akteurs an, einschließlich Ausrüstung und Boni.",
+		"Advanced: run game commands": "Erweitert: Spielbefehle ausführen",
+		"Affected by state": "Vom Status betroffen",
+		AGI: "AGI",
+		Agility: "Agilität",
+		"AI model": "KI-Modell",
+		Albanian: "Albanisch",
+		AlertSnackbar: "AlertSnackbar",
+		All: "Alle",
+		"All actors": "Alle Akteur",
+		"All actors are already in the party": "Alle Akteure sind bereits mit von der Partie",
+		"All Allies": "Alle Verbündeten",
+		"All Allies (alive or dead)": "Alle Verbündeten (lebend oder tot)",
+		"All Allies (Dead)": "Alle Verbündeten (tot)",
+		"All Allies or User": "Alle Verbündeten oder Benutzer",
+		"All Cached": "Alles im Cache",
+		"All Dead Allies": "Alle toten Verbündeten",
+		"All eight parameters are required": "Alle acht Parameter sind erforderlich",
+		"All Enemies": "Alle Feinde",
+		"All item types": "Alle Artikeltypen",
+		"All scenes": "Alle Szenen",
+		"All text already translated! Applying to game...": "Alle Texte bereits übersetzt! Bewerbung für das Spiel...",
+		"All types": "Alle Arten",
+		"All Values": "Alle Werte",
+		"alt a": "alt a",
+		"alt d": "alt d",
+		"alt m": "alt m",
+		"alt n": "alt n",
+		"alt s": "alt s",
+		"alt w": "alt w",
+		"alt z": "alt z",
+		Always: "Immer",
+		"Always Dash": "Immer rasant",
+		Amber: "Bernstein",
+		"Ambient (BGS)": "Umgebung (BGS)",
+		Amount: "Menge",
+		Analyze: "Analysieren",
+		Animation: "Animation",
+		"API key": "API-Schlüssel",
+		"API URL": "API-URL",
+		AppData: "AppData",
+		Appearance: "Darstellung",
+		"Applied {applied} settings; skipped {skipped}; errors {errors}.": "Angewandte {applied}-Einstellungen; übersprungen {skipped}; Fehler {errors}.",
+		"Applied. Save the game to keep these changes.": "Angewandt. Speichern Sie das Spiel, um diese Änderungen beizubehalten.",
+		Apply: "Anwenden",
+		"Apply changes, then save the game. Original game files are never changed.": "Übernehmen Sie die Änderungen und speichern Sie das Spiel. Ursprüngliche Spieldateien werden niemals verändert.",
+		Arabic: "Arabisch",
+		Arcane: "Arkan",
+		Armor: "Rüstung",
+		"Armor type": "Rüstungstyp",
+		"Armor Type": "Rüstungstyp",
+		"Armor type {id}": "Rüstungstyp {id}",
+		"Armor types": "Rüstungstypen",
+		Armors: "Rüstungen",
+		ArrowLeft: "Pfeil nach links",
+		ArrowRight: "PfeilRechts",
+		"At the end of a turn": "Am Ende einer Runde",
+		ATK: "ATK",
+		Attack: "Angriff",
+		"Attack Element": "Angriffselement",
+		"Attack elements": "Angriffselemente",
+		"Attack skills": "Angriffsfähigkeiten",
+		"Attack speed": "Angriffsgeschwindigkeit",
+		"Attack Speed": "Angriffsgeschwindigkeit",
+		"Attack State": "Angriffsstatus",
+		"Attack states": "Angriffszustände",
+		"Attack Times": "Anzahl Angriffe",
+		Attributes: "Attribute",
+		Audio: "Audio",
+		"Audio controls are unavailable": "Audiosteuerungen sind nicht verfügbar",
+		"Audio is unavailable": "Audio ist nicht verfügbar",
+		AudioManager: "AudioManager",
+		"Authored positions, hidden members and battle event pages are preserved. Normal rewards and defeat apply. Save first.": "Erstellte Positionen, ausgeblendete Mitglieder und Kampfereignisseiten bleiben erhalten. Es gelten die normalen Belohnungen und Niederlagen. Zuerst speichern.",
+		Authorization: "Autorisierung",
+		"Auto Battle": "Autokampf",
+		"Automatic trigger ON (not required by explicit calls)": "Automatischer Trigger EIN (nicht erforderlich bei expliziten Aufrufen)",
+		Autorun: "Autorun",
+		Available: "Verfügbar",
+		Azerbaijani: "Aserbaidschanisch",
+		Back: "Zurück",
+		Base: "Basis",
+		"Base ": "Basis ",
+		"Base {base}, Extra {extra}, Acceleration {a}/{b}": "Basis {base}, Extra {extra}, Beschleunigung {a}/{b}",
+		"Base Drops": "Basisbeute",
+		"Base parameters": "Basisparameter",
+		"Base Rewards": "Basisbelohnungen",
+		Basque: "Baskisch",
+		"Batch failed, splitting in half:": "Charge fehlgeschlagen, Teilung in zwei Hälften:",
+		"Batch requests": "Batch-Anfragen",
+		"Batch timeout: splitting in half": "Batch-Timeout: Aufteilung in zwei Hälften",
+		"Batch too large (431/414): splitting in half": "Charge zu groß (431/414): Aufteilung in zwei Hälften",
+		Battle: "Kampf",
+		"battle encounter": "Kampfbegegnung",
+		"Battle event": "Kampfereignis",
+		"battle event pages": "Kampfereignisseiten",
+		"Battle events": "Kampfereignisse",
+		"Battle Only": "Nur Kampf",
+		"battle options": "Kampfoptionen",
+		"Battle page": "Kampfseite",
+		"Battle Processing": "Kampfverarbeitung",
+		"Battle Processing (Random Encounter)": "Kampfverarbeitung (Zufällige Begegnung)",
+		"Battle scenes": "Kampfszenen",
+		"Battle setup is not supported by this engine.": "Das Kampf-Setup wird von dieser Engine nicht unterstützt.",
+		BattleManager: "BattleManager",
+		Battler: "Kämpfer",
+		Bengali: "Bengali",
+		BGM: "BGM",
+		"bgm bgs me se music sound": "bgm bgs mir se Musik-Sound",
+		BGS: "BGS",
+		Biography: "Biografie",
+		Blue: "Blau",
+		Body: "Körper",
+		Boss: "Boss",
+		"Boss Area": "Boss-Bereich",
+		"Break Loop": "Schleife unterbrechen",
+		"Browse nearby events": "Durchsuchen Sie Veranstaltungen in der Nähe",
+		Browser: "Browser",
+		"Browser localStorage": "Lokaler Speicher des Browsers",
+		"Browser memory only": "Nur Browserspeicher",
+		Buff: "Buff",
+		Bulgarian: "Bulgarisch",
+		"Cache Entries:": "Cache-Einträge:",
+		"Cache Entries: ": "Cache-Einträge: ",
+		cached: "zwischengespeichert",
+		"Cached strings load instantly and skip API calls.": "Zwischengespeicherte Zeichenfolgen werden sofort geladen und API-Aufrufe werden übersprungen.",
+		Caches: "Caches",
+		"Call Common Event": "Gemeinsames Ereignis aufrufen",
+		"Can't initialize shortcut settings file. Use internal data instead.\\n(You can use cheat plugin anyway)": "Die Verknüpfungseinstellungsdatei kann nicht initialisiert werden. Verwenden Sie stattdessen interne Daten.\\n(Sie können das Cheat-Plugin trotzdem verwenden)",
+		"Can't parse shortcut settings. Cheat plugin will not work properly": "Verknüpfungseinstellungen können nicht analysiert werden. Das Cheat-Plugin funktioniert nicht richtig",
+		"Can't parse shortcut settings. Use default settings instead.\\n(You can use cheat plugin anyway)": "Verknüpfungseinstellungen können nicht analysiert werden. Verwenden Sie stattdessen die Standardeinstellungen.\\n(Sie können das Cheat-Plugin trotzdem verwenden)",
+		Cancel: "Abbrechen",
+		"Cancel Surprise": "Überraschung aufheben",
+		"Cannot remove the last party member.": "Das letzte Gruppenmitglied kann nicht entfernt werden.",
+		"Canvas 2D unavailable": "Canvas 2D nicht verfügbar",
+		"Card reference ·": "Kartenreferenz ·",
+		Catalan: "Katalanisch",
+		Center: "Mitte",
+		Certain: "Sicher",
+		"Certain Hit": "Garantierter Treffer",
+		"Certain HP": "Bestimmte HP",
+		"Certain MP": "Bestimmte Abgeordnete",
+		"Change Actor Images": "Akteurbilder ändern",
+		"Change Armors": "Rüstungen wechseln",
+		"Change Battle Back": "Kampfhintergrund ändern",
+		"Change Battle BGM": "Kampf-Hintergrundmusik ändern",
+		"Change Class": "Klasse wechseln",
+		"Change Defeat ME": "Change Besiege MICH",
+		"Change Encounter": "Begegnung verändern",
+		"Change Enemy HP": "Ändere die HP des Gegners",
+		"Change Enemy MP": "Ändere den MP des Gegners",
+		"Change Enemy State": "Feindstatus ändern",
+		"Change Enemy TP": "Ändere den TP des Gegners",
+		"Change Equipment": "Ausrüstung wechseln",
+		"Change EXP": "EXP ändern",
+		"Change Formation Access": "Formationszugriff ändern",
+		"Change Gold": "Gold wechseln",
+		"Change HP": "HP ändern",
+		"Change Items": "Elemente ändern",
+		"Change Level": "Stufe ändern",
+		"Change Map Name Display": "Ändern Sie die Anzeige des Kartennamens",
+		"Change Menu Access": "Menüzugriff ändern",
+		"Change MP": "MP ändern",
+		"Change Name": "Namen ändern",
+		"Change Nickname": "Spitznamen ändern",
+		"Change Parallax": "Parallaxe ändern",
+		"Change Parameter": "Parameter ändern",
+		"Change Party Member": "Gruppenmitglied wechseln",
+		"Change Player Followers": "Spieler-Follower ändern",
+		"Change Profile": "Profil ändern",
+		"Change Save Access": "Ändern Sie den Speicherzugriff",
+		"Change Skill": "Fähigkeit ändern",
+		"Change switch": "Schalter wechseln",
+		"Change switch ": "Schalter wechseln ",
+		"Change Tileset": "Kachelset ändern",
+		"Change TP": "TP ändern",
+		"Change Transparency": "Transparenz ändern",
+		"Change Vehicle BGM": "Fahrzeug-Hintergrundmusik ändern",
+		"Change Vehicle Image": "Fahrzeugbild ändern",
+		"Change Victory ME": "Verändere Victory ME",
+		"Change Weapons": "Waffen wechseln",
+		"Change Window Color": "Fensterfarbe ändern",
+		"Changes apply immediately. Save the game to keep them.": "Änderungen gelten sofort. Speichern Sie das Spiel, um sie zu behalten.",
+		"Changes apply to future level-ups, not skills already learned.": "Änderungen gelten für zukünftige Levelaufstiege, nicht für bereits erlernte Fähigkeiten.",
+		"Changes apply to the running game immediately": "Änderungen gelten sofort für das laufende Spiel",
+		Character: "Charakter",
+		"Character Class": "Charakterklasse",
+		"Character sheet · Actor #": "Charakterblatt · Akteur #",
+		Cheat: "Cheat",
+		"Cheat engine": "Cheat engine",
+		"Cheat Engine": "Cheat engine",
+		"Cheat panels": "Cheat-Panels",
+		"Cheat temporary encounter": "Cheat temporäre Begegnung",
+		"Cheat Version File:": "Cheat-Versionsdatei:",
+		"Cheat Version File: ": "Cheat-Versionsdatei: ",
+		"Cheat Window Initialized & Linked to Game Context": "Cheat-Fenster initialisiert und mit dem Spielkontext verknüpft",
+		"cheat/": "betrügen/",
+		CheatModal: "CheatModal",
+		"Checking provider": "Anbieter prüfen",
+		Checkpoint: "Kontrollpunkt",
+		"Checks OFF": "Häkchen AUS",
+		"Checks ON": "Prüft EIN",
+		"Chinese (Simplified)": "Chinesisch (vereinfacht)",
+		"Chinese (Traditional)": "Chinesisch (traditionell)",
+		"Choose a map": "Wählen Sie eine Karte",
+		"Choose a point": "Wählen Sie einen Punkt",
+		"Choose a point inside the map.": "Wählen Sie einen Punkt innerhalb der Karte.",
+		"Choose an event to understand it": "Wählen Sie ein Ereignis aus, um es zu verstehen",
+		"Choose at least one content type in Content.": "Wählen Sie unter Inhalt mindestens einen Inhaltstyp aus.",
+		"Choose between 1 and 32 enemies.": "Wählen Sie zwischen 1 und 32 Feinden.",
+		"Choose the language used by the cheat UI. This does not change the game translation output.": "Wählen Sie die Sprache, die von der Cheat-Benutzeroberfläche verwendet wird. Dies ändert nichts an der Ausgabe der Spielübersetzung.",
+		"Choose whole-number X/Y coordinates inside this map.": "Wählen Sie in dieser Karte ganzzahlige X/Y-Koordinaten.",
+		"Chosen response": "Ausgewählte Antwort",
+		"Chromium:": "Chrom:",
+		"Chromium: ": "Chrom: ",
+		"Chunk size": "Stückgröße",
+		"Chunk size must be greater than 0": "Die Chunk-Größe muss größer als 0 sein",
+		"Chunk Size:": "Stückgröße:",
+		"Chunk Size: ": "Stückgröße: ",
+		Class: "Klasse",
+		"Class ": "Klasse ",
+		"Class Description": "Klassenbeschreibung",
+		Classes: "Klassen",
+		Clear: "Löschen",
+		"Clear ": "Löschen ",
+		"Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.": "Löschen Sie einen Fade-, Ton-, Blitz-, Shake- oder Wettereffekt, ohne auf das Ende des Ereignisses warten zu müssen.",
+		"Clear all": "Alles löschen",
+		"Clear All": "Alles löschen",
+		"Clear all cached translations? This cannot be undone.": "Alle zwischengespeicherten Übersetzungen löschen? Dies kann nicht rückgängig gemacht werden.",
+		"Clear Buff": "Buff löschen",
+		"Clear captured dialogue? The game's message is not affected.": "Erfassten Dialog löschen? Die Botschaft des Spiels ist davon nicht betroffen.",
+		"Clear Debuff": "Debuff beseitigen",
+		"Clear effects": "Effekte löschen",
+		"Clear every screen effect": "Löschen Sie jeden Bildschirmeffekt",
+		"Clear fade": "Fade zurücksetzen",
+		"Clear flash": "Blitz zurücksetzen",
+		"Clear log": "Protokoll löschen",
+		"Clear map selection": "Kartenauswahl löschen",
+		"Clear Screen Effects": "Bildschirmeffekte löschen",
+		"Clear shake": "Shake zurücksetzen",
+		"Clear States": "Status löschen",
+		"Clear states all enemies": "Löscht alle Feinde",
+		"Clear states all party members": "„Löschen“ gibt alle Gruppenmitglieder an",
+		"Clear tone": "Farbton zurücksetzen",
+		"Clear weather": "Wetter zurücksetzen",
+		"Click another tile to create a new point. Your saved place stays unchanged.": "Klicken Sie auf eine andere Kachel, um einen neuen Punkt zu erstellen. Ihr gespeicherter Ort bleibt unverändert.",
+		"click movement": "Klickbewegung",
+		"Click to choose · Drag to pan · Scroll to zoom": "Zum Auswählen klicken · Zum Schwenken ziehen · Zum Zoomen scrollen",
+		"Click to teleport": "Zum Teleportieren klicken",
+		Close: "Schließen",
+		"Close character sheet": "Charakterblatt schließen",
+		"Close enemy profile": "Feindprofil schließen",
+		"Close feature finder": "Funktionssuche schließen",
+		"Close map settings": "Karteneinstellungen schließen",
+		"Close switch review": "Schließen Sie die Überprüfung des Schalters",
+		"Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.": "Schließen Sie das Cheat-Overlay, verschieben Sie die Minikarte und drücken Sie dann zum Beenden die Escape-Taste am Griff. Der normale Modus ist Click-through.",
+		"Closest first · Select to inspect": "Am nächsten zuerst · Zur Inspektion auswählen",
+		Collapse: "Zusammenbruch",
+		"Collapse Type": "Kollapstyp",
+		"Collapse type {id}": "Minimierungstyp {id}",
+		"Color theme": "Farbdesign",
+		"Combines several strings per request, so large databases need far fewer calls.": "Kombiniert mehrere Zeichenfolgen pro Anfrage, sodass große Datenbanken weitaus weniger Aufrufe benötigen.",
+		Commands: "Befehle",
+		"commands and branches": "Befehle und Zweige",
+		Comment: "Kommentar",
+		"Comment (cont.)": "Kommentar (Forts.)",
+		Common: "Gewöhnlich",
+		"Common event": "Gemeinsames Ereignis",
+		"Common Event": "Gemeinsames Ereignis",
+		"Common event #": "Gemeinsames Ereignis #",
+		"Common events": "Gemeinsame Ereignisse",
+		"Common Events": "Gemeinsame Ereignisse",
+		"Complete - Applying to game...": "Abgeschlossen – Bewerbung für das Spiel...",
+		"Complete encounters, not detached parts.": "Komplette Begegnungen, keine abgetrennten Teile.",
+		"Composite face exceeds preview size limit.": "Das zusammengesetzte Gesicht überschreitet die Größenbeschränkung für die Vorschau.",
+		"composite:": "zusammengesetzt:",
+		Condition: "Zustand",
+		"Conditional Branch": "Bedingter Zweig",
+		ConfigManager: "ConfigManager",
+		Confirm: "Bestätigen",
+		"Confirm global switch change": "Bestätigen Sie die globale Schalteränderung",
+		"Confirm recruitment": "Bestätigen Sie die Einstellung",
+		Connection: "Verbindung",
+		"Connection error: {message}": "Verbindungsfehler: {message}",
+		Consumable: "Verbrauchsmaterial",
+		"content types selected. Cached strings are reused automatically.": "Inhaltstypen ausgewählt. Zwischengespeicherte Zeichenfolgen werden automatisch wiederverwendet.",
+		"Content-Type": "Inhaltstyp",
+		Continue: "Weiter",
+		"Control Self Switch": "Kontrollieren Sie den Selbstschalter",
+		"Control Switches": "Steuerschalter",
+		"Control Timer": "Kontrolltimer",
+		"Control Variables": "Kontrollvariablen",
+		Controlled: "Kontrolliert",
+		Copy: "Kopieren",
+		"Copy Diagnostics": "Diagnose kopieren",
+		"Copy Summary": "Zusammenfassung kopieren",
+		"Costs & performance": "Kosten & Leistung",
+		"Costs & targeting": "Kosten & Ziel",
+		"Could not load local AlertHelper, trying to use opener's": "Der lokale AlertHelper konnte nicht geladen werden, da versucht wurde, Öffner zu verwenden",
+		"Could not read map preview.": "Kartenvorschau konnte nicht gelesen werden.",
+		"Could not read settings profile": "Das Einstellungsprofil konnte nicht gelesen werden",
+		Counter: "Zähler",
+		"Counter Attack": "Gegenangriff",
+		Critical: "Kritisch",
+		"Critical Evasion": "Ausweichen gegen kritische Treffer",
+		"Critical Hits": "Kritische Treffer",
+		"ctrl [": "Strg [",
+		"ctrl ]": "Strg]",
+		"ctrl c": "Strg c",
+		"ctrl d": "Strg d",
+		"ctrl e": "Strg e",
+		"ctrl h": "Strg h",
+		"ctrl m": "Strg m",
+		"ctrl p": "Strg p",
+		"ctrl q": "Strg q",
+		"ctrl s": "Strg s",
+		"ctrl t": "Strg t",
+		"ctrl v": "Strg v",
+		"Cure ": "Heilung ",
+		"Curr Hp": "Aktuelle PS",
+		"Curr Mp": "Aktueller Mp",
+		Current: "Aktuell",
+		"Current map and common events scanned. Other maps have not been scanned.": "Aktuelle Karte und häufige Ereignisse gescannt. Andere Karten wurden nicht gescannt.",
+		"Current:": "Aktuell:",
+		Custom: "Benutzerdefiniert",
+		"Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.": "Benutzerdefinierte Kampf-Plugins können diese Aktionen einschränken. Vorhandene Feinddefinitionen verwenden Ihre vorgenommenen Änderungen.",
+		"Custom endpoint": "Benutzerdefinierter Endpunkt",
+		"Custom option has no safe setter": "Die benutzerdefinierte Option hat keinen sicheren Setter",
+		"Custom server": "Benutzerdefinierter Server",
+		Czech: "Tschechisch",
+		Damage: "Schaden",
+		"Damage ": "Schaden ",
+		"damage element": "Schadenselement",
+		"Damage Formula (RPG Maker JavaScript)": "Schadensformel (RPG Maker JavaScript)",
+		"damage formula must be text and critical must be boolean.": "Die Schadensformel muss Text sein und „Kritisch“ muss boolesch sein.",
+		"damage type": "Schadensart",
+		"Damage Type": "Schadensart",
+		"damage variance": "Schadensvarianz",
+		"Danger Zone": "Gefahrenzone",
+		Danish: "Dänisch",
+		"Data tools": "Datentools",
+		"Database entry not available": "Datenbankeintrag nicht verfügbar",
+		"Database is unavailable": "Die Datenbank ist nicht verfügbar",
+		"Database only": "Nur Datenbank",
+		"Database record is no longer available.": "Der Datenbankeintrag ist nicht mehr verfügbar.",
+		"Database records and full game text are translated in the same pass. Everything is selected by default.": "Datenbankeinträge und vollständiger Spieltext werden im selben Durchgang übersetzt. Standardmäßig ist alles ausgewählt.",
+		"dataId (": "Daten-ID (",
+		DataManager: "DatenManager",
+		Debuff: "Debuff",
+		"Debuff Rate": "Schwächungsrate",
+		"Debuff rates": "Debuff-Raten",
+		"Debug Menu": "Debug-Menü",
+		"Debug Menu not available in this game": "Das Debug-Menü ist in diesem Spiel nicht verfügbar",
+		"Decrease game speed": "Verringern Sie die Spielgeschwindigkeit",
+		"Decrease move speed": "Bewegungsgeschwindigkeit verringern",
+		DEF: "DEF",
+		Default: "Standard",
+		"Default (16 px)": "Standard (16 px)",
+		Defeat: "Niederlage",
+		Defense: "Verteidigung",
+		"deg)": "Grad)",
+		Delete: "Löschen",
+		"Delete saved place": "Gespeicherten Ort löschen",
+		"Delete saved place?": "Gespeicherten Ort löschen?",
+		"Dependency CSS cannot import external files": "Abhängigkeits-CSS kann keine externen Dateien importieren",
+		"Dependency download failed: HTTP ": "Download der Abhängigkeit fehlgeschlagen: HTTP ",
+		"Dependency download interrupted": "Download der Abhängigkeit unterbrochen",
+		"Dependency download timed out": "Zeitüberschreitung beim Herunterladen der Abhängigkeit",
+		"Dependency exceeds declared size": "Die Abhängigkeit überschreitet die angegebene Größe",
+		"Dependency integrity check failed: ": "Prüfung der Abhängigkeitsintegrität fehlgeschlagen: ",
+		"Dependency manifest identity mismatch": "Identitätskonflikt im Abhängigkeitsmanifest",
+		"Dependency preparation timed out": "Zeitüberschreitung bei der Abhängigkeitsvorbereitung",
+		Desc: "Beschr",
+		Description: "Beschreibung",
+		"Destination · Map #": "Ziel · Kartennummer",
+		"Destination map preview": "Vorschau der Zielkarte",
+		"Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.": "Zielkarte. Klicken Sie auf eine Kachel, um sie auszuwählen. Zum Schwenken ziehen, zum Zoomen scrollen; Pfeile passen das Ziel an.",
+		"Destination preview": "Zielvorschau",
+		"Destination preview.": "Zielvorschau.",
+		Details: "Einzelheiten",
+		Deutsch: "Deutsch",
+		Developer: "Entwickler",
+		Diagnostics: "Diagnose",
+		"Diagnostics already initialized": "Diagnose bereits initialisiert",
+		"Diagnostics initialized (": "Diagnose initialisiert (",
+		"Dialogue portrait": "Dialogporträt",
+		Dialogues: "Dialoge",
+		"Disable Random Encounter": "Zufällige Begegnung deaktivieren",
+		"Disable Random Encounter: Disabled": "Zufällige Begegnung deaktivieren: Deaktiviert",
+		"Disable Random Encounter: Enabled": "Zufällige Begegnung deaktivieren: Aktiviert",
+		"Disable Random Encounters": "Deaktivieren Sie zufällige Begegnungen",
+		Disabled: "Deaktiviert",
+		"Disabled by the game": "Durch das Spiel deaktiviert",
+		"Discard Draft": "Entwurf verwerfen",
+		"Discard the current draft and reload?": "Aktuellen Entwurf verwerfen und neu laden?",
+		"Discard the current draft and select another record?": "Den aktuellen Entwurf verwerfen und einen anderen Datensatz auswählen?",
+		"Dist.": "Dist.",
+		"Does not count. ": "Zählt nicht. ",
+		Done: "Fertig",
+		"Double Attack": "Doppelangriff",
+		Down: "Runter",
+		"Downloading dependency: ": "Abhängigkeit herunterladen: ",
+		"Drag to move. Arrow keys move, Escape finishes.": "Zum Verschieben ziehen. Pfeiltasten bewegen sich, Escape endet.",
+		"Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.": "Zum Schwenken ziehen · Zum Zoomen scrollen · F zum Verfolgen · 0 zum Anpassen. Zum Inspizieren klicken; Verwenden Sie Teleport, um sich zu bewegen.",
+		"Drag to resize; use arrow keys for small adjustments": "Ziehen Sie, um die Größe zu ändern. Verwenden Sie die Pfeiltasten für kleine Anpassungen",
+		"Drop Item Double": "Doppelte Beute",
+		drops: "Beute",
+		"Drops ·": "Beute ·",
+		"Dual Wield": "Beidhändig",
+		"Duration ": "Dauer ",
+		"Duration {min}..{max} turns": "Dauer {min}..{max} dreht sich",
+		Dutch: "Niederländisch",
+		EACCES: "EACCES",
+		"Each authored troop is listed once. Its artwork combines all members at their battle positions, including separate torso, head and limb records.": "Jede erstellte Truppe wird einmal aufgeführt. Das Kunstwerk vereint alle Mitglieder an ihren Kampfpositionen, einschließlich separater Rumpf-, Kopf- und Gliedmaßenaufzeichnungen.",
+		ECONNABORTED: "ECONNABORTED",
+		Edit: "Bearbeiten",
+		"Edit data is too deeply nested": "Bearbeitungsdaten sind zu tief verschachtelt",
+		"Edit enemy": "Feind bearbeiten",
+		"Edit first enemy": "Bearbeiten Sie den ersten Feind",
+		"Edit is too large": "Bearbeiten ist zu groß",
+		"Edit name": "Namen bearbeiten",
+		"Edit values at level": "Werte auf Stufe bearbeiten",
+		"Edits change the live game values.": "Durch Bearbeitungen ändern sich die Live-Spielwerte.",
+		"Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin": "Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin",
+		EEXIST: "EEXIST",
+		Effect: "Effekt",
+		"Effect {code}": "Effekt {code}",
+		Effects: "Effekte",
+		Element: "Element",
+		"Element ": "Element ",
+		"Element {id}": "Element {id}",
+		"Element not found": "Element nicht gefunden",
+		"Element Rate": "Elementrate",
+		"Element rates": "Elementpreise",
+		Else: "Sonst",
+		Empty: "Leer",
+		"Empty image.": "Leeres Bild.",
+		"Enable Mouse Controls": "Aktivieren Sie die Maussteuerung",
+		"Enable pan and selection; off lets clicks reach the game": "Schwenken und Auswahl aktivieren; Aus ermöglicht es Klicks, das Spiel zu erreichen",
+		Enabled: "Aktiviert",
+		"Enabled:": "Aktiviert:",
+		"Enabled: ": "Aktiviert: ",
+		Encounter: "Begegnung",
+		"Encounter Half": "Halbe Begegnungen",
+		"Encounter None": "Keine Begegnungen",
+		"Encrypted image unavailable.": "Verschlüsseltes Bild nicht verfügbar.",
+		End: "Ende",
+		"End Branch": "Zweig beenden",
+		"End Choices": "Endauswahl",
+		"End Loop": "Schleife beenden",
+		"Endpoint:": "Endpunkt:",
+		"Endpoint: ": "Endpunkt: ",
+		Enemies: "Gegner",
+		"Enemies in this troop": "Feinde in dieser Truppe",
+		Enemy: "Gegner",
+		"Enemy #": "Feind #",
+		"Enemy Appear": "Feind erscheint",
+		"Enemy artwork": "Gegnerkunst",
+		"enemy damage kill": "Feindschaden töten",
+		"Enemy Details": "Feinddetails",
+		"Enemy profile · Enemy #": "Feindprofil · Feind #",
+		"Enemy records": "Gegnerdaten",
+		"Enemy Recover All": "Der Feind holt alles zurück",
+		"Enemy slot ": "Feind-Slot ",
+		"Enemy Transform": "Feindtransformation",
+		"Enemy view": "Gegneransicht",
+		"Engine availability check failed: ": "Prüfung der Motorverfügbarkeit fehlgeschlagen: ",
+		"Engine:": "Motor:",
+		"Engine: ": "Motor: ",
+		English: "Englisch",
+		ENOENT: "ENOENT",
+		Enter: "Treten Sie ein",
+		"Enter a finite number": "Geben Sie eine endliche Zahl ein",
+		"Enter flips · Esc closes": "Enter dreht sich um · Esc schließt",
+		"Entry Count:": "Anzahl der Einträge:",
+		"Entry Count: ": "Anzahl der Einträge: ",
+		EPERM: "EPERM",
+		Epic: "Episch",
+		Equip: "Ausrüsten",
+		"Equip ": "Ausrüsten ",
+		"Equip Armor Type": "Rüstungstyp ausrüsten",
+		"Equip Slot": "Ausrüstungsplatz",
+		"Equip Weapon Type": "Waffentyp ausrüsten",
+		EquipCommand: "EquipCommand",
+		Equipment: "Ausrüstung",
+		"Erase ": "Löschen ",
+		"Erase all pictures": "Alle Bilder löschen",
+		"Erase Event": "Ereignis löschen",
+		"Erase Picture": "Bild löschen",
+		"Erase Pictures": "Bilder löschen",
+		"Erase this picture": "Lösche dieses Bild",
+		"Error: Game window not found. Please open the cheat from within the game.": "Fehler: Spielfenster nicht gefunden. Bitte öffne den Cheat aus dem Spiel heraus.",
+		Esc: "Esc",
+		Escape: "Flucht",
+		Español: "Spanisch",
+		Esperanto: "Esperanto",
+		Estonian: "Estnisch",
+		Evasion: "Ausweichen",
+		Event: "Ereignis",
+		"Event ": "Veranstaltung ",
+		"Event #": "Veranstaltungsnummer",
+		"Event Analyzer": "Ereignisanalysator",
+		"Event detail view": "Detailansicht des Ereignisses",
+		"Event explorer": "Event-Explorer",
+		"Event names / IDs": "Ereignisnamen/IDs",
+		"Event page": "Veranstaltungsseite",
+		"Event source": "Ereignisquelle",
+		"Event starting is unavailable.": "Das Starten des Ereignisses ist nicht verfügbar.",
+		"Event type": "Ereignistyp",
+		"Event: ": "Veranstaltung: ",
+		EventContext: "EventContext",
+		Everyone: "Jeder",
+		"Evidence ·": "Beweise ·",
+		"Ex-param {id}": "Ex-Parameter {id}",
+		"Ex-parameters": "Ex-Parameter",
+		"Exclude from Backup": "Vom Backup ausschließen",
+		"Executable:": "Ausführbar:",
+		"Executable: ": "Ausführbar: ",
+		"Existing Troop": "Bestehende Truppe",
+		"Exit Event Processing": "Beenden Sie die Ereignisverarbeitung",
+		EXP: "EXP",
+		"EXP ": "EXP ",
+		"EXP Base": "EXP-Basis",
+		"EXP curve": "EXP-Kurve",
+		"EXP Curve": "EXP-Kurve",
+		"EXP Extra": "EXP Extra",
+		"EXP Rate": "EXP-Rate",
+		"EXP Reward": "EXP-Belohnung",
+		Expand: "Erweitern",
+		"Expected a boolean option": "Erwartete eine boolesche Option",
+		"Expected a finite numeric option": "Erwartete eine endliche numerische Option",
+		"Experience Rate": "Erfahrungsrate",
+		"Experience to next level": "Erfahrung auf das nächste Level",
+		"Explore nearby events": "Entdecken Sie Veranstaltungen in der Nähe",
+		Export: "Exportieren",
+		"Export as text": "Als Text exportieren",
+		"Export File": "Datei exportieren",
+		"Export log": "Protokoll exportieren",
+		Extra: "Extra",
+		"Extra action ": "Extra-Aktion ",
+		"Extra Action Chance": "Zusätzliche Aktionschance",
+		"Extra actions": "Zusätzliche Aktionen",
+		"Extra attacks": "Zusätzliche Angriffe",
+		"Extra Parameter": "Zusätzlicher Parameter",
+		"eztrans-server (JP → KR)": "eztrans-server (JP → KR)",
+		"ezTransWeb (JP → KR)": "ezTransWeb (JP → KR)",
+		"Face a character or object in the game, or look through nearby events.": "Stellen Sie sich einem Charakter oder Objekt im Spiel oder sehen Sie sich Ereignisse in der Nähe an.",
+		"Face an object in the game, choose a nearby event, or browse another map.": "Stellen Sie sich einem Objekt im Spiel, wählen Sie ein Ereignis in der Nähe aus oder durchsuchen Sie eine andere Karte.",
+		Facing: "Gegenüber",
+		"Facing Event": "Angesichts des Ereignisses",
+		Fade: "Verblassen",
+		"fade tone flash shake weather": "verblassender Ton, Blitz, Schütteln, Wetter",
+		"Faded artwork marks": "Verblasste Bildspuren",
+		"Fadein Screen": "Fadein-Bildschirm",
+		"Fadeout BGM": "Ausblendende Hintergrundmusik",
+		"Fadeout BGS": "Ausblenden von BGS",
+		"Fadeout Screen": "Ausblendbildschirm",
+		"Failed to export translation bank": "Der Export der Übersetzungsbank ist fehlgeschlagen",
+		"Failed to import translation data:": "Übersetzungsdaten konnten nicht importiert werden:",
+		"Failed to load translation cache:": "Übersetzungscache konnte nicht geladen werden:",
+		"Failed to load Vue components": "Vue-Komponenten konnten nicht geladen werden",
+		"Failed to open console:": "Konsole konnte nicht geöffnet werden:",
+		"Failed to open console. Note: This only works in NW.js (PC vers).": "Die Konsole konnte nicht geöffnet werden. Hinweis: Dies funktioniert nur in NW.js (PC-Version).",
+		"Failed to open Debug Menu:": "Das Debug-Menü konnte nicht geöffnet werden:",
+		"Failed to save translation cache:": "Übersetzungscache konnte nicht gespeichert werden:",
+		"Failed: End point returned original text or empty. Check F8 console.": "Fehlgeschlagen: Der Endpunkt hat den Originaltext zurückgegeben oder ist leer. Überprüfen Sie die F8-Konsole.",
+		"Fanfares (ME)": "Fanfaren (ME)",
+		"Farm Spot": "Bauernhofplatz",
+		"fast forward ctrl hold x2": "Schneller Vorlauf Strg gedrückt halten x2",
+		"fast forward slow": "schneller Vorlauf langsam",
+		"Favorite (keep at top)": "Favorit (oben bleiben)",
+		FeatureFinder: "FeatureFinder",
+		"Field cannot be edited: ": "Feld kann nicht bearbeitet werden: ",
+		"Fight Roster": "Truppe bekämpfen",
+		"Fight Troop": "Truppe bekämpfen",
+		"Fill HP/MP to max": "HP/MP auf max. auffüllen",
+		"Fill TP": "TP füllen",
+		"Fill TP all enemies": "TP aller Gegner füllen",
+		"Fill TP all party members": "Füllen Sie TP alle Gruppenmitglieder aus",
+		Find: "Suchen",
+		"Find a feature": "Finden Sie eine Funktion",
+		"Find a map": "Finden Sie eine Karte",
+		"Find a saved place": "Finden Sie einen gespeicherten Ort",
+		"Find an event": "Finden Sie eine Veranstaltung",
+		"Find map event": "Kartenereignis finden",
+		"Find NPC, enemy, item or event": "Finden Sie NPCs, Feinde, Gegenstände oder Ereignisse",
+		"Find on map": "Auf der Karte finden",
+		Finnish: "Finnisch",
+		"First / minimum": "Erstes / Minimum",
+		"First member. ": "Erstes Mitglied. ",
+		"Fit preview map": "Vorschaukarte anpassen",
+		"Fit whole map": "Ganze Karte anpassen",
+		"Fit whole map (0)": "Ganze Karte anpassen (0)",
+		Flash: "Blitz",
+		"Flash Screen": "Flash-Bildschirm",
+		"Flat amount / second value": "Pauschalbetrag/Sekundenwert",
+		"Floating Minimap": "Schwebende Minikarte",
+		"Floating minimap settings": "Schwebende Minikarteneinstellungen",
+		"Floor Damage": "Bodenschaden",
+		"Floor Damage Rate": "Bodenschadensrate",
+		"Focus destination": "Fokusziel",
+		"Focus selected point": "Fokussieren Sie den ausgewählten Punkt",
+		"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.": "Folgen Sie den Mittelpunkten des Richtungspfeils des Spielers. Passt voll auf die Karte. Verwenden Sie zum Schwenken und Untersuchen die Cursortaste der Minikarte. Im normalen Modus können Klicks das Spiel erreichen. Mit Alt+N können Sie jederzeit umschalten.",
+		"Follow player": "Folge dem Spieler",
+		"Follow player (F)": "Folge Spieler (F)",
+		"For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Zum Beispiel qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash oder deepseek-chat.",
+		"Force Action": "Aktion erzwingen",
+		"Force defeat from battle": "Erzwinge eine Niederlage im Kampf",
+		"Force escape from battle": "Erzwinge die Flucht aus der Schlacht",
+		"Force save": "Speichern erzwingen",
+		"Force Save: Disabled": "Speichern erzwingen: Deaktiviert",
+		"Force Save: Enabled": "Speichern erzwingen: Aktiviert",
+		"Force victory from battle": "Erzwinge den Sieg im Kampf",
+		"Forced abort battle": "Erzwungener Abbruchkampf",
+		"Forced defeat from battle...": "Erzwungene Niederlage im Kampf...",
+		"Forced escape from battle": "Erzwungene Flucht aus der Schlacht",
+		"Forced victory from battle!": "Erzwungener Sieg aus der Schlacht!",
+		Forget: "Vergessen",
+		"Forget ": "Vergessen ",
+		Formula: "Formel",
+		"Formula: ": "Formel: ",
+		"Formula: {formula}": "Formel: {formula}",
+		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Formeln sind Code. Sie werden nicht als Vorschau ausgeführt; Ungültiger Code kann während des Kampfes fehlschlagen.",
+		"Four EXP parameters are required": "Es sind vier EXP-Parameter erforderlich",
+		Français: "Français",
+		French: "Französisch",
+		"Full game text scans every map and common event. The first run can take longer.": "Der vollständige Spieltext scannt jede Karte und jedes gemeinsame Ereignis. Der erste Durchgang kann länger dauern.",
+		"Gain TP": "Erhalte TP",
+		Galician: "Galizisch",
+		Game: "Spiel",
+		"Game artwork": "Spielgrafik",
+		"Game data:": "Spieldaten:",
+		"Game feature runtime is not ready. Reload this panel after the game starts.": "Die Laufzeit der Spielfunktion ist nicht bereit. Laden Sie dieses Panel nach Spielstart neu.",
+		"Game font": "Spielschrift",
+		"Game font (default)": "Spielschriftart (Standard)",
+		"Game Options": "Spieloptionen",
+		"Game Over": "Spiel vorbei",
+		"Game scripts did not finish loading": "Spielskripte wurden nicht vollständig geladen",
+		"Game speed": "Spielgeschwindigkeit",
+		"Game Speed": "Spielgeschwindigkeit",
+		"Game text reverted to original!": "Spieltext auf Original zurückgesetzt!",
+		"Game Tilemap drawing methods unavailable": "Zeichenmethoden für Spiel-Tilemaps nicht verfügbar",
+		"Game Timer": "Spieltimer",
+		"Game timer is unavailable": "Der Spieltimer ist nicht verfügbar",
+		"Game unavailable": "Spiel nicht verfügbar",
+		Game_Actor: "Game_Actor",
+		Game_Enemy: "Game_Enemy",
+		Game_Message: "Game_Message",
+		Game_Party: "Game_Party",
+		Game_Switches: "Game_Switches",
+		Game_Timer: "Game_Timer",
+		Game_Variables: "Spiel_Variablen",
+		"Game-realm encounter creation is unavailable.": "Die Erstellung von Begegnungen im Spielbereich ist nicht verfügbar.",
+		"Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.": "Spielspezifische Steuerelemente werden zuerst angezeigt, wenn sie sicher zu entdecken sind. Nur hier geänderte Optionen werden zu Ihrem tragbaren Backup hinzugefügt.",
+		GameAsset: "GameAsset",
+		GameEnd: "GameEnd",
+		GameFont: "GameFont",
+		Gameplay: "Gameplay",
+		"Gather Followers": "Sammeln Sie Follower",
+		General: "Allgemein",
+		German: "Deutsch",
+		GET: "GET",
+		"Get Location Info": "Holen Sie sich Standortinformationen",
+		"Get on/off Vehicle": "Steigen Sie in das Fahrzeug ein/aus",
+		"Global Script Error: ": "Globaler Skriptfehler: ",
+		"Go to title": "Gehe zum Titel",
+		"God Mode": "Gott-Modus",
+		Gold: "Gold",
+		"Gold ": "Gold ",
+		"Gold {gold}": "Gold {gold}",
+		"Gold Double": "Doppeltes Gold",
+		"Gold Reward": "Goldbelohnung",
+		"Gold unavailable": "Gold nicht verfügbar",
+		"Good chunk size for reliable translation": "Gute Blockgröße für zuverlässige Übersetzung",
+		Graphics: "Grafiken",
+		Greek: "Griechisch",
+		Green: "Grün",
+		Grid: "Gitter",
+		"Grow Parameter": "Wachstumsparameter",
+		"Growth · Lv1 → Lv99": "Wachstum · Lv1 → Lv99",
+		Guard: "Abwehr",
+		"Guard Rate": "Abwehrrate",
+		"has armor": "hat eine Rüstung",
+		"has skill": "hat Geschick",
+		"has state": "hat Status",
+		"has weapon": "hat Waffe",
+		Head: "Kopf",
+		Hebrew: "Hebräisch",
+		"Height (px)": "Höhe (px)",
+		"Hidden from encyclopedia. ": "Aus der Enzyklopädie verborgen. ",
+		"Hidden Item A": "Versteckter Gegenstand A",
+		"Hidden Item B": "Versteckter Gegenstand B",
+		"Hidden items A": "Versteckte Gegenstände A",
+		"Hidden items B": "Versteckte Gegenstände B",
+		Hide: "Verstecken",
+		"Hide Description Field": "Beschreibungsfeld ausblenden",
+		"Hide Nameless Items": "Namenlose Elemente ausblenden",
+		"Hide Nameless Switches": "Namenlose Schalter ausblenden",
+		"Hide Nameless Variables": "Namenlose Variablen ausblenden",
+		"Hide other event conditions": "Andere Ereignisbedingungen ausblenden",
+		"Hide sidebar": "Seitenleiste ausblenden",
+		Hindi: "Hindi",
+		Hit: "Treffer",
+		"Hit points": "Trefferpunkte",
+		"Hit Type": "Treffertyp",
+		"Hold Ctrl Speed Boost": "Halten Sie die Strg-Geschwindigkeitssteigerung gedrückt",
+		"Hold left Ctrl for x2 speed": "Halten Sie die linke Strg-Taste gedrückt, um die Geschwindigkeit um das Zweifache zu erhöhen",
+		HP: "HP",
+		"HP ": "HP ",
+		"HP / ": "PS / ",
+		"HP / MP / Battle": "HP / MP / Kampf",
+		"HP Damage": "HP-Schaden",
+		"HP Drain": "HP-Entzug",
+		"HP ratio (min / max)": "PS-Verhältnis (min./max.)",
+		"HP Recovery": "HP-Wiederherstellung",
+		"HP Regen": "HP-Regeneration",
+		"HP/MP/Battle": "HP/MP/Kampf",
+		"hue-rotate(": "Farbton-drehen(",
+		Hungarian: "Ungarisch",
+		IconSet: "IconSet",
+		"Identity & progression": "Identität & Fortschritt",
+		"Identity and vitals": "Identität und Vitalwerte",
+		"Image decode failed.": "Die Bilddekodierung ist fehlgeschlagen.",
+		"Image timed out": "Zeitüberschreitung beim Bild",
+		"Image timed out.": "Zeitüberschreitung beim Bild.",
+		"Image unavailable": "Bild nicht verfügbar",
+		"image/png": "Bild/PNG",
+		ImageManager: "ImageManager",
+		"img/": "img/",
+		"in party": "in der Gruppe",
+		"In-game text": "Text im Spiel",
+		"In-game translation": "Übersetzung im Spiel",
+		"In-game translation re-applied!": "Übersetzung im Spiel erneut angewendet!",
+		"Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.": "Enthält geänderte Spieloptionen, unterstützte Darstellungseinstellungen und Verknüpfungsbindungen. Ausgeschlossen sind Sperren, Favoriten, Dialog- und Datenbankbearbeitungen. Backups zur Installer-Wiederherstellung sind separat.",
+		"Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.": "Beinhaltet Nicht-Gruppe-Charaktere. Wählen Sie den passenden Datensatz aus, um seinen Editor zu öffnen; Das ausgewählte Ereignis wird dadurch nicht verändert.",
+		"Increase game speed": "Erhöhen Sie die Spielgeschwindigkeit",
+		"Increase move speed": "Erhöhen Sie die Bewegungsgeschwindigkeit",
+		Indigo: "Indigo",
+		Indonesian: "Indonesisch",
+		"Inflict ": "Zufügen ",
+		"Initialization Failed": "Initialisierung fehlgeschlagen",
+		"Initially hidden. ": "Zunächst versteckt. ",
+		Input: "Eingabe",
+		"Input Number": "Geben Sie die Nummer ein",
+		"Inspect details": "Details prüfen",
+		"Inspect its switches and variables": "Überprüfen Sie die Schalter und Variablen",
+		"Inspecting does not run this event.": "Bei der Inspektion wird dieses Ereignis nicht ausgeführt.",
+		Instant: "Sofort",
+		"Interact with minimap": "Interagiere mit der Minikarte",
+		"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.": "Interaktive Spielkarte. Ziehen Sie zum Schwenken oder verwenden Sie die Pfeiltasten. Plus- und Minus-Zoom. Klicken Sie, um einen Standort zu überprüfen.",
+		"Interface language": "Oberflächensprache",
+		"Interval / second": "Intervall / Sekunde",
+		"Invalid ": "Ungültig ",
+		"Invalid accent color": "Ungültige Akzentfarbe",
+		"Invalid action row": "Ungültige Aktionszeile",
+		"Invalid actor ID": "Ungültige Akteur-ID",
+		"Invalid actor ID.": "Ungültige Akteur-ID.",
+		"Invalid asset name": "Ungültiger Asset-Name",
+		"Invalid boolean appearance preference": "Ungültige boolesche Darstellungseinstellung",
+		"Invalid color theme": "Ungültiges Farbthema",
+		"Invalid damage definition": "Ungültige Schadensdefinition",
+		"Invalid damage formula or critical flag": "Ungültige Schadensformel oder kritische Flagge",
+		"Invalid database edit": "Ungültige Datenbankbearbeitung",
+		"Invalid dependency manifest": "Ungültiges Abhängigkeitsmanifest",
+		"Invalid drop row": "Ungültige Drop-Zeile",
+		"Invalid edit list": "Ungültige Bearbeitungsliste",
+		"Invalid effect row": "Ungültige Effektzeile",
+		"Invalid learning row": "Ungültige Lernzeile",
+		"Invalid lock kind": "Ungültiger Sperrtyp",
+		"Invalid map data.": "Ungültige Kartendaten.",
+		"Invalid map ID.": "Ungültige Karten-ID.",
+		"Invalid opacity": "Ungültige Deckkraft",
+		"Invalid persisted amount": "Ungültiger beibehaltener Betrag",
+		"Invalid picture id": "Ungültige Bild-ID",
+		"Invalid profile key": "Ungültiger Profilschlüssel",
+		"Invalid profile section": "Ungültiger Profilabschnitt",
+		"Invalid saved location.": "Ungültiger gespeicherter Ort.",
+		"Invalid shortcut": "Ungültige Verknüpfung",
+		"Invalid shortcut keys": "Ungültige Tastenkombinationen",
+		"Invalid switch change.": "Ungültige Schalteränderung.",
+		"Invalid target ID": "Ungültige Ziel-ID",
+		"Invalid timer value": "Ungültiger Timerwert",
+		"Invalid trait row": "Ungültige Merkmalszeile",
+		"Inventory unavailable": "Inventar nicht verfügbar",
+		Irish: "Irisch",
+		"is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.": "ist auf diesem Server nicht installiert. Wählen Sie eine andere Sprache oder fügen Sie sie zu LT_LOAD_ONLY hinzu.",
+		Italian: "Italienisch",
+		Item: "Gegenstand",
+		"Item Effect": "Gegenstandseffekt",
+		"Item type": "Artikeltyp",
+		ItemCategory: "ItemCategory",
+		Items: "Gegenstände",
+		"Items / treasure": "Gegenstände / Schätze",
+		Japanese: "Japanisch",
+		"JP→KR endpoints keep the original request method.": "JP→KR-Endpunkte behalten die ursprüngliche Anforderungsmethode bei.",
+		"Jump →": "Springen →",
+		"Jump to Label": "Zur Beschriftung springen",
+		"Keep current value, exclude it from future backups": "Behalten Sie den aktuellen Wert bei und schließen Sie ihn von zukünftigen Sicherungen aus",
+		"Keep move speed fixed": "Behalten Sie die Bewegungsgeschwindigkeit bei",
+		"Keep place": "Platz behalten",
+		"Key item": "Schlüsselelement",
+		"Key Item": "Schlüsselelement",
+		"Key items": "Schlüsselelemente",
+		"Key mapping required": "Schlüsselzuordnung erforderlich",
+		Korean: "Koreanisch",
+		Kyrgyz: "Kirgisisch",
+		Language: "Sprache",
+		"Language:": "Sprache:",
+		"Language: ": "Sprache: ",
+		"Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}": "Eine große Blockgröße ({size}) kann Probleme mit {endpoint} verursachen. Empfohlenes Maximum: {max}",
+		"Large chunk size may be slower due to rate limiting": "Große Blöcke können aufgrund der Geschwindigkeitsbegrenzung langsamer sein",
+		"Latest 1,000 entries in this session. Loading or starting a game clears history.": "Die letzten 1.000 Einträge in dieser Sitzung. Durch das Laden oder Starten eines Spiels wird der Verlauf gelöscht.",
+		"Latest 1,000 entries; a new session clears the log.": "Die letzten 1.000 Einträge; Eine neue Sitzung löscht das Protokoll.",
+		"Latest Error:": "Letzter Fehler:",
+		"Latest Error: ": "Letzter Fehler: ",
+		Latvian: "Lettisch",
+		"Layers & markers": "Ebenen und Markierungen",
+		"Layers and markers": "Ebenen und Markierungen",
+		Learn: "Lernen",
+		"Learn ": "Lernen ",
+		"Learn Skill": "Fähigkeit lernen",
+		"Learnable Skills": "Erlernbare Fähigkeiten",
+		learned: "gelernt",
+		Learned: "Gelernt",
+		"Learning path checks OFF": "Lernpfadprüfungen sind AUS",
+		"Learning path checks ON": "Lernpfadprüfungen sind aktiviert",
+		Legacy: "Klassisch",
+		Legendary: "Legendär",
+		Level: "Stufe",
+		"Level / EXP": "Level / EXP",
+		"level-up skill": "Level-Up-Fähigkeit",
+		"Level-up skills": "Fähigkeiten bei Stufenaufstieg",
+		"Level-up Skills": "Level-Up-Fähigkeiten",
+		Library: "Bibliothek",
+		"LibreTranslate Public API (Auto-detect)": "Öffentliche LibreTranslate-API (automatische Erkennung)",
+		"LibreTranslate Public API (Japanese source)": "Öffentliche API von LibreTranslate (japanische Quelle)",
+		"LibreTranslate returned no languages": "LibreTranslate hat keine Sprachen zurückgegeben",
+		"LibreTranslate translates game text into": "LibreTranslate übersetzt Spieltext in",
+		"Linked by event commands; not necessarily required": "Verknüpft durch Ereignisbefehle; nicht unbedingt erforderlich",
+		Lithuanian: "Litauisch",
+		Live: "Lebe",
+		LIVE: "LIVE",
+		"Live map artwork": "Live-Kartengrafik",
+		"Live picture, screen, audio and timer controls": "Live-Bild-, Bildschirm-, Audio- und Timer-Steuerung",
+		"Load a game to see actors.": "Laden Sie ein Spiel, um Akteur zu sehen.",
+		"Load screen": "Ladescreen",
+		Loading: "Laden",
+		"Loading Components...": "Komponenten werden geladen...",
+		"Loading destination...": "Ziel wird geladen...",
+		"Loading event...": "Veranstaltung wird geladen...",
+		"Loading events...": "Ereignisse werden geladen...",
+		"Loading map": "Karte wird geladen",
+		"Loading map artwork...": "Kartenbild wird geladen...",
+		"Loading...": "Laden...",
+		Local: "Lokal",
+		"Local LibreTranslate Docker (localhost:5000, Auto-detect)": "Lokaler LibreTranslate Docker (localhost:5000, automatische Erkennung)",
+		"Local LibreTranslate Docker (localhost:5000, Japanese source)": "Local LibreTranslate Docker (localhost:5000, japanische Quelle)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Auto-detect)": "Lokaler LibreTranslate Docker (Ports 5000, 5001, 5002 Lastausgleich, automatische Erkennung)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Japanese source)": "Lokaler LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, japanische Quelle)",
+		Location: "Standort",
+		Lock: "Sperren",
+		"Lock ": "Sperren ",
+		"Lock Equipment": "Ausrüstung sperren",
+		"Lock the death state?": "Den Todeszustand sperren?",
+		"Lock this value": "Sperren Sie diesen Wert",
+		"Locked slots": "Gesperrte Steckplätze",
+		LockFavoriteControls: "LockFavoriteControls",
+		"Locking the death state can keep an actor dead or prevent normal recovery. Continue?": "Das Sperren des Todeszustands kann dazu führen, dass ein Akteur tot bleibt oder eine normale Genesung verhindert wird. Weitermachen?",
+		"Locking the death state can prevent recovery or keep an actor dead.": "Das Sperren des Todesstatus kann die Wiederherstellung verhindern oder dazu führen, dass ein Akteur tot bleibt.",
+		"Log font": "Log-Schriftart",
+		"Log Path:": "Protokollpfad:",
+		"Log Path: ": "Protokollpfad: ",
+		Loop: "Schleife",
+		Lose: "Verlieren",
+		Luck: "Glück",
+		LUK: "LUK",
+		Lv: "Lv",
+		"Lv ": "Lv ",
+		"Lv{level}: {skill}": "Lv{level}: {skill}",
+		Magic: "Magie",
+		"Magic Damage": "Magischer Schaden",
+		"Magic Defense": "Magische Verteidigung",
+		"Magic Evasion": "Magisches Ausweichen",
+		"Magic points": "Magische Punkte",
+		"Magic Reflection": "Magische Reflexion",
+		Magical: "Magisch",
+		"Magical Damage Rate": "Magische Schadensrate",
+		"Magical HP": "Magische HP",
+		"Magical MP": "Magischer MP",
+		Malay: "Malaiisch",
+		Map: "Karte",
+		"Map ": "Karte ",
+		"Map / Minimap": "Karte / Minimap",
+		"Map #": "Karte #",
+		"Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.": "Karten- und Schlachtbilder werden separat aufgeführt. Durch das Löschen eines Bildes wird es sofort entfernt; Das Ereignis, das es angezeigt hat, wird nicht erneut ausgeführt.",
+		"Map and minimap settings": "Karten- und Minikarteneinstellungen",
+		"Map background": "Kartenhintergrund",
+		"Map center": "Kartenmitte",
+		"Map controls": "Kartensteuerung",
+		"Map display": "Kartendarstellung",
+		"Map event": "Kartenereignis",
+		"Map events": "Kartenereignisse",
+		"map events npc characters realistic minimap": "Kartenereignisse NPC-Charaktere realistische Minikarte",
+		"Map file unavailable (": "Kartendatei nicht verfügbar (",
+		"Map is busy.": "Die Karte ist beschäftigt.",
+		"Map layers": "Kartenebenen",
+		"Map navigation": "Kartennavigation",
+		"Map scan finished: ": "Kartenscan abgeschlossen: ",
+		"Map settings": "Karteneinstellungen",
+		"Map:": "Karte:",
+		"Map: ": "Karte: ",
+		MapLayers: "Kartenebenen",
+		Maps: "Karten",
+		"marker legend": "Markierungslegende",
+		"Marker size": "Markierungsgröße",
+		MAT: "MAT",
+		"Matching features": "Passende Funktionen",
+		"Matching Original Map Event (exact troop)": "Passendes Originalkartenereignis (genaue Truppe)",
+		"Max HP": "Maximale HP",
+		"Max level": "Maximales Level",
+		"Max MP": "Max MP",
+		"Maximum ratio (0..1)": "Maximales Verhältnis (0..1)",
+		MDF: "MDF",
+		members: "Mitglieder",
+		"Members ·": "Mitglieder ·",
+		Menu: "Menü",
+		"Menu Only": "Nur Menü",
+		MenuCommand: "Menübefehl",
+		"Message Log": "Nachrichtenprotokoll",
+		MessagePortrait: "Nachrichtenporträt",
+		MessageTextContent: "MessageTextContent",
+		Method: "Methode",
+		MHP: "MHP",
+		Might: "Könnte",
+		"minimap map events overlay position size zoom": "Minikarte, Kartenereignisse, Überlagerung, Position, Größe, Zoom",
+		MinimapOverlay: "MinimapOverlay",
+		"Minimum ratio (0..1)": "Mindestverhältnis (0..1)",
+		"Missing enemy definition. ": "Fehlende Feinddefinition. ",
+		MMP: "MMP",
+		Mode: "Modus",
+		"Model name": "Modellname",
+		"money currency inventory lock": "Geld-Währungs-Inventarsperre",
+		"Mounting UI...": "Benutzeroberfläche wird bereitgestellt...",
+		"Mouse controls": "Maussteuerung",
+		"mouse tele": "Maus-Tele",
+		"Mouse Teleport": "Maus-Teleport",
+		"Move minimap · Esc to finish": "Minikarte verschieben · Esc zum Beenden",
+		"Move minimap (drag handle or arrow keys)": "Minikarte verschieben (Ziehgriff oder Pfeiltasten)",
+		"Move minimap; arrow keys move, Escape finishes": "Minikarte verschieben; Pfeiltasten bewegen sich, Escape endet",
+		"Move Picture": "Bild verschieben",
+		"Move speed": "Geschwindigkeit bewegen",
+		"Move Speed": "Bewegungsgeschwindigkeit",
+		"Movement Route Step": "Bewegungsroutenschritt",
+		MP: "MP",
+		"MP ": "MP ",
+		"MP / ": "Abgeordneter / ",
+		"MP Cost": "MP-Kosten",
+		"MP Cost Rate": "MP-Kostenrate",
+		"MP Damage": "MP-Schaden",
+		"MP Drain": "MP-Entzug",
+		"MP ratio (min / max)": "MP-Verhältnis (min./max.)",
+		"MP Recovery": "MP-Wiederherstellung",
+		"MP Regen": "MP-Regeneration",
+		"Music (BGM)": "Musik (Hintergrundmusik)",
+		"music sound bgm bgs me se": "Musik Sound bgm bgs me se",
+		"must be running before translation.": "muss vor der Übersetzung ausgeführt werden.",
+		Name: "Name",
+		"Name Input Processing": "Namenseingabeverarbeitung",
+		"Name match; relationship is unverified": "Namensübereinstimmung; Beziehung ist unbestätigt",
+		"Name or event ID": "Name oder Ereignis-ID",
+		"Narration / unknown speaker": "Erzählung / unbekannter Sprecher",
+		"Nearby events": "Veranstaltungen in der Nähe",
+		Negative: "Negativ",
+		Never: "Niemals",
+		"New point · not saved": "Neuer Punkt · nicht gespeichert",
+		Next: "Weiter",
+		Nickname: "Spitzname",
+		No: "Nein",
+		"No actions configured.": "Keine Aktionen konfiguriert.",
+		"No active game session.": "Keine aktive Spielsitzung.",
+		"No active map": "Keine aktive Karte",
+		"No active map event references this exact troop.": "Kein aktives Kartenereignis verweist auf genau diese Truppe.",
+		"No active map session.": "Keine aktive Kartensitzung.",
+		"No active party.": "Keine aktive Gruppe.",
+		"No active states": "Keine aktiven Zustände",
+		"No active states.": "Keine aktiven Zustände.",
+		"No actor records match.": "Es stimmen keine Akteurdatensätze überein.",
+		"No actor selected. Load a game to begin.": "Kein Akteur ausgewählt. Laden Sie ein Spiel, um zu beginnen.",
+		"No base parameters recorded.": "Keine Basisparameter aufgezeichnet.",
+		"No battle": "Kein Kampf",
+		"No biography recorded.": "Keine Biografie aufgezeichnet.",
+		"No class": "Kein Unterricht",
+		"No clip": "Kein Clip",
+		"No Clip": "Kein Clip",
+		"No commands on this page.": "Auf dieser Seite sind keine Befehle vorhanden.",
+		"No data": "Keine Daten",
+		"No description recorded for this entry.": "Für diesen Eintrag wurde keine Beschreibung erfasst.",
+		"No description recorded.": "Keine Beschreibung aufgezeichnet.",
+		"No dialogue captured yet, or no search matches.": "Noch kein Dialog erfasst oder keine Suchtreffer.",
+		"No Disappear": "Nicht verschwinden",
+		"No drops configured.": "Keine Drops konfiguriert.",
+		"No equipment slots": "Keine Ausrüstungsplätze",
+		"No events match this source.": "Keine Ereignisse stimmen mit dieser Quelle überein.",
+		"No game": "Kein Spiel",
+		"No learned skills.": "Keine erlernten Fähigkeiten.",
+		"No map events found here.": "Hier wurden keine Kartenereignisse gefunden.",
+		"No map is loaded.": "Es ist keine Karte geladen.",
+		"No maps match your search.": "Keine Karte entspricht Ihrer Suche.",
+		"No matching active event found on this map. You can still use Start Battle Here.": "Auf dieser Karte wurde kein passendes aktives Ereignis gefunden. Sie können „Kampf hier starten“ weiterhin verwenden.",
+		"No matching actors. Try another name or ID.": "Keine passenden Akteur. Versuchen Sie es mit einem anderen Namen oder einer anderen ID.",
+		"No matching features. Try a shorter word.": "Keine passenden Funktionen. Versuchen Sie es mit einem kürzeren Wort.",
+		"No matching places": "Keine passenden Orte",
+		"No matching records. Try another name or ID.": "Keine passenden Datensätze. Versuchen Sie es mit einem anderen Namen oder einer anderen ID.",
+		"No matching skills. Try another name, ID, or filter.": "Keine passenden Fähigkeiten. Versuchen Sie es mit einem anderen Namen, einer anderen ID oder einem anderen Filter.",
+		"No matching troops. Try an enemy name or troop ID.": "Keine passenden Truppen. Versuchen Sie es mit einem Feindnamen oder einer Truppen-ID.",
+		"No page conditions. This page does not require a switch or variable to be enabled.": "Keine Seitenbedingungen. Für diese Seite muss weder ein Schalter noch eine Variable aktiviert werden.",
+		"No pending changes": "Keine ausstehenden Änderungen",
+		"No pictures are showing.": "Es werden keine Bilder angezeigt.",
+		"No related switches found in this scope. Try scanning other maps. Plugin scripts and dynamically chosen IDs may not be traceable.": "In diesem Bereich wurden keine zugehörigen Schalter gefunden. Versuchen Sie, andere Karten zu scannen. Plugin-Skripte und dynamisch gewählte IDs sind möglicherweise nicht nachverfolgbar.",
+		"No saved places yet": "Noch keine gespeicherten Orte",
+		"No Shortcut": "Keine Verknüpfung",
+		"No switch or variable references detected.": "Keine Schalter- oder Variablenreferenzen erkannt.",
+		"No traits from the actor, class, equipment or active states.": "Keine Merkmale vom Akteur, der Klasse, der Ausrüstung oder den aktiven Zuständen.",
+		"No traits on this enemy record.": "Keine Merkmale in diesem Feinddatensatz.",
+		"No visible events match. Hidden layers are excluded.": "Es stimmen keine sichtbaren Ereignisse überein. Ausgeblendete Ebenen sind ausgeschlossen.",
+		"No watched values. Add them from Variables or Switches.": "Keine beobachteten Werte. Fügen Sie sie über Variablen oder Schalter hinzu.",
+		"No. ": "Nein. ",
+		"Node:": "Knoten:",
+		"Node: ": "Knoten: ",
+		"Non-zero": "Nicht Null",
+		None: "Keine",
+		Normal: "Normal",
+		"Normal attack elements": "Normale Angriffselemente",
+		"Normal attack states": "Normale Angriffszustände",
+		Norwegian: "Norwegisch",
+		"Not in party": "Nicht in der Gruppe",
+		"Not learned": "Nicht gelernt",
+		"Not on map": "Nicht auf der Karte",
+		"Not playing": "Wird nicht abgespielt",
+		"Nothing in front": "Vorne nichts",
+		NPC: "NPC",
+		NPCs: "NPCs",
+		NULL: "NULL",
+		"Number must be ": "Nummer muss sein ",
+		"Number of strings combined into one request. Higher values use fewer calls but longer requests.": "Anzahl der in einer Anfrage zusammengefassten Zeichenfolgen. Höhere Werte erfordern weniger Aufrufe, aber längere Anfragen.",
+		"Numpad-": "Numpad-",
+		"Numpad.": "Numpad.",
+		"Numpad*": "Numpad*",
+		"Numpad/": "Numpad/",
+		"Numpad+": "Numpad+",
+		"NW.js Desktop": "NW.js-Desktop",
+		"NW.js:": "NW.js:",
+		"NW.js: ": "NW.js: ",
+		Occasion: "Anlass",
+		of: "von",
+		OFF: "OFF",
+		OK: "OK",
+		ON: "ON",
+		"One Ally": "Ein Verbündeter",
+		"One Ally (alive or dead)": "Ein Verbündeter (lebend oder tot)",
+		"One Ally (Dead)": "Ein Verbündeter (tot)",
+		"One Ally or User": "Ein Verbündeter oder Benutzer",
+		"One Dead Ally": "Ein toter Verbündeter",
+		"One Enemy": "Ein Feind",
+		"One-Hit Kill": "One-Hit-Kill",
+		"Online caching requires the game's NW.js runtime": "Für das Online-Caching ist die NW.js-Laufzeitumgebung des Spiels erforderlich",
+		"Only Owned Items": "Nur eigene Artikel",
+		Opacity: "Deckkraft",
+		Open: "Öffnen",
+		"Open ": "Offen ",
+		"Open actor": "Offener Akteur",
+		"Open actor stats": "Öffnen Sie die Akteurstatistiken",
+		"Open character sheet": "Charakterblatt öffnen",
+		"Open character sheet for ": "Öffne das Charakterblatt für ",
+		"Open Chromium dev tool": "Öffnen Sie das Chromium-Entwicklungstool",
+		"Open Console": "Öffnen Sie die Konsole",
+		"Open Debug Menu only works on Map screen": "Das Debug-Menü öffnen funktioniert nur auf dem Kartenbildschirm",
+		"Open dev tool": "Öffnen Sie das Entwicklungstool",
+		"Open enemy profile for ": "Feindprofil öffnen für ",
+		"Open File": "Datei öffnen",
+		"Open in Event Analyzer": "Im Event Analyzer öffnen",
+		"Open Load": "Ladescreen öffnen",
+		"Open load scene": "Ladescreen öffnen",
+		"Open Menu Screen": "Öffnen Sie den Menübildschirm",
+		"Open message log": "Nachrichtenprotokoll öffnen",
+		"Open NW.js Developer Console": "Öffnen Sie die NW.js-Entwicklerkonsole",
+		"Open read-only enemy profile": "Öffnen Sie das schreibgeschützte Feindprofil",
+		"Open RPG Maker Debug Menu (F9)": "RPG Maker-Debug-Menü öffnen (F9)",
+		"Open Save": "Speicherscreen öffnen",
+		"Open save scene": "Speicherscreen öffnen",
+		"Open Save Screen": "Speicherscreen öffnen",
+		"Open stats for ": "Statistiken öffnen für ",
+		"OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.": "OpenAI-kompatibler Endpunkt, zum Beispiel http://localhost:11434/v1/chat/completions.",
+		"Opening Debug Menu (F9)": "Debug-Menü öffnen (F9)",
+		"Option is not available for editing": "Die Option kann nicht bearbeitet werden",
+		"Option values must be boolean or finite numeric values": "Optionswerte müssen boolesche oder endliche numerische Werte sein",
+		"Optional. Only needed if you enabled API keys on your local server.": "Optional. Wird nur benötigt, wenn Sie API-Schlüssel auf Ihrem lokalen Server aktiviert haben.",
+		Options: "Optionen",
+		Orange: "Orange",
+		Original: "Original",
+		"Original battle events on this map": "Originale Kampfereignisse auf dieser Karte",
+		"Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.": "Ursprüngliche Ereignisse können Quests, Flaggen, Gegenstände oder Orte ändern. Bedingte Zweige dürfen nicht in den Kampf eintreten. Nur-Skript-Kämpfe können nicht automatisch abgeglichen werden.",
+		"Original map events": "Originale Kartenereignisse",
+		"Original values": "Originalwerte",
+		"Other events": "Andere Veranstaltungen",
+		"Other maps load when you select them.": "Andere Karten werden geladen, wenn Sie sie auswählen.",
+		"Other traits": "Weitere Merkmale",
+		"Output language": "Zielsprache",
+		Overlay: "Überlagerung",
+		OverlayResize: "OverlayResize",
+		Overview: "Übersicht",
+		"Page 1": "Seite 1",
+		"Page requires ON": "Seite erfordert EIN",
+		Parallel: "Parallel",
+		Param: "Param",
+		"Param ": "Param ",
+		"Param {id}": "Parameter {id}",
+		"Parameter ": "Parameter ",
+		"Parameter curves": "Parameterkurven",
+		"Parameter curves must retain all existing levels": "Parameterkurven müssen alle vorhandenen Ebenen beibehalten",
+		"Parameter Rate": "Parameterrate",
+		"Parameter rates": "Parameterraten",
+		Parameters: "Parameter",
+		Params: "Parameter",
+		"params curve ": "Parameterkurve ",
+		Party: "Gruppe",
+		"Party / Skills / Status": "Gruppe / Fähigkeiten / Status",
+		"Party abilities": "Gruppenfähigkeiten",
+		"Party Ability": "Gruppenfähigkeit",
+		"Party ability {id}": "Gruppenfähigkeit {id}",
+		"Party Details": "Gruppendetails",
+		"Party editing is unavailable.": "Die Partybearbeitung ist nicht verfügbar.",
+		"Party gold": "Gruppengold",
+		"Party level ": "Partyebene ",
+		"Party level at least": "Zumindest auf Partyebene",
+		"Party member": "Gruppenmitglied",
+		PartyCommand: "PartyCommand",
+		PartyRecruitment: "PartyRekrutierung",
+		Paths: "Wege",
+		"Pause/Break": "Pause/Pause",
+		"Performance and batching": "Leistung und Batchverarbeitung",
+		Persian: "Persisch",
+		Pharmacology: "Pharmakologie",
+		Physical: "Körperlich",
+		"Physical Damage": "Physischer Schaden",
+		"Physical Damage Rate": "Physische Schadensrate",
+		"Physical HP": "Physische HP",
+		"Physical MP": "Physischer MP",
+		"Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.": "Wählen Sie einen Anbieter aus, wählen Sie aus, was übersetzt werden soll, und führen Sie dann einen Durchgang durch. Einstellungen werden automatisch gespeichert.",
+		"picture image erase clear": "Bild löschen klar",
+		Pictures: "Bilder",
+		"Pictures are unavailable": "Bilder sind nicht verfügbar",
+		Pink: "Rosa",
+		Play: "Spielen",
+		"Play BGM": "Spielen Sie Hintergrundmusik",
+		"Play BGS": "Spielen Sie BGS",
+		"Play ME": "Spiel MICH",
+		"Play Movie": "Film abspielen",
+		"Play SE": "Spielen Sie SE",
+		Player: "Spieler",
+		"Player marker": "Spielermarker",
+		playing: "spielen",
+		"Playtest:": "Spieltest:",
+		"Playtest: ": "Spieltest: ",
+		"Plugin Command": "Plugin-Befehl",
+		"Plugin Command (args)": "Plugin-Befehl (Argumente)",
+		"Plugin Command (MV)": "Plugin-Befehl (MV)",
+		"Plugin font (fallback)": "Plugin-Schriftart (Fallback)",
+		"Point name": "Punktname",
+		Polish: "Polnisch",
+		"Pop Out": "Pop-out",
+		"Pop out Cheat Engine to a separate window": "Öffnen Sie die Cheat Engine in einem separaten Fenster",
+		"Portable Settings Backup": "Sicherung der tragbaren Einstellungen",
+		Portrait: "Porträt",
+		"Portrait unavailable": "Porträt nicht verfügbar",
+		"Português (Brasil)": "Português (Brasilien)",
+		Portuguese: "Portugiesisch",
+		"Portuguese (Brazil)": "Portugiesisch (Brasilien)",
+		Position: "Position",
+		"Position:": "Position:",
+		Positive: "Positiv",
+		POST: "POST",
+		"Preload all maps": "Laden Sie alle Karten vor",
+		"Preserve TP": "TP bewahren",
+		"Preview Import": "Vorschau des Imports",
+		"Preview map controls": "Vorschau der Kartensteuerelemente",
+		"Preview unavailable": "Vorschau nicht verfügbar",
+		Price: "Preis",
+		Profile: "Profil",
+		"profile import export restore": "Profilimport, Export, Wiederherstellung",
+		"Profile is too large (maximum 1 MiB)": "Profil ist zu groß (maximal 1 MiB)",
+		"Profile must be JSON text": "Das Profil muss JSON-Text sein",
+		Progression: "Fortschritt",
+		"Provider offline": "Anbieter offline",
+		"Provider ready": "Anbieter bereit",
+		Purple: "Lila",
+		"px 0 ": "px 0 ",
+		"Quick facts": "Kurzinfo",
+		"Quick load": "Schnellladen",
+		"Quick load from certain slot": "Schnelles Laden aus einem bestimmten Steckplatz",
+		"Quick save": "Schnell speichern",
+		"Quick save to certain slot": "Schnelles Speichern in einem bestimmten Slot",
+		"Radar / passability": "Radar / Passierbarkeit",
+		"Raise Preemptive": "Erstschlag erhöhen",
+		Rare: "Selten",
+		"Rating (1..9)": "Bewertung (1..9)",
+		"Rating {rating}": "Bewertung {rating}",
+		"Re-apply": "Erneut bewerben",
+		"Read and search captured dialogue": "Lesen und durchsuchen Sie erfasste Dialoge",
+		"Read-only summary · Edit values in the Actors panel.": "Schreibgeschützte Zusammenfassung · Bearbeiten Sie Werte im Bedienfeld „Akteure“.",
+		"Read-only summary · Edit values in the Enemy records panel.": "Schreibgeschützte Zusammenfassung · Bearbeiten Sie Werte im Fenster „Feinddaten“.",
+		"Realistic Minimap": "Realistische Minikarte",
+		Recent: "Neu",
+		"Recent Diagnostics": "Aktuelle Diagnosen",
+		"Recommended chunk size for {provider} : {size}": "Empfohlene Blockgröße für {provider}: {size}",
+		"Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Empfohlen: qwen3:8b oder gemma3:12b auf Ollama, gpt-4o-mini, gemini-2.0-flash oder deepseek-chat.",
+		Record: "Aufnahme",
+		"Records are not available yet. Load a game, then try again.": "Aufzeichnungen sind noch nicht verfügbar. Laden Sie ein Spiel und versuchen Sie es erneut.",
+		"Recover All": "Alles wiederherstellen",
+		"Recover all enemies": "Alle Gegner heilen",
+		"Recover all party": "Gesamte Gruppe heilen",
+		"Recover HP": "HP wiederherstellen",
+		"Recover MP": "MP wiederherstellen",
+		Recovery: "Regeneration",
+		"Recovery all enemies": "Alle Feinde erholen",
+		"Recovery all party members": "Wiederherstellung aller Gruppenmitglieder",
+		"Recovery Rate": "Regenerationsrate",
+		Recruit: "Rekrutieren",
+		"Recruit this actor? This may bypass story progression and does not override battle-party limits.": "Diesen Akteur rekrutieren? Dadurch kann der Story-Fortschritt umgangen werden, die Grenzen der Kampfgruppe werden jedoch nicht außer Kraft gesetzt.",
+		Rectangle: "Rechteck",
+		Red: "Rot",
+		reference: "Referenz",
+		Reference: "Referenz",
+		"Referenced entry not found: ": "Referenzierter Eintrag nicht gefunden: ",
+		"References from all pages of this event.": "Referenzen von allen Seiten dieser Veranstaltung.",
+		"References on the selected event page.": "Referenzen auf der ausgewählten Veranstaltungsseite.",
+		"references, prioritizing event links over name-only matches.": "Referenzen, wobei Ereignislinks Vorrang vor reinen Namensübereinstimmungen haben.",
+		Refresh: "Aktualisieren",
+		"Refresh artwork": "Bildmaterial aktualisieren",
+		"Refresh environment info": "Umgebungsinformationen aktualisieren",
+		"Refresh game data": "Spieldaten aktualisieren",
+		"Refresh installed languages": "Installierte Sprachen aktualisieren",
+		"Refresh log": "Protokoll aktualisieren",
+		"Refresh map events": "Kartenereignisse aktualisieren",
+		"Refresh review": "Rezension aktualisieren",
+		"Regular Item": "Regulärer Artikel",
+		"Regular items": "Normale Artikel",
+		"Reinforcement failed: ": "Verstärkung fehlgeschlagen: ",
+		"Reinforcements require an active battle.": "Verstärkungen erfordern einen aktiven Kampf.",
+		"Releasing Ctrl restores the previous game speed. You can keep moving while boosted.": "Durch Loslassen der Strg-Taste wird die vorherige Spielgeschwindigkeit wiederhergestellt. Sie können in Bewegung bleiben, während Sie geboostet sind.",
+		Relic: "Relikt",
+		Reload: "Neu laden",
+		"Reload ": "Neu laden ",
+		"Reload actors": "Akteur neu laden",
+		"Reload from game data": "Aus Spieldaten neu laden",
+		"Reload game data": "Spieldaten neu laden",
+		"Reload maps and translations": "Karten und Übersetzungen neu laden",
+		"Reload switches and translations": "Schalter und Übersetzungen neu laden",
+		"Reload troops": "Truppen neu laden",
+		"Reload utilities from the game": "Laden Sie die Dienstprogramme aus dem Spiel neu",
+		"Reload values from game data": "Werte aus Spieldaten neu laden",
+		"Reload variables and translations": "Variablen und Übersetzungen neu laden",
+		"Remember Commands": "Merken Sie sich Befehle",
+		Remove: "Entfernen",
+		"Remove all status effects from this actor?": "Alle Statuseffekte von diesem Akteur entfernen?",
+		"Remove Buff": "Buff entfernen",
+		"Remove Debuff": "Debuff entfernen",
+		"Remove favorite": "Favorit entfernen",
+		"Remove from Party": "Aus der Gruppe entfernen",
+		"Remove from watch list": "Von der Beobachtungsliste entfernen",
+		"Remove row": "Zeile entfernen",
+		"Remove State": "Status entfernen",
+		"Remove this actor from your party?": "Diesen Akteur aus Ihrer Gruppe entfernen?",
+		Repeats: "Wiederholt",
+		"Request body": "Anforderungstext",
+		"request failed": "Anfrage fehlgeschlagen",
+		"Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.": "Erforderlich für die öffentliche libretranslate.com-API. Holen Sie sich einen kostenlosen Schlüssel unter portal.libretranslate.com.",
+		Requires: "Erfordert",
+		Reset: "Zurücksetzen",
+		"Reset game speed to normal": "Spielgeschwindigkeit auf Normal zurücksetzen",
+		"Reset map layers": "Kartenebenen zurücksetzen",
+		"Reset position": "Position zurücksetzen",
+		"Reset text display": "Textanzeige zurücksetzen",
+		"Reset this record to its original values?": "Diesen Datensatz auf seine ursprünglichen Werte zurücksetzen?",
+		"Reset to 880 x 660": "Zurücksetzen auf 880 x 660",
+		"Reset to normal speed": "Auf normale Geschwindigkeit zurücksetzen",
+		"Reset to Original": "Auf Original zurücksetzen",
+		"Reset to original. Save the game to keep this reset.": "Auf Original zurücksetzen. Speichern Sie das Spiel, um diesen Reset beizubehalten.",
+		"Resist ": "Widerstehen ",
+		"Resize cheat overlay; arrow keys also resize": "Größe des Cheat-Overlays ändern; Die Größe der Pfeiltasten wird ebenfalls geändert",
+		Restorative: "Erholsam",
+		"Restore Settings?": "Einstellungen wiederherstellen?",
+		"Restore to default settings": "Auf Standardeinstellungen zurücksetzen",
+		"Restriction ": "Einschränkung ",
+		"Restriction {restriction}": "Einschränkung {restriction}",
+		"Resume BGM": "Setzen Sie die Hintergrundmusik fort",
+		Retry: "Versuchen Sie es noch einmal",
+		"Retry loading": "Versuchen Sie den Ladevorgang erneut",
+		"Return to the map to start an encounter.": "Kehren Sie zur Karte zurück, um eine Begegnung zu beginnen.",
+		"Return to Title Screen": "Zurück zum Titelbildschirm",
+		"Reusable event": "Wiederverwendbares Ereignis",
+		Revert: "Zurücksetzen",
+		"Revert this record's saved overrides, not just the current draft.": "Setzen Sie die gespeicherten Überschreibungen dieses Datensatzes zurück, nicht nur den aktuellen Entwurf.",
+		"Review switches": "Überprüfen Sie die Schalter",
+		"Review switches for ": "Überprüfen Sie die Schalter für ",
+		Rewards: "Belohnungen",
+		"rgba(0,0,0,0.5)": "rgba(0,0,0,0,5)",
+		"rgba(15,23,42,0.9)": "rgba(15,23,42,0,9)",
+		"rgba(255,255,255,0.18)": "rgba(255.255.255,0,18)",
+		"rgba(255,255,255,0.25)": "rgba(255.255.255,0,25)",
+		"rgba(56,189,248,": "rgba(56.189.248,",
+		Romanian: "Rumänisch",
+		"Roofs / upper tiles": "Dächer/obere Ziegel",
+		"Rotate Picture": "Bild drehen",
+		RPGMakerCheatUI: "RPGMakerCheatUI",
+		Run: "Lauf",
+		"Run commands": "Befehle ausführen",
+		"Run game commands?": "Spielbefehle ausführen?",
+		"Run Map Event": "Kartenereignis ausführen",
+		"run sprint options": "Sprint-Optionen ausführen",
+		"Run the original event? It may change story flags, quests, items and player location. Save first.": "Das ursprüngliche Event durchführen? Es kann Story-Flags, Quests, Gegenstände und den Standort des Spielers ändern. Zuerst speichern.",
+		"Run the original map event for troop #{id}? It may change story flags, quests, items and player location. Conditional branches may skip this battle. Save first.": "Das ursprüngliche Kartenereignis für Truppe #{id} ausführen? Es kann Story-Flags, Quests, Gegenstände und den Standort des Spielers ändern. Bedingte Zweige können diesen Kampf überspringen. Zuerst speichern.",
+		"Run translation": "Übersetzung ausführen",
+		running: "laufen",
+		Running: "Läuft",
+		"Running commands can change progress or start a battle. Reading the tree is safe.": "Das Ausführen von Befehlen kann den Fortschritt ändern oder einen Kampf beginnen. Das Lesen des Baumes ist sicher.",
+		"Runs the original event, which may affect story flags, quests, items or location. Conditional branches may skip combat. Script-only battles cannot be matched automatically.": "Führt das ursprüngliche Ereignis aus, das sich auf Story-Flags, Quests, Gegenstände oder den Standort auswirken kann. Bedingte Zweige können den Kampf überspringen. Nur-Skript-Kämpfe können nicht automatisch abgeglichen werden.",
+		Runtime: "Laufzeit",
+		"Runtime and game diagnostics": "Laufzeit- und Spieldiagnose",
+		"Runtime Mode:": "Laufzeitmodus:",
+		"Runtime Mode: ": "Laufzeitmodus: ",
+		Russian: "Russisch",
+		Save: "Speichern",
+		"Save a copy": "Speichern Sie eine Kopie",
+		"Save a place": "Speichern Sie einen Ort",
+		"Save BGM": "Hintergrundmusik speichern",
+		"Save current position": "Aktuelle Position speichern",
+		"Save destination": "Ziel speichern",
+		"Save Locations": "Gespeicherte Orte",
+		"Save point": "Punkt speichern",
+		"Save point · Map": "Punkt speichern · Karte",
+		"Save screen": "Speicherscreen",
+		"Save your position to return to it later.": "Speichern Sie Ihre Position, um später darauf zurückzukommen.",
+		"Saved locations": "Gespeicherte Orte",
+		"Saved place": "Gespeicherter Ort",
+		"Saved places": "Gespeicherte Orte",
+		"Saved point": "Punkt gespeichert",
+		"Saved points": "Gespeicherte Punkte",
+		SaveMapPoint: "SaveMapPoint",
+		"Scan all maps": "Scannen Sie alle Karten",
+		"Scan maps again": "Scannen Sie die Karten erneut",
+		"Scan stopped: ": "Scan gestoppt: ",
+		"Scanning map files...": "Kartendateien werden gescannt...",
+		"Scanning maps ": "Karten scannen ",
+		"Scene:": "Szene:",
+		"Scene: ": "Szene: ",
+		SceneManager: "SceneManager",
+		Scope: "Wirkungsbereich",
+		"Screen controls are unavailable": "Bildschirmsteuerungen sind nicht verfügbar",
+		"Screen effects": "Bildschirmeffekte",
+		"Screen effects are unavailable": "Bildschirmeffekte sind nicht verfügbar",
+		Screens: "Bildschirme",
+		Script: "Skript",
+		"Scripts and plugin-specific conditions are not executed or inferred. A switch may be intended to stay OFF.": "Skripte und Plugin-spezifische Bedingungen werden nicht ausgeführt oder abgeleitet. Möglicherweise soll ein Schalter ausgeschaltet bleiben.",
+		"Scroll Map": "Scroll-Karte",
+		"Seal ": "Siegel ",
+		"Seal Equipment": "Dichtungsausrüstung",
+		"Seal Skill": "Fähigkeit versiegeln",
+		"Seal Skill Type": "Art der Siegelfähigkeit",
+		"Sealed slots": "Versiegelte Schlitze",
+		"Search actors by name or ID": "Suchen Sie nach Akteuren nach Name oder ID",
+		"Search actors or ID": "Suchen Sie nach Akteuren oder ID",
+		"Search dialogue, speaker or map": "Suchdialog, Lautsprecher oder Karte",
+		"Search name or ID": "Suchen Sie nach Name oder ID",
+		"Search panels, settings and shortcuts": "Suchfelder, Einstellungen und Verknüpfungen",
+		"Search panels, settings, shortcuts": "Suchfelder, Einstellungen, Verknüpfungen",
+		"Search skills by name or ID": "Suchen Sie nach Fähigkeiten nach Name oder ID",
+		"Search troop, enemy or ID": "Suchen Sie nach Truppe, Feind oder Ausweis",
+		"Search...": "Suchen...",
+		Seconds: "Sekunden",
+		"seconds,": "Sekunden,",
+		"See current values and change them here.": "Aktuelle Werte einsehen und hier ändern.",
+		"Select a database record first.": "Wählen Sie zunächst einen Datenbankeintrag aus.",
+		"Select a map from the list to explore its destination.": "Wählen Sie eine Karte aus der Liste aus, um ihr Ziel zu erkunden.",
+		"Select a record to edit.": "Wählen Sie einen Datensatz zum Bearbeiten aus.",
+		"Select a tile on the map. Nothing moves until you teleport.": "Wählen Sie eine Kachel auf der Karte aus. Nichts bewegt sich, bis Sie teleportieren.",
+		"Select a troop to inspect its members and battle actions.": "Wählen Sie eine Truppe aus, um ihre Mitglieder und Kampfaktionen zu überprüfen.",
+		"Select a valid database record.": "Wählen Sie einen gültigen Datenbankeintrag aus.",
+		"Select all": "Alles auswählen",
+		"Select Item": "Wählen Sie Artikel aus",
+		selected: "ausgewählt",
+		Selected: "Ausgewählt",
+		"Selected location": "Ausgewählter Ort",
+		"Selected map character actions": "Ausgewählte Aktionen von Kartencharakteren",
+		"Self Switch {key} (Event {event})": "Selbstschalter {key} (Ereignis {event})",
+		Sell: "Verkaufen",
+		"Sell Value": "Verkaufswert",
+		"Separate Window": "Separates Fenster",
+		"Separate window mode only works in NW.js (PC version).": "Der separate Fenstermodus funktioniert nur in NW.js (PC-Version).",
+		Serbian: "Serbisch",
+		"Server error (500): splitting in half": "Serverfehler (500): Aufteilung in zwei Hälften",
+		"Session:": "Sitzung:",
+		"Session: ": "Sitzung: ",
+		"Set #": "# einstellen",
+		"Set 0": "Stellen Sie 0 ein",
+		"Set 1": "Satz 1",
+		"Set enemies HP to 1": "Gegner-HP auf 1 setzen",
+		"Set Event Location": "Legen Sie den Veranstaltungsort fest",
+		"Set Movement Route": "Bewegungsroute festlegen",
+		"Set party HP to 1": "Gruppen-HP auf 1 setzen",
+		"Set timer": "Timer einstellen",
+		"Set Vehicle Location": "Fahrzeugstandort festlegen",
+		"Set Weather": "Wetter einstellen",
+		"Set Weather Effect": "Wettereffekt einstellen",
+		Settings: "Einstellungen",
+		"Settings Backup": "Sicherung der Einstellungen",
+		"Settings Directory:": "Einstellungsverzeichnis:",
+		"Settings Directory: ": "Einstellungsverzeichnis: ",
+		"Settings JSON (paste or open a file)": "Einstellungen JSON (Datei einfügen oder öffnen)",
+		"Settings profile is too large (maximum 1 MiB)": "Das Einstellungsprofil ist zu groß (maximal 1 MiB)",
+		"Setup guide": "Einrichtungsanleitung",
+		Shake: "Schütteln",
+		"Shake Screen": "Bildschirm schütteln",
+		"Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.": "Geteilt mit der schwebenden Minikarte. Bei den Kategorien handelt es sich um Hinweise zu aktiven Ereignissen, nicht um garantierte Beute. In Bilder eingebrannte Schatten und Plugin-Beleuchtung können hier nicht entfernt werden.",
+		Shield: "Schild",
+		Shop: "Laden",
+		"Shop Processing": "Shop-Abwicklung",
+		ShopCommand: "ShopCommand",
+		Shortcut: "Abkürzung",
+		"Shortcut conflict: ": "Verknüpfungskonflikt: ",
+		"Shortcut import unavailable": "Verknüpfungsimport nicht verfügbar",
+		Shortcuts: "Tastenkürzel",
+		"Shortcuts:": "Verknüpfungen:",
+		"Shortcuts: ": "Verknüpfungen: ",
+		Show: "Zeigen",
+		"Show {kind} card for {name}": "Karte {kind} für {name} anzeigen",
+		"Show actual NPC / event sprites": "Zeigt tatsächliche NPC-/Ereignis-Sprites",
+		"Show Animation": "Animation anzeigen",
+		"Show Balloon": "Ballon anzeigen",
+		"Show Balloon Icon": "Ballonsymbol anzeigen",
+		"Show Battle Animation": "Kampfanimation anzeigen",
+		"Show Battle Animation (all)": "Kampfanimation anzeigen (alle)",
+		"Show characters and event markers": "Zeichen und Ereignismarkierungen anzeigen",
+		"Show Choices": "Auswahlmöglichkeiten anzeigen",
+		"Show details": "Details anzeigen",
+		"Show Details": "Details anzeigen",
+		"Show Effects": "Effekte anzeigen",
+		"Show event on map": "Veranstaltung auf der Karte anzeigen",
+		"Show front": "Vorderseite anzeigen",
+		"Show map paths": "Kartenpfade anzeigen",
+		"Show minimap": "Minikarte anzeigen",
+		"Show on map": "Auf der Karte anzeigen",
+		"Show other event conditions": "Weitere Veranstaltungsbedingungen anzeigen",
+		"Show Params": "Parameter anzeigen",
+		"Show Picture": "Bild anzeigen",
+		"Show Price": "Preis anzeigen",
+		"Show Run actions": "Ausführungsaktionen anzeigen",
+		"Show Scrolling Text": "Lauftext anzeigen",
+		"Show Scrolling Text (cont.)": "Lauftext anzeigen (Forts.)",
+		"Show sidebar": "Seitenleiste anzeigen",
+		"Show Text": "Text anzeigen",
+		"Show Text (cont.)": "Text anzeigen (Forts.)",
+		"Show/hide the realistic minimap overlay": "Das realistische Minikarten-Overlay ein-/ausblenden",
+		Showing: "Zeigt",
+		Size: "Größe",
+		"Size (px)": "Größe (px)",
+		"Size is clamped to the game window.": "Die Größe wird an das Spielfenster geklemmt.",
+		Skill: "Fähigkeit",
+		"Skill ": "Geschicklichkeit ",
+		"Skill {id}": "Fertigkeit {id}",
+		"Skill #": "Fähigkeit #",
+		"Skill #{id}": "Fertigkeit #{id}",
+		"Skill filter": "Fähigkeitsfilter",
+		"Skill is no longer available.": "Der Skill ist nicht mehr verfügbar.",
+		"Skill switch review": "Rezension zum Fähigkeitswechsel",
+		"Skill type {id}": "Fähigkeitstyp {id}",
+		"Skill types added": "Fähigkeitstypen hinzugefügt",
+		"Skill types sealed": "Fertigkeitstypen versiegelt",
+		Skills: "Fähigkeiten",
+		"Skills ·": "Fähigkeiten ·",
+		"Skills added": "Fähigkeiten hinzugefügt",
+		"Skills sealed": "Fähigkeiten besiegelt",
+		SkillSwitchInspector: "SkillSwitchInspector",
+		SkillType: "SkillType",
+		"Skip Message": "Nachricht überspringen",
+		Skipped: "Übersprungen",
+		Sky: "Himmel",
+		Slate: "Schiefer",
+		Slot: "Steckplatz",
+		"Slot ": "Steckplatz ",
+		"Slot {id}": "Steckplatz {id}",
+		"Slot for loaded": "Steckplatz für geladen",
+		"Slot for saved": "Spielstand-Slot",
+		"Slot type": "Slot-Typ",
+		"Slot Type": "Platztyp",
+		"Slot type {id}": "Slot-Typ {id}",
+		Slovak: "Slowakisch",
+		Slovenian: "Slowenisch",
+		"Some results were limited: deep common-event chains and broad switch ranges are bounded for safety.": "Einige Ergebnisse waren begrenzt: Aus Sicherheitsgründen sind tiefe Common-Event-Ketten und breite Schalterbereiche begrenzt.",
+		"Some tileset images are unavailable.": "Einige Tileset-Bilder sind nicht verfügbar.",
+		"Sound effects": "Soundeffekte",
+		"Sound Effects (SE)": "Soundeffekte (SE)",
+		SoundManager: "SoundManager",
+		Source: "Quelle",
+		"Sp-param {id}": "Sp-param {id}",
+		"Sp-parameters": "Sp-Parameter",
+		Spacebar: "Leertaste",
+		Spanish: "Spanisch",
+		"Special effect": "Spezialeffekt",
+		"Special Effect": "Spezialeffekt",
+		"Special Flag": "Spezielles Merkmal",
+		"Special flag {id}": "Sonderflag {id}",
+		"Special flags": "Spezielle Merkmale",
+		"Special Parameter": "Spezieller Parameter",
+		"Special: Escape": "Spezial: Flucht",
+		Speed: "Geschwindigkeit",
+		"Speed Modifier": "Geschwindigkeitsmodifikator",
+		Speeds: "Geschwindigkeiten",
+		Sprite_Enemy: "Sprite_Enemy",
+		"Standalone fights do not move the player.": "Einzelkämpfe bewegen den Spieler nicht.",
+		"Start {name} (troop #{id})? Authored positions, hidden members and battle event pages are preserved. Troop battle events may affect the story although the map event will not run. Normal rewards and defeat apply. Save first.": "{name} (Truppe Nr.{id}) starten? Erstellte Positionen, ausgeblendete Mitglieder und Kampfereignisseiten bleiben erhalten. Truppenkampfereignisse können sich auf die Geschichte auswirken, obwohl das Kartenereignis nicht ausgeführt wird. Es gelten die normalen Belohnungen und Niederlagen. Zuerst speichern.",
+		"Start {provider} before translating, then test the connection.": "Starten Sie {provider} vor dem Übersetzen und testen Sie dann die Verbindung.",
+		"Start a custom encounter with this roster?": "Eine benutzerdefinierte Begegnung mit diesem Kader starten?",
+		"Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.": "Hier einen eigenständigen Kampf starten? Es gelten weiterhin die normalen Niederlagen und Belohnungen; Das ursprüngliche Kartenereignis wird nicht ausgeführt.",
+		"Start Battle Here": "Beginnen Sie den Kampf hier",
+		"Start or load a game to save your position, or select a saved place from the list.": "Starten oder laden Sie ein Spiel, um Ihre Position zu speichern, oder wählen Sie einen gespeicherten Ort aus der Liste aus.",
+		"Start or load a game to use gameplay controls. Other cheat panels remain available.": "Starten oder laden Sie ein Spiel, um die Gameplay-Steuerung zu nutzen. Andere Cheat-Panels bleiben verfügbar.",
+		"Start or load a game to use these utilities.": "Starten oder laden Sie ein Spiel, um diese Dienstprogramme zu verwenden.",
+		"Start the selected troop encounter?": "Die ausgewählte Truppenbegegnung starten?",
+		"Start translation": "Übersetzung starten",
+		"Start Troop": "Truppe starten",
+		"Starts by": "Beginnt mit",
+		State: "Status",
+		"State ": "Status ",
+		"State {id}": "Status {id}",
+		"State Rate": "Statusrate",
+		"State rates": "Statusraten",
+		"State resist": "Status leistet Widerstand",
+		"State Resist": "Statusresistenz",
+		"State: ": "Status: ",
+		States: "Status",
+		"Static destination artwork. Event pages, plugin lighting and screen effects are not executed.": "Statisches Zielbild. Eventseiten, Plugin-Beleuchtung und Bildschirmeffekte werden nicht ausgeführt.",
+		Stats: "Statistiken",
+		"Stats/Level": "Statistiken/Level",
+		Status: "Status",
+		"Status:": "Status:",
+		Stop: "Stopp",
+		"Stop a channel or silence everything that is currently playing.": "Stoppen Sie einen Kanal oder schalten Sie alles stumm, was gerade abgespielt wird.",
+		"Stop all audio": "Stoppen Sie alle Audiodaten",
+		"Stop Audio": "Stoppen Sie Audio",
+		"Stop scan": "Stoppen Sie den Scan",
+		"Stop SE": "Stoppen Sie SE",
+		stopped: "gestoppt",
+		"strings patched": "Saiten geflickt",
+		Substitute: "Ersatz",
+		Success: "Erfolg",
+		"Success ": "Erfolg ",
+		"Success {rate}% / Repeats {repeats}": "Erfolg {rate}% / Wiederholungen {repeats}",
+		"Success Rate (%)": "Erfolgsquote (%)",
+		"Success! Translated \"テスト\" to \"{result}\"": "Erfolg! „テスト“ in „{result}“ übersetzt",
+		Summary: "Zusammenfassung",
+		"Summon Selected": "Ausgewählte beschwören",
+		Swahili: "Suaheli",
+		Swedish: "Schwedisch",
+		Switch: "Schalter",
+		"Switch ": "Wechseln ",
+		"Switch {id}": "Schalter {id}",
+		"Switch {id}: {name} must be ON": "Schalter {id}: {name} muss eingeschaltet sein",
+		"Switch #": "Schalter #",
+		"Switch is ON": "Schalter ist EIN",
+		"Switch to dark mode": "Wechseln Sie in den Dunkelmodus",
+		"Switch to light mode": "Wechseln Sie in den Lichtmodus",
+		"Switch: ": "Schalter: ",
+		Switches: "Schalter",
+		"Switches & variables": "Schalter und Variablen",
+		"Switches unavailable": "Schalter nicht verfügbar",
+		Sword: "Schwert",
+		System: "System",
+		"System Terms": "Systembedingungen",
+		Tab: "Tab",
+		"Table display options": "Optionen für die Tabellendarstellung",
+		"Tactical points": "Taktische Punkte",
+		Tagalog: "Tagalog",
+		"Tags (or type your own)": "Tags (oder geben Sie Ihre eigenen ein)",
+		"Target ID is missing": "Ziel-ID fehlt",
+		"Target is missing or unavailable": "Das Ziel fehlt oder ist nicht verfügbar",
+		"Target Rate": "Zielrate",
+		"Target Scope": "Zielfernrohr",
+		Targeting: "Ziel",
+		"Targets:": "Ziele:",
+		"Targets: ": "Ziele: ",
+		TcgCard: "TcgCard",
+		TcgCardLayer: "TcgCardLayer",
+		Teal: "Blaugrün",
+		Teleport: "Teleportieren",
+		"Teleport destination": "Teleportziel",
+		"Teleport here": "Teleportiere dich hierher",
+		"Teleport to mouse location on click when enabled": "Teleportieren Sie sich per Klick zur Mausposition, wenn diese Option aktiviert ist",
+		"Teleport to selected location": "Zum ausgewählten Ort teleportieren",
+		Test: "Testen",
+		"Testing {provider}…": "Testen von {provider}…",
+		"Testing translation... Please wait.": "Übersetzung wird getestet... Bitte warten.",
+		"Text / Other": "Text / Sonstiges",
+		"Text is too long or invalid": "Der Text ist zu lang oder ungültig",
+		"Text size": "Textgröße",
+		TextManager: "TextManager",
+		Thai: "Thailändisch",
+		"The battle scene is busy.": "Die Kampfszene ist beschäftigt.",
+		"The current map changed.": "Die aktuelle Karte wurde geändert.",
+		"The event changed or is no longer available. Refresh the list.": "Die Veranstaltung hat sich geändert oder ist nicht mehr verfügbar. Aktualisieren Sie die Liste.",
+		"The game font falls back to a readable system font when unavailable.": "Wenn die Schriftart des Spiels nicht verfügbar ist, wird sie auf eine lesbare Systemschriftart zurückgesetzt.",
+		"The game's party plugin rejected this change.": "Das Gruppe-Plugin des Spiels hat diese Änderung abgelehnt.",
+		"The overlay becomes fully opaque while the pointer is over it.": "Die Überlagerung wird vollständig undurchsichtig, während sich der Mauszeiger darüber befindet.",
+		"The scene is busy or changing.": "Die Szene ist beschäftigt oder verändert sich.",
+		"The selected enemy record is no longer available.": "Der ausgewählte Feinddatensatz ist nicht mehr verfügbar.",
+		"The timer cannot be stopped": "Der Timer kann nicht gestoppt werden",
+		Theme: "Design",
+		"These are references, not an activation recipe. Switches are global and can affect story progress and other actors. Learning a skill does not change them.": "Dies sind Referenzen, kein Aktivierungsrezept. Änderungen sind global und können den Fortschritt der Geschichte und andere Akteure beeinflussen. Das Erlernen einer Fertigkeit verändert sie nicht.",
+		"This battle renderer does not support safe reinforcements.": "Dieser Kampfrenderer unterstützt keine sicheren Verstärkungen.",
+		"This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.": "Dies kann den Spielfortschritt ändern, Schlachten starten oder den aktuellen Ereignisablauf ersetzen. Um den Baum zu untersuchen, muss er nicht ausgeführt werden.",
+		"This point is not saved yet. Save it to return here later.": "Dieser Punkt ist noch nicht gespeichert. Speichern Sie es, um später hierher zurückzukehren.",
+		"This record could not be read completely. The rest of the game is unaffected.": "Dieser Datensatz konnte nicht vollständig gelesen werden. Der Rest des Spiels bleibt davon unberührt.",
+		"This record stores no further values.": "Dieser Datensatz speichert keine weiteren Werte.",
+		"This switch changed in the game. Refresh and review it again.": "Dieser Schalter wurde im Spiel geändert. Aktualisieren Sie es und überprüfen Sie es erneut.",
+		"Tile shadows / dimming": "Kachelschatten / Verdunkelung",
+		tiles: "Fliesen",
+		"tiles away": "Fliesen weg",
+		"time countdown clock": "Zeit-Countdown-Uhr",
+		"Timer must be between 0 and 35791394 seconds": "Der Timer muss zwischen 0 und 35791394 Sekunden liegen",
+		"Timer unavailable": "Timer nicht verfügbar",
+		"Tint Picture": "Bild tönen",
+		"Tint Screen": "Tönungsbildschirm",
+		"Title:": "Titel:",
+		"Title: ": "Titel: ",
+		TitleCommand: "TitleCommand",
+		to: "zu",
+		"to close": "schließen",
+		"to move": "bewegen",
+		"to open": "zu öffnen",
+		"To Title": "Zum Titel",
+		Toggle: "Umschalten",
+		"Toggle \"Map Events\" tab": "Schalten Sie die Registerkarte „Kartenereignisse“ um",
+		"Toggle \"Save Locations\" tab": "Schalten Sie die Registerkarte „Standorte speichern“ um",
+		"Toggle cheat window": "Cheat-Fenster umschalten",
+		"Toggle minimap": "Minikarte umschalten",
+		"Toggle mouse teleport": "Mausteleport umschalten",
+		"Toggle no clip": "Kein Clip ausschalten",
+		Toggles: "Schaltet um",
+		Tone: "Ton",
+		Tools: "Werkzeuge",
+		"Tools · Translation": "Werkzeuge · Übersetzung",
+		TouchInput: "TouchInput",
+		TP: "TP",
+		"TP ": "TP ",
+		"TP Charge": "TP-Gebühr",
+		"TP Cost": "TP-Kosten",
+		"TP Cost Rate": "TP-Kostenrate",
+		"TP Gain": "TP-Gewinn",
+		"TP Regen": "TP-Regeneration",
+		Trade: "Handel",
+		"Trading card: ": "Sammelkarte: ",
+		"Trait {code}": "Eigenschaft {code}",
+		"Trait {code} · {dataId}": "Merkmal {code} · {dataId}",
+		Traits: "Merkmale",
+		"Traits ·": "Eigenschaften ·",
+		"Traits & effects": "Merkmale & Effekte",
+		"Traits and effects": "Eigenschaften und Wirkungen",
+		"Transfer Player": "Spieler transferieren",
+		Translate: "Übersetzen",
+		"Translate into": "Übersetzen in",
+		"Translate selected content": "Ausgewählte Inhalte übersetzen",
+		"Translate Settings:": "Übersetzungseinstellungen:",
+		"Translate Settings: ": "Übersetzungseinstellungen: ",
+		"translateBulk: Invalid or empty texts array": "TranslateBulk: Ungültiges oder leeres Textarray",
+		Translated: "Übersetzt",
+		"Translating Pool ({done}/{total})": "Übersetzungspool ({done}/{total})",
+		"Translating... ({done}/{total})": "Übersetzen... ({done}/{total})",
+		Translation: "Übersetzung",
+		"Translation bank": "Übersetzungsbank",
+		"Translation bank cleared": "Übersetzungsbank freigegeben",
+		"Translation bank exported": "Übersetzungsbank exportiert",
+		"Translation Bank:": "Übersetzungsbank:",
+		"Translation Bank: ": "Übersetzungsbank: ",
+		"Translation Complete! Translated {count} unique strings.": "Übersetzung abgeschlossen! Übersetzte {count} eindeutige Zeichenfolgen.",
+		"Translation content": "Übersetzungsinhalte",
+		"Translation disabled": "Übersetzung deaktiviert",
+		"Translation pass": "Übersetzungspass",
+		"Translation provider": "Übersetzungsanbieter",
+		"Translation request failed:": "Übersetzungsanfrage fehlgeschlagen:",
+		"Translation sections": "Übersetzungsabschnitte",
+		"Translation setup": "Übersetzungseinrichtung",
+		"Translations apply to menus, dialogue and battles automatically after a run.": "Übersetzungen werden nach einem Lauf automatisch auf Menüs, Dialoge und Schlachten angewendet.",
+		"transparent visibility": "transparente Sichtbarkeit",
+		Treasure: "Schatz",
+		Troop: "Truppe",
+		"Troop #": "Truppennummer",
+		"Troop event": "Truppenveranstaltung",
+		"Troop finder": "Truppensuche",
+		"Troop members": "Truppenmitglieder",
+		"Troop sections": "Truppenteile",
+		Troops: "Truppen",
+		"Troops & Reinforcements": "Truppen und Verstärkung",
+		"Troops.json": "Troops.json",
+		"Try another name, map or tag.": "Versuchen Sie es mit einem anderen Namen, einer anderen Karte oder einem anderen Tag.",
+		Turkish: "Türkisch",
+		"Turn ": "Drehen ",
+		"Turn (first / interval)": "Turn (erster/Intervall)",
+		"Turn Off": "Ausschalten",
+		"Turn off all filtered switches": "Schalten Sie alle gefilterten Schalter aus",
+		"Turn off all filtered switches?": "Alle gefilterten Schalter ausschalten?",
+		"Turn On": "Einschalten",
+		"Turn on all filtered switches": "Schalten Sie alle gefilterten Schalter ein",
+		"Turn on all filtered switches?": "Alle gefilterten Schalter einschalten?",
+		"Turn on translation to choose a provider and start.": "Aktivieren Sie die Übersetzung, wählen Sie einen Anbieter aus und beginnen Sie.",
+		Type: "Typ",
+		"Type ": "Typ ",
+		"Type {type} / Element {element}": "Typ {type} / Element {element}",
+		Ukrainian: "Ukrainisch",
+		"Unapplied changes": "Nicht angewendete Änderungen",
+		Unavailable: "Nicht verfügbar",
+		"Unavailable in this game": "In diesem Spiel nicht verfügbar",
+		Uncommon: "Ungewöhnlich",
+		Unknown: "Unbekannt",
+		"Unknown #": "Unbekannt #",
+		"Unknown #{id}": "Unbekannt #{id}",
+		"Unknown audio channel": "Unbekannter Audiokanal",
+		"Unknown chance": "Unbekannter Zufall",
+		"Unknown Map": "Unbekannte Karte",
+		"Unknown Scene": "Unbekannte Szene",
+		"Unknown screen effect": "Unbekannter Bildschirmeffekt",
+		"Unlisted game settings are left unchanged.": "Nicht aufgeführte Spieleinstellungen bleiben unverändert.",
+		"Unlock value": "Wert freischalten",
+		Unnamed: "Unbenannt",
+		"Unsafe dependency cache directory": "Unsicheres Abhängigkeits-Cache-Verzeichnis",
+		"Unsafe dependency cache directory: ": "Unsicheres Abhängigkeits-Cache-Verzeichnis: ",
+		"Unsafe dependency cache file": "Unsichere Abhängigkeits-Cache-Datei",
+		"Unsafe edit key": "Unsicherer Bearbeitungsschlüssel",
+		"Unsupported appearance preference": "Nicht unterstützte Darstellungseinstellung",
+		"Unsupported database kind.": "Nicht unterstützter Datenbanktyp.",
+		"Unsupported field: ": "Nicht unterstütztes Feld: ",
+		"Unsupported profile section: ": "Nicht unterstützter Profilabschnitt: ",
+		"Unsupported settings profile version": "Nicht unterstützte Version des Einstellungsprofils",
+		"Unsupported shortcut": "Nicht unterstützte Verknüpfung",
+		"Untitled Game": "Spiel ohne Titel",
+		"Untrusted dependency redirect": "Nicht vertrauenswürdige Abhängigkeitsumleitung",
+		Up: "Auf",
+		"Upper left": "Oben links",
+		Urdu: "Urdu",
+		"URL pattern": "URL-Muster",
+		Use: "Benutzen",
+		"Use a boolean value": "Verwenden Sie einen booleschen Wert",
+		"Use a finite primitive variable value": "Verwenden Sie einen endlichen primitiven Variablenwert",
+		"Use a non-negative number": "Verwenden Sie eine nicht negative Zahl",
+		"Used for selection, focus rings and primary actions.": "Wird für Auswahl, Fokusringe und primäre Aktionen verwendet.",
+		User: "Benutzer",
+		"User-Agent": "Benutzeragent",
+		Utilities: "Extras",
+		Utils: "Dienstprogramme",
+		Value: "Wert",
+		"Value (rates: 1 = 100%)": "Wert (Raten: 1 = 100 %)",
+		"Value / ratio (1 = 100%)": "Wert/Verhältnis (1 = 100 %)",
+		"Value Filter": "Wertefilter",
+		"Value must be a number": "Der Wert muss eine Zahl sein",
+		"Variable {id}": "Variable {id}",
+		Variables: "Variablen",
+		"Variables unavailable": "Variablen nicht verfügbar",
+		Variance: "Varianz",
+		"Variance ": "Varianz ",
+		"Variance (%)": "Abweichung (%)",
+		"Variance {variance}%": "Varianz {variance}%",
+		"Version:": "Version:",
+		"Version: ": "Version: ",
+		Victory: "Sieg",
+		Vietnamese: "Vietnamesisch",
+		"View Mode:": "Ansichtsmodus:",
+		"View Mode: ": "Ansichtsmodus: ",
+		Vitals: "Vitalwerte",
+		"Vitals & progression": "Vitalwerte und Fortschritt",
+		Volume: "Lautstärke",
+		Wait: "Warte",
+		"Wait for the map transfer or scene change to finish.": "Warten Sie, bis die Kartenübertragung oder der Szenenwechsel abgeschlossen ist.",
+		"Wait until the battle or event has finished.": "Warten Sie, bis der Kampf oder das Ereignis beendet ist.",
+		"Waiting for a game session": "Warten auf eine Spielsitzung",
+		"walk run speed": "Gehgeschwindigkeit",
+		"walk walls collision": "Kollision mit Wänden",
+		Watch: "Beobachten",
+		"Watch list": "Beobachtungsliste",
+		"Watch List": "Beobachtungsliste",
+		WatcherOverlay: "WatcherOverlay",
+		Weapon: "Waffe",
+		"Weapon type": "Waffentyp",
+		"Weapon Type": "Waffentyp",
+		"Weapon type {id}": "Waffentyp {id}",
+		"Weapon types": "Waffentypen",
+		Weapons: "Waffen",
+		Weather: "Wetter",
+		"What makes this event available?": "Was macht diese Veranstaltung möglich?",
+		"What to translate": "Was zu übersetzen ist",
+		"When [Choice]": "Wenn [Auswahl]",
+		"When Cancel": "Beim Abbrechen",
+		"Width (px)": "Breite (px)",
+		"will be removed from your list. Game data is not changed.": "wird aus Ihrer Liste entfernt. Spieldaten werden nicht geändert.",
+		Win: "Gewinnen",
+		Window: "Fenster",
+		"Window opacity": "Fensterdeckkraft",
+		"Window Opacity": "Fensteropazität",
+		"Window size, opacity and color theme": "Fenstergröße, Deckkraft und Farbthema",
+		Window_Base: "Window_Base",
+		Window_BattleLog: "Window_BattleLog",
+		Window_ChoiceList: "Window_ChoiceList",
+		Window_Message: "Window_Message",
+		Window_Options: "Fensteroptionen",
+		Window_ScrollText: "Window_ScrollText",
+		"Working Directory:": "Arbeitsverzeichnis:",
+		"Working Directory: ": "Arbeitsverzeichnis: ",
+		World: "Welt",
+		"Writes OFF": "Schreibt AUS",
+		"Writes ON": "Schreibt EIN",
+		"www/cheat/": "www/cheat/",
+		x: "x",
+		X: "X",
+		"X (px)": "X (px)",
+		Y: "Y",
+		"Y (px)": "Y (px)",
+		Yes: "Ja",
+		"Your custom server must be running before translation.": "Ihr benutzerdefinierter Server muss vor der Übersetzung ausgeführt werden.",
+		"Your places, one click away": "Ihre Orte, nur einen Klick entfernt",
+		"Zero / Empty": "Null / Leer",
+		Zoom: "Zoomen",
+		"Zoom in": "Vergrößern",
+		"Zoom in (+)": "Vergrößern (+)",
+		"Zoom in preview": "Vorschau vergrößern",
+		"Zoom out": "Herauszoomen",
+		"Zoom out (-)": "Verkleinern (-)",
+		"Zoom out preview": "Vorschau verkleinern"
+	};
+})), wt, Tt = t((() => {
+	wt = {
+		" · command ": " · команда ",
+		" · Edited": " · Отредактировано",
+		" · Edited in this save": " · Изменено в этом сохранении",
+		" (game)": " (игра)",
+		" at Lv": " во Льве",
+		" battler": " боец",
+		" character sprite": " спрайт персонажа",
+		" members that start hidden": " участники, которые начинаются скрыто",
+		" records": " записи",
+		" sections": " разделы",
+		", currently ": ", в настоящее время ",
+		", Y": ", Ю",
+		"? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.": "? Принудительный набор игнорирует развитие сюжета и не отменяет ограничений боевой группы. Сначала сохраните резервную копию.",
+		"? This may bypass story progression. It affects the game globally, not just this actor. Save a backup first.": "? Это может обойти развитие сюжета. Это влияет на игру глобально, а не только на этого актёра. Сначала сохраните резервную копию.",
+		". Local nodes only list languages installed with LT_LOAD_ONLY.": ". Local nodes only list languages installed with LT_LOAD_ONLY.",
+		". Trading card.": ". Trading card.",
+		"· Change": "· Изменение",
+		"· Lv": "· Ур.",
+		"· Map #": "· Номер карты",
+		"· Rating": "· Рейтинг",
+		"· switch review": "· переключить обзор",
+		"· Total EXP:": "· Общий опыт:",
+		"· X": "· Х",
+		"· Y": "· Да",
+		"(CAUTION: Potential to give fatal errors to save data)": "(ВНИМАНИЕ: при сохранении данных возможны фатальные ошибки)",
+		"{count} days old": "{count} дней назад",
+		"{count} feature": "{count} функция",
+		"{count} features": "Функций: {count}",
+		"{count} match": "{count} совпадение",
+		"{count} matches": "Совпадений: {count}",
+		"{name} #{id} (troop {troop})": "{name} #{id} (отряд {troop})",
+		"{name} #{id} (troop {troops})": "{name} #{id} (отряд {troops})",
+		"{provider} is reachable and ready to translate.": "{provider} доступен и готов к переводу.",
+		"A battle is already running.": "Бой уже идет.",
+		"A map event is running.": "Выполняется событие карты.",
+		"A map transfer is in progress.": "Выполняется перенос карты.",
+		"a member that starts hidden": "член, который начинается скрыто",
+		"A message is open.": "Сообщение открыто.",
+		Abort: "Прервать",
+		"Abort Battle": "Прервать бой",
+		About: "О программе",
+		"About / Diagnostics": "О компании / Диагностика",
+		"Accelerate game speed": "Ускорить скорость игры",
+		"Accelerate game speed while skipping message": "Ускорьте скорость игры, пропуская сообщение",
+		Acceleration: "Ускорение",
+		"Accent color": "Акцентный цвет",
+		"Accent colors": "Акцентные цвета",
+		"Accept-Encoding": "Принять-кодирование",
+		Accessories: "Аксессуары",
+		Accessory: "Аксессуар",
+		actions: "действия",
+		Actions: "Действия",
+		"Actions ·": "Действия ·",
+		"Actions & traits": "Действия и особенности",
+		"Active effects ·": "Активные эффекты ·",
+		"Active states ·": "Активные состояния ·",
+		Actor: "Актёр",
+		"actor ": "актёр ",
+		"Actor ": "Актёр ",
+		"Actor #": "Актёр №",
+		"Actor artwork": "Актёрские работы",
+		"Actor filter": "Актёрский фильтр",
+		"Actor is missing": "Актёр отсутствует",
+		"Actor is unavailable": "Актёр недоступен",
+		"Actor parameters": "Параметры актёра",
+		"Actor roster": "Список актёров",
+		"Actor sections": "Разделы актёров",
+		"Actor skills": "Актёрское мастерство",
+		"Actor status effects": "Эффекты статуса актёра",
+		ActorCommand: "Команда Актёра",
+		Actors: "Актёры",
+		"Actors...": "Актёры...",
+		Add: "Добавить",
+		"Add Buff": "Добавить усиление",
+		"Add Debuff": "Добавить дебафф",
+		"Add party member": "Добавить члена отряда",
+		"Add selected enemy to roster": "Добавить выбранного врага в список",
+		"Add Skill": "Добавить навык",
+		"Add Skill Type": "Добавить тип навыка",
+		"Add state": "Добавить штат",
+		"Add State": "Добавить штат",
+		"Add switch to Watch": "Добавить переключатель в Watch",
+		"Add this enemy to the current battle?": "Добавить этого врага в текущий бой?",
+		"Add to favorites": "Добавить в избранное",
+		"Add to Party": "Добавить в отряд",
+		"Add variable to Watch": "Добавить переменную в Watch",
+		"Adjust this actor's values, including equipment and bonuses.": "Отрегулируйте значения этого актёра, включая снаряжение и бонусы.",
+		"Advanced: run game commands": "Дополнительно: запуск игровых команд",
+		"Affected by state": "Под влиянием состояния",
+		AGI: "AGI",
+		Agility: "ловкость",
+		"AI model": "Модель искусственного интеллекта",
+		Albanian: "Албанский",
+		AlertSnackbar: "ОповещениеЗакусочная",
+		All: "Все",
+		"All actors": "Все актёры",
+		"All actors are already in the party": "Все актёры уже в отряды",
+		"All Allies": "Все союзники",
+		"All Allies (alive or dead)": "Все союзники (живые или мертвые)",
+		"All Allies (Dead)": "Все союзники (мертвые)",
+		"All Allies or User": "Все союзники или пользователь",
+		"All Cached": "Все в кэше",
+		"All Dead Allies": "Все мертвые союзники",
+		"All eight parameters are required": "Все восемь параметров являются обязательными.",
+		"All Enemies": "Все враги",
+		"All item types": "Все типы предметов",
+		"All scenes": "Все сцены",
+		"All text already translated! Applying to game...": "Весь текст уже переведен! Применение к игре...",
+		"All types": "Все типы",
+		"All Values": "Все значения",
+		"alt a": "альтернативный вариант",
+		"alt d": "альтернативный д",
+		"alt m": "альтернативный м",
+		"alt n": "альтернативный н",
+		"alt s": "альтернативный с",
+		"alt w": "альтернативный ш",
+		"alt z": "альтернативный z",
+		Always: "Всегда",
+		"Always Dash": "Всегда тире",
+		Amber: "Янтарь",
+		"Ambient (BGS)": "Окружающий (BGS)",
+		Amount: "Количество",
+		Analyze: "Анализировать",
+		Animation: "Анимация",
+		"API key": "API-ключ",
+		"API URL": "URL-адрес API",
+		AppData: "AppData",
+		Appearance: "Внешний вид",
+		"Applied {applied} settings; skipped {skipped}; errors {errors}.": "Применены настройки {applied}; пропущен {skipped}; ошибки {errors}.",
+		"Applied. Save the game to keep these changes.": "Применяемый. Сохраните игру, чтобы сохранить эти изменения.",
+		Apply: "Применить",
+		"Apply changes, then save the game. Original game files are never changed.": "Примените изменения, затем сохраните игру. Оригинальные файлы игры никогда не изменяются.",
+		Arabic: "арабский",
+		Arcane: "Тайный",
+		Armor: "Броня",
+		"Armor type": "Тип брони",
+		"Armor Type": "Тип брони",
+		"Armor type {id}": "Тип брони {id}",
+		"Armor types": "Типы брони",
+		Armors: "Броня",
+		ArrowLeft: "Стрелка Влево",
+		ArrowRight: "СтрелкаВправо",
+		"At the end of a turn": "В конце поворота",
+		ATK: "ATK",
+		Attack: "Атака",
+		"Attack Element": "Стихия атаки",
+		"Attack elements": "Элементы атаки",
+		"Attack skills": "Навыки атаки",
+		"Attack speed": "Скорость атаки",
+		"Attack Speed": "Скорость атаки",
+		"Attack State": "Состояние атаки",
+		"Attack states": "Состояния атаки",
+		"Attack Times": "Число атак",
+		Attributes: "Атрибуты",
+		Audio: "Аудио",
+		"Audio controls are unavailable": "Элементы управления звуком недоступны.",
+		"Audio is unavailable": "Аудио недоступно",
+		AudioManager: "АудиоМенеджер",
+		"Authored positions, hidden members and battle event pages are preserved. Normal rewards and defeat apply. Save first.": "Авторские позиции, скрытые участники и страницы боевых событий сохраняются. Применяются обычные награды и поражения. Сначала сохранитесь.",
+		Authorization: "Авторизация",
+		"Auto Battle": "Автобой",
+		"Automatic trigger ON (not required by explicit calls)": "Автоматическое включение триггера (не требуется для явных вызовов)",
+		Autorun: "Автозапуск",
+		Available: "Доступно",
+		Azerbaijani: "азербайджанский",
+		Back: "Назад",
+		Base: "База",
+		"Base ": "База ",
+		"Base {base}, Extra {extra}, Acceleration {a}/{b}": "Базовый {base}, Дополнительный {extra}, Ускорение {a}/{b}",
+		"Base Drops": "Базовая добыча",
+		"Base parameters": "Базовые параметры",
+		"Base Rewards": "Базовые награды",
+		Basque: "Баскский",
+		"Batch failed, splitting in half:": "Пакет не удался, разделившись пополам:",
+		"Batch requests": "Пакетные запросы",
+		"Batch timeout: splitting in half": "Тайм-аут пакета: разделение пополам",
+		"Batch too large (431/414): splitting in half": "Слишком большая отряд (431/414): разделение пополам.",
+		Battle: "Бой",
+		"battle encounter": "боевое столкновение",
+		"Battle event": "Боевое событие",
+		"battle event pages": "страницы боевых событий",
+		"Battle events": "Боевые события",
+		"Battle Only": "Только бой",
+		"battle options": "варианты боя",
+		"Battle page": "Страница боя",
+		"Battle Processing": "Боевая обработка",
+		"Battle Processing (Random Encounter)": "Обработка боя (случайная встреча)",
+		"Battle scenes": "Батальные сцены",
+		"Battle setup is not supported by this engine.": "Настройка боя не поддерживается этим движком.",
+		BattleManager: "BattleManager",
+		Battler: "Боец",
+		Bengali: "Бенгальский",
+		BGM: "BGM",
+		"bgm bgs me se music sound": "bgm bgs мне кажется музыка звук",
+		BGS: "BGS",
+		Biography: "Биография",
+		Blue: "Синий",
+		Body: "Тело",
+		Boss: "Босс",
+		"Boss Area": "Зона босса",
+		"Break Loop": "Разорвать цикл",
+		"Browse nearby events": "Просматривайте ближайшие мероприятия",
+		Browser: "Браузер",
+		"Browser localStorage": "Локальное хранилище браузера",
+		"Browser memory only": "Только память браузера",
+		Buff: "Бафф",
+		Bulgarian: "Болгарский",
+		"Cache Entries:": "Записи кэша:",
+		"Cache Entries: ": "Записи кэша: ",
+		cached: "кэшированный",
+		"Cached strings load instantly and skip API calls.": "Кэшированные строки загружаются мгновенно и пропускают вызовы API.",
+		Caches: "Тайники",
+		"Call Common Event": "Вызов общего события",
+		"Can't initialize shortcut settings file. Use internal data instead.\\n(You can use cheat plugin anyway)": "Невозможно инициализировать файл настроек ярлыка. Вместо этого используйте внутренние данные.\\n(В любом случае вы можете использовать чит-плагин)",
+		"Can't parse shortcut settings. Cheat plugin will not work properly": "Невозможно проанализировать настройки ярлыков. Чит-плагин не будет работать должным образом.",
+		"Can't parse shortcut settings. Use default settings instead.\\n(You can use cheat plugin anyway)": "Невозможно проанализировать настройки ярлыков. Вместо этого используйте настройки по умолчанию.\\n(В любом случае вы можете использовать чит-плагин)",
+		Cancel: "Отмена",
+		"Cancel Surprise": "Отменить внезапность",
+		"Cannot remove the last party member.": "Невозможно удалить последнего члена группы.",
+		"Canvas 2D unavailable": "Холст 2D недоступен.",
+		"Card reference ·": "Ссылка на карту ·",
+		Catalan: "каталанский",
+		Center: "Центр",
+		Certain: "Определенный",
+		"Certain Hit": "Гарантированное попадание",
+		"Certain HP": "Определенное HP",
+		"Certain MP": "Определенный депутат",
+		"Change Actor Images": "Изменить изображения актёров",
+		"Change Armors": "Сменить броню",
+		"Change Battle Back": "Сменить фон боя",
+		"Change Battle BGM": "Изменить фоновую музыку боя",
+		"Change Class": "Изменить класс",
+		"Change Defeat ME": "Изменить, победить меня",
+		"Change Encounter": "Изменить встречу",
+		"Change Enemy HP": "Изменить HP врага",
+		"Change Enemy MP": "Изменить MP врага",
+		"Change Enemy State": "Изменить состояние врага",
+		"Change Enemy TP": "Изменить ТП противника",
+		"Change Equipment": "Сменить оборудование",
+		"Change EXP": "Изменить опыт",
+		"Change Formation Access": "Изменить доступ к формированию",
+		"Change Gold": "Изменить золото",
+		"Change HP": "Изменить HP",
+		"Change Items": "Изменить элементы",
+		"Change Level": "Изменить уровень",
+		"Change Map Name Display": "Изменить отображение названия карты",
+		"Change Menu Access": "Изменить доступ к меню",
+		"Change MP": "Сменить депутата",
+		"Change Name": "Изменить имя",
+		"Change Nickname": "Изменить псевдоним",
+		"Change Parallax": "Изменить параллакс",
+		"Change Parameter": "Изменить параметр",
+		"Change Party Member": "Сменить члена отряды",
+		"Change Player Followers": "Изменить подписчиков игрока",
+		"Change Profile": "Изменить профиль",
+		"Change Save Access": "Изменить доступ к сохранению",
+		"Change Skill": "Изменить навык",
+		"Change switch": "Изменить переключатель",
+		"Change switch ": "Изменить переключатель ",
+		"Change Tileset": "Изменить набор плиток",
+		"Change TP": "Изменить ТП",
+		"Change Transparency": "Изменить прозрачность",
+		"Change Vehicle BGM": "Изменить фоновую музыку автомобиля",
+		"Change Vehicle Image": "Изменить изображение автомобиля",
+		"Change Victory ME": "Изменить Победу МЕНЯ",
+		"Change Weapons": "Сменить оружие",
+		"Change Window Color": "Изменить цвет окна",
+		"Changes apply immediately. Save the game to keep them.": "Изменения вступают в силу немедленно. Сохраните игру, чтобы сохранить их.",
+		"Changes apply to future level-ups, not skills already learned.": "Изменения касаются будущих повышений уровня, а не уже изученных навыков.",
+		"Changes apply to the running game immediately": "Изменения применяются к запущенной игре немедленно.",
+		Character: "Персонаж",
+		"Character Class": "Класс персонажа",
+		"Character sheet · Actor #": "Лист персонажа · Номер актёра",
+		Cheat: "Чит",
+		"Cheat engine": "Cheat engine",
+		"Cheat Engine": "Cheat engine",
+		"Cheat panels": "Чит-панели",
+		"Cheat temporary encounter": "Обман временной встречи",
+		"Cheat Version File:": "Файл версии чит-кода:",
+		"Cheat Version File: ": "Файл версии чит-кода: ",
+		"Cheat Window Initialized & Linked to Game Context": "Чит-окно инициализировано и связано с игровым контекстом",
+		"cheat/": "обмануть/",
+		CheatModal: "CheatModal",
+		"Checking provider": "Проверка провайдера",
+		Checkpoint: "Контрольно-пропускной пункт",
+		"Checks OFF": "Проверяет ВЫКЛ.",
+		"Checks ON": "Проверяет ВКЛ.",
+		"Chinese (Simplified)": "Китайский (упрощенный)",
+		"Chinese (Traditional)": "Китайский (традиционный)",
+		"Choose a map": "Выберите карту",
+		"Choose a point": "Выберите точку",
+		"Choose a point inside the map.": "Выберите точку внутри карты.",
+		"Choose an event to understand it": "Выберите событие, чтобы понять его",
+		"Choose at least one content type in Content.": "Выберите хотя бы один тип контента в разделе «Содержимое».",
+		"Choose between 1 and 32 enemies.": "Выбирайте от 1 до 32 врагов.",
+		"Choose the language used by the cheat UI. This does not change the game translation output.": "Выберите язык, используемый чит-интерфейсом. Это не меняет вывод перевода игры.",
+		"Choose whole-number X/Y coordinates inside this map.": "Выберите целочисленные координаты X/Y внутри этой карты.",
+		"Chosen response": "Выбранный ответ",
+		"Chromium:": "Хром:",
+		"Chromium: ": "Хром: ",
+		"Chunk size": "Размер чанка",
+		"Chunk size must be greater than 0": "Размер чанка должен быть больше 0.",
+		"Chunk Size:": "Размер куска:",
+		"Chunk Size: ": "Размер куска: ",
+		Class: "Класс",
+		"Class ": "Класс ",
+		"Class Description": "Описание класса",
+		Classes: "Классы",
+		Clear: "Очистить",
+		"Clear ": "Очистить ",
+		"Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.": "Удалите эффект затухания, тона, вспышки, дрожания или погоды, не дожидаясь завершения события.",
+		"Clear all": "Очистить всё",
+		"Clear All": "Очистить все",
+		"Clear all cached translations? This cannot be undone.": "Очистить все кэшированные переводы? Это невозможно отменить.",
+		"Clear Buff": "Очистить усиление",
+		"Clear captured dialogue? The game's message is not affected.": "Очистить записанный диалог? Сообщение игры не затронуто.",
+		"Clear Debuff": "Очистить дебафф",
+		"Clear effects": "Очистить эффекты",
+		"Clear every screen effect": "Очистить все эффекты экрана",
+		"Clear fade": "Четкое затухание",
+		"Clear flash": "Четкая вспышка",
+		"Clear log": "Очистить журнал",
+		"Clear map selection": "Очистить выбор карты",
+		"Clear Screen Effects": "Очистить эффекты экрана",
+		"Clear shake": "Чистая встряска",
+		"Clear States": "Очистить состояния",
+		"Clear states all enemies": "Очистить состояния всех врагов",
+		"Clear states all party members": "Очистить состояние всех членов отряды",
+		"Clear tone": "Чистый тон",
+		"Clear weather": "Ясная погода",
+		"Click another tile to create a new point. Your saved place stays unchanged.": "Щелкните другую плитку, чтобы создать новую точку. Сохраненное место останется неизменным.",
+		"click movement": "движение щелчка",
+		"Click to choose · Drag to pan · Scroll to zoom": "Нажмите, чтобы выбрать · Перетащите, чтобы панорамировать · Прокрутите, чтобы увеличить",
+		"Click to teleport": "Нажмите, чтобы телепортироваться",
+		Close: "Закрыть",
+		"Close character sheet": "Закрыть лист персонажа",
+		"Close enemy profile": "Закрыть профиль врага",
+		"Close feature finder": "Закрыть поиск функций",
+		"Close map settings": "Закрыть настройки карты",
+		"Close switch review": "Закрыть обзор переключателя",
+		"Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.": "Закройте наложение читов, переместите мини-карту, затем нажмите Escape на ее ручке, чтобы закончить. Обычный режим — по клику.",
+		"Closest first · Select to inspect": "Сначала ближайшее · Выберите для проверки",
+		Collapse: "Свернуть",
+		"Collapse Type": "Тип исчезновения",
+		"Collapse type {id}": "Тип свернуть {id}",
+		"Color theme": "Цветовая тема",
+		"Combines several strings per request, so large databases need far fewer calls.": "Объединяет несколько строк для каждого запроса, поэтому для больших баз данных требуется гораздо меньше вызовов.",
+		Commands: "Команды",
+		"commands and branches": "команды и ветки",
+		Comment: "Комментарий",
+		"Comment (cont.)": "Комментарий (продолжение)",
+		Common: "Общий",
+		"Common event": "Обычное событие",
+		"Common Event": "Обычное событие",
+		"Common event #": "Обычное событие №",
+		"Common events": "Общие события",
+		"Common Events": "Общие события",
+		"Complete - Applying to game...": "Завершено\xA0– применение к игре...",
+		"Complete encounters, not detached parts.": "Полные встречи, а не отдельные части.",
+		"Composite face exceeds preview size limit.": "Составное лицо превышает ограничение размера предварительного просмотра.",
+		"composite:": "композит:",
+		Condition: "Состояние",
+		"Conditional Branch": "Условная ветвь",
+		ConfigManager: "Диспетчер конфигураций",
+		Confirm: "Подтвердить",
+		"Confirm global switch change": "Подтвердить глобальное изменение переключателя",
+		"Confirm recruitment": "Подтвердить набор",
+		Connection: "Подключение",
+		"Connection error: {message}": "Ошибка подключения: {message}",
+		Consumable: "Расходный материал",
+		"content types selected. Cached strings are reused automatically.": "выбранные типы контента. Кэшированные строки используются повторно автоматически.",
+		"Content-Type": "Тип контента",
+		Continue: "Продолжить",
+		"Control Self Switch": "Управление самопереключателем",
+		"Control Switches": "Переключатели управления",
+		"Control Timer": "Таймер управления",
+		"Control Variables": "Управляющие переменные",
+		Controlled: "Контролируемый",
+		Copy: "Копировать",
+		"Copy Diagnostics": "Копировать диагностику",
+		"Copy Summary": "Копировать сводку",
+		"Costs & performance": "Затраты и производительность",
+		"Costs & targeting": "Затраты и цель",
+		"Could not load local AlertHelper, trying to use opener's": "Не удалось загрузить локальный AlertHelper, пытаюсь использовать открыватель",
+		"Could not read map preview.": "Не удалось прочитать предварительный просмотр карты.",
+		"Could not read settings profile": "Не удалось прочитать профиль настроек",
+		Counter: "Счетчик",
+		"Counter Attack": "Контратака",
+		Critical: "Критический",
+		"Critical Evasion": "Уклонение от критических",
+		"Critical Hits": "Критические удары",
+		"ctrl [": "Ctrl [",
+		"ctrl ]": "Ctrl ]",
+		"ctrl c": "Ctrl С",
+		"ctrl d": "Ctrl D",
+		"ctrl e": "Ctrl е",
+		"ctrl h": "Ctrl ч",
+		"ctrl m": "Ctrl М",
+		"ctrl p": "Ctrl P",
+		"ctrl q": "Ctrl q",
+		"ctrl s": "Ctrl с",
+		"ctrl t": "Ctrl т",
+		"ctrl v": "Ctrl V",
+		"Cure ": "Вылечить ",
+		"Curr Hp": "Карр л.с.",
+		"Curr Mp": "Карр М.П.",
+		Current: "Текущее",
+		"Current map and common events scanned. Other maps have not been scanned.": "Текущая карта и общие события отсканированы. Остальные карты не сканировались.",
+		"Current:": "Текущий:",
+		Custom: "Настраиваемый",
+		"Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.": "Пользовательские боевые плагины могут ограничивать эти действия. Существующие определения врагов используют внесенные вами изменения.",
+		"Custom endpoint": "Пользовательская конечная точка",
+		"Custom option has no safe setter": "Пользовательский параметр не имеет безопасного установщика",
+		"Custom server": "Пользовательский сервер",
+		Czech: "Чешский",
+		Damage: "Урон",
+		"Damage ": "Урон ",
+		"damage element": "элемент повреждения",
+		"Damage Formula (RPG Maker JavaScript)": "Формула урона (JavaScript RPG Maker)",
+		"damage formula must be text and critical must be boolean.": "Формула урона должна быть текстовой, а критическая формула должна быть логической.",
+		"damage type": "тип повреждения",
+		"Damage Type": "Тип урона",
+		"damage variance": "дисперсия урона",
+		"Danger Zone": "Опасная зона",
+		Danish: "датский",
+		"Data tools": "Инструменты обработки данных",
+		"Database entry not available": "Запись в базе данных недоступна",
+		"Database is unavailable": "База данных недоступна",
+		"Database only": "Только база данных",
+		"Database record is no longer available.": "Запись в базе данных больше не доступна.",
+		"Database records and full game text are translated in the same pass. Everything is selected by default.": "Записи базы данных и полный текст игры переводятся за один проход. Все выбрано по умолчанию.",
+		"dataId (": "идентификатор данных (",
+		DataManager: "Менеджер данных",
+		Debuff: "Дебафф",
+		"Debuff Rate": "Сопротивление ослаблению",
+		"Debuff rates": "Скорость дебаффа",
+		"Debug Menu": "Меню отладки",
+		"Debug Menu not available in this game": "Меню отладки недоступно в этой игре.",
+		"Decrease game speed": "Уменьшить скорость игры",
+		"Decrease move speed": "Уменьшить скорость передвижения",
+		DEF: "DEF",
+		Default: "По умолчанию",
+		"Default (16 px)": "По умолчанию (16 пикселей)",
+		Defeat: "Поражение",
+		Defense: "Оборона",
+		"deg)": "град)",
+		Delete: "Удалить",
+		"Delete saved place": "Удалить сохраненное место",
+		"Delete saved place?": "Удалить сохраненное место?",
+		"Dependency CSS cannot import external files": "Зависимость CSS не может импортировать внешние файлы",
+		"Dependency download failed: HTTP ": "Не удалось загрузить зависимость: HTTP ",
+		"Dependency download interrupted": "Загрузка зависимостей прервана",
+		"Dependency download timed out": "Время загрузки зависимости истекло",
+		"Dependency exceeds declared size": "Зависимость превышает заявленный размер",
+		"Dependency integrity check failed: ": "Проверка целостности зависимостей не удалась: ",
+		"Dependency manifest identity mismatch": "Несоответствие идентификаторов манифеста зависимостей",
+		"Dependency preparation timed out": "Время подготовки зависимостей истекло",
+		Desc: "Описание",
+		Description: "Описание",
+		"Destination · Map #": "Пункт назначения · Номер карты",
+		"Destination map preview": "Предварительный просмотр карты назначения",
+		"Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.": "Карта назначения. Нажмите на плитку, чтобы выбрать. Перетащите для панорамирования, прокрутите для масштабирования; стрелки регулируют пункт назначения.",
+		"Destination preview": "Предварительный просмотр места назначения",
+		"Destination preview.": "Предварительный просмотр пункта назначения.",
+		Details: "Подробности",
+		Deutsch: "Deutsch",
+		Developer: "Разработчик",
+		Diagnostics: "Диагностика",
+		"Diagnostics already initialized": "Диагностика уже инициализирована",
+		"Diagnostics initialized (": "Диагностика инициализирована (",
+		"Dialogue portrait": "Диалоговый портрет",
+		Dialogues: "Диалоги",
+		"Disable Random Encounter": "Отключить случайную встречу",
+		"Disable Random Encounter: Disabled": "Отключить случайную встречу: отключено",
+		"Disable Random Encounter: Enabled": "Отключить случайную встречу: включено",
+		"Disable Random Encounters": "Отключить случайные встречи",
+		Disabled: "Отключено",
+		"Disabled by the game": "Отключено игрой",
+		"Discard Draft": "Отменить черновик",
+		"Discard the current draft and reload?": "Отменить текущий черновик и перезагрузить?",
+		"Discard the current draft and select another record?": "Отменить текущий черновик и выбрать другую запись?",
+		"Dist.": "Расст.",
+		"Does not count. ": "Не в счет. ",
+		Done: "Готово",
+		"Double Attack": "Двойная атака",
+		Down: "Вниз",
+		"Downloading dependency: ": "Загрузка зависимости: ",
+		"Drag to move. Arrow keys move, Escape finishes.": "Перетащите, чтобы переместить. Клавиши со стрелками перемещаются, Escape завершается.",
+		"Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.": "Перетащите, чтобы панорамировать · Прокрутите, чтобы увеличить · F, чтобы следовать · 0, чтобы соответствовать. Нажмите, чтобы проверить; используйте телепорт для перемещения.",
+		"Drag to resize; use arrow keys for small adjustments": "Перетащите, чтобы изменить размер; используйте клавиши со стрелками для небольших корректировок",
+		"Drop Item Double": "Двойная добыча",
+		drops: "добыча",
+		"Drops ·": "Добыча ·",
+		"Dual Wield": "Два оружия",
+		"Duration ": "Продолжительность ",
+		"Duration {min}..{max} turns": "Продолжительность {min}..{max} ходов",
+		Dutch: "голландский",
+		EACCES: "EACCES",
+		"Each authored troop is listed once. Its artwork combines all members at their battle positions, including separate torso, head and limb records.": "Каждый авторский отряд указан один раз. Его оформление объединяет всех участников на их боевых позициях, включая отдельные записи туловища, головы и конечностей.",
+		ECONNABORTED: "ECONNABORTED",
+		Edit: "Изменить",
+		"Edit data is too deeply nested": "Данные редактирования слишком глубоко вложены",
+		"Edit enemy": "Редактировать врага",
+		"Edit first enemy": "Редактировать первого врага",
+		"Edit is too large": "Редактирование слишком велико",
+		"Edit name": "Изменить имя",
+		"Edit values at level": "Редактировать значения на уровне",
+		"Edits change the live game values.": "Изменения изменяют значения живой игры.",
+		"Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin": "Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin",
+		EEXIST: "EEXIST",
+		Effect: "Эффект",
+		"Effect {code}": "Эффект {code}",
+		Effects: "Эффекты",
+		Element: "Элемент",
+		"Element ": "Элемент ",
+		"Element {id}": "Элемент {id}",
+		"Element not found": "Элемент не найден",
+		"Element Rate": "Сопротивление стихии",
+		"Element rates": "Ставки элементов",
+		Else: "Остальное",
+		Empty: "Пустой",
+		"Empty image.": "Пустое изображение.",
+		"Enable Mouse Controls": "Включить управление мышью",
+		"Enable pan and selection; off lets clicks reach the game": "Включить панорамирование и выделение; выключено, позволяет кликам попасть в игру",
+		Enabled: "Включено",
+		"Enabled:": "Включено:",
+		"Enabled: ": "Включено: ",
+		Encounter: "Встреча",
+		"Encounter Half": "Половина встреч",
+		"Encounter None": "Без встреч",
+		"Encrypted image unavailable.": "Зашифрованное изображение недоступно.",
+		End: "Конец",
+		"End Branch": "Конечная ветвь",
+		"End Choices": "Конечный выбор",
+		"End Loop": "Конечный цикл",
+		"Endpoint:": "Конечная точка:",
+		"Endpoint: ": "Конечная точка: ",
+		Enemies: "Враги",
+		"Enemies in this troop": "Враги в этом отряде",
+		Enemy: "Враг",
+		"Enemy #": "Враг #",
+		"Enemy Appear": "Появление врага",
+		"Enemy artwork": "Изображение врага",
+		"enemy damage kill": "урон врагу, убийство",
+		"Enemy Details": "Подробности о враге",
+		"Enemy profile · Enemy #": "Профиль врага · Номер врага",
+		"Enemy records": "Записи врагов",
+		"Enemy Recover All": "Враг восстановить все",
+		"Enemy slot ": "Вражеский слот ",
+		"Enemy Transform": "Трансформация врага",
+		"Enemy view": "Просмотр врагов",
+		"Engine availability check failed: ": "Проверка доступности двигателя не удалась: ",
+		"Engine:": "Двигатель:",
+		"Engine: ": "Двигатель: ",
+		English: "Английский",
+		ENOENT: "ENOENT",
+		Enter: "Войти",
+		"Enter a finite number": "Введите конечное число",
+		"Enter flips · Esc closes": "Ввод флипов · Esc закрывается",
+		"Entry Count:": "Количество входов:",
+		"Entry Count: ": "Количество входов: ",
+		EPERM: "EPERM",
+		Epic: "Эпический",
+		Equip: "Экипировать",
+		"Equip ": "Оборудовать ",
+		"Equip Armor Type": "Тип брони",
+		"Equip Slot": "Слот экипировки",
+		"Equip Weapon Type": "Тип оружия",
+		EquipCommand: "Команда Оборудования",
+		Equipment: "Экипировка",
+		"Erase ": "Стереть ",
+		"Erase all pictures": "Стереть все фотографии",
+		"Erase Event": "Стереть событие",
+		"Erase Picture": "Стереть изображение",
+		"Erase Pictures": "Стереть фотографии",
+		"Erase this picture": "Сотри эту картинку",
+		"Error: Game window not found. Please open the cheat from within the game.": "Ошибка: Окно игры не найдено. Пожалуйста, откройте чит из игры.",
+		Esc: "Esc",
+		Escape: "Побег",
+		Español: "испанский",
+		Esperanto: "Эсперанто",
+		Estonian: "Эстонский",
+		Evasion: "Уклонение",
+		Event: "Событие",
+		"Event ": "Событие ",
+		"Event #": "Событие №",
+		"Event Analyzer": "Анализ событий",
+		"Event detail view": "Подробный просмотр события",
+		"Event explorer": "Обозреватель событий",
+		"Event names / IDs": "Названия/идентификаторы событий",
+		"Event page": "Страница мероприятия",
+		"Event source": "Источник события",
+		"Event starting is unavailable.": "Запуск мероприятия недоступен.",
+		"Event type": "Тип события",
+		"Event: ": "Событие: ",
+		EventContext: "Контекст события",
+		Everyone: "Все",
+		"Evidence ·": "Доказательства ·",
+		"Ex-param {id}": "Экс-параметр {id}",
+		"Ex-parameters": "Взрывоопасные параметры",
+		"Exclude from Backup": "Исключить из резервной копии",
+		"Executable:": "Исполняемый файл:",
+		"Executable: ": "Исполняемый файл: ",
+		"Existing Troop": "Существующий отряд",
+		"Exit Event Processing": "Выйти из обработки событий",
+		EXP: "EXP",
+		"EXP ": "EXP ",
+		"EXP Base": "База опыта",
+		"EXP curve": "Кривая опыта",
+		"EXP Curve": "Кривая опыта",
+		"EXP Extra": "Дополнительный опыт",
+		"EXP Rate": "Курс опыта",
+		"EXP Reward": "Награда опыта",
+		Expand: "Развернуть",
+		"Expected a boolean option": "Ожидался логический параметр",
+		"Expected a finite numeric option": "Ожидается конечный числовой вариант",
+		"Experience Rate": "Множитель опыта",
+		"Experience to next level": "Опыт перехода на новый уровень",
+		"Explore nearby events": "Изучите ближайшие события",
+		Export: "Экспорт",
+		"Export as text": "Экспортировать как текст",
+		"Export File": "Экспортировать файл",
+		"Export log": "Экспортировать журнал",
+		Extra: "Экстра",
+		"Extra action ": "Дополнительное действие ",
+		"Extra Action Chance": "Дополнительный шанс действия",
+		"Extra actions": "Дополнительные действия",
+		"Extra attacks": "Дополнительные атаки",
+		"Extra Parameter": "Дополнительный параметр",
+		"eztrans-server (JP → KR)": "eztrans-server (Япония → КР)",
+		"ezTransWeb (JP → KR)": "ezTransWeb (Япония → КР)",
+		"Face a character or object in the game, or look through nearby events.": "Встретьтесь с персонажем или объектом в игре или просмотрите ближайшие события.",
+		"Face an object in the game, choose a nearby event, or browse another map.": "Встретьтесь с объектом в игре, выберите ближайшее событие или просмотрите другую карту.",
+		Facing: "Облицовка",
+		"Facing Event": "Столкновение с событием",
+		Fade: "Затухание",
+		"fade tone flash shake weather": "тон затухания вспышка встряхивание погода",
+		"Faded artwork marks": "Выцветшие следы произведений искусства",
+		"Fadein Screen": "Экран постепенного исчезновения",
+		"Fadeout BGM": "Затухание фоновой музыки",
+		"Fadeout BGS": "Затухание BGS",
+		"Fadeout Screen": "Экран затемнения",
+		"Failed to export translation bank": "Не удалось экспортировать банк переводов.",
+		"Failed to import translation data:": "Не удалось импортировать данные перевода:",
+		"Failed to load translation cache:": "Не удалось загрузить кеш перевода:",
+		"Failed to load Vue components": "Не удалось загрузить компоненты Vue.",
+		"Failed to open console:": "Не удалось открыть консоль:",
+		"Failed to open console. Note: This only works in NW.js (PC vers).": "Не удалось открыть консоль. Примечание. Это работает только в NW.js (версии для ПК).",
+		"Failed to open Debug Menu:": "Не удалось открыть меню отладки:",
+		"Failed to save translation cache:": "Не удалось сохранить кеш перевода:",
+		"Failed: End point returned original text or empty. Check F8 console.": "Ошибка: конечная точка вернула исходный текст или пуста. Проверьте консоль F8.",
+		"Fanfares (ME)": "Фанфары (МЭ)",
+		"Farm Spot": "Ферма Спот",
+		"fast forward ctrl hold x2": "быстрая перемотка вперед, удержание Ctrl x2",
+		"fast forward slow": "быстро вперед медленно",
+		"Favorite (keep at top)": "Любимое (держать вверху)",
+		FeatureFinder: "FeatureFinder",
+		"Field cannot be edited: ": "Поле нельзя редактировать: ",
+		"Fight Roster": "Сразиться с отрядом",
+		"Fight Troop": "Сразиться с отрядом",
+		"Fill HP/MP to max": "Заполните HP/MP до максимума",
+		"Fill TP": "Заполнить ТП",
+		"Fill TP all enemies": "Заполнить TP всех врагов",
+		"Fill TP all party members": "Заполнить ТП всем сопартийцам",
+		Find: "Найти",
+		"Find a feature": "Найти функцию",
+		"Find a map": "Найти карту",
+		"Find a saved place": "Найдите сохраненное место",
+		"Find an event": "Найти событие",
+		"Find map event": "Найти событие на карте",
+		"Find NPC, enemy, item or event": "Найдите NPC, врага, предмет или событие",
+		"Find on map": "Найти на карте",
+		Finnish: "финский",
+		"First / minimum": "Первый/минимум",
+		"First member. ": "Первый участник. ",
+		"Fit preview map": "Подогнать карту предварительного просмотра",
+		"Fit whole map": "Поместить всю карту",
+		"Fit whole map (0)": "Поместить всю карту (0)",
+		Flash: "Вспышка",
+		"Flash Screen": "Флэш-экран",
+		"Flat amount / second value": "Фиксированная сумма/второе значение",
+		"Floating Minimap": "Плавающая мини-карта",
+		"Floating minimap settings": "Плавающие настройки мини-карты",
+		"Floor Damage": "Повреждение пола",
+		"Floor Damage Rate": "Урон от пола",
+		"Focus destination": "Пункт назначения",
+		"Focus selected point": "Фокусировать выбранную точку",
+		"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.": "Следуйте по центру стрелки, указывающей направление игрока. Полное соответствие карте. Используйте кнопку курсора на мини-карте для панорамирования и осмотра; нормальный режим позволяет кликам достигать игры. Переключайтесь в любое время с помощью Alt+N.",
+		"Follow player": "Следовать за игроком",
+		"Follow player (F)": "Следовать за игроком (F)",
+		"For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Например, qwen3:8b, gemma3:12b, gpt-4o-mini, Gemini-2.0-flash или deepseek-chat.",
+		"Force Action": "Силовое действие",
+		"Force defeat from battle": "Принудительное поражение в битве",
+		"Force escape from battle": "Принудительный побег из боя",
+		"Force save": "Принудительное сохранение",
+		"Force Save: Disabled": "Принудительное сохранение: отключено",
+		"Force Save: Enabled": "Принудительное сохранение: включено",
+		"Force victory from battle": "Принудительная победа в битве",
+		"Forced abort battle": "Принудительное прерывание боя",
+		"Forced defeat from battle...": "Вынужденное поражение в бою...",
+		"Forced escape from battle": "Вынужденный побег из боя",
+		"Forced victory from battle!": "Вынужденная победа в бою!",
+		Forget: "Забыть",
+		"Forget ": "Забудь ",
+		Formula: "Формула",
+		"Formula: ": "Формула: ",
+		"Formula: {formula}": "Формула: {formula}",
+		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Формулы — это код. Они не выполняются в качестве предварительного просмотра; неверный код может выйти из строя во время боя.",
+		"Four EXP parameters are required": "Требуются четыре параметра EXP.",
+		Français: "Français",
+		French: "Французский",
+		"Full game text scans every map and common event. The first run can take longer.": "Полный текст игры сканирует каждую карту и общее событие. Первый запуск может занять больше времени.",
+		"Gain TP": "Получить ТП",
+		Galician: "галисийский",
+		Game: "Игра",
+		"Game artwork": "Оформление игры",
+		"Game data:": "Данные игры:",
+		"Game feature runtime is not ready. Reload this panel after the game starts.": "Среда выполнения игровых функций не готова. Перезагрузите эту панель после запуска игры.",
+		"Game font": "Шрифт игры",
+		"Game font (default)": "Шрифт игры (по умолчанию)",
+		"Game Options": "Параметры игры",
+		"Game Over": "Игра окончена",
+		"Game scripts did not finish loading": "Скрипты игры не завершили загрузку",
+		"Game speed": "Скорость игры",
+		"Game Speed": "Скорость игры",
+		"Game text reverted to original!": "Текст игры вернулся к оригиналу!",
+		"Game Tilemap drawing methods unavailable": "Методы рисования тайловой карты игры недоступны.",
+		"Game Timer": "Игровой таймер",
+		"Game timer is unavailable": "Таймер игры недоступен",
+		"Game unavailable": "Игра недоступна",
+		Game_Actor: "Game_Actor",
+		Game_Enemy: "Game_Enemy",
+		Game_Message: "Game_Message",
+		Game_Party: "Game_Party",
+		Game_Switches: "Game_Switches",
+		Game_Timer: "Game_Timer",
+		Game_Variables: "Game_Variables",
+		"Game-realm encounter creation is unavailable.": "Создание встреч в игровом мире недоступно.",
+		"Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.": "Элементы управления, специфичные для игры, появляются первыми, когда их можно безопасно обнаружить. В переносную резервную копию добавляются только измененные здесь параметры.",
+		GameAsset: "GameAsset",
+		GameEnd: "Конец игры",
+		GameFont: "GameFont",
+		Gameplay: "Геймплей",
+		"Gather Followers": "Соберите последователей",
+		General: "Общее",
+		German: "Немецкий",
+		GET: "GET",
+		"Get Location Info": "Получить информацию о местоположении",
+		"Get on/off Vehicle": "Садиться/выходить из автомобиля",
+		"Global Script Error: ": "Глобальная ошибка сценария: ",
+		"Go to title": "Перейти к названию",
+		"God Mode": "Режим Бога",
+		Gold: "Золото",
+		"Gold ": "Золото ",
+		"Gold {gold}": "Золото {gold}",
+		"Gold Double": "Двойное золото",
+		"Gold Reward": "Золотая награда",
+		"Gold unavailable": "Золото недоступно",
+		"Good chunk size for reliable translation": "Хороший размер фрагмента для надежного перевода",
+		Graphics: "Графика",
+		Greek: "греческий",
+		Green: "Зеленый",
+		Grid: "Сетка",
+		"Grow Parameter": "Увеличение параметра",
+		"Growth · Lv1 → Lv99": "Рост · 1 ур. → 99 ур.",
+		Guard: "Защита",
+		"Guard Rate": "Эффективность защиты",
+		"has armor": "имеет броню",
+		"has skill": "имеет навыки",
+		"has state": "имеет состояние",
+		"has weapon": "есть оружие",
+		Head: "Глава",
+		Hebrew: "иврит",
+		"Height (px)": "Высота (px)",
+		"Hidden from encyclopedia. ": "Скрыто из энциклопедии. ",
+		"Hidden Item A": "Скрытый предмет А",
+		"Hidden Item B": "Скрытый предмет Б",
+		"Hidden items A": "Скрытые предметы А",
+		"Hidden items B": "Скрытые предметы Б",
+		Hide: "Скрыть",
+		"Hide Description Field": "Скрыть поле описания",
+		"Hide Nameless Items": "Скрыть безымянные предметы",
+		"Hide Nameless Switches": "Скрыть безымянные переключатели",
+		"Hide Nameless Variables": "Скрыть безымянные переменные",
+		"Hide other event conditions": "Скрыть другие условия события",
+		"Hide sidebar": "Скрыть боковую панель",
+		Hindi: "Хинди",
+		Hit: "Попадание",
+		"Hit points": "Жизни",
+		"Hit Type": "Тип попадания",
+		"Hold Ctrl Speed Boost": "Удерживайте Ctrl Увеличение скорости",
+		"Hold left Ctrl for x2 speed": "Удерживайте левый Ctrl для увеличения скорости в 2 раза.",
+		HP: "HP",
+		"HP ": "HP ",
+		"HP / ": "HP/ ",
+		"HP / MP / Battle": "HP / MP / Битва",
+		"HP Damage": "Урон HP",
+		"HP Drain": "Слив HP",
+		"HP ratio (min / max)": "Соотношение HP (мин/макс)",
+		"HP Recovery": "Восстановление HP",
+		"HP Regen": "Регенерация HP",
+		"HP/MP/Battle": "HP/MP/Бой",
+		"hue-rotate(": "оттенок-повернуть(",
+		Hungarian: "Венгерский",
+		IconSet: "Набор иконок",
+		"Identity & progression": "Идентичность и прогресс",
+		"Identity and vitals": "Личность и жизненные ценности",
+		"Image decode failed.": "Декодирование изображения не удалось.",
+		"Image timed out": "Время ожидания изображения истекло",
+		"Image timed out.": "Время ожидания изображения истекло.",
+		"Image unavailable": "Изображение недоступно",
+		"image/png": "изображение/png",
+		ImageManager: "Менеджер изображений",
+		"img/": "изображение/",
+		"in party": "на вечеринке",
+		"In-game text": "Текст в игре",
+		"In-game translation": "Внутриигровой перевод",
+		"In-game translation re-applied!": "Внутриигровой перевод снова применен!",
+		"Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.": "Включает измененные параметры игры, поддерживаемые настройки внешнего вида и привязки ярлыков. Исключает блокировки, избранное, диалоги и редактирование базы данных. Резервные копии для восстановления установщика создаются отдельно.",
+		"Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.": "Включает беспартийных персонажей. Выберите соответствующую запись, чтобы открыть ее редактор; это не меняет выбранное событие.",
+		"Increase game speed": "Увеличить скорость игры",
+		"Increase move speed": "Увеличить скорость передвижения",
+		Indigo: "Индиго",
+		Indonesian: "индонезийский",
+		"Inflict ": "Нанести ",
+		"Initialization Failed": "Инициализация не удалась",
+		"Initially hidden. ": "Изначально скрыто. ",
+		Input: "Ввод",
+		"Input Number": "Введите номер",
+		"Inspect details": "Проверьте детали",
+		"Inspect its switches and variables": "Проверьте его переключатели и переменные.",
+		"Inspecting does not run this event.": "Проверка не запускает это событие.",
+		Instant: "Мгновенно",
+		"Interact with minimap": "Взаимодействие с миникартой",
+		"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.": "Интерактивная игровая карта. Перетащите или используйте клавиши со стрелками для панорамирования; плюс и минус зум. Нажмите, чтобы проверить местоположение.",
+		"Interface language": "Язык интерфейса",
+		"Interval / second": "Интервал/секунда",
+		"Invalid ": "Недействительный ",
+		"Invalid accent color": "Неверный акцентный цвет",
+		"Invalid action row": "Неверная строка действия",
+		"Invalid actor ID": "Неверный идентификатор актёра",
+		"Invalid actor ID.": "Неверный идентификатор актёра.",
+		"Invalid asset name": "Неверное имя актива",
+		"Invalid boolean appearance preference": "Неверное логическое предпочтение внешнего вида.",
+		"Invalid color theme": "Неверная цветовая тема",
+		"Invalid damage definition": "Неверное определение ущерба.",
+		"Invalid damage formula or critical flag": "Неверная формула урона или критический флаг.",
+		"Invalid database edit": "Неверное редактирование базы данных",
+		"Invalid dependency manifest": "Неверный манифест зависимостей",
+		"Invalid drop row": "Неверная строка удаления",
+		"Invalid edit list": "Неверный список редактирования",
+		"Invalid effect row": "Неверная строка эффекта",
+		"Invalid learning row": "Неверная строка обучения",
+		"Invalid lock kind": "Неверный тип блокировки",
+		"Invalid map data.": "Неверные данные карты.",
+		"Invalid map ID.": "Неверный идентификатор карты.",
+		"Invalid opacity": "Неверная непрозрачность",
+		"Invalid persisted amount": "Неверная постоянная сумма",
+		"Invalid picture id": "Неверный идентификатор изображения",
+		"Invalid profile key": "Неверный ключ профиля",
+		"Invalid profile section": "Неверный раздел профиля",
+		"Invalid saved location.": "Неверное сохраненное местоположение.",
+		"Invalid shortcut": "Неверный ярлык",
+		"Invalid shortcut keys": "Неверные сочетания клавиш",
+		"Invalid switch change.": "Неверное изменение переключателя.",
+		"Invalid target ID": "Неверный идентификатор цели",
+		"Invalid timer value": "Неверное значение таймера",
+		"Invalid trait row": "Неверная строка признака",
+		"Inventory unavailable": "Инвентарь недоступен",
+		Irish: "ирландский",
+		"is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.": "не установлен на этом сервере. Выберите другой язык или добавьте его в LT_LOAD_ONLY.",
+		Italian: "итальянский",
+		Item: "Предмет",
+		"Item Effect": "Эффект предмета",
+		"Item type": "Тип элемента",
+		ItemCategory: "Категория товара",
+		Items: "Предметы",
+		"Items / treasure": "Предметы/сокровище",
+		Japanese: "японский",
+		"JP→KR endpoints keep the original request method.": "Конечные точки JP→KR сохраняют исходный метод запроса.",
+		"Jump →": "Перейти →",
+		"Jump to Label": "Перейти к метке",
+		"Keep current value, exclude it from future backups": "Сохраните текущее значение и исключите его из будущих резервных копий.",
+		"Keep move speed fixed": "Держите скорость движения фиксированной",
+		"Keep place": "Держите место",
+		"Key item": "Ключевой элемент",
+		"Key Item": "Ключевой элемент",
+		"Key items": "Ключевые предметы",
+		"Key mapping required": "Требуется сопоставление клавиш",
+		Korean: "корейский",
+		Kyrgyz: "киргизский",
+		Language: "Язык",
+		"Language:": "Язык:",
+		"Language: ": "Язык: ",
+		"Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}": "Большой размер чанка ({size}) может вызвать проблемы с {endpoint}. Рекомендуемый максимум: {max}",
+		"Large chunk size may be slower due to rate limiting": "Большой размер фрагмента может работать медленнее из-за ограничения скорости.",
+		"Latest 1,000 entries in this session. Loading or starting a game clears history.": "Последние 1000 записей в этом сеансе. Загрузка или запуск игры очищает историю.",
+		"Latest 1,000 entries; a new session clears the log.": "Последние 1000 записей; новый сеанс очищает журнал.",
+		"Latest Error:": "Последняя ошибка:",
+		"Latest Error: ": "Последняя ошибка: ",
+		Latvian: "латышский",
+		"Layers & markers": "Слои и маркеры",
+		"Layers and markers": "Слои и маркеры",
+		Learn: "Изучить",
+		"Learn ": "Узнать ",
+		"Learn Skill": "Изучить навык",
+		"Learnable Skills": "Изучаемые навыки",
+		learned: "узнал",
+		Learned: "Изучено",
+		"Learning path checks OFF": "Путь обучения проверяет ВЫКЛ.",
+		"Learning path checks ON": "Проверка пути обучения включена",
+		Legacy: "Классический",
+		Legendary: "Легендарный",
+		Level: "Уровень",
+		"Level / EXP": "Уровень / Опыт",
+		"level-up skill": "навык повышения уровня",
+		"Level-up skills": "Навыки за уровень",
+		"Level-up Skills": "Навыки повышения уровня",
+		Library: "Библиотека",
+		"LibreTranslate Public API (Auto-detect)": "Публичный API LibreTranslate (автоопределение)",
+		"LibreTranslate Public API (Japanese source)": "Публичный API LibreTranslate (японский источник)",
+		"LibreTranslate returned no languages": "LibreTranslate не вернул ни одного языка",
+		"LibreTranslate translates game text into": "LibreTranslate переводит текст игры на",
+		"Linked by event commands; not necessarily required": "Связано командами событий; не обязательно требуется",
+		Lithuanian: "Литовский",
+		Live: "Живи",
+		LIVE: "LIVE",
+		"Live map artwork": "Живая карта",
+		"Live picture, screen, audio and timer controls": "Живое изображение, экран, звук и элементы управления таймером",
+		"Load a game to see actors.": "Загрузите игру, чтобы увидеть актёров.",
+		"Load screen": "Экран загрузки",
+		Loading: "Загрузка",
+		"Loading Components...": "Загрузка компонентов...",
+		"Loading destination...": "Загрузка пункта назначения...",
+		"Loading event...": "Загрузка события...",
+		"Loading events...": "Загрузка событий...",
+		"Loading map": "Загрузка карты",
+		"Loading map artwork...": "Загрузка изображения карты...",
+		"Loading...": "Загрузка...",
+		Local: "Местный",
+		"Local LibreTranslate Docker (localhost:5000, Auto-detect)": "Локальный Docker LibreTranslate (localhost:5000, автоматическое определение)",
+		"Local LibreTranslate Docker (localhost:5000, Japanese source)": "Локальный Docker LibreTranslate (localhost:5000, японский источник)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Auto-detect)": "Локальный докер LibreTranslate (порты 5000, 5001, 5002, балансировка нагрузки, автоматическое определение)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Japanese source)": "Локальный докер LibreTranslate (порты 5000, 5001, 5002 с балансировкой нагрузки, японский источник)",
+		Location: "Расположение",
+		Lock: "Блокировка",
+		"Lock ": "Блокировка ",
+		"Lock Equipment": "Замковое оборудование",
+		"Lock the death state?": "Заблокировать состояние смерти?",
+		"Lock this value": "Заблокировать это значение",
+		"Locked slots": "Заблокированные слоты",
+		LockFavoriteControls: "Блокировка избранных элементов управления",
+		"Locking the death state can keep an actor dead or prevent normal recovery. Continue?": "Блокировка состояния смерти может привести к смерти актёра или помешать его нормальному восстановлению. Продолжать?",
+		"Locking the death state can prevent recovery or keep an actor dead.": "Блокировка состояния смерти может помешать выздоровлению или оставить актёра мертвым.",
+		"Log font": "Шрифт журнала",
+		"Log Path:": "Путь журнала:",
+		"Log Path: ": "Путь журнала: ",
+		Loop: "Петля",
+		Lose: "Проиграть",
+		Luck: "Удача",
+		LUK: "LUK",
+		Lv: "Лев",
+		"Lv ": "Лев ",
+		"Lv{level}: {skill}": "Уровень{level}: {skill}",
+		Magic: "Магия",
+		"Magic Damage": "Магический урон",
+		"Magic Defense": "Магическая защита",
+		"Magic Evasion": "Магическое уклонение",
+		"Magic points": "Магические точки",
+		"Magic Reflection": "Магическое отражение",
+		Magical: "Волшебный",
+		"Magical Damage Rate": "Маг. урон",
+		"Magical HP": "Магическое здоровье",
+		"Magical MP": "Магический МП",
+		Malay: "малайский",
+		Map: "Карта",
+		"Map ": "Карта ",
+		"Map / Minimap": "Карта / миникарта",
+		"Map #": "Карта №",
+		"Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.": "Карта и фотографии боя указаны отдельно. Стирание изображения удаляет его немедленно; событие, которое это показало, больше не запускается.",
+		"Map and minimap settings": "Настройки карты и миникарты",
+		"Map background": "Фон карты",
+		"Map center": "Центр карты",
+		"Map controls": "Элементы управления картой",
+		"Map display": "Отображение карты",
+		"Map event": "Событие карты",
+		"Map events": "Карта событий",
+		"map events npc characters realistic minimap": "карта события NPC персонажи реалистичная миникарта",
+		"Map file unavailable (": "Файл карты недоступен (",
+		"Map is busy.": "Карта занята.",
+		"Map layers": "Слои карты",
+		"Map navigation": "Карта навигации",
+		"Map scan finished: ": "Сканирование карты завершено: ",
+		"Map settings": "Настройки карты",
+		"Map:": "Карта:",
+		"Map: ": "Карта: ",
+		MapLayers: "Слои карты",
+		Maps: "Карты",
+		"marker legend": "легенда маркера",
+		"Marker size": "Размер маркера",
+		MAT: "MAT",
+		"Matching features": "Соответствующие функции",
+		"Matching Original Map Event (exact troop)": "Соответствие исходному событию на карте (точный отряд)",
+		"Max HP": "Макс. HP",
+		"Max level": "Максимальный уровень",
+		"Max MP": "Макс. МП",
+		"Maximum ratio (0..1)": "Максимальное соотношение (0..1)",
+		MDF: "MDF",
+		members: "члены",
+		"Members ·": "Члены ·",
+		Menu: "Меню",
+		"Menu Only": "Только меню",
+		MenuCommand: "МенюКоманда",
+		"Message Log": "Журнал сообщений",
+		MessagePortrait: "СообщениеПортрет",
+		MessageTextContent: "Текст сообщенияСодержимое",
+		Method: "Метод",
+		MHP: "MHP",
+		Might: "Мог бы",
+		"minimap map events overlay position size zoom": "мини-карта, наложение событий на карте, положение, размер, масштабирование",
+		MinimapOverlay: "МиникартаОверлей",
+		"Minimum ratio (0..1)": "Минимальное соотношение (0..1)",
+		"Missing enemy definition. ": "Отсутствует определение врага. ",
+		MMP: "MMP",
+		Mode: "Режим",
+		"Model name": "Название модели",
+		"money currency inventory lock": "блокировка инвентаря валюты валюты",
+		"Mounting UI...": "Монтируем пользовательский интерфейс...",
+		"Mouse controls": "Управление мышью",
+		"mouse tele": "мышь телек",
+		"Mouse Teleport": "Мышь Телепорт",
+		"Move minimap · Esc to finish": "Переместить мини-карту · Esc, чтобы закончить",
+		"Move minimap (drag handle or arrow keys)": "Перемещение мини-карты (перетащите маркер или клавиши со стрелками)",
+		"Move minimap; arrow keys move, Escape finishes": "Переместить миникарту; клавиши со стрелками перемещаются, Escape завершается",
+		"Move Picture": "Переместить изображение",
+		"Move speed": "Скорость перемещения",
+		"Move Speed": "Скорость движения",
+		"Movement Route Step": "Шаг маршрута движения",
+		MP: "MP",
+		"MP ": "MP ",
+		"MP / ": "депутат / ",
+		"MP Cost": "Стоимость МП",
+		"MP Cost Rate": "Затраты MP",
+		"MP Damage": "Урон MP",
+		"MP Drain": "Сток MP",
+		"MP ratio (min / max)": "Коэффициент МП (мин/макс)",
+		"MP Recovery": "Восстановление MP",
+		"MP Regen": "Регенерация MP",
+		"Music (BGM)": "Музыка (фоновая музыка)",
+		"music sound bgm bgs me se": "музыка звук bgm bgs мне кажется",
+		"must be running before translation.": "должен быть запущен до перевода.",
+		Name: "Имя",
+		"Name Input Processing": "Обработка ввода имени",
+		"Name match; relationship is unverified": "Совпадение имени; отношения не проверены",
+		"Name or event ID": "Имя или идентификатор события",
+		"Narration / unknown speaker": "Повествование / неизвестный оратор",
+		"Nearby events": "Ближайшие события",
+		Negative: "Отрицательный",
+		Never: "Никогда",
+		"New point · not saved": "Новая точка · не сохранено",
+		Next: "Далее",
+		Nickname: "Псевдоним",
+		No: "Нет",
+		"No actions configured.": "Действия не настроены.",
+		"No active game session.": "Нет активной игровой сессии.",
+		"No active map": "Нет активной карты",
+		"No active map event references this exact troop.": "Ни одно активное событие на карте не упоминает именно этот отряд.",
+		"No active map session.": "Нет активного картографического сеанса.",
+		"No active party.": "Никакой активной отряды.",
+		"No active states": "Нет активных состояний",
+		"No active states.": "Нет активных состояний.",
+		"No actor records match.": "Ни одна запись актёра не совпадает.",
+		"No actor selected. Load a game to begin.": "Актёр не выбран. Загрузите игру для начала.",
+		"No base parameters recorded.": "Базовые параметры не записаны.",
+		"No battle": "Нет битвы",
+		"No biography recorded.": "Биография не записана.",
+		"No class": "Нет класса",
+		"No clip": "Нет клипа",
+		"No Clip": "Нет клипа",
+		"No commands on this page.": "На этой странице нет команд.",
+		"No data": "Нет данных",
+		"No description recorded for this entry.": "Для этой записи не записано описание.",
+		"No description recorded.": "Описание не записано.",
+		"No dialogue captured yet, or no search matches.": "Диалоги еще не записаны или совпадений в поиске нет.",
+		"No Disappear": "Не исчезать",
+		"No drops configured.": "Дропы не настроены.",
+		"No equipment slots": "Нет слотов экипировки",
+		"No events match this source.": "Нет событий, соответствующих этому источнику.",
+		"No game": "Нет игры",
+		"No learned skills.": "Никаких приобретенных навыков.",
+		"No map events found here.": "Здесь не найдено событий на карте.",
+		"No map is loaded.": "Никакая карта не загружается.",
+		"No maps match your search.": "Карты, соответствующие вашему запросу, отсутствуют.",
+		"No matching active event found on this map. You can still use Start Battle Here.": "На этой карте не найдено соответствующего активного события. Вы все еще можете использовать «Начать битву здесь».",
+		"No matching actors. Try another name or ID.": "Нет подходящих актёров. Попробуйте другое имя или идентификатор.",
+		"No matching features. Try a shorter word.": "Нет соответствующих характёристик. Попробуйте использовать более короткое слово.",
+		"No matching places": "Нет подходящих мест",
+		"No matching records. Try another name or ID.": "Нет соответствующих записей. Попробуйте другое имя или идентификатор.",
+		"No matching skills. Try another name, ID, or filter.": "Нет соответствующих навыков. Попробуйте другое имя, идентификатор или фильтр.",
+		"No matching troops. Try an enemy name or troop ID.": "Нет соответствующих войск. Попробуйте ввести имя врага или идентификатор отряда.",
+		"No page conditions. This page does not require a switch or variable to be enabled.": "Нет условий страницы. Эта страница не требует включения переключателя или переменной.",
+		"No pending changes": "Нет ожидающих изменений",
+		"No pictures are showing.": "Никакие изображения не отображаются.",
+		"No related switches found in this scope. Try scanning other maps. Plugin scripts and dynamically chosen IDs may not be traceable.": "В этой области не найдено связанных переключателей. Попробуйте отсканировать другие карты. Скрипты плагинов и динамически выбираемые идентификаторы могут быть недоступны для отслеживания.",
+		"No saved places yet": "Пока нет сохраненных мест",
+		"No Shortcut": "Нет ярлыка",
+		"No switch or variable references detected.": "Ссылки на переключатели или переменные не обнаружены.",
+		"No traits from the actor, class, equipment or active states.": "Никаких особенностей актёра, класса, снаряжения или активных состояний.",
+		"No traits on this enemy record.": "Никаких черт в этом списке врагов нет.",
+		"No visible events match. Hidden layers are excluded.": "Ни одно видимое событие не соответствует. Скрытые слои исключены.",
+		"No watched values. Add them from Variables or Switches.": "Нет наблюдаемых значений. Добавьте их из переменных или переключателей.",
+		"No. ": "Нет. ",
+		"Node:": "Узел:",
+		"Node: ": "Узел: ",
+		"Non-zero": "Ненулевой",
+		None: "Нет",
+		Normal: "Обычный",
+		"Normal attack elements": "Обычные элементы атаки",
+		"Normal attack states": "Обычные состояния атаки",
+		Norwegian: "Норвежский",
+		"Not in party": "Не в отряде",
+		"Not learned": "Не изучено",
+		"Not on map": "Нет на карте",
+		"Not playing": "Не воспроизводится",
+		"Nothing in front": "Ничего впереди",
+		NPC: "NPC",
+		NPCs: "НПС",
+		NULL: "NULL",
+		"Number must be ": "Номер должен быть ",
+		"Number of strings combined into one request. Higher values use fewer calls but longer requests.": "Количество строк, объединенных в один запрос. Более высокие значения используют меньше вызовов, но более длинные запросы.",
+		"Numpad-": "Numpad-",
+		"Numpad.": "Цифровая клавиатура.",
+		"Numpad*": "Цифровая клавиатура*",
+		"Numpad/": "Цифровая клавиатура/",
+		"Numpad+": "Цифровая клавиатура+",
+		"NW.js Desktop": "Рабочий стол NW.js",
+		"NW.js:": "NW.js:",
+		"NW.js: ": "NW.js: ",
+		Occasion: "Повод",
+		of: "из",
+		OFF: "OFF",
+		OK: "ОК",
+		ON: "ON",
+		"One Ally": "Один союзник",
+		"One Ally (alive or dead)": "Один союзник (живой или мертвый)",
+		"One Ally (Dead)": "Один союзник (мертв)",
+		"One Ally or User": "Один союзник или пользователь",
+		"One Dead Ally": "Один мертвый союзник",
+		"One Enemy": "Один враг",
+		"One-Hit Kill": "Убийство с одного удара",
+		"Online caching requires the game's NW.js runtime": "Для онлайн-кэширования требуется среда выполнения игры NW.js.",
+		"Only Owned Items": "Только принадлежащие предметы",
+		Opacity: "Непрозрачность",
+		Open: "Открыть",
+		"Open ": "Открыть ",
+		"Open actor": "Открытый актёр",
+		"Open actor stats": "Открыть статистику актёров",
+		"Open character sheet": "Открыть лист персонажа",
+		"Open character sheet for ": "Открыть лист персонажа для ",
+		"Open Chromium dev tool": "Открыть инструмент разработчика Chromium",
+		"Open Console": "Открыть консоль",
+		"Open Debug Menu only works on Map screen": "Открытое меню отладки работает только на экране карты.",
+		"Open dev tool": "Открыть инструмент разработчика",
+		"Open enemy profile for ": "Открыть профиль врага для ",
+		"Open File": "Открыть файл",
+		"Open in Event Analyzer": "Открыть в анализаторе событий",
+		"Open Load": "Открыть экран загрузки",
+		"Open load scene": "Открыть экран загрузки",
+		"Open Menu Screen": "Открыть экран меню",
+		"Open message log": "Открыть журнал сообщений",
+		"Open NW.js Developer Console": "Откройте консоль разработчика NW.js.",
+		"Open read-only enemy profile": "Открыть профиль противника только для чтения",
+		"Open RPG Maker Debug Menu (F9)": "Открыть меню отладки RPG Maker (F9)",
+		"Open Save": "Открыть экран сохранения",
+		"Open save scene": "Открыть экран сохранения",
+		"Open Save Screen": "Открыть экран сохранения",
+		"Open stats for ": "Открыть статистику для ",
+		"OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.": "Конечная точка, совместимая с OpenAI, например http://localhost:11434/v1/chat/completions.",
+		"Opening Debug Menu (F9)": "Открытие меню отладки (F9)",
+		"Option is not available for editing": "Опция недоступна для редактирования",
+		"Option values must be boolean or finite numeric values": "Значения параметров должны быть логическими или конечными числовыми значениями.",
+		"Optional. Only needed if you enabled API keys on your local server.": "Необязательно. Требуется только в том случае, если вы включили ключи API на своем локальном сервере.",
+		Options: "Опции",
+		Orange: "Оранжевый",
+		Original: "Оригинал",
+		"Original battle events on this map": "Оригинальные боевые события на этой карте",
+		"Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.": "Оригинальные события могут менять квесты, флаги, предметы или локацию. Условные ветки не могут вступать в бой. Бои, состоящие только из сценария, не могут быть сопоставлены автоматически.",
+		"Original map events": "Оригинальные события карты",
+		"Original values": "Исходные значения",
+		"Other events": "Другие события",
+		"Other maps load when you select them.": "Другие карты загружаются при их выборе.",
+		"Other traits": "Другие особенности",
+		"Output language": "Язык перевода",
+		Overlay: "Наложение",
+		OverlayResize: "НаложениеИзменение размера",
+		Overview: "Обзор",
+		"Page 1": "Страница 1",
+		"Page requires ON": "Для страницы требуется ВКЛ.",
+		Parallel: "Параллельно",
+		Param: "Парам",
+		"Param ": "Парам ",
+		"Param {id}": "Парам {id}",
+		"Parameter ": "Параметр ",
+		"Parameter curves": "Кривые параметров",
+		"Parameter curves must retain all existing levels": "Кривые параметров должны сохранять все существующие уровни.",
+		"Parameter Rate": "Параметр Скорость",
+		"Parameter rates": "Ставки параметров",
+		Parameters: "Параметры",
+		Params: "Параметры",
+		"params curve ": "кривая параметров ",
+		Party: "Отряд",
+		"Party / Skills / Status": "Группа/Навыки/Статус",
+		"Party abilities": "Способности отряда",
+		"Party Ability": "Способность отряда",
+		"Party ability {id}": "Способность группы {id}",
+		"Party Details": "Данные отряда",
+		"Party editing is unavailable.": "Редактирование группы недоступно.",
+		"Party gold": "Золото отряда",
+		"Party level ": "Уровень отряда ",
+		"Party level at least": "По крайней мере, на партийном уровне",
+		"Party member": "Член отряда",
+		PartyCommand: "PartyCommand",
+		PartyRecruitment: "ОтрядВербовка",
+		Paths: "Пути",
+		"Pause/Break": "Пауза/Перерыв",
+		"Performance and batching": "Производительность и пакетная обработка",
+		Persian: "персидский",
+		Pharmacology: "Фармакология",
+		Physical: "Физический",
+		"Physical Damage": "Физический урон",
+		"Physical Damage Rate": "Физ. урон",
+		"Physical HP": "Физическое здоровье",
+		"Physical MP": "Физический МП",
+		"Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.": "Выберите провайдера, выберите, что переводить, а затем запустите один проход. Настройки сохраняются автоматически.",
+		"picture image erase clear": "изображение изображение стереть очистить",
+		Pictures: "Картинки",
+		"Pictures are unavailable": "Фотографии недоступны",
+		Pink: "Розовый",
+		Play: "Игра",
+		"Play BGM": "Воспроизвести фоновую музыку",
+		"Play BGS": "Играть в БГС",
+		"Play ME": "Играй со мной",
+		"Play Movie": "Воспроизвести фильм",
+		"Play SE": "Играть в SE",
+		Player: "Игрок",
+		"Player marker": "Маркер игрока",
+		playing: "играя",
+		"Playtest:": "Тест игры:",
+		"Playtest: ": "Тест игры: ",
+		"Plugin Command": "Команда плагина",
+		"Plugin Command (args)": "Команда плагина (args)",
+		"Plugin Command (MV)": "Команда плагина (MV)",
+		"Plugin font (fallback)": "Шрифт плагина (резервный вариант)",
+		"Point name": "Имя точки",
+		Polish: "Польский",
+		"Pop Out": "Всплывающее окно",
+		"Pop out Cheat Engine to a separate window": "Вынести Cheat Engine в отдельное окно",
+		"Portable Settings Backup": "Портативное резервное копирование настроек",
+		Portrait: "Портрет",
+		"Portrait unavailable": "Портрет недоступен.",
+		"Português (Brasil)": "Португальский (Бразилия)",
+		Portuguese: "Португальский",
+		"Portuguese (Brazil)": "Португальский (Бразилия)",
+		Position: "Позиция",
+		"Position:": "Должность:",
+		Positive: "Позитивный",
+		POST: "POST",
+		"Preload all maps": "Предварительная загрузка всех карт",
+		"Preserve TP": "Сохранять TP",
+		"Preview Import": "Предварительный просмотр импорта",
+		"Preview map controls": "Предварительный просмотр элементов управления картой",
+		"Preview unavailable": "Предварительный просмотр недоступен",
+		Price: "Цена",
+		Profile: "Профиль",
+		"profile import export restore": "импорт профиля экспорт восстановление",
+		"Profile is too large (maximum 1 MiB)": "Профиль слишком велик (максимум 1 МБ)",
+		"Profile must be JSON text": "Профиль должен представлять собой текст в формате JSON.",
+		Progression: "Прогресс",
+		"Provider offline": "Провайдер оффлайн",
+		"Provider ready": "Поставщик готов",
+		Purple: "Фиолетовый",
+		"px 0 ": "пикселей 0 ",
+		"Quick facts": "Кратко",
+		"Quick load": "Быстрая загрузка",
+		"Quick load from certain slot": "Быстрая загрузка из определенного слота",
+		"Quick save": "Быстрое сохранение",
+		"Quick save to certain slot": "Быстрое сохранение в определенный слот",
+		"Radar / passability": "Радар/проходимость",
+		"Raise Preemptive": "Повысить инициативу",
+		Rare: "Редкий",
+		"Rating (1..9)": "Рейтинг (1..9)",
+		"Rating {rating}": "Рейтинг {rating}",
+		"Re-apply": "Повторно подать заявку",
+		"Read and search captured dialogue": "Чтение и поиск захваченного диалога",
+		"Read-only summary · Edit values in the Actors panel.": "Сводка только для чтения · Редактируйте значения на панели «Акторы».",
+		"Read-only summary · Edit values in the Enemy records panel.": "Сводка только для чтения · Редактируйте значения на панели записей противника.",
+		"Realistic Minimap": "Реалистичная мини-карта",
+		Recent: "Недавние",
+		"Recent Diagnostics": "Недавняя диагностика",
+		"Recommended chunk size for {provider} : {size}": "Рекомендуемый размер фрагмента для {provider}: {size}",
+		"Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Рекомендуется: qwen3:8b или gemma3:12b на Ollama, gpt-4o-mini, Gemini-2.0-flash или deepseek-chat.",
+		Record: "Запись",
+		"Records are not available yet. Load a game, then try again.": "Записи пока недоступны. Загрузите игру и повторите попытку.",
+		"Recover All": "Восстановить все",
+		"Recover all enemies": "Восстановить всех врагов",
+		"Recover all party": "Восстановить отряд",
+		"Recover HP": "Восстановить HP",
+		"Recover MP": "Восстановить МП",
+		Recovery: "Восстановление",
+		"Recovery all enemies": "Восстановление всех врагов",
+		"Recovery all party members": "Восстановление всех членов группы",
+		"Recovery Rate": "Эффективность восстановления",
+		Recruit: "Набирать",
+		"Recruit this actor? This may bypass story progression and does not override battle-party limits.": "Нанять этого актёра? Это может обойти развитие сюжета и не отменяет ограничений боевой группы.",
+		Rectangle: "Прямоугольник",
+		Red: "Красный",
+		reference: "ссылка",
+		Reference: "Ссылка",
+		"Referenced entry not found: ": "Запись по ссылке не найдена: ",
+		"References from all pages of this event.": "Ссылки со всех страниц этого мероприятия.",
+		"References on the selected event page.": "Ссылки на выбранной странице мероприятия.",
+		"references, prioritizing event links over name-only matches.": "ссылки, отдавая приоритет ссылкам на события, а не совпадениям только по имени.",
+		Refresh: "Обновить",
+		"Refresh artwork": "Обновить иллюстрацию",
+		"Refresh environment info": "Обновить информацию об окружающей среде",
+		"Refresh game data": "Обновить данные игры",
+		"Refresh installed languages": "Обновить установленные языки",
+		"Refresh log": "Обновить журнал",
+		"Refresh map events": "Обновить события карты",
+		"Refresh review": "Обновить обзор",
+		"Regular Item": "Обычный товар",
+		"Regular items": "Обычные предметы",
+		"Reinforcement failed: ": "Подкрепление не удалось: ",
+		"Reinforcements require an active battle.": "Подкрепления требуют активного боя.",
+		"Releasing Ctrl restores the previous game speed. You can keep moving while boosted.": "Отпускание Ctrl восстанавливает предыдущую скорость игры. Вы можете продолжать двигаться во время ускорения.",
+		Relic: "Реликвия",
+		Reload: "Перезагрузить",
+		"Reload ": "Перезагрузить ",
+		"Reload actors": "Перезагрузить актёров",
+		"Reload from game data": "Перезагрузка из игровых данных",
+		"Reload game data": "Перезагрузить данные игры",
+		"Reload maps and translations": "Перезагрузить карты и переводы",
+		"Reload switches and translations": "Перезагрузить переключатели и переводы",
+		"Reload troops": "Перезагрузить войска",
+		"Reload utilities from the game": "Перезагрузить утилиты из игры",
+		"Reload values from game data": "Перезагрузить значения из игровых данных",
+		"Reload variables and translations": "Перезагрузить переменные и переводы",
+		"Remember Commands": "Помните команды",
+		Remove: "Убрать",
+		"Remove all status effects from this actor?": "Удалить все эффекты статуса у этого актёра?",
+		"Remove Buff": "Удалить бафф",
+		"Remove Debuff": "Удалить дебафф",
+		"Remove favorite": "Удалить избранное",
+		"Remove from Party": "Убрать из отряда",
+		"Remove from watch list": "Удалить из списка наблюдения",
+		"Remove row": "Удалить строку",
+		"Remove State": "Удалить состояние",
+		"Remove this actor from your party?": "Удалить этого актёра из своей отряды?",
+		Repeats: "Повторы",
+		"Request body": "Тело запроса",
+		"request failed": "запрос не выполнен",
+		"Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.": "Требуется для общедоступного API libretranslate.com. Получите бесплатный ключ на сайтеportal.libretranslate.com.",
+		Requires: "Требуется",
+		Reset: "Сбросить",
+		"Reset game speed to normal": "Сбросьте скорость игры до нормальной",
+		"Reset map layers": "Сбросить слои карты",
+		"Reset position": "Сбросить положение",
+		"Reset text display": "Сбросить отображение текста",
+		"Reset this record to its original values?": "Сбросить эту запись к исходным значениям?",
+		"Reset to 880 x 660": "Сбросить до 880 x 660",
+		"Reset to normal speed": "Сброс до нормальной скорости",
+		"Reset to Original": "Сбросить до исходного значения",
+		"Reset to original. Save the game to keep this reset.": "Сброс в исходное состояние. Сохраните игру, чтобы сохранить этот сброс.",
+		"Resist ": "Сопротивляться ",
+		"Resize cheat overlay; arrow keys also resize": "Изменение размера наложения читов; клавиши со стрелками также изменяют размер",
+		Restorative: "Восстановительный",
+		"Restore Settings?": "Восстановить настройки?",
+		"Restore to default settings": "Восстановить настройки по умолчанию",
+		"Restriction ": "Ограничение ",
+		"Restriction {restriction}": "Ограничение {restriction}",
+		"Resume BGM": "Возобновить фоновую музыку",
+		Retry: "Повторить попытку",
+		"Retry loading": "Повторить загрузку",
+		"Return to the map to start an encounter.": "Вернитесь на карту, чтобы начать встречу.",
+		"Return to Title Screen": "Вернуться к титульному экрану",
+		"Reusable event": "Многоразовое событие",
+		Revert: "Вернуть",
+		"Revert this record's saved overrides, not just the current draft.": "Отменить сохраненные переопределения этой записи, а не только текущий черновик.",
+		"Review switches": "Обзор переключателей",
+		"Review switches for ": "Обзор переключателей для ",
+		Rewards: "Награды",
+		"rgba(0,0,0,0.5)": "rgba(0,0,0,0.5)",
+		"rgba(15,23,42,0.9)": "РГБА(15,23,42,0.9)",
+		"rgba(255,255,255,0.18)": "rgba(255255255,0,18)",
+		"rgba(255,255,255,0.25)": "rgba(255,255,255,0,25)",
+		"rgba(56,189,248,": "РГБА(56 189 248,",
+		Romanian: "румынский",
+		"Roofs / upper tiles": "Крыши/верхняя черепица",
+		"Rotate Picture": "Повернуть изображение",
+		RPGMakerCheatUI: "RPGMakerCheatUI",
+		Run: "Беги",
+		"Run commands": "Запуск команд",
+		"Run game commands?": "Запускать игровые команды?",
+		"Run Map Event": "Запустить событие карты",
+		"run sprint options": "варианты запуска спринта",
+		"Run the original event? It may change story flags, quests, items and player location. Save first.": "Запустить оригинальное мероприятие? Это может изменить флаги истории, квесты, предметы и местоположение игрока. Сначала сохранитесь.",
+		"Run the original map event for troop #{id}? It may change story flags, quests, items and player location. Conditional branches may skip this battle. Save first.": "Запустить исходное событие карты для отряда #{id}? Это может изменить флаги истории, квесты, предметы и местоположение игрока. Условные ветки могут пропустить эту битву. Сначала сохранитесь.",
+		"Run translation": "Запустить перевод",
+		running: "бег",
+		Running: "Выполняется",
+		"Running commands can change progress or start a battle. Reading the tree is safe.": "Запуск команд может изменить прогресс или начать битву. Читать дерево безопасно.",
+		"Runs the original event, which may affect story flags, quests, items or location. Conditional branches may skip combat. Script-only battles cannot be matched automatically.": "Запускает исходное событие, которое может повлиять на сюжетные флаги, квесты, предметы или локацию. Условные ветки могут пропускать бой. Бои, состоящие только из сценария, не могут быть сопоставлены автоматически.",
+		Runtime: "Время выполнения",
+		"Runtime and game diagnostics": "Диагностика среды выполнения и игры",
+		"Runtime Mode:": "Режим выполнения:",
+		"Runtime Mode: ": "Режим выполнения: ",
+		Russian: "Русский",
+		Save: "Сохранить",
+		"Save a copy": "Сохранить копию",
+		"Save a place": "Сохранить место",
+		"Save BGM": "Сохранить фоновую музыку",
+		"Save current position": "Сохранить текущую позицию",
+		"Save destination": "Сохранить пункт назначения",
+		"Save Locations": "Сохранённые места",
+		"Save point": "Точка сохранения",
+		"Save point · Map": "Точка сохранения · Карта",
+		"Save screen": "Экран сохранения",
+		"Save your position to return to it later.": "Сохраните свою позицию, чтобы вернуться к ней позже.",
+		"Saved locations": "Сохраненные места",
+		"Saved place": "Сохраненное место",
+		"Saved places": "Сохраненные места",
+		"Saved point": "Сохраненная точка",
+		"Saved points": "Сэкономленные баллы",
+		SaveMapPoint: "СохранитьMapPoint",
+		"Scan all maps": "Сканировать все карты",
+		"Scan maps again": "Сканировать карты еще раз",
+		"Scan stopped: ": "Сканирование остановлено: ",
+		"Scanning map files...": "Сканирование файлов карт...",
+		"Scanning maps ": "Сканирование карт ",
+		"Scene:": "Сцена:",
+		"Scene: ": "Сцена: ",
+		SceneManager: "Менеджер сцен",
+		Scope: "Область действия",
+		"Screen controls are unavailable": "Экранные элементы управления недоступны.",
+		"Screen effects": "Экранные эффекты",
+		"Screen effects are unavailable": "Экранные эффекты недоступны.",
+		Screens: "Экраны",
+		Script: "Скрипт",
+		"Scripts and plugin-specific conditions are not executed or inferred. A switch may be intended to stay OFF.": "Скрипты и условия, специфичные для плагина, не выполняются и не выводятся. Переключатель может быть предназначен для того, чтобы оставаться в положении ВЫКЛ.",
+		"Scroll Map": "Прокрутка карты",
+		"Seal ": "Печать ",
+		"Seal Equipment": "Уплотнительное оборудование",
+		"Seal Skill": "Запечатать навык",
+		"Seal Skill Type": "Тип навыка печати",
+		"Sealed slots": "Герметичные слоты",
+		"Search actors by name or ID": "Поиск актёров по имени или идентификатору",
+		"Search actors or ID": "Поиск актёров или идентификатора",
+		"Search dialogue, speaker or map": "Поиск диалога, динамика или карты",
+		"Search name or ID": "Поиск по имени или идентификатору",
+		"Search panels, settings and shortcuts": "Панели поиска, настройки и ярлыки",
+		"Search panels, settings, shortcuts": "Панели поиска, настройки, ярлыки",
+		"Search skills by name or ID": "Поиск навыков по имени или идентификатору",
+		"Search troop, enemy or ID": "Поиск отряда, врага или идентификатора",
+		"Search...": "Поиск...",
+		Seconds: "Секунды",
+		"seconds,": "секунды,",
+		"See current values and change them here.": "Посмотрите текущие значения и измените их здесь.",
+		"Select a database record first.": "Сначала выберите запись базы данных.",
+		"Select a map from the list to explore its destination.": "Выберите карту из списка, чтобы изучить пункт назначения.",
+		"Select a record to edit.": "Выберите запись для редактирования.",
+		"Select a tile on the map. Nothing moves until you teleport.": "Выберите плитку на карте. Ничто не движется, пока вы не телепортируетесь.",
+		"Select a troop to inspect its members and battle actions.": "Выберите отряд, чтобы проверить его участников и боевые действия.",
+		"Select a valid database record.": "Выберите действительную запись базы данных.",
+		"Select all": "Выбрать все",
+		"Select Item": "Выберите элемент",
+		selected: "выбрано",
+		Selected: "Выбрано",
+		"Selected location": "Выбранное местоположение",
+		"Selected map character actions": "Действия выбранных персонажей карты",
+		"Self Switch {key} (Event {event})": "Самопереключение {key} (Событие {event})",
+		Sell: "Продать",
+		"Sell Value": "Стоимость продажи",
+		"Separate Window": "Отдельное окно",
+		"Separate window mode only works in NW.js (PC version).": "Режим отдельного окна работает только в NW.js (версия для ПК).",
+		Serbian: "сербский",
+		"Server error (500): splitting in half": "Ошибка сервера (500): разделение пополам",
+		"Session:": "Сессия:",
+		"Session: ": "Сессия: ",
+		"Set #": "Установить #",
+		"Set 0": "Установить 0",
+		"Set 1": "Набор 1",
+		"Set enemies HP to 1": "Установить HP врагов на 1",
+		"Set Event Location": "Установить место проведения мероприятия",
+		"Set Movement Route": "Установить маршрут движения",
+		"Set party HP to 1": "Установить HP отряда на 1",
+		"Set timer": "Установить таймер",
+		"Set Vehicle Location": "Установить местоположение автомобиля",
+		"Set Weather": "Установить погоду",
+		"Set Weather Effect": "Установить эффект погоды",
+		Settings: "Настройки",
+		"Settings Backup": "Резервное копирование настроек",
+		"Settings Directory:": "Каталог настроек:",
+		"Settings Directory: ": "Каталог настроек: ",
+		"Settings JSON (paste or open a file)": "Настройки JSON (вставить или открыть файл)",
+		"Settings profile is too large (maximum 1 MiB)": "Профиль настроек слишком велик (максимум 1 МБ)",
+		"Setup guide": "Руководство по настройке",
+		Shake: "Встряхнуть",
+		"Shake Screen": "Встряхнуть экран",
+		"Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.": "Совместно с плавающей мини-картой. Категории — это подсказки к активным событиям, а не гарантированная добыча. Здесь невозможно удалить тени, запеченные в изображениях, и плагинное освещение.",
+		Shield: "Щит",
+		Shop: "Магазин",
+		"Shop Processing": "Обработка цеха",
+		ShopCommand: "Команда магазина",
+		Shortcut: "Ярлык",
+		"Shortcut conflict: ": "Конфликт ярлыков: ",
+		"Shortcut import unavailable": "Импорт ярлыков недоступен.",
+		Shortcuts: "Горячие клавиши",
+		"Shortcuts:": "Ярлыки:",
+		"Shortcuts: ": "Ярлыки: ",
+		Show: "Показать",
+		"Show {kind} card for {name}": "Показать карточку {kind} для {name}",
+		"Show actual NPC / event sprites": "Показать актуальные спрайты NPC/событий.",
+		"Show Animation": "Показать анимацию",
+		"Show Balloon": "Показать воздушный шар",
+		"Show Balloon Icon": "Показать значок воздушного шара",
+		"Show Battle Animation": "Показать боевую анимацию",
+		"Show Battle Animation (all)": "Показать боевую анимацию (все)",
+		"Show characters and event markers": "Показывать персонажей и маркеры событий",
+		"Show Choices": "Показать варианты",
+		"Show details": "Показать детали",
+		"Show Details": "Показать детали",
+		"Show Effects": "Показать эффекты",
+		"Show event on map": "Показать мероприятие на карте",
+		"Show front": "Показать спереди",
+		"Show map paths": "Показать пути на карте",
+		"Show minimap": "Показать миникарту",
+		"Show on map": "Показать на карте",
+		"Show other event conditions": "Показать другие условия мероприятия",
+		"Show Params": "Показать параметры",
+		"Show Picture": "Показать изображение",
+		"Show Price": "Показать цену",
+		"Show Run actions": "Показать действия «Выполнить»",
+		"Show Scrolling Text": "Показать прокручиваемый текст",
+		"Show Scrolling Text (cont.)": "Показать прокручиваемый текст (продолжение)",
+		"Show sidebar": "Показать боковую панель",
+		"Show Text": "Показать текст",
+		"Show Text (cont.)": "Показать текст (продолжение)",
+		"Show/hide the realistic minimap overlay": "Показать/скрыть реалистичное наложение мини-карты",
+		Showing: "Показаны",
+		Size: "Размер",
+		"Size (px)": "Размер (px)",
+		"Size is clamped to the game window.": "Размер привязан к окну игры.",
+		Skill: "Навык",
+		"Skill ": "Навык ",
+		"Skill {id}": "Навык {id}",
+		"Skill #": "Навык №",
+		"Skill #{id}": "Навык №{id}",
+		"Skill filter": "Фильтр навыков",
+		"Skill is no longer available.": "Навык больше не доступен.",
+		"Skill switch review": "Обзор переключения навыков",
+		"Skill type {id}": "Тип навыка {id}",
+		"Skill types added": "Добавлены типы навыков",
+		"Skill types sealed": "Типы навыков запечатаны",
+		Skills: "Навыки",
+		"Skills ·": "Навыки ·",
+		"Skills added": "Добавлены навыки",
+		"Skills sealed": "Навыки запечатаны",
+		SkillSwitchInspector: "SkillSwitchInspector",
+		SkillType: "Тип навыка",
+		"Skip Message": "Пропустить сообщение",
+		Skipped: "Пропущено",
+		Sky: "Небо",
+		Slate: "Шифер",
+		Slot: "Слот",
+		"Slot ": "Слот ",
+		"Slot {id}": "Слот {id}",
+		"Slot for loaded": "Слот для загруженного",
+		"Slot for saved": "Слот для сохраненных",
+		"Slot type": "Тип слота",
+		"Slot Type": "Тип слота",
+		"Slot type {id}": "Тип слота {id}",
+		Slovak: "Словацкий",
+		Slovenian: "Словенский",
+		"Some results were limited: deep common-event chains and broad switch ranges are bounded for safety.": "Некоторые результаты были ограничены: глубокие цепочки общих событий и широкие диапазоны переключения ограничены соображениями безопасности.",
+		"Some tileset images are unavailable.": "Некоторые изображения тайлсетов недоступны.",
+		"Sound effects": "Звуковые эффекты",
+		"Sound Effects (SE)": "Звуковые эффекты (SE)",
+		SoundManager: "Саундменеджер",
+		Source: "Источник",
+		"Sp-param {id}": "Sp-параметр {id}",
+		"Sp-parameters": "Sp-параметры",
+		Spacebar: "Пробел",
+		Spanish: "Испанский",
+		"Special effect": "Специальный эффект",
+		"Special Effect": "Специальный эффект",
+		"Special Flag": "Особый флаг",
+		"Special flag {id}": "Специальный флаг {id}",
+		"Special flags": "Особые флаги",
+		"Special Parameter": "Специальный параметр",
+		"Special: Escape": "Специальное предложение: Побег",
+		Speed: "Скорость",
+		"Speed Modifier": "Модификатор скорости",
+		Speeds: "Скорости",
+		Sprite_Enemy: "Sprite_Enemy",
+		"Standalone fights do not move the player.": "Автономные бои не трогают игрока.",
+		"Start {name} (troop #{id})? Authored positions, hidden members and battle event pages are preserved. Troop battle events may affect the story although the map event will not run. Normal rewards and defeat apply. Save first.": "Начать {name} (отряд №{id})? Авторские позиции, скрытые участники и страницы боевых событий сохраняются. События боя войск могут повлиять на историю, хотя событие на карте не запустится. Применяются обычные награды и поражения. Сначала сохранитесь.",
+		"Start {provider} before translating, then test the connection.": "Запустите {provider} перед переводом, затем проверьте соединение.",
+		"Start a custom encounter with this roster?": "Начать собственную встречу с этим составом?",
+		"Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.": "Начать здесь одиночную битву? Обычное поражение и награды по-прежнему применяются; исходное событие карты не будет запущено.",
+		"Start Battle Here": "Начни битву здесь",
+		"Start or load a game to save your position, or select a saved place from the list.": "Запустите или загрузите игру, чтобы сохранить свою позицию, или выберите сохраненное место из списка.",
+		"Start or load a game to use gameplay controls. Other cheat panels remain available.": "Запустите или загрузите игру, чтобы использовать элементы управления игровым процессом. Другие чит-панели остаются доступными.",
+		"Start or load a game to use these utilities.": "Запустите или загрузите игру, чтобы использовать эти утилиты.",
+		"Start the selected troop encounter?": "Начать выбранный бой с отрядом?",
+		"Start translation": "Начать перевод",
+		"Start Troop": "Начать отряд",
+		"Starts by": "Начинается с",
+		State: "Состояние",
+		"State ": "Состояние ",
+		"State {id}": "Состояние {id}",
+		"State Rate": "Сопротивление состоянию",
+		"State rates": "Сопротивление состояниям",
+		"State resist": "Сопротивление состоянию",
+		"State Resist": "Иммунитет к состоянию",
+		"State: ": "Состояние: ",
+		States: "Состояния",
+		"Static destination artwork. Event pages, plugin lighting and screen effects are not executed.": "Статическое изображение назначения. Страницы событий, подсветка плагинов и эффекты экрана не выполняются.",
+		Stats: "Статистика",
+		"Stats/Level": "Статистика/уровень",
+		Status: "Статус",
+		"Status:": "Статус:",
+		Stop: "Остановить",
+		"Stop a channel or silence everything that is currently playing.": "Остановите канал или выключите все, что воспроизводится в данный момент.",
+		"Stop all audio": "Остановить все аудио",
+		"Stop Audio": "Остановить звук",
+		"Stop scan": "Остановить сканирование",
+		"Stop SE": "Остановить ЮВ",
+		stopped: "остановился",
+		"strings patched": "струны исправлены",
+		Substitute: "Замена",
+		Success: "Успех",
+		"Success ": "Успех ",
+		"Success {rate}% / Repeats {repeats}": "Успех {rate}% / повторы {repeats}",
+		"Success Rate (%)": "Уровень успеха (%)",
+		"Success! Translated \"テスト\" to \"{result}\"": "Успех! «テスト» переведено на «{result}»",
+		Summary: "Резюме",
+		"Summon Selected": "Призвать избранных",
+		Swahili: "Суахили",
+		Swedish: "Шведский",
+		Switch: "Переключатель",
+		"Switch ": "Переключатель ",
+		"Switch {id}": "Переключить {id}",
+		"Switch {id}: {name} must be ON": "Переключатель {id}: {name} должен быть включен.",
+		"Switch #": "Номер переключателя",
+		"Switch is ON": "Переключатель включен",
+		"Switch to dark mode": "Переключиться в темный режим",
+		"Switch to light mode": "Переключиться в светлый режим",
+		"Switch: ": "Переключатель: ",
+		Switches: "Переключатели",
+		"Switches & variables": "Переключатели и переменные",
+		"Switches unavailable": "Переключатели недоступны",
+		Sword: "Меч",
+		System: "Система",
+		"System Terms": "Системные условия",
+		Tab: "Вкладка",
+		"Table display options": "Варианты отображения таблицы",
+		"Tactical points": "Тактические моменты",
+		Tagalog: "Тагальский",
+		"Tags (or type your own)": "Теги (или введите свои собственные)",
+		"Target ID is missing": "Идентификатор цели отсутствует",
+		"Target is missing or unavailable": "Цель отсутствует или недоступна",
+		"Target Rate": "Шанс быть целью",
+		"Target Scope": "Целевой объем",
+		Targeting: "Цель",
+		"Targets:": "Цели:",
+		"Targets: ": "Цели: ",
+		TcgCard: "ТкгКард",
+		TcgCardLayer: "Ткгкартлаер",
+		Teal: "Бирюзовый",
+		Teleport: "Телепортироваться",
+		"Teleport destination": "Пункт назначения телепортации",
+		"Teleport here": "Телепортироваться сюда",
+		"Teleport to mouse location on click when enabled": "Телепортироваться в местоположение мыши по щелчку, когда включено",
+		"Teleport to selected location": "Телепортироваться в выбранное место",
+		Test: "Проверить",
+		"Testing {provider}…": "Тестирование {provider}…",
+		"Testing translation... Please wait.": "Тестирование перевода... Пожалуйста, подождите.",
+		"Text / Other": "Текст / Другое",
+		"Text is too long or invalid": "Текст слишком длинный или недействительный.",
+		"Text size": "Размер текста",
+		TextManager: "Текстовый менеджер",
+		Thai: "тайский",
+		"The battle scene is busy.": "Сцена боя занята.",
+		"The current map changed.": "Текущая карта изменилась.",
+		"The event changed or is no longer available. Refresh the list.": "Событие изменилось или больше недоступно. Обновите список.",
+		"The game font falls back to a readable system font when unavailable.": "Шрифт игры возвращается к читаемому системному шрифту, когда он недоступен.",
+		"The game's party plugin rejected this change.": "Плагин группы игры отклонил это изменение.",
+		"The overlay becomes fully opaque while the pointer is over it.": "Наложение становится полностью непрозрачным, пока на нем находится указатель.",
+		"The scene is busy or changing.": "Сцена занята или меняется.",
+		"The selected enemy record is no longer available.": "Выбранная запись врага больше не доступна.",
+		"The timer cannot be stopped": "Таймер не может быть остановлен",
+		Theme: "Тема",
+		"These are references, not an activation recipe. Switches are global and can affect story progress and other actors. Learning a skill does not change them.": "Это ссылки, а не рецепт активации. Переключатели носят глобальный характёр и могут влиять на ход истории и других участников. Обучение навыку не меняет их.",
+		"This battle renderer does not support safe reinforcements.": "Этот рендеринг боя не поддерживает безопасное подкрепление.",
+		"This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.": "Это может изменить ход игры, начать боя или заменить текущий ход событий. Осмотр дерева не требует его запуска.",
+		"This point is not saved yet. Save it to return here later.": "Эта точка еще не сохранена. Сохраните его, чтобы вернуться сюда позже.",
+		"This record could not be read completely. The rest of the game is unaffected.": "Эту запись невозможно прочитать полностью. В остальном игра не затрагивается.",
+		"This record stores no further values.": "Эта запись не хранит никаких дополнительных значений.",
+		"This switch changed in the game. Refresh and review it again.": "Этот переключатель изменился в игре. Обновите и просмотрите его еще раз.",
+		"Tile shadows / dimming": "Тени плитки / затемнение",
+		tiles: "плитка",
+		"tiles away": "плитка далеко",
+		"time countdown clock": "часы обратного отсчета времени",
+		"Timer must be between 0 and 35791394 seconds": "Таймер должен быть в диапазоне от 0 до 35791394 секунд.",
+		"Timer unavailable": "Таймер недоступен",
+		"Tint Picture": "Оттенок изображения",
+		"Tint Screen": "Тонированный экран",
+		"Title:": "Название:",
+		"Title: ": "Название: ",
+		TitleCommand: "НазваниеКоманда",
+		to: "чтобы",
+		"to close": "закрыть",
+		"to move": "двигаться",
+		"to open": "открыть",
+		"To Title": "К заголовку",
+		Toggle: "Переключить",
+		"Toggle \"Map Events\" tab": "Переключить вкладку «События на карте»",
+		"Toggle \"Save Locations\" tab": "Переключить вкладку «Сохранить местоположения»",
+		"Toggle cheat window": "Переключить окно читов",
+		"Toggle minimap": "Переключить миникарту",
+		"Toggle mouse teleport": "Переключить телепорт мышью",
+		"Toggle no clip": "Переключить отсутствие клипа",
+		Toggles: "Переключает",
+		Tone: "Тон",
+		Tools: "Инструменты",
+		"Tools · Translation": "Инструменты · Перевод",
+		TouchInput: "ТачВвод",
+		TP: "TP",
+		"TP ": "TP ",
+		"TP Charge": "Плата за ТП",
+		"TP Cost": "Стоимость ТП",
+		"TP Cost Rate": "Затраты TP",
+		"TP Gain": "Усиление ТП",
+		"TP Regen": "Регенерация TP",
+		Trade: "Торговля",
+		"Trading card: ": "Коллекционная карточка: ",
+		"Trait {code}": "Черта {code}",
+		"Trait {code} · {dataId}": "Черта {code} · {dataId}",
+		Traits: "Особенности",
+		"Traits ·": "Черты характёра ·",
+		"Traits & effects": "Особенности и эффекты",
+		"Traits and effects": "Особенности и эффекты",
+		"Transfer Player": "Трансферный игрок",
+		Translate: "Перевести",
+		"Translate into": "Перевести на",
+		"Translate selected content": "Перевести выбранный контент",
+		"Translate Settings:": "Настройки перевода:",
+		"Translate Settings: ": "Настройки перевода: ",
+		"translateBulk: Invalid or empty texts array": "translateBulk: неверный или пустой массив текстов",
+		Translated: "Переведено",
+		"Translating Pool ({done}/{total})": "Пул переводов ({done}/{total})",
+		"Translating... ({done}/{total})": "Перевод... ({done}/{total})",
+		Translation: "Перевод",
+		"Translation bank": "Банк переводов",
+		"Translation bank cleared": "Банк переводов очищен",
+		"Translation bank exported": "Банк переводов экспортирован",
+		"Translation Bank:": "Банк переводов:",
+		"Translation Bank: ": "Банк переводов: ",
+		"Translation Complete! Translated {count} unique strings.": "Перевод завершен! Переведены уникальные строки {count}.",
+		"Translation content": "Содержание перевода",
+		"Translation disabled": "Перевод отключен",
+		"Translation pass": "пропуск на перевод",
+		"Translation provider": "Поставщик переводов",
+		"Translation request failed:": "Запрос на перевод не выполнен:",
+		"Translation sections": "Разделы перевода",
+		"Translation setup": "Настройка перевода",
+		"Translations apply to menus, dialogue and battles automatically after a run.": "Переводы применяются к меню, диалогам и боям автоматически после забега.",
+		"transparent visibility": "прозрачная видимость",
+		Treasure: "Сокровище",
+		Troop: "Отряд",
+		"Troop #": "Отряд №",
+		"Troop event": "Войсковое событие",
+		"Troop finder": "Поиск отрядов",
+		"Troop members": "Члены отряда",
+		"Troop sections": "Разделы войск",
+		Troops: "Отряды",
+		"Troops & Reinforcements": "Войска и подкрепления",
+		"Troops.json": "Войска.json",
+		"Try another name, map or tag.": "Попробуйте другое имя, карту или тег.",
+		Turkish: "турецкий",
+		"Turn ": "Поворот ",
+		"Turn (first / interval)": "Поворот (первый/интервальный)",
+		"Turn Off": "Выключить",
+		"Turn off all filtered switches": "Отключить все отфильтрованные переключатели",
+		"Turn off all filtered switches?": "Отключить все фильтруемые переключатели?",
+		"Turn On": "Включить",
+		"Turn on all filtered switches": "Включить все отфильтрованные переключатели",
+		"Turn on all filtered switches?": "Включить все фильтруемые переключатели?",
+		"Turn on translation to choose a provider and start.": "Включите перевод, чтобы выбрать провайдера и начать.",
+		Type: "Тип",
+		"Type ": "Тип ",
+		"Type {type} / Element {element}": "Тип {type} / Элемент {element}",
+		Ukrainian: "Украинский",
+		"Unapplied changes": "Неприменённые изменения",
+		Unavailable: "Недоступно",
+		"Unavailable in this game": "Недоступно в этой игре",
+		Uncommon: "Необычный",
+		Unknown: "Неизвестно",
+		"Unknown #": "Неизвестный #",
+		"Unknown #{id}": "Неизвестно #{id}",
+		"Unknown audio channel": "Неизвестный аудиоканал",
+		"Unknown chance": "Неизвестный шанс",
+		"Unknown Map": "Неизвестная карта",
+		"Unknown Scene": "Неизвестная сцена",
+		"Unknown screen effect": "Неизвестный экранный эффект",
+		"Unlisted game settings are left unchanged.": "Неуказанные настройки игры остаются без изменений.",
+		"Unlock value": "Разблокировать значение",
+		Unnamed: "Безымянный",
+		"Unsafe dependency cache directory": "Каталог небезопасного кэша зависимостей",
+		"Unsafe dependency cache directory: ": "Каталог небезопасного кэша зависимостей: ",
+		"Unsafe dependency cache file": "Небезопасный файл кэша зависимостей",
+		"Unsafe edit key": "Небезопасная клавиша редактирования",
+		"Unsupported appearance preference": "Неподдерживаемые настройки внешнего вида",
+		"Unsupported database kind.": "Неподдерживаемый тип базы данных.",
+		"Unsupported field: ": "Неподдерживаемое поле: ",
+		"Unsupported profile section: ": "Неподдерживаемый раздел профиля: ",
+		"Unsupported settings profile version": "Неподдерживаемая версия профиля настроек",
+		"Unsupported shortcut": "Неподдерживаемый ярлык",
+		"Untitled Game": "Безымянная игра",
+		"Untrusted dependency redirect": "Перенаправление ненадежных зависимостей",
+		Up: "Вверх",
+		"Upper left": "Вверху слева",
+		Urdu: "Урду",
+		"URL pattern": "Шаблон URL",
+		Use: "Использование",
+		"Use a boolean value": "Используйте логическое значение",
+		"Use a finite primitive variable value": "Используйте конечное значение примитивной переменной",
+		"Use a non-negative number": "Используйте неотрицательное число",
+		"Used for selection, focus rings and primary actions.": "Используется для выбора, колец фокусировки и основных действий.",
+		User: "Пользователь",
+		"User-Agent": "Пользовательский агент",
+		Utilities: "Утилиты",
+		Utils: "Утилиты",
+		Value: "Значение",
+		"Value (rates: 1 = 100%)": "Значение (ставки: 1 = 100%)",
+		"Value / ratio (1 = 100%)": "Значение/коэффициент (1 = 100%)",
+		"Value Filter": "Фильтр значений",
+		"Value must be a number": "Значение должно быть числом",
+		"Variable {id}": "Переменная {id}",
+		Variables: "Переменные",
+		"Variables unavailable": "Переменные недоступны",
+		Variance: "Дисперсия",
+		"Variance ": "Дисперсия ",
+		"Variance (%)": "Дисперсия (%)",
+		"Variance {variance}%": "Отклонение {variance}%",
+		"Version:": "Версия:",
+		"Version: ": "Версия: ",
+		Victory: "Победа",
+		Vietnamese: "вьетнамский",
+		"View Mode:": "Режим просмотра:",
+		"View Mode: ": "Режим просмотра: ",
+		Vitals: "Жизненно важные органы",
+		"Vitals & progression": "Жизненно важные показатели и прогресс",
+		Volume: "Объем",
+		Wait: "Подожди",
+		"Wait for the map transfer or scene change to finish.": "Дождитесь завершения передачи карты или смены сцены.",
+		"Wait until the battle or event has finished.": "Подождите, пока битва или событие не завершится.",
+		"Waiting for a game session": "Ожидание игровой сессии",
+		"walk run speed": "скорость ходьбы, бега",
+		"walk walls collision": "Столкновение стен ходьбы",
+		Watch: "Наблюдение",
+		"Watch list": "Список просмотра",
+		"Watch List": "Список просмотра",
+		WatcherOverlay: "НаблюдательОверлей",
+		Weapon: "Оружие",
+		"Weapon type": "Тип оружия",
+		"Weapon Type": "Тип оружия",
+		"Weapon type {id}": "Тип оружия {id}",
+		"Weapon types": "Типы оружия",
+		Weapons: "Оружие",
+		Weather: "Погода",
+		"What makes this event available?": "Что делает это событие доступным?",
+		"What to translate": "Что перевести",
+		"When [Choice]": "Когда [Выбор]",
+		"When Cancel": "Когда отменить",
+		"Width (px)": "Ширина (px)",
+		"will be removed from your list. Game data is not changed.": "будет удален из вашего списка. Данные игры не изменяются.",
+		Win: "Победа",
+		Window: "Окно",
+		"Window opacity": "Прозрачность окна",
+		"Window Opacity": "Непрозрачность окна",
+		"Window size, opacity and color theme": "Размер окна, непрозрачность и цветовая тема",
+		Window_Base: "Окно_База",
+		Window_BattleLog: "Window_BattleLog",
+		Window_ChoiceList: "Окно_ChoiceList",
+		Window_Message: "Окно_Сообщение",
+		Window_Options: "Окно_Параметры",
+		Window_ScrollText: "Окно_ScrollText",
+		"Working Directory:": "Рабочий каталог:",
+		"Working Directory: ": "Рабочий каталог: ",
+		World: "Мир",
+		"Writes OFF": "Записывает ВЫКЛ.",
+		"Writes ON": "Пишет ВКЛ.",
+		"www/cheat/": "www/чит/",
+		x: "x",
+		X: "X",
+		"X (px)": "Х (пикселей)",
+		Y: "Y",
+		"Y (px)": "Y (пикселей)",
+		Yes: "Да",
+		"Your custom server must be running before translation.": "Перед переводом ваш пользовательский сервер должен быть запущен.",
+		"Your places, one click away": "Ваши места в одном клике",
+		"Zero / Empty": "Ноль/Пусто",
+		Zoom: "Увеличить",
+		"Zoom in": "Увеличить масштаб",
+		"Zoom in (+)": "Увеличить (+)",
+		"Zoom in preview": "Увеличьте предварительный просмотр",
+		"Zoom out": "Уменьшить масштаб",
+		"Zoom out (-)": "Уменьшить масштаб (-)",
+		"Zoom out preview": "Уменьшить предварительный просмотр"
+	};
+})), Et, Dt = t((() => {
+	Et = {
+		" · command ": " · polecenie ",
+		" · Edited": " · Edytowane",
+		" · Edited in this save": " · Edytowane w tym zapisie",
+		" (game)": " (gra)",
+		" at Lv": " na Lw",
+		" battler": " wojownik",
+		" character sprite": " duch postaci",
+		" members that start hidden": " członkowie, którzy zaczynają się w ukryciu",
+		" records": " zapisy",
+		" sections": " sekcje",
+		", currently ": ", obecnie ",
+		", Y": ", Y",
+		"? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.": "? Wymuszona rekrutacja omija rozwój fabuły i nie narusza ograniczeń drużyny bojowej. Najpierw zapisz kopię zapasową.",
+		"? This may bypass story progression. It affects the game globally, not just this actor. Save a backup first.": "? Może to ominąć postęp historii. Ma to wpływ na grę globalnie, nie tylko na tego bohatera. Najpierw zapisz kopię zapasową.",
+		". Local nodes only list languages installed with LT_LOAD_ONLY.": ". Local nodes only list languages installed with LT_LOAD_ONLY.",
+		". Trading card.": ". Trading card.",
+		"· Change": "· Zmień",
+		"· Lv": "· Poz",
+		"· Map #": "· Mapa #",
+		"· Rating": "· Ocena",
+		"· switch review": "· Zmień przegląd",
+		"· Total EXP:": "· Całkowity EXP:",
+		"· X": "· X",
+		"· Y": "· Y",
+		"(CAUTION: Potential to give fatal errors to save data)": "(UWAGA: istnieje możliwość wystąpienia błędów krytycznych podczas zapisywania danych)",
+		"{count} days old": "{count} dni",
+		"{count} feature": "{count} funkcja",
+		"{count} features": "Funkcje: {count}",
+		"{count} match": "{count} dopasowanie",
+		"{count} matches": "Dopasowania: {count}",
+		"{name} #{id} (troop {troop})": "{name} #{id} (grupa wrogów {troop})",
+		"{name} #{id} (troop {troops})": "{name} #{id} (grupa wrogów {troops})",
+		"{provider} is reachable and ready to translate.": "{provider} jest osiągalny i gotowy do tłumaczenia.",
+		"A battle is already running.": "Walka już trwa.",
+		"A map event is running.": "Trwa wydarzenie na mapie.",
+		"A map transfer is in progress.": "Trwa przesyłanie mapy.",
+		"a member that starts hidden": "członek, który zaczyna się w ukryciu",
+		"A message is open.": "Wiadomość jest otwarta.",
+		Abort: "Przerwij",
+		"Abort Battle": "Przerwij walkę",
+		About: "O programie",
+		"About / Diagnostics": "O programie / Diagnostyka",
+		"Accelerate game speed": "Przyspiesz prędkość gry",
+		"Accelerate game speed while skipping message": "Przyspiesz prędkość gry, pomijając wiadomości",
+		Acceleration: "Przyspieszenie",
+		"Accent color": "Kolor akcentu",
+		"Accent colors": "Kolory akcentu",
+		"Accept-Encoding": "Akceptuj-kodowanie",
+		Accessories: "Akcesoria",
+		Accessory: "Akcesorium",
+		actions: "działania",
+		Actions: "Działania",
+		"Actions ·": "Działania ·",
+		"Actions & traits": "Akcje i cechy",
+		"Active effects ·": "Aktywne efekty ·",
+		"Active states ·": "Stany aktywne ·",
+		Actor: "Bohater",
+		"actor ": "bohater ",
+		"Actor ": "Bohater ",
+		"Actor #": "Bohater #",
+		"Actor artwork": "Grafika bohatera",
+		"Actor filter": "Filtr bohatera",
+		"Actor is missing": "Brakuje bohatera",
+		"Actor is unavailable": "Bohater niedostępny",
+		"Actor parameters": "Parametry bohatera",
+		"Actor roster": "Lista bohaterów",
+		"Actor sections": "Sekcje bohaterów",
+		"Actor skills": "Umiejętności bohaterów",
+		"Actor status effects": "Efekty statusu bohatera",
+		ActorCommand: "ActorCommand",
+		Actors: "Bohaterowie",
+		"Actors...": "Bohaterowie...",
+		Add: "Dodaj",
+		"Add Buff": "Dodaj wzmocnienie",
+		"Add Debuff": "Dodaj Debuff",
+		"Add party member": "Dodaj członka drużyny",
+		"Add selected enemy to roster": "Dodaj wybranego wroga do listy",
+		"Add Skill": "Dodaj umiejętność",
+		"Add Skill Type": "Dodaj typ umiejętności",
+		"Add state": "Dodaj stan",
+		"Add State": "Dodaj stan",
+		"Add switch to Watch": "Dodaj przełącznik do Watch",
+		"Add this enemy to the current battle?": "Dodać tego wroga do bieżącej walki?",
+		"Add to favorites": "Dodaj do ulubionych",
+		"Add to Party": "Dodaj do drużyny",
+		"Add variable to Watch": "Dodaj zmienną do Watch",
+		"Adjust this actor's values, including equipment and bonuses.": "Dostosuj wartości tego bohatera, w tym wyposażenie i bonusy.",
+		"Advanced: run game commands": "Zaawansowane: uruchamiaj polecenia gry",
+		"Affected by state": "Dotknięte przez państwo",
+		AGI: "AGI",
+		Agility: "Zwinność",
+		"AI model": "Model sztucznej inteligencji",
+		Albanian: "Albański",
+		AlertSnackbar: "AlertSnackbar",
+		All: "Wszystkie",
+		"All actors": "Wszyscy bohaterowie",
+		"All actors are already in the party": "Wszyscy bohaterowie są już w drużynie",
+		"All Allies": "Wszyscy sojusznicy",
+		"All Allies (alive or dead)": "Wszyscy sojusznicy (żywi lub martwi)",
+		"All Allies (Dead)": "Wszyscy sojusznicy (martwi)",
+		"All Allies or User": "Wszyscy sojusznicy lub użytkownicy",
+		"All Cached": "Wszystko w pamięci podręcznej",
+		"All Dead Allies": "Wszyscy martwi sojusznicy",
+		"All eight parameters are required": "Wymaganych jest wszystkie osiem parametrów",
+		"All Enemies": "Wszyscy wrogowie",
+		"All item types": "Wszystkie typy przedmiotów",
+		"All scenes": "Wszystkie sceny",
+		"All text already translated! Applying to game...": "Cały tekst już przetłumaczony! Zgłaszam się do gry...",
+		"All types": "Wszystkie typy",
+		"All Values": "Wszystkie wartości",
+		"alt a": "alt a",
+		"alt d": "alt d",
+		"alt m": "alt m",
+		"alt n": "alternatywny r",
+		"alt s": "alt s",
+		"alt w": "alt w",
+		"alt z": "alt z",
+		Always: "Zawsze",
+		"Always Dash": "Zawsze Dash",
+		Amber: "Bursztyn",
+		"Ambient (BGS)": "Otoczenie (BGS)",
+		Amount: "Ilość",
+		Analyze: "Analizuj",
+		Animation: "Animacja",
+		"API key": "Klucz API",
+		"API URL": "Adres URL interfejsu API",
+		AppData: "AppData",
+		Appearance: "Wygląd",
+		"Applied {applied} settings; skipped {skipped}; errors {errors}.": "Zastosowano ustawienia {applied}; pominięte {skipped}; błędy {errors}.",
+		"Applied. Save the game to keep these changes.": "Stosowany. Zapisz grę, aby zachować te zmiany.",
+		Apply: "Zastosuj",
+		"Apply changes, then save the game. Original game files are never changed.": "Zastosuj zmiany, a następnie zapisz grę. Oryginalne pliki gry nigdy nie są zmieniane.",
+		Arabic: "Arabski",
+		Arcane: "Tajemne",
+		Armor: "Zbroja",
+		"Armor type": "Typ zbroi",
+		"Armor Type": "Typ zbroi",
+		"Armor type {id}": "Typ pancerza {id}",
+		"Armor types": "Rodzaje zbroi",
+		Armors: "Zbroje",
+		ArrowLeft: "ArrowLeft",
+		ArrowRight: "ArrowRight",
+		"At the end of a turn": "Na koniec tury",
+		ATK: "ATK",
+		Attack: "Atak",
+		"Attack Element": "Żywioł ataku",
+		"Attack elements": "Elementy ataku",
+		"Attack skills": "Umiejętności ataku",
+		"Attack speed": "Szybkość ataku",
+		"Attack Speed": "Szybkość ataku",
+		"Attack State": "Stan przy ataku",
+		"Attack states": "Stany ataku",
+		"Attack Times": "Liczba ataków",
+		Attributes: "Atrybuty",
+		Audio: "Dźwięk",
+		"Audio controls are unavailable": "Sterowanie dźwiękiem jest niedostępne",
+		"Audio is unavailable": "Dźwięk jest niedostępny",
+		AudioManager: "AudioManager",
+		"Authored positions, hidden members and battle event pages are preserved. Normal rewards and defeat apply. Save first.": "Autorskie pozycje, ukryci członkowie i strony wydarzeń bitewnych zostają zachowane. Obowiązują normalne nagrody i porażki. Najpierw zapisz.",
+		Authorization: "Autoryzacja",
+		"Auto Battle": "Automatyczna walka",
+		"Automatic trigger ON (not required by explicit calls)": "Automatyczne wyzwalanie WŁ. (nie wymagane w przypadku połączeń jawnych)",
+		Autorun: "Autorun",
+		Available: "Dostępne",
+		Azerbaijani: "Azerbejdżan",
+		Back: "Wstecz",
+		Base: "Baza",
+		"Base ": "Baza ",
+		"Base {base}, Extra {extra}, Acceleration {a}/{b}": "Podstawowy {base}, Dodatkowy {extra}, Przyspieszenie {a}/{b}",
+		"Base Drops": "Podstawowe łupy",
+		"Base parameters": "Parametry bazowe",
+		"Base Rewards": "Nagrody podstawowe",
+		Basque: "baskijski",
+		"Batch failed, splitting in half:": "Drużyna nie powiodła się, podział na pół:",
+		"Batch requests": "Żądania zbiorcze",
+		"Batch timeout: splitting in half": "Limit czasu drużyny: dzielenie na pół",
+		"Batch too large (431/414): splitting in half": "Drużyna za duża (431/414): podział na pół",
+		Battle: "Walka",
+		"battle encounter": "spotkanie bojowe",
+		"Battle event": "Wydarzenie bojowe",
+		"battle event pages": "strony wydarzeń bitewnych",
+		"Battle events": "Wydarzenia bitewne",
+		"Battle Only": "Tylko walka",
+		"battle options": "opcje walki",
+		"Battle page": "Strona walki",
+		"Battle Processing": "Przetwarzanie walki",
+		"Battle Processing (Random Encounter)": "Przetwarzanie walki (losowe spotkanie)",
+		"Battle scenes": "Sceny bitewne",
+		"Battle setup is not supported by this engine.": "Konfiguracja walki nie jest obsługiwana przez ten silnik.",
+		BattleManager: "BattleManager",
+		Battler: "Walczący",
+		Bengali: "Bengalski",
+		BGM: "BGM",
+		"bgm bgs me se music sound": "bgm bgs me se dźwięk muzyki",
+		BGS: "BGS",
+		Biography: "Biografia",
+		Blue: "Niebieski",
+		Body: "Ciało",
+		Boss: "Boss",
+		"Boss Area": "Strefa Szefa",
+		"Break Loop": "Przerwij pętlę",
+		"Browse nearby events": "Przeglądaj pobliskie wydarzenia",
+		Browser: "Przeglądarka",
+		"Browser localStorage": "Przeglądarka localStorage",
+		"Browser memory only": "Tylko pamięć przeglądarki",
+		Buff: "Wzmocnienie",
+		Bulgarian: "bułgarski",
+		"Cache Entries:": "Wpisy w pamięci podręcznej:",
+		"Cache Entries: ": "Wpisy w pamięci podręcznej: ",
+		cached: "buforowane",
+		"Cached strings load instantly and skip API calls.": "Ciągi z pamięci podręcznej ładują się natychmiast i pomijają wywołania API.",
+		Caches: "Skrytki",
+		"Call Common Event": "Zadzwoń do wspólnego wydarzenia",
+		"Can't initialize shortcut settings file. Use internal data instead.\\n(You can use cheat plugin anyway)": "Nie można zainicjować pliku ustawień skrótów. Zamiast tego użyj danych wewnętrznych.\\n(Mimo to możesz użyć wtyczka Cheat)",
+		"Can't parse shortcut settings. Cheat plugin will not work properly": "Nie można przeanalizować ustawień skrótów. Wtyczka Cheat nie będzie działać poprawnie",
+		"Can't parse shortcut settings. Use default settings instead.\\n(You can use cheat plugin anyway)": "Nie można przeanalizować ustawień skrótów. Zamiast tego użyj ustawień domyślnych.\\n(Mimo to możesz użyć wtyczka Cheat)",
+		Cancel: "Anuluj",
+		"Cancel Surprise": "Anuluj zaskoczenie",
+		"Cannot remove the last party member.": "Nie można usunąć ostatniego członka drużyny.",
+		"Canvas 2D unavailable": "Płótno 2D niedostępne",
+		"Card reference ·": "Odniesienie do karty ·",
+		Catalan: "kataloński",
+		Center: "Centrum",
+		Certain: "Pewne",
+		"Certain Hit": "Pełne trafienie",
+		"Certain HP": "Pełne HP",
+		"Certain MP": "Pełne MP",
+		"Change Actor Images": "Zmień obrazy bohaterów",
+		"Change Armors": "Zmień zbroję",
+		"Change Battle Back": "Zmień tło walki",
+		"Change Battle BGM": "Zmień podkład muzyczny walki",
+		"Change Class": "Zmień klasę",
+		"Change Defeat ME": "Zmień Pokonaj MNIE",
+		"Change Encounter": "Zmień spotkanie",
+		"Change Enemy HP": "Zmień HP wroga",
+		"Change Enemy MP": "Zmień MP wroga",
+		"Change Enemy State": "Zmień stan wroga",
+		"Change Enemy TP": "Zmień TP wroga",
+		"Change Equipment": "Zmień sprzęt",
+		"Change EXP": "Zmień EXP",
+		"Change Formation Access": "Zmień dostęp do formacji",
+		"Change Gold": "Zmień złoto",
+		"Change HP": "Zmień HP",
+		"Change Items": "Zmień elementy",
+		"Change Level": "Zmień poziom",
+		"Change Map Name Display": "Zmień wyświetlaną nazwę mapy",
+		"Change Menu Access": "Zmień dostęp do menu",
+		"Change MP": "Zmień MP",
+		"Change Name": "Zmień nazwę",
+		"Change Nickname": "Zmień pseudonim",
+		"Change Parallax": "Zmień paralaksę",
+		"Change Parameter": "Zmień parametr",
+		"Change Party Member": "Zmień członka drużyny",
+		"Change Player Followers": "Zmień obserwujących gracza",
+		"Change Profile": "Zmień profil",
+		"Change Save Access": "Zmień dostęp do zapisu",
+		"Change Skill": "Zmień umiejętność",
+		"Change switch": "Zmień przełącznik",
+		"Change switch ": "Zmień przełącznik ",
+		"Change Tileset": "Zmień zestaw płytek",
+		"Change TP": "Zmień TP",
+		"Change Transparency": "Zmień przejrzystość",
+		"Change Vehicle BGM": "Zmień podkład muzyczny pojazdu",
+		"Change Vehicle Image": "Zmień obraz pojazdu",
+		"Change Victory ME": "Zmień Zwycięstwo ME",
+		"Change Weapons": "Zmień broń",
+		"Change Window Color": "Zmień kolor okna",
+		"Changes apply immediately. Save the game to keep them.": "Zmiany obowiązują natychmiast. Zapisz grę, aby je zachować.",
+		"Changes apply to future level-ups, not skills already learned.": "Zmiany dotyczą przyszłych poziomów, a nie umiejętności już wyuczonych.",
+		"Changes apply to the running game immediately": "Zmiany obowiązują natychmiast w uruchomionej grze",
+		Character: "Charakter",
+		"Character Class": "Klasa postaci",
+		"Character sheet · Actor #": "Karta postaci · Bohater #",
+		Cheat: "Cheat",
+		"Cheat engine": "Cheat engine",
+		"Cheat Engine": "Cheat engine",
+		"Cheat panels": "Panele Cheat",
+		"Cheat temporary encounter": "Oszukaj tymczasowe spotkanie",
+		"Cheat Version File:": "Plik wersji oszustwa:",
+		"Cheat Version File: ": "Plik wersji oszustwa: ",
+		"Cheat Window Initialized & Linked to Game Context": "Okno cheatów zostało zainicjowane i powiązane z kontekstem gry",
+		"cheat/": "oszukiwać/",
+		CheatModal: "CheatModal",
+		"Checking provider": "Sprawdzanie dostawcy",
+		Checkpoint: "Punkt kontrolny",
+		"Checks OFF": "Zaznacza WYŁ",
+		"Checks ON": "Sprawdza WŁ",
+		"Chinese (Simplified)": "Chiński (uproszczony)",
+		"Chinese (Traditional)": "chiński (tradycyjny)",
+		"Choose a map": "Wybierz mapę",
+		"Choose a point": "Wybierz punkt",
+		"Choose a point inside the map.": "Wybierz punkt na mapie.",
+		"Choose an event to understand it": "Wybierz wydarzenie, aby je zrozumieć",
+		"Choose at least one content type in Content.": "Wybierz co najmniej jeden typ zawartości w sekcji Treść.",
+		"Choose between 1 and 32 enemies.": "Wybierz od 1 do 32 wrogów.",
+		"Choose the language used by the cheat UI. This does not change the game translation output.": "Wybierz język używany w interfejsie oszustwa. Nie zmienia to wyniku tłumaczenia gry.",
+		"Choose whole-number X/Y coordinates inside this map.": "Wybierz współrzędne X/Y w postaci liczb całkowitych na tej mapie.",
+		"Chosen response": "Wybrana odpowiedź",
+		"Chromium:": "Chrom:",
+		"Chromium: ": "Chrom: ",
+		"Chunk size": "Rozmiar fragmentu",
+		"Chunk size must be greater than 0": "Rozmiar fragmentu musi być większy niż 0",
+		"Chunk Size:": "Rozmiar fragmentu:",
+		"Chunk Size: ": "Rozmiar fragmentu: ",
+		Class: "Klasa",
+		"Class ": "Klasa ",
+		"Class Description": "Opis klasy",
+		Classes: "Klasy",
+		Clear: "Wyczyść",
+		"Clear ": "Wyczyść ",
+		"Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.": "Usuń efekty zanikania, tonu, błysku, drgań lub pogody, nie czekając na zakończenie wydarzenia.",
+		"Clear all": "Wyczyść wszystko",
+		"Clear All": "Wyczyść wszystko",
+		"Clear all cached translations? This cannot be undone.": "Wyczyścić wszystkie tłumaczenia w pamięci podręcznej? Tego nie można cofnąć.",
+		"Clear Buff": "Wyczyść wzmocnienie",
+		"Clear captured dialogue? The game's message is not affected.": "Wyczyścić przechwycony dialog? Nie ma to wpływu na przesłanie gry.",
+		"Clear Debuff": "Wyczyść Debuff",
+		"Clear effects": "Wyczyść efekty",
+		"Clear every screen effect": "Usuń każdy efekt ekranowy",
+		"Clear fade": "Wyraźne zanikanie",
+		"Clear flash": "Wyczyść błysk",
+		"Clear log": "Wyczyść dziennik",
+		"Clear map selection": "Wyczyść wybór mapy",
+		"Clear Screen Effects": "Wyczyść efekty ekranowe",
+		"Clear shake": "Wyraźny wstrząs",
+		"Clear States": "Wyczyść stany",
+		"Clear states all enemies": "Wyczyść stany wszystkich wrogów",
+		"Clear states all party members": "Wyczyść stany wszystkich członków drużyny",
+		"Clear tone": "Czysty ton",
+		"Clear weather": "Bezchmurna pogoda",
+		"Click another tile to create a new point. Your saved place stays unchanged.": "Kliknij inny kafelek, aby utworzyć nowy punkt. Twoje zapisane miejsce pozostaje niezmienione.",
+		"click movement": "ruch kliknięcia",
+		"Click to choose · Drag to pan · Scroll to zoom": "Kliknij, aby wybrać · Przeciągnij, aby przesunąć · Przewiń, aby powiększyć",
+		"Click to teleport": "Kliknij, aby się teleportować",
+		Close: "Zamknij",
+		"Close character sheet": "Zamknij kartę postaci",
+		"Close enemy profile": "Zamknij profil wroga",
+		"Close feature finder": "Zamknij wyszukiwarkę funkcji",
+		"Close map settings": "Zamknij ustawienia mapy",
+		"Close switch review": "Zamknij przegląd przełącznika",
+		"Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.": "Zamknij nakładkę z kodami, przesuń minimapę, a następnie naciśnij Escape na jej uchwycie, aby zakończyć. Tryb normalny to kliknięcie.",
+		"Closest first · Select to inspect": "Najpierw najbliżej · Wybierz, aby sprawdzić",
+		Collapse: "Zwiń",
+		"Collapse Type": "Typ upadku",
+		"Collapse type {id}": "Zwiń typ {id}",
+		"Color theme": "Motyw kolorystyczny",
+		"Combines several strings per request, so large databases need far fewer calls.": "Łączy kilka ciągów na żądanie, więc duże bazy danych wymagają znacznie mniej wywołań.",
+		Commands: "Polecenia",
+		"commands and branches": "polecenia i gałęzie",
+		Comment: "Komentarz",
+		"Comment (cont.)": "Komentarz (cd.)",
+		Common: "Powszechne",
+		"Common event": "Wspólne wydarzenie",
+		"Common Event": "Wspólne wydarzenie",
+		"Common event #": "Wspólne wydarzenie #",
+		"Common events": "Wspólne wydarzenia",
+		"Common Events": "Wspólne wydarzenia",
+		"Complete - Applying to game...": "Ukończono — składanie wniosku do gry...",
+		"Complete encounters, not detached parts.": "Kompletne spotkania, a nie oddzielne części.",
+		"Composite face exceeds preview size limit.": "Powierzchnia złożona przekracza limit rozmiaru podglądu.",
+		"composite:": "kompozyt:",
+		Condition: "Stan",
+		"Conditional Branch": "Gałąź warunkowa",
+		ConfigManager: "ConfigManager",
+		Confirm: "Potwierdź",
+		"Confirm global switch change": "Potwierdź globalną zmianę przełącznika",
+		"Confirm recruitment": "Potwierdź rekrutację",
+		Connection: "Połączenie",
+		"Connection error: {message}": "Błąd połączenia: {message}",
+		Consumable: "Materiały eksploatacyjne",
+		"content types selected. Cached strings are reused automatically.": "wybrane typy treści. Ciągi zapisane w pamięci podręcznej są automatycznie ponownie wykorzystywane.",
+		"Content-Type": "Typ zawartości",
+		Continue: "Kontynuuj",
+		"Control Self Switch": "Sterowanie samodzielnym przełącznikiem",
+		"Control Switches": "Steruj przełącznikami",
+		"Control Timer": "Zegar sterujący",
+		"Control Variables": "Zmienne kontrolne",
+		Controlled: "Kontrolowane",
+		Copy: "Kopiuj",
+		"Copy Diagnostics": "Kopiuj diagnostykę",
+		"Copy Summary": "Kopiuj podsumowanie",
+		"Costs & performance": "Koszty i wydajność",
+		"Costs & targeting": "Koszty i celowanie",
+		"Could not load local AlertHelper, trying to use opener's": "Nie można załadować lokalnego AlertHelpera, próbuję użyć otwieracza",
+		"Could not read map preview.": "Nie można odczytać podglądu mapy.",
+		"Could not read settings profile": "Nie można odczytać profilu ustawień",
+		Counter: "Licznik",
+		"Counter Attack": "Kontratak",
+		Critical: "Krytyczny",
+		"Critical Evasion": "Unik krytyczny",
+		"Critical Hits": "Trafienia krytyczne",
+		"ctrl [": "Ctrl [",
+		"ctrl ]": "Ctrl]",
+		"ctrl c": "Ctrl C",
+		"ctrl d": "Ctrl D",
+		"ctrl e": "Ctrl E",
+		"ctrl h": "Ctrl H",
+		"ctrl m": "kontroluj m",
+		"ctrl p": "ctrl s",
+		"ctrl q": "ctrl q",
+		"ctrl s": "Ctrl S",
+		"ctrl t": "Ctrl T",
+		"ctrl v": "Ctrl w",
+		"Cure ": "Wyleczyć ",
+		"Curr Hp": "Curr KM",
+		"Curr Mp": "Curr MP",
+		Current: "Bieżące",
+		"Current map and common events scanned. Other maps have not been scanned.": "Zeskanowano aktualną mapę i typowe zdarzenia. Pozostałe mapy nie zostały zeskanowane.",
+		"Current:": "Aktualne:",
+		Custom: "Niestandardowe",
+		"Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.": "Niestandardowe wtyczki bojowe mogą ograniczać te działania. Istniejące definicje wrogów wykorzystują wprowadzone przez Ciebie zmiany.",
+		"Custom endpoint": "Niestandardowy punkt końcowy",
+		"Custom option has no safe setter": "Opcja niestandardowa nie ma bezpiecznego ustawiacza",
+		"Custom server": "Serwer niestandardowy",
+		Czech: "czeski",
+		Damage: "Obrażenia",
+		"Damage ": "Obrażenia ",
+		"damage element": "element uszkadzający",
+		"Damage Formula (RPG Maker JavaScript)": "Formuła obrażeń (JavaScript RPG Maker)",
+		"damage formula must be text and critical must be boolean.": "formuła na obrażenia musi być tekstowa, a krytyczna musi być wartością logiczną.",
+		"damage type": "rodzaj obrażenia",
+		"Damage Type": "Typ obrażenia",
+		"damage variance": "zmienność obrażeń",
+		"Danger Zone": "Strefa zagrożenia",
+		Danish: "duński",
+		"Data tools": "Narzędzia danych",
+		"Database entry not available": "Wpis do bazy danych jest niedostępny",
+		"Database is unavailable": "Baza danych jest niedostępna",
+		"Database only": "Tylko baza danych",
+		"Database record is no longer available.": "Rekord bazy danych nie jest już dostępny.",
+		"Database records and full game text are translated in the same pass. Everything is selected by default.": "Zapisy bazy danych i pełny tekst gry są tłumaczone w tym samym przebiegu. Domyślnie wszystko jest zaznaczone.",
+		"dataId (": "identyfikator danych (",
+		DataManager: "DataManager",
+		Debuff: "Debuff",
+		"Debuff Rate": "Wskaźnik osłabienia",
+		"Debuff rates": "Stawki debugowania",
+		"Debug Menu": "Menu debugowania",
+		"Debug Menu not available in this game": "Menu debugowania nie jest dostępne w tej grze",
+		"Decrease game speed": "Zmniejsz prędkość gry",
+		"Decrease move speed": "Zmniejsz prędkość poruszania się",
+		DEF: "DEF",
+		Default: "Domyślne",
+		"Default (16 px)": "Domyślny (16 pikseli)",
+		Defeat: "Porażka",
+		Defense: "Obrona",
+		"deg)": "stopnie)",
+		Delete: "Usuń",
+		"Delete saved place": "Usuń zapisane miejsce",
+		"Delete saved place?": "Usunąć zapisane miejsce?",
+		"Dependency CSS cannot import external files": "Zależność CSS nie może importować plików zewnętrznych",
+		"Dependency download failed: HTTP ": "Pobieranie zależności nie powiodło się: HTTP ",
+		"Dependency download interrupted": "Pobieranie zależności zostało przerwane",
+		"Dependency download timed out": "Upłynął limit czasu pobierania zależności",
+		"Dependency exceeds declared size": "Zależność przekracza zadeklarowany rozmiar",
+		"Dependency integrity check failed: ": "Sprawdzanie integralności zależności nie powiodło się: ",
+		"Dependency manifest identity mismatch": "Niedopasowanie tożsamości manifestu zależności",
+		"Dependency preparation timed out": "Upłynął limit czasu przygotowania zależności",
+		Desc: "Opis",
+		Description: "Opis",
+		"Destination · Map #": "Miejsce docelowe · Mapa #",
+		"Destination map preview": "Podgląd mapy celów",
+		"Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.": "Mapa docelowa. Kliknij kafelek, aby go wybrać. Przeciągnij, aby przesunąć, przewiń, aby powiększyć; strzałki dostosowują miejsce docelowe.",
+		"Destination preview": "Podgląd celu",
+		"Destination preview.": "Podgląd celu.",
+		Details: "Szczegóły",
+		Deutsch: "Deutsch",
+		Developer: "Deweloper",
+		Diagnostics: "Diagnostyka",
+		"Diagnostics already initialized": "Diagnostyka została już zainicjowana",
+		"Diagnostics initialized (": "Zainicjowano diagnostykę (",
+		"Dialogue portrait": "Portret dialogowy",
+		Dialogues: "Dialogi",
+		"Disable Random Encounter": "Wyłącz losowe spotkanie",
+		"Disable Random Encounter: Disabled": "Wyłącz losowe spotkanie: wyłączone",
+		"Disable Random Encounter: Enabled": "Wyłącz losowe spotkanie: Włączone",
+		"Disable Random Encounters": "Wyłącz losowe spotkania",
+		Disabled: "Wyłączone",
+		"Disabled by the game": "Wyłączone przez grę",
+		"Discard Draft": "Odrzuć szkic",
+		"Discard the current draft and reload?": "Odrzucić bieżącą wersję roboczą i załadować ją ponownie?",
+		"Discard the current draft and select another record?": "Odrzucić bieżącą wersję roboczą i wybrać inny rekord?",
+		"Dist.": "Odległ.",
+		"Does not count. ": "Nie liczy się. ",
+		Done: "Gotowe",
+		"Double Attack": "Podwójny atak",
+		Down: "W dół",
+		"Downloading dependency: ": "Pobieranie zależności: ",
+		"Drag to move. Arrow keys move, Escape finishes.": "Przeciągnij, aby przesunąć. Klawisze strzałek przesuwają, Esc kończy.",
+		"Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.": "Przeciągnij, aby przesunąć · Przewiń, aby powiększyć · F, aby śledzić · 0, aby zmieścić. Kliknij, aby sprawdzić; użyj Teleportacji, aby się poruszać.",
+		"Drag to resize; use arrow keys for small adjustments": "Przeciągnij, aby zmienić rozmiar; użyj klawiszy strzałek, aby dokonać drobnych korekt",
+		"Drop Item Double": "Podwójny łup przedmiotu",
+		drops: "krople",
+		"Drops ·": "Krople ·",
+		"Dual Wield": "Walka dwiema broniami",
+		"Duration ": "Czas trwania ",
+		"Duration {min}..{max} turns": "Czas trwania {min}..{max} obrotów",
+		Dutch: "holenderski",
+		EACCES: "EACCES",
+		"Each authored troop is listed once. Its artwork combines all members at their battle positions, including separate torso, head and limb records.": "Każda autorska grupa wrogów jest wymieniona raz. Jej grafika łączy wszystkich członków na ich pozycjach bojowych, w tym oddzielne rekordy tułowia, głowy i kończyn.",
+		ECONNABORTED: "ECONNABORTED",
+		Edit: "Edytuj",
+		"Edit data is too deeply nested": "Edytowane dane są zbyt głęboko zagnieżdżone",
+		"Edit enemy": "Edytuj wroga",
+		"Edit first enemy": "Edytuj pierwszego wroga",
+		"Edit is too large": "Edycja jest za duża",
+		"Edit name": "Edytuj nazwę",
+		"Edit values at level": "Edytuj wartości na poziomie",
+		"Edits change the live game values.": "Edycje zmieniają wartości gry na żywo.",
+		"Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin": "Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin",
+		EEXIST: "EEXIST",
+		Effect: "Efekt",
+		"Effect {code}": "Efekt {code}",
+		Effects: "Efekty",
+		Element: "Żywioł",
+		"Element ": "Żywioł ",
+		"Element {id}": "Żywioł {id}",
+		"Element not found": "Nie znaleziono żywiołu",
+		"Element Rate": "Wskaźnik żywiołu",
+		"Element rates": "Stawki elementów",
+		Else: "Inaczej",
+		Empty: "Pusty",
+		"Empty image.": "Pusty obraz.",
+		"Enable Mouse Controls": "Włącz sterowanie myszą",
+		"Enable pan and selection; off lets clicks reach the game": "Włącz przesuwanie i zaznaczanie; wyłączone pozwala kliknięciom dotrzeć do gry",
+		Enabled: "Włączone",
+		"Enabled:": "Włączone:",
+		"Enabled: ": "Włączone: ",
+		Encounter: "Spotkanie",
+		"Encounter Half": "Połowa spotkań",
+		"Encounter None": "Brak spotkań",
+		"Encrypted image unavailable.": "Zaszyfrowany obraz jest niedostępny.",
+		End: "Koniec",
+		"End Branch": "Koniec gałęzi",
+		"End Choices": "Koniec z wyborami",
+		"End Loop": "Koniec pętli",
+		"Endpoint:": "Punkt końcowy:",
+		"Endpoint: ": "Punkt końcowy: ",
+		Enemies: "Wrogowie",
+		"Enemies in this troop": "Wrogowie w tej grupie",
+		Enemy: "Wróg",
+		"Enemy #": "Wróg #",
+		"Enemy Appear": "Pojawienie się wroga",
+		"Enemy artwork": "Grafika wroga",
+		"enemy damage kill": "obrażenia wroga zabij",
+		"Enemy Details": "Szczegóły wroga",
+		"Enemy profile · Enemy #": "Profil wroga · Wróg #",
+		"Enemy records": "Rekordy wrogów",
+		"Enemy Recover All": "Ulecz wszystkich wrogów",
+		"Enemy slot ": "Gniazdo wroga ",
+		"Enemy Transform": "Transformacja wroga",
+		"Enemy view": "Podgląd wroga",
+		"Engine availability check failed: ": "Sprawdzanie dostępności silnika nie powiodło się: ",
+		"Engine:": "Silnik:",
+		"Engine: ": "Silnik: ",
+		English: "Angielski",
+		ENOENT: "ENOENT",
+		Enter: "Enter",
+		"Enter a finite number": "Wprowadź skończoną liczbę",
+		"Enter flips · Esc closes": "Enter odwraca · Esc zamyka",
+		"Entry Count:": "Liczba wejść:",
+		"Entry Count: ": "Liczba wejść: ",
+		EPERM: "EPERM",
+		Epic: "Epicki",
+		Equip: "Wyposaż",
+		"Equip ": "Wyposaż ",
+		"Equip Armor Type": "Wyposaż typ zbroi",
+		"Equip Slot": "Slot wyposażenia",
+		"Equip Weapon Type": "Wyposaż rodzaj broni",
+		EquipCommand: "EquipCommand",
+		Equipment: "Wyposażenie",
+		"Erase ": "Wymaż ",
+		"Erase all pictures": "Usuń wszystkie obrazy",
+		"Erase Event": "Usuń wydarzenie",
+		"Erase Picture": "Usuń obraz",
+		"Erase Pictures": "Usuń obrazy",
+		"Erase this picture": "Usuń ten obraz",
+		"Error: Game window not found. Please open the cheat from within the game.": "Błąd: Nie znaleziono okna gry. Otwórz Cheat UI z poziomu gry.",
+		Esc: "Esc",
+		Escape: "Ucieczka",
+		Español: "hiszpański",
+		Esperanto: "Esperanto",
+		Estonian: "estoński",
+		Evasion: "Unik",
+		Event: "Wydarzenie",
+		"Event ": "Wydarzenie ",
+		"Event #": "Wydarzenie nr",
+		"Event Analyzer": "Analizator wydarzeń",
+		"Event detail view": "Widok szczegółów wydarzenia",
+		"Event explorer": "Eksplorator wydarzeń",
+		"Event names / IDs": "Nazwy/identyfikatory zdarzeń",
+		"Event page": "Strona wydarzenia",
+		"Event source": "Źródło zdarzenia",
+		"Event starting is unavailable.": "Rozpoczęcie wydarzenia jest niedostępne.",
+		"Event type": "Typ zdarzenia",
+		"Event: ": "Wydarzenie: ",
+		EventContext: "EventContext",
+		Everyone: "Wszyscy",
+		"Evidence ·": "Dowód ·",
+		"Ex-param {id}": "Ex-parametr {id}",
+		"Ex-parameters": "Ex-parametry",
+		"Exclude from Backup": "Wyklucz z kopii zapasowej",
+		"Executable:": "Plik wykonywalny:",
+		"Executable: ": "Plik wykonywalny: ",
+		"Existing Troop": "Istniejąca grupa wrogów",
+		"Exit Event Processing": "Zakończ przetwarzanie zdarzeń",
+		EXP: "EXP",
+		"EXP ": "EXP ",
+		"EXP Base": "Baza EXP",
+		"EXP curve": "Krzywa EXP",
+		"EXP Curve": "Krzywa EXP",
+		"EXP Extra": "Ekstra EXP",
+		"EXP Rate": "Kurs EXP",
+		"EXP Reward": "Nagroda EXP",
+		Expand: "Rozwiń",
+		"Expected a boolean option": "Oczekiwano opcji logicznej",
+		"Expected a finite numeric option": "Oczekiwano skończonej opcji numerycznej",
+		"Experience Rate": "Mnożnik doświadczenia",
+		"Experience to next level": "Doświadczenie na wyższy poziom",
+		"Explore nearby events": "Przeglądaj pobliskie wydarzenia",
+		Export: "Eksportuj",
+		"Export as text": "Eksportuj jako tekst",
+		"Export File": "Eksportuj plik",
+		"Export log": "Eksportuj dziennik",
+		Extra: "Ekstra",
+		"Extra action ": "Ekstra akcja ",
+		"Extra Action Chance": "Dodatkowa szansa na akcję",
+		"Extra actions": "Dodatkowe akcje",
+		"Extra attacks": "Dodatkowe ataki",
+		"Extra Parameter": "Dodatkowy parametr",
+		"eztrans-server (JP → KR)": "serwer eztrans (JP → KR)",
+		"ezTransWeb (JP → KR)": "ezTransWeb (JP → KR)",
+		"Face a character or object in the game, or look through nearby events.": "Zmierz się z postacią lub obiektem w grze lub przejrzyj pobliskie wydarzenia.",
+		"Face an object in the game, choose a nearby event, or browse another map.": "Zmierz się z obiektem w grze, wybierz pobliskie wydarzenie lub przeglądaj inną mapę.",
+		Facing: "W obliczu",
+		"Facing Event": "W obliczu wydarzenia",
+		Fade: "Zniknąć",
+		"fade tone flash shake weather": "zanikanie tonu błysk wstrząsanie pogoda",
+		"Faded artwork marks": "Wyblakłe ślady grafiki",
+		"Fadein Screen": "Zanikający ekran",
+		"Fadeout BGM": "Wyciszenie podkładu muzycznego",
+		"Fadeout BGS": "Zanik BGS",
+		"Fadeout Screen": "Zanikający ekran",
+		"Failed to export translation bank": "Nie udało się wyeksportować banku tłumaczeń",
+		"Failed to import translation data:": "Nie udało się zaimportować danych tłumaczeń:",
+		"Failed to load translation cache:": "Nie udało się załadować pamięci podręcznej tłumaczeń:",
+		"Failed to load Vue components": "Nie udało się załadować komponentów Vue",
+		"Failed to open console:": "Nie udało się otworzyć konsoli:",
+		"Failed to open console. Note: This only works in NW.js (PC vers).": "Nie udało się otworzyć konsoli. Uwaga: działa to tylko w NW.js (wersja na PC).",
+		"Failed to open Debug Menu:": "Nie udało się otworzyć menu debugowania:",
+		"Failed to save translation cache:": "Nie udało się zapisać pamięci podręcznej tłumaczeń:",
+		"Failed: End point returned original text or empty. Check F8 console.": "Nie powiodło się: punkt końcowy zwrócił oryginalny tekst lub był pusty. Sprawdź konsolę F8.",
+		"Fanfares (ME)": "Fanfary (JA)",
+		"Farm Spot": "Miejsce na farmie",
+		"fast forward ctrl hold x2": "przewijanie do przodu, Ctrl i przytrzymaj x2",
+		"fast forward slow": "szybko do przodu, powoli",
+		"Favorite (keep at top)": "Ulubione (trzymaj na górze)",
+		FeatureFinder: "FeatureFinder",
+		"Field cannot be edited: ": "Pole nie może być edytowane: ",
+		"Fight Roster": "Lista walk",
+		"Fight Troop": "Walcz z grupą wrogów",
+		"Fill HP/MP to max": "Napełnij HP/MP do max",
+		"Fill TP": "Wypełnij TP",
+		"Fill TP all enemies": "Uzupełnij TP wszystkich wrogów",
+		"Fill TP all party members": "Wypełnij TP wszystkich członków drużyny",
+		Find: "Znajdź",
+		"Find a feature": "Znajdź funkcję",
+		"Find a map": "Znajdź mapę",
+		"Find a saved place": "Znajdź zapisane miejsce",
+		"Find an event": "Znajdź wydarzenie",
+		"Find map event": "Znajdź wydarzenie na mapie",
+		"Find NPC, enemy, item or event": "Znajdź NPC, wroga, przedmiot lub wydarzenie",
+		"Find on map": "Znajdź na mapie",
+		Finnish: "fiński",
+		"First / minimum": "Pierwszy / minimalny",
+		"First member. ": "Pierwszy członek. ",
+		"Fit preview map": "Dopasuj mapę podglądu",
+		"Fit whole map": "Dopasuj całą mapę",
+		"Fit whole map (0)": "Dopasuj całą mapę (0)",
+		Flash: "Błysk",
+		"Flash Screen": "Ekran Flash",
+		"Flat amount / second value": "Ilość ryczałtowa / druga wartość",
+		"Floating Minimap": "Pływająca minimapa",
+		"Floating minimap settings": "Pływające ustawienia minimapy",
+		"Floor Damage": "Obrażenia podłogi",
+		"Floor Damage Rate": "Obrażenia od podłogi",
+		"Focus destination": "Miejsce docelowe ostrości",
+		"Focus selected point": "Ustaw ostrość na wybrany punkt",
+		"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.": "Podążaj za środkami na strzałce kierunkowej odtwarzacza. W pełni pasuje do mapy. Użyj przycisku kursora na minimapie, aby przesuwać i sprawdzać; tryb normalny umożliwia kliknięciem dotarcie do gry. Przełącz w dowolnym momencie za pomocą Alt+N.",
+		"Follow player": "Podążaj za graczem",
+		"Follow player (F)": "Podążaj za graczem (F)",
+		"For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Na przykład qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash lub deepseek-chat.",
+		"Force Action": "Akcja siłowa",
+		"Force defeat from battle": "Wymuś porażkę w walce",
+		"Force escape from battle": "Wymuś ucieczkę z walki",
+		"Force save": "Wymuś zapisanie",
+		"Force Save: Disabled": "Wymuś zapisanie: wyłączone",
+		"Force Save: Enabled": "Wymuś zapisanie: włączone",
+		"Force victory from battle": "Wymuś zwycięstwo w walce",
+		"Forced abort battle": "Wymuszone przerwanie walki",
+		"Forced defeat from battle...": "Wymuszona porażka w walce...",
+		"Forced escape from battle": "Wymuszona ucieczka z walki",
+		"Forced victory from battle!": "Wymuszone zwycięstwo w walce!",
+		Forget: "Zapomnij",
+		"Forget ": "Zapomnij ",
+		Formula: "Formuła",
+		"Formula: ": "Formuła: ",
+		"Formula: {formula}": "Wzór: {formula}",
+		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Formuły to kod. Nie są one wykonywane jako podgląd; nieprawidłowy kod może zawieść podczas walki.",
+		"Four EXP parameters are required": "Wymagane są cztery parametry EXP",
+		Français: "Français",
+		French: "Francuski",
+		"Full game text scans every map and common event. The first run can take longer.": "Pełny tekst gry skanuje każdą mapę i typowe wydarzenie. Pierwszy bieg może potrwać dłużej.",
+		"Gain TP": "Zdobądź TP",
+		Galician: "galicyjski",
+		Game: "Gra",
+		"Game artwork": "Grafika gry",
+		"Game data:": "Dane gry:",
+		"Game feature runtime is not ready. Reload this panel after the game starts.": "Środowisko wykonawcze funkcji gry nie jest gotowe. Załaduj ten panel ponownie po rozpoczęciu gry.",
+		"Game font": "Czcionka gry",
+		"Game font (default)": "Czcionka gry (domyślna)",
+		"Game Options": "Opcje gry",
+		"Game Over": "Koniec gry",
+		"Game scripts did not finish loading": "Skrypty gry nie zostały dokończone",
+		"Game speed": "Szybkość gry",
+		"Game Speed": "Szybkość gry",
+		"Game text reverted to original!": "Tekst gry przywrócony do oryginału!",
+		"Game Tilemap drawing methods unavailable": "Metody rysowania mapy kafelków gry są niedostępne",
+		"Game Timer": "Zegar gry",
+		"Game timer is unavailable": "Licznik czasu gry jest niedostępny",
+		"Game unavailable": "Gra niedostępna",
+		Game_Actor: "Game_Actor",
+		Game_Enemy: "Game_Enemy",
+		Game_Message: "Game_Message",
+		Game_Party: "Game_Party",
+		Game_Switches: "Game_Switches",
+		Game_Timer: "Game_Timer",
+		Game_Variables: "Game_Variables",
+		"Game-realm encounter creation is unavailable.": "Tworzenie spotkań w świecie gry jest niedostępne.",
+		"Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.": "Elementy sterujące specyficzne dla gry pojawiają się jako pierwsze, gdy można je bezpiecznie wykryć. Do przenośnej kopii zapasowej dodawane są tylko opcje zmienione w tym miejscu.",
+		GameAsset: "GameAsset",
+		GameEnd: "GameEnd",
+		GameFont: "GameFont",
+		Gameplay: "Rozgrywka",
+		"Gather Followers": "Zbierz obserwujących",
+		General: "Ogólne",
+		German: "Niemiecki",
+		GET: "GET",
+		"Get Location Info": "Uzyskaj informacje o lokalizacji",
+		"Get on/off Vehicle": "Wsiadaj/wysiadaj z pojazdu",
+		"Global Script Error: ": "Globalny błąd skryptu: ",
+		"Go to title": "Przejdź do tytułu",
+		"God Mode": "Tryb Boga",
+		Gold: "Złoto",
+		"Gold ": "Złoto ",
+		"Gold {gold}": "Złoto {gold}",
+		"Gold Double": "Podwójne złoto",
+		"Gold Reward": "Złota nagroda",
+		"Gold unavailable": "Złoto niedostępne",
+		"Good chunk size for reliable translation": "Dobry rozmiar fragmentu zapewniający niezawodne tłumaczenie",
+		Graphics: "Grafika",
+		Greek: "grecki",
+		Green: "Zielony",
+		Grid: "Siatka",
+		"Grow Parameter": "Parametr wzrostu",
+		"Growth · Lv1 → Lv99": "Rozwój · Poziom 1 → Poziom 99",
+		Guard: "Obrona",
+		"Guard Rate": "Wskaźnik obrony",
+		"has armor": "ma zbroję",
+		"has skill": "ma umiejętności",
+		"has state": "ma stan",
+		"has weapon": "ma broń",
+		Head: "Głowa",
+		Hebrew: "hebrajski",
+		"Height (px)": "Wysokość (px)",
+		"Hidden from encyclopedia. ": "Ukryte w encyklopedii. ",
+		"Hidden Item A": "Ukryty przedmiot A",
+		"Hidden Item B": "Ukryty przedmiot B",
+		"Hidden items A": "Ukryte przedmioty A",
+		"Hidden items B": "Ukryte przedmioty B",
+		Hide: "Ukryj",
+		"Hide Description Field": "Ukryj pole opisu",
+		"Hide Nameless Items": "Ukryj bezimienne przedmioty",
+		"Hide Nameless Switches": "Ukryj bezimienne przełączniki",
+		"Hide Nameless Variables": "Ukryj bezimienne zmienne",
+		"Hide other event conditions": "Ukryj inne warunki wydarzenia",
+		"Hide sidebar": "Ukryj pasek boczny",
+		Hindi: "hindi",
+		Hit: "Trafienie",
+		"Hit points": "Punkty trafienia",
+		"Hit Type": "Typ trafienia",
+		"Hold Ctrl Speed Boost": "Przytrzymaj Ctrl Zwiększenie prędkości",
+		"Hold left Ctrl for x2 speed": "Przytrzymaj lewy Ctrl, aby uzyskać prędkość x2",
+		HP: "HP",
+		"HP ": "HP ",
+		"HP / ": "HP / ",
+		"HP / MP / Battle": "HP / MP / Walka",
+		"HP Damage": "Obrażenia HP",
+		"HP Drain": "Wysysanie HP",
+		"HP ratio (min / max)": "Stosunek HP (min./maks.)",
+		"HP Recovery": "Odzyskiwanie HP",
+		"HP Regen": "Regeneracja HP",
+		"HP/MP/Battle": "HP/MP/walka",
+		"hue-rotate(": "odcień-obrót(",
+		Hungarian: "węgierski",
+		IconSet: "IconSet",
+		"Identity & progression": "Tożsamość i postęp",
+		"Identity and vitals": "Tożsamość i witalność",
+		"Image decode failed.": "Dekodowanie obrazu nie powiodło się.",
+		"Image timed out": "Upłynął limit czasu obrazu",
+		"Image timed out.": "Upłynął limit czasu obrazu.",
+		"Image unavailable": "Obraz niedostępny",
+		"image/png": "obraz/png",
+		ImageManager: "ImageManager",
+		"img/": "img/",
+		"in party": "w drużynie",
+		"In-game text": "Tekst w grze",
+		"In-game translation": "Tłumaczenie w grze",
+		"In-game translation re-applied!": "Ponownie zastosowano tłumaczenie w grze!",
+		"Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.": "Zawiera zmienione opcje gry, obsługiwane preferencje wyglądu i powiązania skrótów. Nie obejmuje blokad, ulubionych, dialogów i edycji baz danych. Kopie zapasowe odzyskiwania instalatora są oddzielne.",
+		"Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.": "Zawiera postacie niebędące członkami drużyny. Wybierz pasujący rekord, aby otworzyć jego edytor; nie zmienia to wybranego zdarzenia.",
+		"Increase game speed": "Zwiększ prędkość gry",
+		"Increase move speed": "Zwiększ prędkość poruszania się",
+		Indigo: "Indygo",
+		Indonesian: "Indonezyjski",
+		"Inflict ": "Zadawać ",
+		"Initialization Failed": "Inicjalizacja nie powiodła się",
+		"Initially hidden. ": "Początkowo ukryty. ",
+		Input: "Wejście",
+		"Input Number": "Numer wejściowy",
+		"Inspect details": "Sprawdź szczegóły",
+		"Inspect its switches and variables": "Sprawdź przełączniki i zmienne",
+		"Inspecting does not run this event.": "Inspekcja nie uruchamia tego zdarzenia.",
+		Instant: "Natychmiast",
+		"Interact with minimap": "Wejdź w interakcję z minimapą",
+		"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.": "Interaktywna mapa gry. Przeciągnij lub użyj klawiszy strzałek, aby przesuwać; plus i minus zoom. Kliknij, aby sprawdzić lokalizację.",
+		"Interface language": "Język interfejsu",
+		"Interval / second": "Interwał / sekunda",
+		"Invalid ": "Nieprawidłowe ",
+		"Invalid accent color": "Nieprawidłowy kolor akcentu",
+		"Invalid action row": "Nieprawidłowy wiersz akcji",
+		"Invalid actor ID": "Nieprawidłowy identyfikator bohatera",
+		"Invalid actor ID.": "Nieprawidłowy identyfikator bohatera.",
+		"Invalid asset name": "Nieprawidłowa nazwa zasobu",
+		"Invalid boolean appearance preference": "Nieprawidłowa preferencja wyglądu logicznego",
+		"Invalid color theme": "Nieprawidłowy motyw kolorów",
+		"Invalid damage definition": "Nieprawidłowa definicja obrażeń",
+		"Invalid damage formula or critical flag": "Nieprawidłowa formuła obrażeń lub flaga krytyczna",
+		"Invalid database edit": "Nieprawidłowa edycja bazy danych",
+		"Invalid dependency manifest": "Nieprawidłowy manifest zależności",
+		"Invalid drop row": "Nieprawidłowy wiersz łupu",
+		"Invalid edit list": "Nieprawidłowa lista edycji",
+		"Invalid effect row": "Nieprawidłowy wiersz efektu",
+		"Invalid learning row": "Nieprawidłowy wiersz uczenia się",
+		"Invalid lock kind": "Nieprawidłowy rodzaj blokady",
+		"Invalid map data.": "Nieprawidłowe dane mapy.",
+		"Invalid map ID.": "Nieprawidłowy identyfikator mapy.",
+		"Invalid opacity": "Nieprawidłowe krycie",
+		"Invalid persisted amount": "Nieprawidłowa utrwalona ilość",
+		"Invalid picture id": "Nieprawidłowe ID obrazu",
+		"Invalid profile key": "Nieprawidłowy klucz profilu",
+		"Invalid profile section": "Nieprawidłowa sekcja profilu",
+		"Invalid saved location.": "Nieprawidłowa zapisana lokalizacja.",
+		"Invalid shortcut": "Nieprawidłowy skrót",
+		"Invalid shortcut keys": "Nieprawidłowe klawisze skrótu",
+		"Invalid switch change.": "Nieprawidłowa zmiana przełącznika.",
+		"Invalid target ID": "Nieprawidłowy identyfikator celu",
+		"Invalid timer value": "Nieprawidłowa wartość licznika czasu",
+		"Invalid trait row": "Nieprawidłowy wiersz cechy",
+		"Inventory unavailable": "Zasoby niedostępne",
+		Irish: "irlandzki",
+		"is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.": "nie jest zainstalowany na tym serwerze. Wybierz inny język lub dodaj go do LT_LOAD_ONLY.",
+		Italian: "włoski",
+		Item: "Przedmiot",
+		"Item Effect": "Efekt przedmiotu",
+		"Item type": "Typ przedmiotu",
+		ItemCategory: "ItemCategory",
+		Items: "Przedmioty",
+		"Items / treasure": "Przedmioty/skarb",
+		Japanese: "Japoński",
+		"JP→KR endpoints keep the original request method.": "Punkty końcowe JP → KR zachowują oryginalną metodę żądania.",
+		"Jump →": "Skocz →",
+		"Jump to Label": "Przejdź do etykiety",
+		"Keep current value, exclude it from future backups": "Zachowaj bieżącą wartość, wyklucz ją z przyszłych kopii zapasowych",
+		"Keep move speed fixed": "Utrzymuj stałą prędkość ruchu",
+		"Keep place": "Zachowaj miejsce",
+		"Key item": "Kluczowy element",
+		"Key Item": "Kluczowy element",
+		"Key items": "Kluczowe elementy",
+		"Key mapping required": "Wymagane mapowanie klawiszy",
+		Korean: "Koreański",
+		Kyrgyz: "Kirgiski",
+		Language: "Język",
+		"Language:": "Język:",
+		"Language: ": "Język: ",
+		"Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}": "Duży rozmiar fragmentu ({size}) może powodować problemy z {endpoint}. Zalecane maks.: {max}",
+		"Large chunk size may be slower due to rate limiting": "Duży rozmiar porcji może być wolniejszy ze względu na ograniczenie szybkości",
+		"Latest 1,000 entries in this session. Loading or starting a game clears history.": "Ostatnie 1000 wpisów w tej sesji. Wczytanie lub uruchomienie gry kasuje historię.",
+		"Latest 1,000 entries; a new session clears the log.": "Ostatnie 1000 wpisów; nowa sesja czyści dziennik.",
+		"Latest Error:": "Ostatni błąd:",
+		"Latest Error: ": "Ostatni błąd: ",
+		Latvian: "łotewski",
+		"Layers & markers": "Warstwy i znaczniki",
+		"Layers and markers": "Warstwy i znaczniki",
+		Learn: "Naucz się",
+		"Learn ": "Ucz się ",
+		"Learn Skill": "Naucz umiejętności",
+		"Learnable Skills": "Umiejętności, których można się nauczyć",
+		learned: "nauczył się",
+		Learned: "Nauczone",
+		"Learning path checks OFF": "Ścieżka szkoleniowa jest wyłączona",
+		"Learning path checks ON": "Ścieżka szkoleniowa sprawdza WŁĄCZONE",
+		Legacy: "Starsze",
+		Legendary: "Legendarny",
+		Level: "Poziom",
+		"Level / EXP": "Poziom / EXP",
+		"level-up skill": "umiejętność podnoszenia poziomu",
+		"Level-up skills": "Umiejętności za poziom",
+		"Level-up Skills": "Umiejętności zdobywania kolejnych poziomów",
+		Library: "Biblioteka",
+		"LibreTranslate Public API (Auto-detect)": "Publiczny interfejs API LibreTranslate (automatyczne wykrywanie)",
+		"LibreTranslate Public API (Japanese source)": "LibreTranslate Public API (źródło japońskie)",
+		"LibreTranslate returned no languages": "LibreTranslate nie zwróciło żadnych języków",
+		"LibreTranslate translates game text into": "LibreTranslate tłumaczy tekst gry na",
+		"Linked by event commands; not necessarily required": "Połączone poleceniami zdarzeń; niekoniecznie wymagane",
+		Lithuanian: "litewski",
+		Live: "Na żywo",
+		LIVE: "LIVE",
+		"Live map artwork": "Grafika mapy na żywo",
+		"Live picture, screen, audio and timer controls": "Sterowanie obrazem na żywo, ekranem, dźwiękiem i timerem",
+		"Load a game to see actors.": "Załaduj grę, aby zobaczyć bohaterów.",
+		"Load screen": "Ekran wczytywania",
+		Loading: "Ładowanie",
+		"Loading Components...": "Ładowanie komponentów...",
+		"Loading destination...": "Ładowanie miejsca docelowego...",
+		"Loading event...": "Ładowanie wydarzenia...",
+		"Loading events...": "Ładowanie wydarzeń...",
+		"Loading map": "Ładowanie mapy",
+		"Loading map artwork...": "Ładowanie grafiki mapy...",
+		"Loading...": "Ładowanie...",
+		Local: "Lokalny",
+		"Local LibreTranslate Docker (localhost:5000, Auto-detect)": "Lokalne okno dokowane LibreTranslate (localhost:5000, automatyczne wykrywanie)",
+		"Local LibreTranslate Docker (localhost:5000, Japanese source)": "Lokalny doker LibreTranslate (localhost:5000, źródło japońskie)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Auto-detect)": "Lokalny doker LibreTranslate (porty 5000, 5001, 5002 z równoważeniem obciążenia, automatyczne wykrywanie)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Japanese source)": "Lokalny doker LibreTranslate (porty 5000, 5001, 5002 z równoważeniem obciążenia, źródło japońskie)",
+		Location: "Lokalizacja",
+		Lock: "Blokada",
+		"Lock ": "Blokada ",
+		"Lock Equipment": "Wyposażenie blokady",
+		"Lock the death state?": "Zablokować stan śmierci?",
+		"Lock this value": "Zablokuj tę wartość",
+		"Locked slots": "Zablokowane gniazda",
+		LockFavoriteControls: "LockFavoriteControls",
+		"Locking the death state can keep an actor dead or prevent normal recovery. Continue?": "Zablokowanie stanu śmierci może utrzymać bohatera martwego lub uniemożliwić normalny powrót do zdrowia. Kontynuować?",
+		"Locking the death state can prevent recovery or keep an actor dead.": "Zablokowanie stanu śmierci może uniemożliwić powrót do zdrowia lub sprawić, że bohater będzie martwy.",
+		"Log font": "Czcionka dziennika",
+		"Log Path:": "Ścieżka dziennika:",
+		"Log Path: ": "Ścieżka dziennika: ",
+		Loop: "Pętla",
+		Lose: "Przegraj",
+		Luck: "Szczęście",
+		LUK: "LUK",
+		Lv: "poz",
+		"Lv ": "poz ",
+		"Lv{level}: {skill}": "Poziom{level}: {skill}",
+		Magic: "Magia",
+		"Magic Damage": "Magiczne obrażenia",
+		"Magic Defense": "Obrona magiczna",
+		"Magic Evasion": "Unik magiczny",
+		"Magic points": "Magiczne punkty",
+		"Magic Reflection": "Odbicie magii",
+		Magical: "Magiczne",
+		"Magical Damage Rate": "Obrażenia magiczne",
+		"Magical HP": "Magiczne HP",
+		"Magical MP": "Magiczne MP",
+		Malay: "Malajski",
+		Map: "Mapa",
+		"Map ": "Mapa ",
+		"Map / Minimap": "Mapa / Minimapa",
+		"Map #": "Mapa #",
+		"Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.": "Obrazy map i walk są wymienione osobno. Usunięcie obrazu usuwa go natychmiast; zdarzenie, które go wyświetliło, nie uruchomi się ponownie.",
+		"Map and minimap settings": "Ustawienia mapy i minimapy",
+		"Map background": "Tło mapy",
+		"Map center": "Centrum mapy",
+		"Map controls": "Sterowanie mapą",
+		"Map display": "Wyświetlanie mapy",
+		"Map event": "Wydarzenie na mapie",
+		"Map events": "Wydarzenia na mapie",
+		"map events npc characters realistic minimap": "wydarzenia na mapie postacie NPC realistyczna minimapa",
+		"Map file unavailable (": "Plik mapy niedostępny (",
+		"Map is busy.": "Mapa jest zajęta.",
+		"Map layers": "Warstwy mapy",
+		"Map navigation": "Nawigacja po mapie",
+		"Map scan finished: ": "Skanowanie mapy zakończone: ",
+		"Map settings": "Ustawienia mapy",
+		"Map:": "Mapa:",
+		"Map: ": "Mapa: ",
+		MapLayers: "MapLayers",
+		Maps: "Mapy",
+		"marker legend": "legenda znacznika",
+		"Marker size": "Rozmiar znacznika",
+		MAT: "MAT",
+		"Matching features": "Pasujące funkcje",
+		"Matching Original Map Event (exact troop)": "Pasujące wydarzenie na oryginalnej mapie (dokładna grupa wrogów)",
+		"Max HP": "Maks. HP",
+		"Max level": "Maksymalny poziom",
+		"Max MP": "Maks. MP",
+		"Maximum ratio (0..1)": "Maksymalny współczynnik (0..1)",
+		MDF: "MDF",
+		members: "członkowie",
+		"Members ·": "Członkowie ·",
+		Menu: "Menu",
+		"Menu Only": "Tylko menu",
+		MenuCommand: "MenuCommand",
+		"Message Log": "Dziennik wiadomości",
+		MessagePortrait: "MessagePortrait",
+		MessageTextContent: "MessageTextContent",
+		Method: "Metoda",
+		MHP: "MHP",
+		Might: "Może",
+		"minimap map events overlay position size zoom": "minimapa zdarzenia na mapie nakładka pozycja rozmiar powiększenie",
+		MinimapOverlay: "MinimapOverlay",
+		"Minimum ratio (0..1)": "Minimalny współczynnik (0..1)",
+		"Missing enemy definition. ": "Brak definicji wroga. ",
+		MMP: "MMP",
+		Mode: "Tryb",
+		"Model name": "Nazwa modelu",
+		"money currency inventory lock": "blokada zapasów waluty pieniężnej",
+		"Mounting UI...": "Montaż interfejsu...",
+		"Mouse controls": "Sterowanie myszą",
+		"mouse tele": "mysz tele",
+		"Mouse Teleport": "Teleportacja myszy",
+		"Move minimap · Esc to finish": "Przesuń minimapę · Esc, aby zakończyć",
+		"Move minimap (drag handle or arrow keys)": "Przesuń minimapę (przeciągnij uchwyt lub klawisze strzałek)",
+		"Move minimap; arrow keys move, Escape finishes": "Przesuń minimapę; klawisze strzałek poruszają się, ucieczka kończy się",
+		"Move Picture": "Przesuń obraz",
+		"Move speed": "Prędkość ruchu",
+		"Move Speed": "Prędkość ruchu",
+		"Movement Route Step": "Krok trasy ruchu",
+		MP: "MP",
+		"MP ": "MP ",
+		"MP / ": "MP / ",
+		"MP Cost": "Koszt MP",
+		"MP Cost Rate": "Koszt MP",
+		"MP Damage": "Obrażenia MP",
+		"MP Drain": "Wysysanie MP",
+		"MP ratio (min / max)": "Stosunek MP (min./maks.)",
+		"MP Recovery": "Odzyskiwanie MP",
+		"MP Regen": "Regeneracja MP",
+		"Music (BGM)": "Muzyka",
+		"music sound bgm bgs me se": "muzyka dźwięk bgm bgs me se",
+		"must be running before translation.": "musi być uruchomiony przed tłumaczeniem.",
+		Name: "Nazwa",
+		"Name Input Processing": "Przetwarzanie wprowadzania nazw",
+		"Name match; relationship is unverified": "Dopasowanie nazwy; związek jest niezweryfikowany",
+		"Name or event ID": "Nazwa lub identyfikator wydarzenia",
+		"Narration / unknown speaker": "Narracja / nieznany mówca",
+		"Nearby events": "Najbliższe wydarzenia",
+		Negative: "Negatywne",
+		Never: "Nigdy",
+		"New point · not saved": "Nowy punkt · niezapisany",
+		Next: "Dalej",
+		Nickname: "Pseudonim",
+		No: "Nie",
+		"No actions configured.": "Nie skonfigurowano żadnych działań.",
+		"No active game session.": "Brak aktywnej sesji gry.",
+		"No active map": "Brak aktywnej mapy",
+		"No active map event references this exact troop.": "Brak aktywnego wydarzenia na mapie odnoszącego się do tej grupy wrogów.",
+		"No active map session.": "Brak aktywnej sesji mapy.",
+		"No active party.": "Brak aktywnej drużyny.",
+		"No active states": "Brak aktywnych stanów",
+		"No active states.": "Brak aktywnych stanów.",
+		"No actor records match.": "Brak pasujących rekordów bohaterów.",
+		"No actor selected. Load a game to begin.": "Nie wybrano bohatera. Aby rozpocząć, załaduj grę.",
+		"No base parameters recorded.": "Nie zapisano żadnych parametrów podstawowych.",
+		"No battle": "Brak walki",
+		"No biography recorded.": "Nie zapisano brakj biografii.",
+		"No class": "Brak klasy",
+		"No clip": "Brak kolizji",
+		"No Clip": "Brak kolizji",
+		"No commands on this page.": "Brak poleceń na tej stronie.",
+		"No data": "Brak danych",
+		"No description recorded for this entry.": "Brak opisu dla tego wpisu.",
+		"No description recorded.": "Nie zapisano brakgo opisu.",
+		"No dialogue captured yet, or no search matches.": "Nie przechwycono jeszcze brakgo dialogu ani żadnych wyników wyszukiwania.",
+		"No Disappear": "Nie znika",
+		"No drops configured.": "Brak skonfigurowanych łupów.",
+		"No equipment slots": "Brak slotów wyposażenia",
+		"No events match this source.": "Brak wydarzenia nie pasują do tego źródła.",
+		"No game": "Brak gry",
+		"No learned skills.": "Żadnych wyuczonych umiejętności.",
+		"No map events found here.": "Nie znaleziono tutaj żadnych wydarzeń na mapie.",
+		"No map is loaded.": "Żadna mapa nie jest załadowana.",
+		"No maps match your search.": "Żadna mapa nie pasuje do Twojego wyszukiwania.",
+		"No matching active event found on this map. You can still use Start Battle Here.": "Na tej mapie nie znaleziono pasującego aktywnego wydarzenia. Nadal możesz skorzystać z opcji Rozpocznij walkę tutaj.",
+		"No matching actors. Try another name or ID.": "Brak pasujących bohaterów. Wypróbuj inną nazwę lub identyfikator.",
+		"No matching features. Try a shorter word.": "Brak pasujących funkcji. Spróbuj krótszego słowa.",
+		"No matching places": "Brak pasujących miejsc",
+		"No matching records. Try another name or ID.": "Brak pasujących rekordów. Wypróbuj inną nazwę lub identyfikator.",
+		"No matching skills. Try another name, ID, or filter.": "Brak pasujących umiejętności. Wypróbuj inną nazwę, identyfikator lub filtr.",
+		"No matching troops. Try an enemy name or troop ID.": "Brak pasujących grup wrogów. Spróbuj nazwy wroga lub ID grupy.",
+		"No page conditions. This page does not require a switch or variable to be enabled.": "Brak warunków strony. Ta strona nie wymaga włączenia przełącznika ani zmiennej.",
+		"No pending changes": "Brak oczekujących zmian",
+		"No pictures are showing.": "Brak wyświetlanych obrazów.",
+		"No related switches found in this scope. Try scanning other maps. Plugin scripts and dynamically chosen IDs may not be traceable.": "Nie znaleziono powiązanych przełączników w tym zakresie. Spróbuj przeskanować inne mapy. Skrypty wtyczek i dynamicznie wybrane identyfikatory mogą nie być identyfikowalne.",
+		"No saved places yet": "Nie ma jeszcze zapisanych miejsc",
+		"No Shortcut": "Brak skrótu",
+		"No switch or variable references detected.": "Nie wykryto żadnych odwołań do przełączników ani zmiennych.",
+		"No traits from the actor, class, equipment or active states.": "Brak cech bohatera, klasy, wyposażenia lub aktywnych stanów.",
+		"No traits on this enemy record.": "Brak cech w kartotece wroga.",
+		"No visible events match. Hidden layers are excluded.": "Brak widoczne zdarzenia nie pasują. Warstwy ukryte są wykluczone.",
+		"No watched values. Add them from Variables or Switches.": "Brak obserwowanych wartości. Dodaj je ze zmiennych lub przełączników.",
+		"No. ": "Nie. ",
+		"Node:": "Węzeł:",
+		"Node: ": "Węzeł: ",
+		"Non-zero": "Niezerowe",
+		None: "Brak",
+		Normal: "Normalny",
+		"Normal attack elements": "Normalne elementy ataku",
+		"Normal attack states": "Normalne stany ataku",
+		Norwegian: "norweski",
+		"Not in party": "Poza drużyną",
+		"Not learned": "Nienauczone",
+		"Not on map": "Nie na mapie",
+		"Not playing": "Nie odtwarzane",
+		"Nothing in front": "Nic z przodu",
+		NPC: "NPC",
+		NPCs: "NPC-e",
+		NULL: "NULL",
+		"Number must be ": "Numer musi być ",
+		"Number of strings combined into one request. Higher values use fewer calls but longer requests.": "Liczba ciągów połączonych w jedno żądanie. Wyższe wartości wymagają mniejszej liczby połączeń, ale dłuższych żądań.",
+		"Numpad-": "Numpad-",
+		"Numpad.": "klawiatura numeryczna",
+		"Numpad*": "klawiatura numeryczna*",
+		"Numpad/": "klawiatura numeryczna/",
+		"Numpad+": "Numpad+",
+		"NW.js Desktop": "Pulpit NW.js",
+		"NW.js:": "NW.js:",
+		"NW.js: ": "NW.js: ",
+		Occasion: "Okazja",
+		of: "z",
+		OFF: "OFF",
+		OK: "OK",
+		ON: "ON",
+		"One Ally": "Jeden sojusznik",
+		"One Ally (alive or dead)": "Jeden sojusznik (żywy lub martwy)",
+		"One Ally (Dead)": "Jeden sojusznik (martwy)",
+		"One Ally or User": "Jeden sojusznik lub użytkownik",
+		"One Dead Ally": "Jeden martwy sojusznik",
+		"One Enemy": "Jeden wróg",
+		"One-Hit Kill": "Zabójstwo jednym trafieniem",
+		"Online caching requires the game's NW.js runtime": "Buforowanie online wymaga środowiska wykonawczego gry NW.js",
+		"Only Owned Items": "Tylko posiadane przedmioty",
+		Opacity: "Krycie",
+		Open: "Otwórz",
+		"Open ": "Otwórz ",
+		"Open actor": "Otwórz bohatera",
+		"Open actor stats": "Otwórz statystyki bohatera",
+		"Open character sheet": "Otwórz kartę postaci",
+		"Open character sheet for ": "Otwórz kartę postaci dla ",
+		"Open Chromium dev tool": "Otwórz narzędzie programistyczne Chromium",
+		"Open Console": "Otwórz konsolę",
+		"Open Debug Menu only works on Map screen": "Otwórz menu debugowania działa tylko na ekranie mapy",
+		"Open dev tool": "Otwórz narzędzie deweloperskie",
+		"Open enemy profile for ": "Otwórz profil wroga dla ",
+		"Open File": "Otwórz plik",
+		"Open in Event Analyzer": "Otwórz w Analizatorze zdarzeń",
+		"Open Load": "Otwórz wczytywanie",
+		"Open load scene": "Otwórz ekran wczytywania",
+		"Open Menu Screen": "Otwórz ekran menu",
+		"Open message log": "Otwórz dziennik wiadomości",
+		"Open NW.js Developer Console": "Otwórz konsolę programisty NW.js",
+		"Open read-only enemy profile": "Otwórz profil wroga tylko do odczytu",
+		"Open RPG Maker Debug Menu (F9)": "Otwórz menu debugowania RPG Maker (F9)",
+		"Open Save": "Otwórz zapisywanie",
+		"Open save scene": "Otwórz ekran zapisywania",
+		"Open Save Screen": "Otwórz ekran zapisu",
+		"Open stats for ": "Otwórz statystyki dla ",
+		"OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.": "Punkt końcowy zgodny z OpenAI, na przykład http://localhost:11434/v1/chat/completions.",
+		"Opening Debug Menu (F9)": "Otwieranie menu debugowania (F9)",
+		"Option is not available for editing": "Opcja nie jest dostępna do edycji",
+		"Option values must be boolean or finite numeric values": "Wartości opcji muszą być wartościami logicznymi lub skończonymi wartościami liczbowymi",
+		"Optional. Only needed if you enabled API keys on your local server.": "Opcjonalne. Potrzebne tylko, jeśli włączyłeś klucze API na serwerze lokalnym.",
+		Options: "Opcje",
+		Orange: "Pomarańczowy",
+		Original: "Oryginał",
+		"Original battle events on this map": "Oryginalne wydarzenia bitewne na tej mapie",
+		"Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.": "Oryginalne wydarzenia mogą zmieniać zadania, flagi, przedmioty lub lokalizację. Gałęzie warunkowe mogą nie rozpocząć walki. Walki oparte wyłącznie na skrypcie nie mogą być dopasowywane automatycznie.",
+		"Original map events": "Oryginalne wydarzenia na mapie",
+		"Original values": "Wartości oryginalne",
+		"Other events": "Inne wydarzenia",
+		"Other maps load when you select them.": "Inne mapy wczytują się po ich wybraniu.",
+		"Other traits": "Inne cechy",
+		"Output language": "Język wyjściowy",
+		Overlay: "Nakładka",
+		OverlayResize: "OverlayResize",
+		Overview: "Przegląd",
+		"Page 1": "Strona 1",
+		"Page requires ON": "Strona wymaga WŁĄCZENIA",
+		Parallel: "Równolegle",
+		Param: "Parametr",
+		"Param ": "Parametr ",
+		"Param {id}": "Parametr {id}",
+		"Parameter ": "Parametr ",
+		"Parameter curves": "Krzywe parametrów",
+		"Parameter curves must retain all existing levels": "Krzywe parametrów muszą zachować wszystkie istniejące poziomy",
+		"Parameter Rate": "Szybkość parametru",
+		"Parameter rates": "Stawki parametrów",
+		Parameters: "Parametry",
+		Params: "Parametry",
+		"params curve ": "krzywa parametrów ",
+		Party: "Drużyna",
+		"Party / Skills / Status": "Drużyna / Umiejętności / Status",
+		"Party abilities": "Zdolności drużyny",
+		"Party Ability": "Zdolność drużyny",
+		"Party ability {id}": "Zdolność drużyny {id}",
+		"Party Details": "Szczegóły drużyny",
+		"Party editing is unavailable.": "Edycja drużyny jest niedostępna.",
+		"Party gold": "Złoto drużyny",
+		"Party level ": "Poziom drużyny ",
+		"Party level at least": "Poziom drużyny co najmniej",
+		"Party member": "Członek drużyny",
+		PartyCommand: "PartyCommand",
+		PartyRecruitment: "PartyRecruitment",
+		Paths: "Ścieżki",
+		"Pause/Break": "Pauza/Przerwa",
+		"Performance and batching": "Wydajność i dozowanie",
+		Persian: "perski",
+		Pharmacology: "Farmakologia",
+		Physical: "Fizyczne",
+		"Physical Damage": "Obrażenia fizyczne",
+		"Physical Damage Rate": "Obrażenia fizyczne",
+		"Physical HP": "Fizyczne HP",
+		"Physical MP": "Fizyczne MP",
+		"Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.": "Wybierz dostawcę, wybierz, co chcesz przetłumaczyć, a następnie uruchom jedno przejście. Ustawienia są zapisywane automatycznie.",
+		"picture image erase clear": "obraz usuń obraz wyczyść",
+		Pictures: "Obrazy",
+		"Pictures are unavailable": "Obrazy są niedostępne",
+		Pink: "Różowy",
+		Play: "Gra",
+		"Play BGM": "Odtwórz podkład muzyczny",
+		"Play BGS": "Zagraj w BGS-a",
+		"Play ME": "Zagraj w MNIE",
+		"Play Movie": "Odtwórz film",
+		"Play SE": "Zagraj w SE",
+		Player: "Gracz",
+		"Player marker": "Znacznik gracza",
+		playing: "grać",
+		"Playtest:": "Test gry:",
+		"Playtest: ": "Test gry: ",
+		"Plugin Command": "Polecenie wtyczki",
+		"Plugin Command (args)": "Polecenie wtyczki (args)",
+		"Plugin Command (MV)": "Polecenie wtyczki (MV)",
+		"Plugin font (fallback)": "Czcionka wtyczki (zastępcza)",
+		"Point name": "Nazwa punktu",
+		Polish: "Polski",
+		"Pop Out": "Wyskocz",
+		"Pop out Cheat Engine to a separate window": "Otwórz Cheat Engine w osobnym oknie",
+		"Portable Settings Backup": "Kopia zapasowa ustawień przenośnych",
+		Portrait: "Portret",
+		"Portrait unavailable": "Portret niedostępny",
+		"Português (Brasil)": "Português (Brazylia)",
+		Portuguese: "Portugalski",
+		"Portuguese (Brazil)": "Portugalski (Brazylia)",
+		Position: "Pozycja",
+		"Position:": "Pozycja:",
+		Positive: "Pozytywny",
+		POST: "POST",
+		"Preload all maps": "Załaduj wstępnie wszystkie mapy",
+		"Preserve TP": "Zachowaj TP",
+		"Preview Import": "Podgląd importu",
+		"Preview map controls": "Podgląd elementów sterujących mapy",
+		"Preview unavailable": "Podgląd niedostępny",
+		Price: "Cena",
+		Profile: "Profil",
+		"profile import export restore": "import profilu eksport przywracanie",
+		"Profile is too large (maximum 1 MiB)": "Profil jest za duży (maksymalnie 1 MiB)",
+		"Profile must be JSON text": "Profil musi być tekstem JSON",
+		Progression: "Postęp",
+		"Provider offline": "Dostawca offline",
+		"Provider ready": "Dostawca gotowy",
+		Purple: "Fioletowy",
+		"px 0 ": "pikseli 0 ",
+		"Quick facts": "Szybkie informacje",
+		"Quick load": "Szybkie wczytanie",
+		"Quick load from certain slot": "Szybkie ładowanie z określonego slotu",
+		"Quick save": "Szybki zapis",
+		"Quick save to certain slot": "Szybki zapis w określonym slocie",
+		"Radar / passability": "Radar / przejezdność",
+		"Raise Preemptive": "Zwiększ inicjatywę",
+		Rare: "Rzadkie",
+		"Rating (1..9)": "Ocena (1..9)",
+		"Rating {rating}": "Ocena {rating}",
+		"Re-apply": "Zastosuj ponownie",
+		"Read and search captured dialogue": "Czytaj i przeszukuj przechwycone dialogi",
+		"Read-only summary · Edit values in the Actors panel.": "Podsumowanie tylko do odczytu · Edytuj wartości w panelu Bohaterowie.",
+		"Read-only summary · Edit values in the Enemy records panel.": "Podsumowanie tylko do odczytu · Edytuj wartości w panelu Rejestry wrogów.",
+		"Realistic Minimap": "Realistyczna minimapa",
+		Recent: "Najnowsze",
+		"Recent Diagnostics": "Najnowsza diagnostyka",
+		"Recommended chunk size for {provider} : {size}": "Zalecany rozmiar porcji dla {provider}: {size}",
+		"Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Zalecane: qwen3:8b lub gemma3:12b na Ollama, gpt-4o-mini, gemini-2.0-flash lub deepseek-chat.",
+		Record: "Nagraj",
+		"Records are not available yet. Load a game, then try again.": "Zapisy nie są jeszcze dostępne. Załaduj grę i spróbuj ponownie.",
+		"Recover All": "Ulecz wszystkich",
+		"Recover all enemies": "Ulecz wszystkich wrogów",
+		"Recover all party": "Ulecz całą drużynę",
+		"Recover HP": "Odzyskaj HP",
+		"Recover MP": "Odzyskaj MP",
+		Recovery: "Regeneracja",
+		"Recovery all enemies": "Ulecz wszystkich wrogów",
+		"Recovery all party members": "Ulecz wszystkich członków drużyny",
+		"Recovery Rate": "Wskaźnik regeneracji",
+		Recruit: "Rekrutuj",
+		"Recruit this actor? This may bypass story progression and does not override battle-party limits.": "Zrekrutować tego bohatera? Może to ominąć postęp historii i nie zastępuje ograniczeń drużyny bojowej.",
+		Rectangle: "Prostokąt",
+		Red: "Czerwony",
+		reference: "odniesienie",
+		Reference: "Odniesienie",
+		"Referenced entry not found: ": "Nie znaleziono wskazanego wpisu: ",
+		"References from all pages of this event.": "Referencje ze wszystkich stron tego wydarzenia.",
+		"References on the selected event page.": "Referencje na wybranej stronie wydarzenia.",
+		"references, prioritizing event links over name-only matches.": "referencje, nadając priorytet linkom do wydarzeń przed dopasowaniami opartymi wyłącznie na nazwach.",
+		Refresh: "Odśwież",
+		"Refresh artwork": "Odśwież grafikę",
+		"Refresh environment info": "Odśwież informacje o środowisku",
+		"Refresh game data": "Odśwież dane gry",
+		"Refresh installed languages": "Odśwież zainstalowane języki",
+		"Refresh log": "Odśwież dziennik",
+		"Refresh map events": "Odśwież wydarzenia na mapie",
+		"Refresh review": "Odśwież przegląd",
+		"Regular Item": "Zwykły przedmiot",
+		"Regular items": "Regularne przedmioty",
+		"Reinforcement failed: ": "Wzmocnienie nie powiodło się: ",
+		"Reinforcements require an active battle.": "Posiłki wymagają aktywnej walki.",
+		"Releasing Ctrl restores the previous game speed. You can keep moving while boosted.": "Zwolnienie klawisza Ctrl przywraca poprzednią prędkość gry. Możesz się poruszać, gdy jesteś wzmocniony.",
+		Relic: "Relikt",
+		Reload: "Przeładuj",
+		"Reload ": "Załaduj ponownie ",
+		"Reload actors": "Załaduj ponownie bohaterów",
+		"Reload from game data": "Załaduj ponownie z danych gry",
+		"Reload game data": "Załaduj ponownie dane gry",
+		"Reload maps and translations": "Załaduj ponownie mapy i tłumaczenia",
+		"Reload switches and translations": "Załaduj ponownie przełączniki i tłumaczenia",
+		"Reload troops": "Przeładuj grup wrogów",
+		"Reload utilities from the game": "Załaduj ponownie narzędzia z gry",
+		"Reload values from game data": "Załaduj ponownie wartości z danych gry",
+		"Reload variables and translations": "Załaduj ponownie zmienne i tłumaczenia",
+		"Remember Commands": "Pamiętaj o poleceniach",
+		Remove: "Usuń",
+		"Remove all status effects from this actor?": "Usunąć wszystkie efekty statusu tego bohatera?",
+		"Remove Buff": "Usuń wzmocnienie",
+		"Remove Debuff": "Usuń Debuff",
+		"Remove favorite": "Usuń ulubione",
+		"Remove from Party": "Usuń z drużyny",
+		"Remove from watch list": "Usuń z listy obserwowanych",
+		"Remove row": "Usuń wiersz",
+		"Remove State": "Usuń stan",
+		"Remove this actor from your party?": "Usunąć tego bohatera ze swojej drużyny?",
+		Repeats: "Powtarza",
+		"Request body": "Treść żądania",
+		"request failed": "żądanie nie powiodło się",
+		"Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.": "Wymagane w przypadku publicznego interfejsu API libretranslate.com. Zdobądź darmowy klucz na portal.libretranslate.com.",
+		Requires: "Wymaga",
+		Reset: "Resetuj",
+		"Reset game speed to normal": "Zresetuj prędkość gry do normalnej",
+		"Reset map layers": "Zresetuj warstwy mapy",
+		"Reset position": "Zresetuj pozycję",
+		"Reset text display": "Zresetuj wyświetlanie tekstu",
+		"Reset this record to its original values?": "Zresetować ten rekord do jego oryginalnych wartości?",
+		"Reset to 880 x 660": "Zresetuj do 880 x 660",
+		"Reset to normal speed": "Przywróć normalną prędkość",
+		"Reset to Original": "Zresetuj do oryginału",
+		"Reset to original. Save the game to keep this reset.": "Zresetuj do oryginału. Zapisz grę, aby zachować ten reset.",
+		"Resist ": "Oprzyj się ",
+		"Resize cheat overlay; arrow keys also resize": "Zmień rozmiar nakładki oszukującej; klawisze strzałek również zmieniają rozmiar",
+		Restorative: "Regenerujący",
+		"Restore Settings?": "Przywrócić ustawienia?",
+		"Restore to default settings": "Przywróć ustawienia domyślne",
+		"Restriction ": "Ograniczenie ",
+		"Restriction {restriction}": "Ograniczenie {restriction}",
+		"Resume BGM": "Wznów podkład muzyczny",
+		Retry: "Spróbuj ponownie",
+		"Retry loading": "Spróbuj ponownie załadować",
+		"Return to the map to start an encounter.": "Wróć na mapę, aby rozpocząć spotkanie.",
+		"Return to Title Screen": "Wróć do ekranu tytułowego",
+		"Reusable event": "Wydarzenie wielokrotnego użytku",
+		Revert: "Przywróć",
+		"Revert this record's saved overrides, not just the current draft.": "Przywróć zapisane zastąpienia tego rekordu, a nie tylko bieżącą wersję roboczą.",
+		"Review switches": "Przejrzyj przełączniki",
+		"Review switches for ": "Przejrzyj przełączniki dla ",
+		Rewards: "Nagrody",
+		"rgba(0,0,0,0.5)": "rgba(0,0,0,0,5)",
+		"rgba(15,23,42,0.9)": "rgba(15,23,42,0,9)",
+		"rgba(255,255,255,0.18)": "rgba(255,255,255,0,18)",
+		"rgba(255,255,255,0.25)": "rgba(255,255,255,0,25)",
+		"rgba(56,189,248,": "rgba(56 189 248,",
+		Romanian: "rumuński",
+		"Roofs / upper tiles": "Dachy/dachówki górne",
+		"Rotate Picture": "Obróć obraz",
+		RPGMakerCheatUI: "RPGMakerCheatUI",
+		Run: "Biegnij",
+		"Run commands": "Uruchom polecenia",
+		"Run game commands?": "Uruchamiać polecenia gry?",
+		"Run Map Event": "Uruchom wydarzenie mapy",
+		"run sprint options": "uruchom opcje sprintu",
+		"Run the original event? It may change story flags, quests, items and player location. Save first.": "Uruchomić oryginalne wydarzenie? Może zmienić flagi historii, zadania, przedmioty i lokalizację gracza. Najpierw zapisz.",
+		"Run the original map event for troop #{id}? It may change story flags, quests, items and player location. Conditional branches may skip this battle. Save first.": "Uruchomić oryginalne wydarzenie na mapie dla grupy wrogów #{id}? Może zmienić flagi historii, zadania, przedmioty i lokalizację gracza. Gałęzie warunkowe mogą pominąć tę walkę. Najpierw zapisz.",
+		"Run translation": "Uruchom tłumaczenie",
+		running: "działa",
+		Running: "Działa",
+		"Running commands can change progress or start a battle. Reading the tree is safe.": "Uruchamianie poleceń może zmienić postęp lub rozpocząć walkę. Czytanie drzewa jest bezpieczne.",
+		"Runs the original event, which may affect story flags, quests, items or location. Conditional branches may skip combat. Script-only battles cannot be matched automatically.": "Uruchamia oryginalne wydarzenie, które może mieć wpływ na flagi fabularne, zadania, przedmioty lub lokalizację. Gałęzie warunkowe mogą pomijać walkę. Walki oparte wyłącznie na skrypcie nie mogą być dopasowywane automatycznie.",
+		Runtime: "Czas wykonania",
+		"Runtime and game diagnostics": "Diagnostyka środowiska uruchomieniowego i gry",
+		"Runtime Mode:": "Tryb wykonawczy:",
+		"Runtime Mode: ": "Tryb wykonawczy: ",
+		Russian: "Rosyjski",
+		Save: "Zapisz",
+		"Save a copy": "Zapisz kopię",
+		"Save a place": "Zapisz miejsce",
+		"Save BGM": "Zapisz podkład muzyczny",
+		"Save current position": "Zapisz aktualną pozycję",
+		"Save destination": "Zapisz miejsce docelowe",
+		"Save Locations": "Lokalizacje zapisów",
+		"Save point": "Punkt zapisu",
+		"Save point · Map": "Punkt zapisu · Mapa",
+		"Save screen": "Ekran zapisywania",
+		"Save your position to return to it later.": "Zapisz swoją pozycję, aby wrócić do niej później.",
+		"Saved locations": "Zapisane lokalizacje",
+		"Saved place": "Zapisane miejsce",
+		"Saved places": "Zapisane miejsca",
+		"Saved point": "Zapisany punkt",
+		"Saved points": "Zapisane punkty",
+		SaveMapPoint: "SaveMapPoint",
+		"Scan all maps": "Zeskanuj wszystkie mapy",
+		"Scan maps again": "Zeskanuj mapy ponownie",
+		"Scan stopped: ": "Skanowanie zatrzymane: ",
+		"Scanning map files...": "Skanowanie plików map...",
+		"Scanning maps ": "Skanowanie map ",
+		"Scene:": "Scena:",
+		"Scene: ": "Scena: ",
+		SceneManager: "SceneManager",
+		Scope: "Zakres",
+		"Screen controls are unavailable": "Elementy sterujące na ekranie są niedostępne",
+		"Screen effects": "Efekty ekranowe",
+		"Screen effects are unavailable": "Efekty ekranowe są niedostępne",
+		Screens: "Ekrany",
+		Script: "Skrypt",
+		"Scripts and plugin-specific conditions are not executed or inferred. A switch may be intended to stay OFF.": "Skrypty i warunki specyficzne dla wtyczki nie są wykonywane ani wnioskowane. Przełącznik może mieć funkcję WYŁĄCZENIA.",
+		"Scroll Map": "Przewiń mapę",
+		"Seal ": "Pieczęć ",
+		"Seal Equipment": "Sprzęt do uszczelniania",
+		"Seal Skill": "Zablokuj umiejętność",
+		"Seal Skill Type": "Rodzaj umiejętności pieczęci",
+		"Sealed slots": "Uszczelnione gniazda",
+		"Search actors by name or ID": "Wyszukaj bohaterów według nazwiska lub identyfikatora",
+		"Search actors or ID": "Wyszukaj bohaterów lub identyfikator",
+		"Search dialogue, speaker or map": "Wyszukaj dialog, głośnik lub mapę",
+		"Search name or ID": "Wyszukaj nazwę lub identyfikator",
+		"Search panels, settings and shortcuts": "Panele wyszukiwania, ustawienia i skróty",
+		"Search panels, settings, shortcuts": "Wyszukaj panele, ustawienia, skróty",
+		"Search skills by name or ID": "Szukaj umiejętności według nazwy lub identyfikatora",
+		"Search troop, enemy or ID": "Szukaj grupy wrogów, wroga lub ID",
+		"Search...": "Szukaj...",
+		Seconds: "Sekundy",
+		"seconds,": "sekundy,",
+		"See current values and change them here.": "Zobacz aktualne wartości i zmień je tutaj.",
+		"Select a database record first.": "Najpierw wybierz rekord bazy danych.",
+		"Select a map from the list to explore its destination.": "Wybierz mapę z listy, aby poznać jej miejsce docelowe.",
+		"Select a record to edit.": "Wybierz rekord do edycji.",
+		"Select a tile on the map. Nothing moves until you teleport.": "Wybierz kafelek na mapie. Nic się nie rusza, dopóki się nie teleportujesz.",
+		"Select a troop to inspect its members and battle actions.": "Wybierz grupę wrogów, aby sprawdzić jej członków i działania bojowe.",
+		"Select a valid database record.": "Wybierz prawidłowy rekord bazy danych.",
+		"Select all": "Zaznacz wszystko",
+		"Select Item": "Wybierz element",
+		selected: "wybrane",
+		Selected: "Wybrane",
+		"Selected location": "Wybrana lokalizacja",
+		"Selected map character actions": "Wybrane działania postaci z mapy",
+		"Self Switch {key} (Event {event})": "Samoprzełącznik {key} (Zdarzenie {event})",
+		Sell: "Sprzedaj",
+		"Sell Value": "Wartość sprzedaży",
+		"Separate Window": "Oddzielne okno",
+		"Separate window mode only works in NW.js (PC version).": "Tryb oddzielnego okna działa tylko w NW.js (wersja na PC).",
+		Serbian: "serbski",
+		"Server error (500): splitting in half": "Błąd serwera (500): dzielenie na pół",
+		"Session:": "Sesja:",
+		"Session: ": "Sesja: ",
+		"Set #": "Zestaw #",
+		"Set 0": "Ustaw 0",
+		"Set 1": "Ustaw 1",
+		"Set enemies HP to 1": "Ustaw HP wrogów na 1",
+		"Set Event Location": "Ustaw lokalizację wydarzenia",
+		"Set Movement Route": "Ustaw trasę ruchu",
+		"Set party HP to 1": "Ustaw HP drużyny na 1",
+		"Set timer": "Ustaw minutnik",
+		"Set Vehicle Location": "Ustaw lokalizację pojazdu",
+		"Set Weather": "Ustaw pogodę",
+		"Set Weather Effect": "Ustaw efekt pogodowy",
+		Settings: "Ustawienia",
+		"Settings Backup": "Kopia zapasowa ustawień",
+		"Settings Directory:": "Katalog ustawień:",
+		"Settings Directory: ": "Katalog ustawień: ",
+		"Settings JSON (paste or open a file)": "Ustawienia JSON (wklej lub otwórz plik)",
+		"Settings profile is too large (maximum 1 MiB)": "Profil ustawień jest za duży (maksymalnie 1 MiB)",
+		"Setup guide": "Przewodnik konfiguracji",
+		Shake: "Wstrząsnąć",
+		"Shake Screen": "Wstrząsnąć ekranem",
+		"Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.": "Udostępnione pływającej minimapie. Kategorie to wskazówki dotyczące aktywnych wydarzeń, a nie gwarantowane łupy. Nie można tutaj usunąć cieni wtopionych w obrazy i oświetlenia wtyczek.",
+		Shield: "Tarcza",
+		Shop: "Sklep",
+		"Shop Processing": "Przetwarzanie sklepu",
+		ShopCommand: "ShopCommand",
+		Shortcut: "Skrót",
+		"Shortcut conflict: ": "Konflikt skrótów: ",
+		"Shortcut import unavailable": "Import skrótów jest niedostępny",
+		Shortcuts: "Skróty",
+		"Shortcuts:": "Skróty:",
+		"Shortcuts: ": "Skróty: ",
+		Show: "Pokaż",
+		"Show {kind} card for {name}": "Pokaż kartę {kind} dla {name}",
+		"Show actual NPC / event sprites": "Pokaż rzeczywiste duszki NPC/wydarzeń",
+		"Show Animation": "Pokaż animację",
+		"Show Balloon": "Pokaż balon",
+		"Show Balloon Icon": "Pokaż ikonę balonu",
+		"Show Battle Animation": "Pokaż animację walki",
+		"Show Battle Animation (all)": "Pokaż animację walki (wszystkie)",
+		"Show characters and event markers": "Pokaż postacie i znaczniki zdarzeń",
+		"Show Choices": "Pokaż wybory",
+		"Show details": "Pokaż szczegóły",
+		"Show Details": "Pokaż szczegóły",
+		"Show Effects": "Pokaż efekty",
+		"Show event on map": "Pokaż wydarzenie na mapie",
+		"Show front": "Pokaż przód",
+		"Show map paths": "Pokaż ścieżki na mapie",
+		"Show minimap": "Pokaż minimapę",
+		"Show on map": "Pokaż na mapie",
+		"Show other event conditions": "Pokaż inne warunki wydarzenia",
+		"Show Params": "Pokaż parametry",
+		"Show Picture": "Pokaż obraz",
+		"Show Price": "Pokaż cenę",
+		"Show Run actions": "Pokaż akcje Uruchom",
+		"Show Scrolling Text": "Pokaż przewijany tekst",
+		"Show Scrolling Text (cont.)": "Pokaż przewijany tekst (cd.)",
+		"Show sidebar": "Pokaż pasek boczny",
+		"Show Text": "Pokaż tekst",
+		"Show Text (cont.)": "Pokaż tekst (cd.)",
+		"Show/hide the realistic minimap overlay": "Pokaż/ukryj realistyczną nakładkę na minimapę",
+		Showing: "Pokaz",
+		Size: "Rozmiar",
+		"Size (px)": "Rozmiar (px)",
+		"Size is clamped to the game window.": "Rozmiar jest przypięty do okna gry.",
+		Skill: "Umiejętność",
+		"Skill ": "Umiejętność ",
+		"Skill {id}": "Umiejętność {id}",
+		"Skill #": "Umiejętność nr",
+		"Skill #{id}": "Umiejętność nr{id}",
+		"Skill filter": "Filtr umiejętności",
+		"Skill is no longer available.": "Umiejętność nie jest już dostępna.",
+		"Skill switch review": "Przegląd zmiany umiejętności",
+		"Skill type {id}": "Typ umiejętności {id}",
+		"Skill types added": "Dodano typy umiejętności",
+		"Skill types sealed": "Typy umiejętności zapieczętowane",
+		Skills: "Umiejętności",
+		"Skills ·": "Umiejętności ·",
+		"Skills added": "Dodano umiejętności",
+		"Skills sealed": "Umiejętności zapieczętowane",
+		SkillSwitchInspector: "SkillSwitchInspector",
+		SkillType: "SkillType",
+		"Skip Message": "Pomiń wiadomość",
+		Skipped: "Pominięte",
+		Sky: "Niebo",
+		Slate: "Łupek",
+		Slot: "Gniazdo",
+		"Slot ": "Gniazdo ",
+		"Slot {id}": "Gniazdo {id}",
+		"Slot for loaded": "Miejsce na załadowane",
+		"Slot for saved": "Slot zapisu",
+		"Slot type": "Typ gniazda",
+		"Slot Type": "Typ slotu",
+		"Slot type {id}": "Typ gniazda {id}",
+		Slovak: "słowacki",
+		Slovenian: "słoweński",
+		"Some results were limited: deep common-event chains and broad switch ranges are bounded for safety.": "Niektóre wyniki były ograniczone: głębokie łańcuchy wspólnych zdarzeń i szerokie zakresy przełączników są ograniczone ze względu na bezpieczeństwo.",
+		"Some tileset images are unavailable.": "Niektóre obrazy zestawów kafelków są niedostępne.",
+		"Sound effects": "Efekty dźwiękowe",
+		"Sound Effects (SE)": "Efekty dźwiękowe (SE)",
+		SoundManager: "SoundManager",
+		Source: "Źródło",
+		"Sp-param {id}": "Parametr Sp {id}",
+		"Sp-parameters": "Parametry Sp",
+		Spacebar: "Spacja",
+		Spanish: "Hiszpański",
+		"Special effect": "Efekt specjalny",
+		"Special Effect": "Efekt specjalny",
+		"Special Flag": "Specjalna flaga",
+		"Special flag {id}": "Flaga specjalna {id}",
+		"Special flags": "Specjalne flagi",
+		"Special Parameter": "Parametr specjalny",
+		"Special: Escape": "Specjalne: Ucieczka",
+		Speed: "Prędkość",
+		"Speed Modifier": "Modyfikator prędkości",
+		Speeds: "Prędkości",
+		Sprite_Enemy: "Sprite_Wróg",
+		"Standalone fights do not move the player.": "Samodzielne walki nie poruszają gracza.",
+		"Start {name} (troop #{id})? Authored positions, hidden members and battle event pages are preserved. Troop battle events may affect the story although the map event will not run. Normal rewards and defeat apply. Save first.": "Rozpocząć {name} (grupa wrogów nr {id})? Autorskie pozycje, ukryci członkowie i strony wydarzeń bitewnych zostają zachowane. Wydarzenia związane z walkami grup wrogów mogą mieć wpływ na historię, chociaż wydarzenie na mapie nie będzie działać. Obowiązują normalne nagrody i porażki. Najpierw zapisz.",
+		"Start {provider} before translating, then test the connection.": "Uruchom {provider} przed tłumaczeniem, a następnie przetestuj połączenie.",
+		"Start a custom encounter with this roster?": "Rozpocząć niestandardowe spotkanie z tym składem?",
+		"Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.": "Rozpocząć tutaj samodzielną walkę? Normalna porażka i nagrody nadal obowiązują; oryginalne zdarzenie mapy nie zostanie uruchomione.",
+		"Start Battle Here": "Rozpocznij walkę tutaj",
+		"Start or load a game to save your position, or select a saved place from the list.": "Uruchom lub załaduj grę, aby zapisać swoją pozycję, lub wybierz zapisane miejsce z listy.",
+		"Start or load a game to use gameplay controls. Other cheat panels remain available.": "Uruchom lub wczytaj grę, aby móc sterować rozgrywką. Inne panele z cheatami pozostają dostępne.",
+		"Start or load a game to use these utilities.": "Aby skorzystać z tych narzędzi, uruchom lub załaduj grę.",
+		"Start the selected troop encounter?": "Rozpocząć spotkanie z wybraną grupą wrogów?",
+		"Start translation": "Rozpocznij tłumaczenie",
+		"Start Troop": "Rozpocznij walkę z grupą wrogów",
+		"Starts by": "Zaczyna się od",
+		State: "Stan",
+		"State ": "Stan ",
+		"State {id}": "Stan {id}",
+		"State Rate": "Wskaźnik stanu",
+		"State rates": "Wskaźniki stanów",
+		"State resist": "Odporność na stan",
+		"State Resist": "Odporność na stan",
+		"State: ": "Stan: ",
+		States: "Stany",
+		"Static destination artwork. Event pages, plugin lighting and screen effects are not executed.": "Statyczna grafika miejsca docelowego. Strony wydarzeń, oświetlenie wtyczek i efekty ekranowe nie są wykonywane.",
+		Stats: "Statystyki",
+		"Stats/Level": "Statystyki/poziom",
+		Status: "Status",
+		"Status:": "Stan:",
+		Stop: "Stop",
+		"Stop a channel or silence everything that is currently playing.": "Zatrzymaj kanał lub wycisz wszystko, co aktualnie odtwarza.",
+		"Stop all audio": "Zatrzymaj cały dźwięk",
+		"Stop Audio": "Zatrzymaj dźwięk",
+		"Stop scan": "Zatrzymaj skanowanie",
+		"Stop SE": "Zatrzymaj SE",
+		stopped: "zatrzymał się",
+		"strings patched": "sznurki połatane",
+		Substitute: "Zastępstwo",
+		Success: "Sukces",
+		"Success ": "Sukces ",
+		"Success {rate}% / Repeats {repeats}": "Sukces {rate}% / Powtórzenia {repeats}",
+		"Success Rate (%)": "Wskaźnik sukcesu (%)",
+		"Success! Translated \"テスト\" to \"{result}\"": "Sukces! Przetłumaczono „テスト” na „{result}”",
+		Summary: "Podsumowanie",
+		"Summon Selected": "Przywołanie wybrane",
+		Swahili: "Suahili",
+		Swedish: "szwedzki",
+		Switch: "Przełącznik",
+		"Switch ": "Przełącznik ",
+		"Switch {id}": "Przełącznik {id}",
+		"Switch {id}: {name} must be ON": "Przełącznik {id}: {name} musi być włączony",
+		"Switch #": "Przełącznik #",
+		"Switch is ON": "Przełącznik jest włączony",
+		"Switch to dark mode": "Przełącz na tryb ciemny",
+		"Switch to light mode": "Przełącz na tryb oświetlenia",
+		"Switch: ": "Przełącznik: ",
+		Switches: "Przełączniki",
+		"Switches & variables": "Przełączniki i zmienne",
+		"Switches unavailable": "Przełączniki niedostępne",
+		Sword: "Miecz",
+		System: "System",
+		"System Terms": "Warunki systemowe",
+		Tab: "Zakładka",
+		"Table display options": "Opcje wyświetlania tabeli",
+		"Tactical points": "Punkty taktyczne",
+		Tagalog: "tagalski",
+		"Tags (or type your own)": "Tagi (lub wpisz własne)",
+		"Target ID is missing": "Brak identyfikatora celu",
+		"Target is missing or unavailable": "Brak celu lub jest on niedostępny",
+		"Target Rate": "Wskaźnik celu",
+		"Target Scope": "Zakres docelowy",
+		Targeting: "Celowanie",
+		"Targets:": "Cele:",
+		"Targets: ": "Cele: ",
+		TcgCard: "TcgCard",
+		TcgCardLayer: "TcgCardLayer",
+		Teal: "Turkusowy",
+		Teleport: "Teleportować",
+		"Teleport destination": "Miejsce docelowe teleportacji",
+		"Teleport here": "Teleportuj się tutaj",
+		"Teleport to mouse location on click when enabled": "Teleportuj do lokalizacji myszy po kliknięciu, gdy jest włączone",
+		"Teleport to selected location": "Teleportuj się do wybranej lokalizacji",
+		Test: "Test",
+		"Testing {provider}…": "Testowanie {provider}…",
+		"Testing translation... Please wait.": "Testowanie tłumaczenia... Proszę czekać.",
+		"Text / Other": "Tekst / Inne",
+		"Text is too long or invalid": "Tekst jest za długi lub nieprawidłowy",
+		"Text size": "Rozmiar tekstu",
+		TextManager: "TextManager",
+		Thai: "Tajski",
+		"The battle scene is busy.": "Scena walki jest zajęta.",
+		"The current map changed.": "Aktualna mapa uległa zmianie.",
+		"The event changed or is no longer available. Refresh the list.": "Wydarzenie uległo zmianie lub nie jest już dostępne. Odśwież listę.",
+		"The game font falls back to a readable system font when unavailable.": "Czcionka gry powraca do czytelnej czcionki systemowej, gdy jest niedostępna.",
+		"The game's party plugin rejected this change.": "Wtyczka drużyny gry odrzuciła tę zmianę.",
+		"The overlay becomes fully opaque while the pointer is over it.": "Nakładka staje się całkowicie nieprzezroczysta, gdy wskaźnik myszy znajduje się nad nią.",
+		"The scene is busy or changing.": "Scena jest zajęta lub się zmienia.",
+		"The selected enemy record is no longer available.": "Wybrany rekord wroga nie jest już dostępny.",
+		"The timer cannot be stopped": "Nie można zatrzymać timera",
+		Theme: "Motyw",
+		"These are references, not an activation recipe. Switches are global and can affect story progress and other actors. Learning a skill does not change them.": "Są to referencje, a nie przepis na aktywację. Przełączniki mają charakter globalny i mogą wpływać na postęp fabuły oraz innych bohaterów. Nauka umiejętności ich nie zmienia.",
+		"This battle renderer does not support safe reinforcements.": "Ten moduł renderujący walkę nie obsługuje bezpiecznych posiłków.",
+		"This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.": "Może to zmienić postęp gry, rozpocząć walki lub zastąpić bieżący przebieg wydarzeń. Przeglądanie drzewa nie wymaga jego uruchomienia.",
+		"This point is not saved yet. Save it to return here later.": "Ten punkt nie jest jeszcze zapisany. Zapisz, aby wrócić tu później.",
+		"This record could not be read completely. The rest of the game is unaffected.": "Tego zapisu nie udało się odczytać w całości. Pozostała część gry pozostaje nienaruszona.",
+		"This record stores no further values.": "Ten rekord nie przechowuje żadnych dalszych wartości.",
+		"This switch changed in the game. Refresh and review it again.": "Ten przełącznik zmienił się w grze. Odśwież i przejrzyj ponownie.",
+		"Tile shadows / dimming": "Cienie/ściemnianie płytek",
+		tiles: "płytki",
+		"tiles away": "płytki dalej",
+		"time countdown clock": "zegar odliczający czas",
+		"Timer must be between 0 and 35791394 seconds": "Licznik czasu musi mieścić się w przedziale od 0 do 35791394 sekund",
+		"Timer unavailable": "Timer niedostępny",
+		"Tint Picture": "Odcień obrazu",
+		"Tint Screen": "Odcień ekranu",
+		"Title:": "Tytuł:",
+		"Title: ": "Tytuł: ",
+		TitleCommand: "TitleCommand",
+		to: "do",
+		"to close": "zamknąć",
+		"to move": "poruszać się",
+		"to open": "otworzyć",
+		"To Title": "Do tytułu",
+		Toggle: "Przełącz",
+		"Toggle \"Map Events\" tab": "Przełącz zakładkę „Wydarzenia na mapie”.",
+		"Toggle \"Save Locations\" tab": "Przełącz kartę „Zapisz lokalizacje”.",
+		"Toggle cheat window": "Przełącz okno cheatów",
+		"Toggle minimap": "Przełącz minimapę",
+		"Toggle mouse teleport": "Przełącz teleportację myszy",
+		"Toggle no clip": "Przełącz brak klipu",
+		Toggles: "Przełącza",
+		Tone: "Ton",
+		Tools: "Narzędzia",
+		"Tools · Translation": "Narzędzia · Tłumaczenie",
+		TouchInput: "TouchInput",
+		TP: "TP",
+		"TP ": "TP ",
+		"TP Charge": "Opłata TP",
+		"TP Cost": "Koszt TP",
+		"TP Cost Rate": "Koszt TP",
+		"TP Gain": "Zysk TP",
+		"TP Regen": "Regeneracja TP",
+		Trade: "Handel",
+		"Trading card: ": "Karta kolekcjonerska: ",
+		"Trait {code}": "Cecha {code}",
+		"Trait {code} · {dataId}": "Cecha {code} · {dataId}",
+		Traits: "Cechy",
+		"Traits ·": "Cechy ·",
+		"Traits & effects": "Cechy i efekty",
+		"Traits and effects": "Cechy i skutki",
+		"Transfer Player": "Gracz transferowy",
+		Translate: "Przetłumacz",
+		"Translate into": "Przetłumacz na",
+		"Translate selected content": "Przetłumacz wybrane treści",
+		"Translate Settings:": "Ustawienia tłumaczenia:",
+		"Translate Settings: ": "Ustawienia tłumaczenia: ",
+		"translateBulk: Invalid or empty texts array": "tłumaczBulk: Nieprawidłowa lub pusta tablica tekstów",
+		Translated: "Przetłumaczone",
+		"Translating Pool ({done}/{total})": "Pula tłumaczeń ({done}/{total})",
+		"Translating... ({done}/{total})": "Tłumaczenie... ({done}/{total})",
+		Translation: "Tłumaczenie",
+		"Translation bank": "Bank tłumaczeń",
+		"Translation bank cleared": "Bank tłumaczeń wyczyszczony",
+		"Translation bank exported": "Wyeksportowano bank tłumaczeń",
+		"Translation Bank:": "Bank tłumaczeń:",
+		"Translation Bank: ": "Bank tłumaczeń: ",
+		"Translation Complete! Translated {count} unique strings.": "Tłumaczenie ukończone! Przetłumaczone {count} unikalne ciągi znaków.",
+		"Translation content": "Treść tłumaczenia",
+		"Translation disabled": "Tłumaczenie wyłączone",
+		"Translation pass": "Przepustka tłumaczeniowa",
+		"Translation provider": "Dostawca tłumaczeń",
+		"Translation request failed:": "Żądanie tłumaczenia nie powiodło się:",
+		"Translation sections": "Sekcje tłumaczeń",
+		"Translation setup": "Konfiguracja tłumaczenia",
+		"Translations apply to menus, dialogue and battles automatically after a run.": "Tłumaczenia dotyczą menu, dialogów i walk automatycznie po uruchomieniu.",
+		"transparent visibility": "przejrzysta widoczność",
+		Treasure: "Skarb",
+		Troop: "Grupa wrogów",
+		"Troop #": "Grupa wrogów #",
+		"Troop event": "Wydarzenie grupy wrogów",
+		"Troop finder": "Wyszukiwarka grup wrogów",
+		"Troop members": "Członkowie grupy wrogów",
+		"Troop sections": "Sekcje grup wrogów",
+		Troops: "Grupy wrogów",
+		"Troops & Reinforcements": "Grupy wrogów i posiłki",
+		"Troops.json": "Troops.json",
+		"Try another name, map or tag.": "Wypróbuj inną nazwę, mapę lub tag.",
+		Turkish: "Turecki",
+		"Turn ": "Obróć ",
+		"Turn (first / interval)": "Tura (pierwsza / interwał)",
+		"Turn Off": "Wyłącz",
+		"Turn off all filtered switches": "Wyłącz wszystkie filtrowane przełączniki",
+		"Turn off all filtered switches?": "Wyłączyć wszystkie filtrowane przełączniki?",
+		"Turn On": "Włącz",
+		"Turn on all filtered switches": "Włącz wszystkie filtrowane przełączniki",
+		"Turn on all filtered switches?": "Włączyć wszystkie filtrowane przełączniki?",
+		"Turn on translation to choose a provider and start.": "Włącz tłumaczenie, aby wybrać dostawcę i rozpocząć.",
+		Type: "Wpisz",
+		"Type ": "Wpisz ",
+		"Type {type} / Element {element}": "Typ {type} / Żywioł {element}",
+		Ukrainian: "ukraiński",
+		"Unapplied changes": "Niezastosowane zmiany",
+		Unavailable: "Niedostępne",
+		"Unavailable in this game": "Niedostępne w tej grze",
+		Uncommon: "Niezbyt często",
+		Unknown: "Nieznane",
+		"Unknown #": "Nieznany #",
+		"Unknown #{id}": "Nieznany #{id}",
+		"Unknown audio channel": "Nieznany kanał audio",
+		"Unknown chance": "Nieznana szansa",
+		"Unknown Map": "Nieznana mapa",
+		"Unknown Scene": "Nieznana scena",
+		"Unknown screen effect": "Nieznany efekt ekranowy",
+		"Unlisted game settings are left unchanged.": "Ustawienia gry niepublicznej pozostają niezmienione.",
+		"Unlock value": "Odblokuj wartość",
+		Unnamed: "Bezimienny",
+		"Unsafe dependency cache directory": "Niebezpieczny katalog pamięci podręcznej zależności",
+		"Unsafe dependency cache directory: ": "Niebezpieczny katalog pamięci podręcznej zależności: ",
+		"Unsafe dependency cache file": "Niebezpieczny plik pamięci podręcznej zależności",
+		"Unsafe edit key": "Niebezpieczny klucz edycji",
+		"Unsupported appearance preference": "Nieobsługiwane preferencje wyglądu",
+		"Unsupported database kind.": "Nieobsługiwany rodzaj bazy danych.",
+		"Unsupported field: ": "Nieobsługiwane pole: ",
+		"Unsupported profile section: ": "Nieobsługiwana sekcja profilu: ",
+		"Unsupported settings profile version": "Nieobsługiwana wersja profilu ustawień",
+		"Unsupported shortcut": "Nieobsługiwany skrót",
+		"Untitled Game": "Gra bez tytułu",
+		"Untrusted dependency redirect": "Niezaufane przekierowanie zależności",
+		Up: "W górę",
+		"Upper left": "Lewy górny",
+		Urdu: "urdu",
+		"URL pattern": "Wzór adresu URL",
+		Use: "Użyj",
+		"Use a boolean value": "Użyj wartości logicznej",
+		"Use a finite primitive variable value": "Użyj skończonej wartości zmiennej pierwotnej",
+		"Use a non-negative number": "Użyj liczby nieujemnej",
+		"Used for selection, focus rings and primary actions.": "Używany do zaznaczania, pierścieni ostrości i podstawowych działań.",
+		User: "Użytkownik",
+		"User-Agent": "Agent użytkownika",
+		Utilities: "Narzędzia",
+		Utils: "Narzędzia",
+		Value: "Wartość",
+		"Value (rates: 1 = 100%)": "Wartość (stawki: 1 = 100%)",
+		"Value / ratio (1 = 100%)": "Wartość / stosunek (1 = 100%)",
+		"Value Filter": "Filtr wartości",
+		"Value must be a number": "Wartość musi być liczbą",
+		"Variable {id}": "Zmienna {id}",
+		Variables: "Zmienne",
+		"Variables unavailable": "Zmienne niedostępne",
+		Variance: "Wariancja",
+		"Variance ": "Wariancja ",
+		"Variance (%)": "Wariancja (%)",
+		"Variance {variance}%": "Wariancja {variance}%",
+		"Version:": "Wersja:",
+		"Version: ": "Wersja: ",
+		Victory: "Zwycięstwo",
+		Vietnamese: "wietnamski",
+		"View Mode:": "Tryb widoku:",
+		"View Mode: ": "Tryb widoku: ",
+		Vitals: "Elementy witalne",
+		"Vitals & progression": "Parametry życiowe i postęp",
+		Volume: "Objętość",
+		Wait: "Poczekaj",
+		"Wait for the map transfer or scene change to finish.": "Poczekaj na zakończenie przesyłania mapy lub zmiany sceny.",
+		"Wait until the battle or event has finished.": "Poczekaj, aż walka lub wydarzenie się zakończy.",
+		"Waiting for a game session": "Czekam na sesję gry",
+		"walk run speed": "prędkość marszu i biegu",
+		"walk walls collision": "zderzenie ścian spacerowych",
+		Watch: "Obserwuj",
+		"Watch list": "Lista obserwacyjna",
+		"Watch List": "Lista obserwacyjna",
+		WatcherOverlay: "WatcherOverlay",
+		Weapon: "Broń",
+		"Weapon type": "Typ broni",
+		"Weapon Type": "Rodzaj broni",
+		"Weapon type {id}": "Typ broni {id}",
+		"Weapon types": "Rodzaje broni",
+		Weapons: "Broń",
+		Weather: "Pogoda",
+		"What makes this event available?": "Co sprawia, że to wydarzenie jest dostępne?",
+		"What to translate": "Co przetłumaczyć",
+		"When [Choice]": "Kiedy [Wybór]",
+		"When Cancel": "Kiedy Anuluj",
+		"Width (px)": "Szerokość (px)",
+		"will be removed from your list. Game data is not changed.": "zostaną usunięte z Twojej listy. Dane gry nie ulegają zmianie.",
+		Win: "Wygraj",
+		Window: "Okno",
+		"Window opacity": "Krycie okna",
+		"Window Opacity": "Nieprzezroczystość okna",
+		"Window size, opacity and color theme": "Rozmiar okna, przezroczystość i motyw kolorystyczny",
+		Window_Base: "Okno_Baza",
+		Window_BattleLog: "Okno_Dziennika Walki",
+		Window_ChoiceList: "Lista_wyborów okna",
+		Window_Message: "Wiadomość_okna",
+		Window_Options: "Opcje_okna",
+		Window_ScrollText: "Window_ScrollText",
+		"Working Directory:": "Katalog roboczy:",
+		"Working Directory: ": "Katalog roboczy: ",
+		World: "Świat",
+		"Writes OFF": "Zapisuje WYŁ",
+		"Writes ON": "Pisze ON",
+		"www/cheat/": "www/oszustwo/",
+		x: "x",
+		X: "X",
+		"X (px)": "X (px)",
+		Y: "Y",
+		"Y (px)": "Y (px)",
+		Yes: "Tak",
+		"Your custom server must be running before translation.": "Twój niestandardowy serwer musi być uruchomiony przed tłumaczeniem.",
+		"Your places, one click away": "Twoje miejsca w zasięgu jednego kliknięcia",
+		"Zero / Empty": "Zero / Puste",
+		Zoom: "Powiększ",
+		"Zoom in": "Powiększ",
+		"Zoom in (+)": "Powiększ (+)",
+		"Zoom in preview": "Powiększ podgląd",
+		"Zoom out": "Pomniejsz",
+		"Zoom out (-)": "Pomniejsz (-)",
+		"Zoom out preview": "Pomniejsz podgląd"
+	};
+})), Ot, kt = t((() => {
+	Ot = {
+		" · command ": " · komuta ",
+		" · Edited": " · Düzenlendi",
+		" · Edited in this save": " · Bu kayıtta düzenlendi",
+		" (game)": " (oyun)",
+		" at Lv": " Lv'de",
+		" battler": " savaşçı",
+		" character sprite": " karakter sprite",
+		" members that start hidden": " gizli başlayan üyeler",
+		" records": " kayıtlar",
+		" sections": " bölümler",
+		", currently ": ", şu anda ",
+		", Y": ", Y",
+		"? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.": "? Zorla işe alma hikaye ilerlemesini atlar ve savaş grubu sınırlarını geçersiz kılmaz. Önce bir yedek alın.",
+		"? This may bypass story progression. It affects the game globally, not just this actor. Save a backup first.": "? Bu, hikaye ilerlemesini atlayabilir. Yalnızca bu karakteri değil, oyunun tamamını etkiler. Önce bir yedek alın.",
+		". Local nodes only list languages installed with LT_LOAD_ONLY.": ". Local nodes only list languages installed with LT_LOAD_ONLY.",
+		". Trading card.": ". Trading card.",
+		"· Change": "· Değiştir",
+		"· Lv": "· Sv",
+		"· Map #": "· Harita #",
+		"· Rating": "· Derecelendirme",
+		"· switch review": "· incelemeyi değiştir",
+		"· Total EXP:": "· Toplam EXP:",
+		"· X": "· X",
+		"· Y": "· E",
+		"(CAUTION: Potential to give fatal errors to save data)": "(DİKKAT: Verileri kaydederken ölümcül hatalar verme potansiyeli)",
+		"{count} days old": "{count} gün eski",
+		"{count} feature": "{count} özellik",
+		"{count} features": "{count} özellik",
+		"{count} match": "{count} eşleşme",
+		"{count} matches": "{count} eşleşme",
+		"{name} #{id} (troop {troop})": "{name} #{id} (düşman grubu {troop})",
+		"{name} #{id} (troop {troops})": "{name} #{id} (düşman grubu {troops})",
+		"{provider} is reachable and ready to translate.": "{provider} ulaşılabilir durumda ve tercüme edilmeye hazır.",
+		"A battle is already running.": "Zaten bir savaş sürüyor.",
+		"A map event is running.": "Bir harita olayı yürütülüyor.",
+		"A map transfer is in progress.": "Bir harita aktarımı sürüyor.",
+		"a member that starts hidden": "gizli başlayan bir üye",
+		"A message is open.": "Bir mesaj açık.",
+		Abort: "İptal",
+		"Abort Battle": "Savaştan çekil",
+		About: "Hakkında",
+		"About / Diagnostics": "Hakkında / Tanılama",
+		"Accelerate game speed": "Oyun hızını artırın",
+		"Accelerate game speed while skipping message": "Mesajı atlarken oyun hızını artırın",
+		Acceleration: "Hızlanma",
+		"Accent color": "Vurgu rengi",
+		"Accent colors": "Vurgu renkleri",
+		"Accept-Encoding": "Kabul-Kodlama",
+		Accessories: "Aksesuarlar",
+		Accessory: "Aksesuar",
+		actions: "eylemler",
+		Actions: "Eylemler",
+		"Actions ·": "Eylemler ·",
+		"Actions & traits": "Eylemler ve özellikler",
+		"Active effects ·": "Aktif efektler ·",
+		"Active states ·": "Aktif durumlar ·",
+		Actor: "Karakter",
+		"actor ": "karakter ",
+		"Actor ": "Karakter ",
+		"Actor #": "Karakter #",
+		"Actor artwork": "Karakter görseli",
+		"Actor filter": "Karakter filtresi",
+		"Actor is missing": "Karakter eksik",
+		"Actor is unavailable": "Karakter kullanılamıyor",
+		"Actor parameters": "Karakter parametreleri",
+		"Actor roster": "Karakter listesi",
+		"Actor sections": "Karakter bölümleri",
+		"Actor skills": "Karakter yetenekleri",
+		"Actor status effects": "Karakter durum etkileri",
+		ActorCommand: "ActorCommand",
+		Actors: "Karakterler",
+		"Actors...": "Karakterler...",
+		Add: "Ekle",
+		"Add Buff": "Takviye Ekle",
+		"Add Debuff": "Zayıflatıcı Ekle",
+		"Add party member": "Grup üyesi ekle",
+		"Add selected enemy to roster": "Seçilen düşmanı listeye ekle",
+		"Add Skill": "Yetenek ekle",
+		"Add Skill Type": "Yetenek Türü Ekle",
+		"Add state": "Durum ekle",
+		"Add State": "Durum Ekle",
+		"Add switch to Watch": "Watch'a anahtar ekle",
+		"Add this enemy to the current battle?": "Bu düşman mevcut savaşa eklensin mi?",
+		"Add to favorites": "Favorilere ekle",
+		"Add to Party": "Gruba ekle",
+		"Add variable to Watch": "İzlemeye değişken ekle",
+		"Adjust this actor's values, including equipment and bonuses.": "Ekipman ve bonuslar dahil olmak üzere bu karakterin değerlerini ayarlayın.",
+		"Advanced: run game commands": "Gelişmiş: oyun komutlarını çalıştırma",
+		"Affected by state": "Durumdan etkilendi",
+		AGI: "AGI",
+		Agility: "Çeviklik",
+		"AI model": "Yapay zeka modeli",
+		Albanian: "Arnavut",
+		AlertSnackbar: "AlertSnackbar",
+		All: "Tümü",
+		"All actors": "Tüm karakterler",
+		"All actors are already in the party": "Tüm karakterler zaten grupta",
+		"All Allies": "Tüm Müttefikler",
+		"All Allies (alive or dead)": "Tüm Müttefikler (canlı veya ölü)",
+		"All Allies (Dead)": "Tüm Müttefikler (Ölü)",
+		"All Allies or User": "Tüm Müttefikler veya Kullanıcı",
+		"All Cached": "Hepsi Önbelleğe Alındı",
+		"All Dead Allies": "Tüm Ölü Müttefikler",
+		"All eight parameters are required": "Sekiz parametrenin tümü gereklidir",
+		"All Enemies": "Tüm Düşmanlar",
+		"All item types": "Tüm eşya türleri",
+		"All scenes": "Tüm sahneler",
+		"All text already translated! Applying to game...": "Tüm metin zaten çevrildi! Oyuna başvuruluyor...",
+		"All types": "Tüm türler",
+		"All Values": "Tüm değerler",
+		"alt a": "alternatif bir",
+		"alt d": "alt d",
+		"alt m": "alt m",
+		"alt n": "alternatif n",
+		"alt s": "alternatifler",
+		"alt w": "alternatif w",
+		"alt z": "alt z",
+		Always: "Her zaman",
+		"Always Dash": "Her zaman Dash",
+		Amber: "kehribar",
+		"Ambient (BGS)": "Ortam (BGS)",
+		Amount: "Miktar",
+		Analyze: "Analiz et",
+		Animation: "Animasyon",
+		"API key": "API anahtarı",
+		"API URL": "API URL'si",
+		AppData: "AppData",
+		Appearance: "Görünüm",
+		"Applied {applied} settings; skipped {skipped}; errors {errors}.": "Uygulanan {applied} ayarları; atlandı {skipped}; hatalar {errors}.",
+		"Applied. Save the game to keep these changes.": "Uygulandı. Bu değişiklikleri korumak için oyunu kaydedin.",
+		Apply: "Uygula",
+		"Apply changes, then save the game. Original game files are never changed.": "Değişiklikleri uygulayın ve ardından oyunu kaydedin. Orijinal oyun dosyaları asla değiştirilmez.",
+		Arabic: "Arapça",
+		Arcane: "Gizemli",
+		Armor: "Zırh",
+		"Armor type": "Zırh tipi",
+		"Armor Type": "Zırh Tipi",
+		"Armor type {id}": "Zırh türü {id}",
+		"Armor types": "Zırh türleri",
+		Armors: "Zırhlar",
+		ArrowLeft: "ArrowLeft",
+		ArrowRight: "ArrowRight",
+		"At the end of a turn": "Bir dönüşün sonunda",
+		ATK: "ATK",
+		Attack: "Saldırı",
+		"Attack Element": "Saldırı elementi",
+		"Attack elements": "Saldırı elemanları",
+		"Attack skills": "Saldırı yetenekleri",
+		"Attack speed": "Saldırı hızı",
+		"Attack Speed": "Saldırı hızı",
+		"Attack State": "Saldırı durumu",
+		"Attack states": "Saldırı durumları",
+		"Attack Times": "Saldırı sayısı",
+		Attributes: "Nitelikler",
+		Audio: "Ses",
+		"Audio controls are unavailable": "Ses kontrolleri kullanılamıyor",
+		"Audio is unavailable": "Ses kullanılamıyor",
+		AudioManager: "AudioManager",
+		"Authored positions, hidden members and battle event pages are preserved. Normal rewards and defeat apply. Save first.": "Yazılmış konumlar, gizli üyeler ve savaş olayı sayfaları korunur. Normal ödüller ve yenilgi geçerlidir. Önce kaydet.",
+		Authorization: "Yetkilendirme",
+		"Auto Battle": "Otomatik savaş",
+		"Automatic trigger ON (not required by explicit calls)": "Otomatik tetikleme AÇIK (açık çağrılar için gerekli değildir)",
+		Autorun: "Otomatik çalıştırma",
+		Available: "Kullanılabilir",
+		Azerbaijani: "Azerice",
+		Back: "Geri",
+		Base: "Baz",
+		"Base ": "Baz ",
+		"Base {base}, Extra {extra}, Acceleration {a}/{b}": "Temel {base}, Ekstra {extra}, Hızlanma {a}/{b}",
+		"Base Drops": "Temel ganimetler",
+		"Base parameters": "Temel parametreler",
+		"Base Rewards": "Temel Ödüller",
+		Basque: "Bask",
+		"Batch failed, splitting in half:": "Toplu iş başarısız oldu, ikiye bölündü:",
+		"Batch requests": "Toplu istekler",
+		"Batch timeout: splitting in half": "Toplu zaman aşımı: ikiye bölme",
+		"Batch too large (431/414): splitting in half": "Grup çok büyük (431/414): ikiye bölünüyor",
+		Battle: "Savaş",
+		"battle encounter": "savaş karşılaşması",
+		"Battle event": "Savaş olayı",
+		"battle event pages": "savaş olayı sayfaları",
+		"Battle events": "Savaş olayları",
+		"Battle Only": "Yalnızca savaş",
+		"battle options": "savaş seçenekleri",
+		"Battle page": "Savaş sayfası",
+		"Battle Processing": "Savaş İşleme",
+		"Battle Processing (Random Encounter)": "Savaş İşleme (Rastgele Karşılaşma)",
+		"Battle scenes": "Savaş sahneleri",
+		"Battle setup is not supported by this engine.": "Savaş kurulumu bu motor tarafından desteklenmiyor.",
+		BattleManager: "BattleManager",
+		Battler: "Savaşçı",
+		Bengali: "Bengalce",
+		BGM: "BGM",
+		"bgm bgs me se music sound": "bgm bgs me se müzik sesi",
+		BGS: "BGS",
+		Biography: "Biyografi",
+		Blue: "Mavi",
+		Body: "Vücut",
+		Boss: "Boss",
+		"Boss Area": "Patron Alanı",
+		"Break Loop": "Döngüyü Kır",
+		"Browse nearby events": "Yakındaki olaylara göz atın",
+		Browser: "Tarayıcı",
+		"Browser localStorage": "Tarayıcı localStorage",
+		"Browser memory only": "Yalnızca tarayıcı belleği",
+		Buff: "Güçlendirme",
+		Bulgarian: "Bulgarca",
+		"Cache Entries:": "Önbellek Girişleri:",
+		"Cache Entries: ": "Önbellek Girişleri: ",
+		cached: "önbelleğe alınmış",
+		"Cached strings load instantly and skip API calls.": "Önbelleğe alınan dizeler anında yüklenir ve API çağrılarını atlar.",
+		Caches: "Önbellekler",
+		"Call Common Event": "Ortak Olayı Ara",
+		"Can't initialize shortcut settings file. Use internal data instead.\\n(You can use cheat plugin anyway)": "Kısayol ayarları dosyası başlatılamıyor. Bunun yerine dahili verileri kullanın.\\n(Yine de hile eklentisini kullanabilirsiniz)",
+		"Can't parse shortcut settings. Cheat plugin will not work properly": "Kısayol ayarları ayrıştırılamıyor. Hile eklentisi düzgün çalışmayacak",
+		"Can't parse shortcut settings. Use default settings instead.\\n(You can use cheat plugin anyway)": "Kısayol ayarları ayrıştırılamıyor. Bunun yerine varsayılan ayarları kullanın.\\n(Yine de hile eklentisini kullanabilirsiniz)",
+		Cancel: "İptal",
+		"Cancel Surprise": "Baskını iptal et",
+		"Cannot remove the last party member.": "Son grup üyesi kaldırılamaz.",
+		"Canvas 2D unavailable": "Kanvas 2D kullanılamıyor",
+		"Card reference ·": "Kart referansı ·",
+		Catalan: "Katalanca",
+		Center: "Merkez",
+		Certain: "kesin",
+		"Certain Hit": "Kesin isabet",
+		"Certain HP": "Kesin HP",
+		"Certain MP": "Kesin MP",
+		"Change Actor Images": "Karakter Görsellerini Değiştir",
+		"Change Armors": "Zırhları Değiştir",
+		"Change Battle Back": "Savaş arka planını değiştir",
+		"Change Battle BGM": "Savaş BGM'sini Değiştir",
+		"Change Class": "Sınıfı Değiştir",
+		"Change Defeat ME": "Değiştir BENİ Yen",
+		"Change Encounter": "Karşılaşmayı Değiştir",
+		"Change Enemy HP": "Düşman HP'sini Değiştir",
+		"Change Enemy MP": "Düşman MP'sini Değiştir",
+		"Change Enemy State": "Düşman Durumunu Değiştir",
+		"Change Enemy TP": "Düşman TP'sini Değiştir",
+		"Change Equipment": "Ekipmanı Değiştir",
+		"Change EXP": "EXP'yi değiştir",
+		"Change Formation Access": "Formasyon Erişimini Değiştir",
+		"Change Gold": "Altını Değiştir",
+		"Change HP": "HP'yi değiştir",
+		"Change Items": "Eşyaları Değiştir",
+		"Change Level": "Seviyeyi Değiştir",
+		"Change Map Name Display": "Harita Adı Görünümünü Değiştir",
+		"Change Menu Access": "Menü Erişimini Değiştir",
+		"Change MP": "MP'yi değiştir",
+		"Change Name": "Adı Değiştir",
+		"Change Nickname": "Takma Adı Değiştir",
+		"Change Parallax": "Paralaksı Değiştir",
+		"Change Parameter": "Parametreyi Değiştir",
+		"Change Party Member": "Grup Üyesini Değiştir",
+		"Change Player Followers": "Oyuncu Takipçilerini Değiştir",
+		"Change Profile": "Profili Değiştir",
+		"Change Save Access": "Kaydetme Erişimini Değiştir",
+		"Change Skill": "Yetenekyi Değiştir",
+		"Change switch": "Anahtarı değiştir",
+		"Change switch ": "Anahtarı değiştir ",
+		"Change Tileset": "Döşeme Setini Değiştir",
+		"Change TP": "TP'yi değiştir",
+		"Change Transparency": "Şeffaflığı Değiştir",
+		"Change Vehicle BGM": "Araç Müziği Değiştirme",
+		"Change Vehicle Image": "Araç Resmini Değiştir",
+		"Change Victory ME": "Zafer ME'yi değiştir",
+		"Change Weapons": "Silahları Değiştir",
+		"Change Window Color": "Pencere Rengini Değiştir",
+		"Changes apply immediately. Save the game to keep them.": "Değişiklikler hemen uygulanır. Bunları korumak için oyunu kaydedin.",
+		"Changes apply to future level-ups, not skills already learned.": "Değişiklikler halihazırda öğrenilmiş yetenekler için değil, gelecekteki seviye atlamaları için geçerlidir.",
+		"Changes apply to the running game immediately": "Değişiklikler çalışan oyuna anında uygulanır",
+		Character: "Karakter",
+		"Character Class": "Karakter Sınıfı",
+		"Character sheet · Actor #": "Karakter sayfası · Karakter #",
+		Cheat: "Cheat",
+		"Cheat engine": "Cheat engine",
+		"Cheat Engine": "Cheat engine",
+		"Cheat panels": "Cheat panelleri",
+		"Cheat temporary encounter": "Hile geçici karşılaşma",
+		"Cheat Version File:": "Hile Versiyon Dosyası:",
+		"Cheat Version File: ": "Hile Versiyon Dosyası: ",
+		"Cheat Window Initialized & Linked to Game Context": "Hile Penceresi Başlatıldı ve Oyun İçeriğine Bağlandı",
+		"cheat/": "hile/",
+		CheatModal: "CheatModal",
+		"Checking provider": "Sağlayıcıyı kontrol etme",
+		Checkpoint: "Kontrol noktası",
+		"Checks OFF": "Kontroller KAPALI",
+		"Checks ON": "Kontroller AÇIK",
+		"Chinese (Simplified)": "Çince (Basitleştirilmiş)",
+		"Chinese (Traditional)": "Çince (Geleneksel)",
+		"Choose a map": "Bir harita seçin",
+		"Choose a point": "Bir nokta seçin",
+		"Choose a point inside the map.": "Haritanın içinde bir nokta seçin.",
+		"Choose an event to understand it": "Anlamak için bir olay seçin",
+		"Choose at least one content type in Content.": "İçerik'te en az bir içerik türü seçin.",
+		"Choose between 1 and 32 enemies.": "1 ila 32 düşman arasından seçim yapın.",
+		"Choose the language used by the cheat UI. This does not change the game translation output.": "Hile kullanıcı arayüzünün kullandığı dili seçin. Bu, oyunun çeviri çıktısını değiştirmez.",
+		"Choose whole-number X/Y coordinates inside this map.": "Bu haritanın içindeki tam sayı X/Y koordinatlarını seçin.",
+		"Chosen response": "Seçilen yanıt",
+		"Chromium:": "Krom:",
+		"Chromium: ": "Krom: ",
+		"Chunk size": "Parça boyutu",
+		"Chunk size must be greater than 0": "Parça boyutu 0'dan büyük olmalı",
+		"Chunk Size:": "Parça boyutu:",
+		"Chunk Size: ": "Parça boyutu: ",
+		Class: "Sınıf",
+		"Class ": "Sınıf ",
+		"Class Description": "Sınıf Açıklaması",
+		Classes: "Sınıflar",
+		Clear: "Temizle",
+		"Clear ": "Temizle ",
+		"Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.": "Olayın bitmesini beklemeden solma, ton, flaş, sarsıntı veya hava durumu efektini temizleyin.",
+		"Clear all": "Tümünü temizle",
+		"Clear All": "Tümünü Temizle",
+		"Clear all cached translations? This cannot be undone.": "Önbelleğe alınan tüm çeviriler temizlensin mi? Bu geri alınamaz.",
+		"Clear Buff": "Takviyeyi Temizle",
+		"Clear captured dialogue? The game's message is not affected.": "Yakalanan diyalog temizlensin mi? Oyunun mesajı etkilenmez.",
+		"Clear Debuff": "Zayıflatıcıyı Temizle",
+		"Clear effects": "Etkileri temizle",
+		"Clear every screen effect": "Her ekran efektini temizle",
+		"Clear fade": "Solmayı temizle",
+		"Clear flash": "Flaşı temizle",
+		"Clear log": "Günlüğü temizle",
+		"Clear map selection": "Harita seçimini temizle",
+		"Clear Screen Effects": "Ekran Efektlerini Temizle",
+		"Clear shake": "Temizle sallama",
+		"Clear States": "Durumları temizle",
+		"Clear states all enemies": "Tüm düşmanları temizle",
+		"Clear states all party members": "Tüm grup üyelerinin durumlarını temizle",
+		"Clear tone": "Net ton",
+		"Clear weather": "Açık hava",
+		"Click another tile to create a new point. Your saved place stays unchanged.": "Yeni bir nokta oluşturmak için başka bir döşemeye tıklayın. Kaydedilen yeriniz değişmeden kalır.",
+		"click movement": "tıklama hareketi",
+		"Click to choose · Drag to pan · Scroll to zoom": "Seçmek için tıklayın · Kaydırmak için sürükleyin · Yakınlaştırmak için kaydırın",
+		"Click to teleport": "Işınlanmak için tıklayın",
+		Close: "Kapat",
+		"Close character sheet": "Karakter sayfasını kapat",
+		"Close enemy profile": "Düşman profilini kapat",
+		"Close feature finder": "Özellik bulucuyu kapat",
+		"Close map settings": "Harita ayarlarını kapat",
+		"Close switch review": "Anahtar incelemesini kapat",
+		"Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.": "Hile katmanını kapatın, mini haritayı hareket ettirin ve bitirmek için tutamaçtaki Escape tuşuna basın. Normal mod tıklamadır.",
+		"Closest first · Select to inspect": "Önce en yakın · İncelemek için seçin",
+		Collapse: "Daralt",
+		"Collapse Type": "Çöküş türü",
+		"Collapse type {id}": "Türü daralt {id}",
+		"Color theme": "Renk teması",
+		"Combines several strings per request, so large databases need far fewer calls.": "İstek başına birkaç dizeyi birleştirir, böylece büyük veritabanlarının çok daha az çağrıya ihtiyacı olur.",
+		Commands: "Komutlar",
+		"commands and branches": "komutlar ve dallar",
+		Comment: "Yorum",
+		"Comment (cont.)": "Yorum (devam)",
+		Common: "Ortak",
+		"Common event": "Ortak olay",
+		"Common Event": "Ortak Olay",
+		"Common event #": "Ortak olay #",
+		"Common events": "Ortak olaylar",
+		"Common Events": "Ortak Olaylar",
+		"Complete - Applying to game...": "Tamamlandı - Oyuna başvuruluyor...",
+		"Complete encounters, not detached parts.": "Ayrılmış parçalar değil, tam karşılaşmalar.",
+		"Composite face exceeds preview size limit.": "Bileşik yüz, önizleme boyutu sınırını aşıyor.",
+		"composite:": "kompozit:",
+		Condition: "Durum",
+		"Conditional Branch": "Koşullu dal",
+		ConfigManager: "ConfigManager",
+		Confirm: "Onayla",
+		"Confirm global switch change": "Genel anahtar değişikliğini onaylayın",
+		"Confirm recruitment": "İşe alımı onaylayın",
+		Connection: "Bağlantı",
+		"Connection error: {message}": "Bağlantı hatası: {message}",
+		Consumable: "Sarf malzemesi",
+		"content types selected. Cached strings are reused automatically.": "içerik türleri seçilir. Önbelleğe alınan dizeler otomatik olarak yeniden kullanılır.",
+		"Content-Type": "İçerik Türü",
+		Continue: "Devam et",
+		"Control Self Switch": "Otomatik Kontrol Anahtarı",
+		"Control Switches": "Anahtarları kontrol et",
+		"Control Timer": "Kontrol Zamanlayıcısı",
+		"Control Variables": "Kontrol Değişkenleri",
+		Controlled: "Kontrollü",
+		Copy: "Kopyala",
+		"Copy Diagnostics": "Tanılamayı Kopyala",
+		"Copy Summary": "Özeti Kopyala",
+		"Costs & performance": "Maliyetler ve performans",
+		"Costs & targeting": "Maliyetler ve hedefleme",
+		"Could not load local AlertHelper, trying to use opener's": "Yerel AlertHelper yüklenemedi, açıcı kullanılmaya çalışılıyor",
+		"Could not read map preview.": "Harita önizlemesi okunamadı.",
+		"Could not read settings profile": "Ayarlar profili okunamadı",
+		Counter: "Sayaç",
+		"Counter Attack": "Karşı saldırı",
+		Critical: "Kritik",
+		"Critical Evasion": "Kritik kaçınma",
+		"Critical Hits": "Kritik Darbeler",
+		"ctrl [": "kontrol [",
+		"ctrl ]": "kontrol ]",
+		"ctrl c": "ctrl c",
+		"ctrl d": "ctrl d",
+		"ctrl e": "ctrl e",
+		"ctrl h": "ctrl h",
+		"ctrl m": "ctrl m",
+		"ctrl p": "ctrl p",
+		"ctrl q": "ctrl q",
+		"ctrl s": "ctrl'ler",
+		"ctrl t": "ctrl t",
+		"ctrl v": "ctrl v",
+		"Cure ": "Tedavi ",
+		"Curr Hp": "Curr HP",
+		"Curr Mp": "Curr MP",
+		Current: "Geçerli",
+		"Current map and common events scanned. Other maps have not been scanned.": "Güncel harita ve genel olaylar tarandı. Diğer haritalar taranmadı.",
+		"Current:": "Güncel:",
+		Custom: "Özel",
+		"Custom battle plugins may restrict these actions. Existing enemy definitions use your applied edits.": "Özel savaş eklentileri bu eylemleri kısıtlayabilir. Mevcut düşman tanımları, uyguladığınız düzenlemeleri kullanır.",
+		"Custom endpoint": "Özel uç nokta",
+		"Custom option has no safe setter": "Özel seçeneğin güvenli ayarlayıcısı yoktur",
+		"Custom server": "Özel sunucu",
+		Czech: "Çek",
+		Damage: "Hasar",
+		"Damage ": "Hasar ",
+		"damage element": "hasar elemanı",
+		"Damage Formula (RPG Maker JavaScript)": "Hasar Formülü (RPG Maker JavaScript)",
+		"damage formula must be text and critical must be boolean.": "hasar formülü metin olmalı, kritik ise boole olmalıdır.",
+		"damage type": "hasar türü",
+		"Damage Type": "Hasar Türü",
+		"damage variance": "hasar varyansı",
+		"Danger Zone": "Tehlikeli Bölge",
+		Danish: "Danimarka",
+		"Data tools": "Veri araçları",
+		"Database entry not available": "Veritabanı girişi mevcut değil",
+		"Database is unavailable": "Veritabanı kullanılamıyor",
+		"Database only": "Yalnızca veritabanı",
+		"Database record is no longer available.": "Veritabanı kaydı artık mevcut değil.",
+		"Database records and full game text are translated in the same pass. Everything is selected by default.": "Veritabanı kayıtları ve tam oyun metni aynı geçişte çevrilir. Her şey varsayılan olarak seçilidir.",
+		"dataId (": "veri kimliği (",
+		DataManager: "DataManager",
+		Debuff: "Zayıflatıcı",
+		"Debuff Rate": "Zayıflatma oranı",
+		"Debuff rates": "Zayıflatma oranları",
+		"Debug Menu": "Hata Ayıklama Menüsü",
+		"Debug Menu not available in this game": "Hata Ayıklama Menüsü bu oyunda mevcut değil",
+		"Decrease game speed": "Oyun hızını azaltın",
+		"Decrease move speed": "Hareket hızını azaltın",
+		DEF: "DEF",
+		Default: "Varsayılan",
+		"Default (16 px)": "Varsayılan (16 piksel)",
+		Defeat: "Yenilgi",
+		Defense: "Savunma",
+		"deg)": "derece)",
+		Delete: "Sil",
+		"Delete saved place": "Kaydedilen yeri sil",
+		"Delete saved place?": "Kaydedilen yer silinsin mi?",
+		"Dependency CSS cannot import external files": "Bağımlılık CSS'si harici dosyaları içe aktaramaz",
+		"Dependency download failed: HTTP ": "Bağımlılık indirme işlemi başarısız oldu: HTTP ",
+		"Dependency download interrupted": "Bağımlılık indirme işlemi kesintiye uğradı",
+		"Dependency download timed out": "Bağımlılık indirme zaman aşımına uğradı",
+		"Dependency exceeds declared size": "Bağımlılık beyan edilen boyutu aşıyor",
+		"Dependency integrity check failed: ": "Bağımlılık bütünlüğü kontrolü başarısız oldu: ",
+		"Dependency manifest identity mismatch": "Bağımlılık bildirimi kimlik uyuşmazlığı",
+		"Dependency preparation timed out": "Bağımlılık hazırlığı zaman aşımına uğradı",
+		Desc: "Açıklama",
+		Description: "Açıklama",
+		"Destination · Map #": "Varış Noktası · Harita #",
+		"Destination map preview": "Hedef harita önizlemesi",
+		"Destination map. Click a tile to select. Drag to pan, scroll to zoom; arrows adjust the destination.": "Hedef haritası. Seçmek için bir döşemeye tıklayın. Kaydırmak için sürükleyin, yakınlaştırmak için kaydırın; oklar hedefi ayarlar.",
+		"Destination preview": "Hedef önizlemesi",
+		"Destination preview.": "Hedef önizlemesi.",
+		Details: "Ayrıntılar",
+		Deutsch: "Deutsch",
+		Developer: "Geliştirici",
+		Diagnostics: "Teşhis",
+		"Diagnostics already initialized": "Teşhis zaten başlatıldı",
+		"Diagnostics initialized (": "Teşhis başlatıldı (",
+		"Dialogue portrait": "Diyalog portresi",
+		Dialogues: "Diyaloglar",
+		"Disable Random Encounter": "Rastgele Karşılaşmayı Devre Dışı Bırak",
+		"Disable Random Encounter: Disabled": "Rastgele Karşılaşmayı Devre Dışı Bırak: Devre Dışı",
+		"Disable Random Encounter: Enabled": "Rastgele Karşılaşmayı Devre Dışı Bırak: Etkin",
+		"Disable Random Encounters": "Rastgele Karşılaşmaları Devre Dışı Bırak",
+		Disabled: "Devre dışı",
+		"Disabled by the game": "Oyun tarafından devre dışı bırakıldı",
+		"Discard Draft": "Taslağı at",
+		"Discard the current draft and reload?": "Mevcut taslak silinip yeniden yüklensin mi?",
+		"Discard the current draft and select another record?": "Geçerli taslağı silip başka bir kayıt seçilsin mi?",
+		"Dist.": "Dağ.",
+		"Does not count. ": "Sayılmaz. ",
+		Done: "Bitti",
+		"Double Attack": "Çift saldırı",
+		Down: "Aşağı",
+		"Downloading dependency: ": "Bağımlılık indiriliyor: ",
+		"Drag to move. Arrow keys move, Escape finishes.": "Taşımak için sürükleyin. Ok tuşları hareket ettirir, Esc bitirir.",
+		"Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.": "Kaydırmak için sürükleyin · Yakınlaştırmak için kaydırın · Takip etmek için F · Sığdırmak için 0. İncelemek için tıklayın; Hareket etmek için Işınlanmayı kullanın.",
+		"Drag to resize; use arrow keys for small adjustments": "Yeniden boyutlandırmak için sürükleyin; küçük ayarlamalar için ok tuşlarını kullanın",
+		"Drop Item Double": "Çift eşya ganimeti",
+		drops: "damla",
+		"Drops ·": "Damlalar ·",
+		"Dual Wield": "Çift silah",
+		"Duration ": "Süre ",
+		"Duration {min}..{max} turns": "Süre {min}..{max} dönüş",
+		Dutch: "Hollandaca",
+		EACCES: "EACCES",
+		"Each authored troop is listed once. Its artwork combines all members at their battle positions, including separate torso, head and limb records.": "Her yazılan düşman grubu bir kez listelenir. Görseli, ayrı gövde, baş ve uzuv kayıtları dahil tüm üyeleri savaş konumlarında birleştirir.",
+		ECONNABORTED: "ECONNABORTED",
+		Edit: "Düzenle",
+		"Edit data is too deeply nested": "Düzenleme verileri çok derin bir şekilde iç içe geçmiş",
+		"Edit enemy": "Düşmanı düzenle",
+		"Edit first enemy": "İlk düşmanı düzenle",
+		"Edit is too large": "Düzenleme çok büyük",
+		"Edit name": "Adı düzenle",
+		"Edit values at level": "Değerleri düzeyde düzenleyin",
+		"Edits change the live game values.": "Düzenlemeler canlı oyun değerlerini değiştirir.",
+		"Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin": "Eduwilll/RPG-Maker-MV-MZ-Hile-UI-Eklentisi",
+		EEXIST: "EEXIST",
+		Effect: "Etki",
+		"Effect {code}": "Efekt {code}",
+		Effects: "Etkiler",
+		Element: "Element",
+		"Element ": "Element ",
+		"Element {id}": "Element {id}",
+		"Element not found": "Element bulunamadı",
+		"Element Rate": "Element oranı",
+		"Element rates": "Eleman oranları",
+		Else: "Diğer",
+		Empty: "Boş",
+		"Empty image.": "Boş resim.",
+		"Enable Mouse Controls": "Fare Kontrollerini Etkinleştir",
+		"Enable pan and selection; off lets clicks reach the game": "Kaydırma ve seçimi etkinleştirin; kapalı, tıklamaların oyuna ulaşmasını sağlar",
+		Enabled: "Etkin",
+		"Enabled:": "Etkinleştirildi:",
+		"Enabled: ": "Etkinleştirildi: ",
+		Encounter: "Karşılaşma",
+		"Encounter Half": "Yarı karşılaşma",
+		"Encounter None": "Karşılaşma yok",
+		"Encrypted image unavailable.": "Şifrelenmiş resim kullanılamıyor.",
+		End: "Bitiş",
+		"End Branch": "Dalı bitir",
+		"End Choices": "Son Seçimler",
+		"End Loop": "Döngüyü Sonlandır",
+		"Endpoint:": "Uç nokta:",
+		"Endpoint: ": "Uç nokta: ",
+		Enemies: "Düşmanlar",
+		"Enemies in this troop": "Bu düşman grubundaki düşmanlar",
+		Enemy: "Düşman",
+		"Enemy #": "Düşman #",
+		"Enemy Appear": "Düşman Ortaya Çıkıyor",
+		"Enemy artwork": "Düşman görseli",
+		"enemy damage kill": "düşman hasarı öldürme",
+		"Enemy Details": "Düşman Detayları",
+		"Enemy profile · Enemy #": "Düşman profili · Düşman #",
+		"Enemy records": "Düşman kayıtları",
+		"Enemy Recover All": "Tüm düşmanları iyileştir",
+		"Enemy slot ": "Düşman yuvası ",
+		"Enemy Transform": "Düşman Dönüşümü",
+		"Enemy view": "Düşman görünümü",
+		"Engine availability check failed: ": "Motor kullanılabilirliği kontrolü başarısız oldu: ",
+		"Engine:": "Motor:",
+		"Engine: ": "Motor: ",
+		English: "İngilizce",
+		ENOENT: "ENOENT",
+		Enter: "Enter",
+		"Enter a finite number": "Sonlu bir sayı girin",
+		"Enter flips · Esc closes": "Çevirmeleri girin · Esc kapanır",
+		"Entry Count:": "Giriş Sayısı:",
+		"Entry Count: ": "Giriş Sayısı: ",
+		EPERM: "EPERM",
+		Epic: "Destansı",
+		Equip: "Kuşan",
+		"Equip ": "donatmak ",
+		"Equip Armor Type": "Zırh Tipini Donat",
+		"Equip Slot": "Ekipman yuvası",
+		"Equip Weapon Type": "Silah Türünü Donat",
+		EquipCommand: "EquipCommand",
+		Equipment: "Ekipman",
+		"Erase ": "Sil ",
+		"Erase all pictures": "Tüm resimleri sil",
+		"Erase Event": "Olayı Sil",
+		"Erase Picture": "Resmi sil",
+		"Erase Pictures": "Resimleri sil",
+		"Erase this picture": "Bu resmi sil",
+		"Error: Game window not found. Please open the cheat from within the game.": "Hata: Oyun penceresi bulunamadı. Lütfen oyunun içinden hileyi açın.",
+		Esc: "Esc",
+		Escape: "Kaçış",
+		Español: "İspanyolca",
+		Esperanto: "Esperanto",
+		Estonian: "Estonyalı",
+		Evasion: "Kaçınma",
+		Event: "Olay",
+		"Event ": "Olay ",
+		"Event #": "Olay #",
+		"Event Analyzer": "Olay çözümleyici",
+		"Event detail view": "Olay ayrıntı görünümü",
+		"Event explorer": "Olay gezgini",
+		"Event names / IDs": "Olay adları / kimlikleri",
+		"Event page": "Olay sayfası",
+		"Event source": "Olay kaynağı",
+		"Event starting is unavailable.": "Olay başlatılamıyor.",
+		"Event type": "Olay türü",
+		"Event: ": "Olay: ",
+		EventContext: "EventContext",
+		Everyone: "Herkes",
+		"Evidence ·": "Kanıt ·",
+		"Ex-param {id}": "Eski parametre {id}",
+		"Ex-parameters": "Eski parametreler",
+		"Exclude from Backup": "Yedeklemeden hariç tut",
+		"Executable:": "Yürütülebilir:",
+		"Executable: ": "Yürütülebilir: ",
+		"Existing Troop": "Mevcut düşman grubu",
+		"Exit Event Processing": "Olay İşlemeden Çık",
+		EXP: "EXP",
+		"EXP ": "EXP ",
+		"EXP Base": "EXP Tabanı",
+		"EXP curve": "EXP eğrisi",
+		"EXP Curve": "EXP Eğrisi",
+		"EXP Extra": "EXP Ekstra",
+		"EXP Rate": "EXP Oranı",
+		"EXP Reward": "EXP Ödülü",
+		Expand: "Genişlet",
+		"Expected a boolean option": "Bir boole seçeneği bekleniyordu",
+		"Expected a finite numeric option": "Sonlu bir sayısal seçenek bekleniyordu",
+		"Experience Rate": "Deneyim oranı",
+		"Experience to next level": "Bir sonraki seviyeye deneyim",
+		"Explore nearby events": "Yakındaki olayları keşfedin",
+		Export: "Dışa aktar",
+		"Export as text": "Metin olarak dışa aktar",
+		"Export File": "Dosyayı Dışa Aktar",
+		"Export log": "Günlüğü dışa aktar",
+		Extra: "Ekstra",
+		"Extra action ": "Ekstra eylem ",
+		"Extra Action Chance": "Ekstra Aksiyon Şansı",
+		"Extra actions": "Ekstra eylemler",
+		"Extra attacks": "Ekstra saldırılar",
+		"Extra Parameter": "Ekstra Parametre",
+		"eztrans-server (JP → KR)": "eztrans sunucusu (JP → KR)",
+		"ezTransWeb (JP → KR)": "ezTransWeb (JP → KR)",
+		"Face a character or object in the game, or look through nearby events.": "Oyunda bir karakterle veya nesneyle yüzleşin veya yakındaki olaylara bakın.",
+		"Face an object in the game, choose a nearby event, or browse another map.": "Oyunda bir nesneyle yüzleşin, yakındaki bir olayı seçin veya başka bir haritaya göz atın.",
+		Facing: "bakan",
+		"Facing Event": "Karşılaşma Olayı",
+		Fade: "Solmaya",
+		"fade tone flash shake weather": "solma tonu flaş sallama hava durumu",
+		"Faded artwork marks": "Soluk resim izleri",
+		"Fadein Screen": "Solma Ekranı",
+		"Fadeout BGM": "BGM'i kıs",
+		"Fadeout BGS": "Kararma BGS",
+		"Fadeout Screen": "Kararma Ekranı",
+		"Failed to export translation bank": "Çeviri bankası dışa aktarılamadı",
+		"Failed to import translation data:": "Çeviri verileri içe aktarılamadı:",
+		"Failed to load translation cache:": "Çeviri önbelleği yüklenemedi:",
+		"Failed to load Vue components": "Vue bileşenleri yüklenemedi",
+		"Failed to open console:": "Konsol açılamadı:",
+		"Failed to open console. Note: This only works in NW.js (PC vers).": "Konsol açılamadı. Not: Bu yalnızca NW.js'de (PC versiyonu) çalışır.",
+		"Failed to open Debug Menu:": "Hata Ayıklama Menüsü açılamadı:",
+		"Failed to save translation cache:": "Çeviri önbelleği kaydedilemedi:",
+		"Failed: End point returned original text or empty. Check F8 console.": "Başarısız: Bitiş noktası orijinal metni döndürdü veya boş. F8 konsolunu kontrol edin.",
+		"Fanfares (ME)": "Fanfareler (ME)",
+		"Farm Spot": "Çiftlik Noktası",
+		"fast forward ctrl hold x2": "hızlı ileri sar ctrl tuşunu basılı tutun x2",
+		"fast forward slow": "hızlı ileri yavaş",
+		"Favorite (keep at top)": "Favori (en üstte tut)",
+		FeatureFinder: "FeatureFinder",
+		"Field cannot be edited: ": "Alan düzenlenemez: ",
+		"Fight Roster": "Savaş listesi",
+		"Fight Troop": "Düşman grubuyla savaş",
+		"Fill HP/MP to max": "HP/MP'yi maksimuma kadar doldurun",
+		"Fill TP": "TP'yi doldurun",
+		"Fill TP all enemies": "Tüm düşmanların TP'sini doldur",
+		"Fill TP all party members": "Tüm grup üyelerinin TP'sini doldur",
+		Find: "Bul",
+		"Find a feature": "Bir özellik bulun",
+		"Find a map": "Bir harita bul",
+		"Find a saved place": "Kaydedilmiş bir yer bulun",
+		"Find an event": "Bir olay bulun",
+		"Find map event": "Harita olayıni bul",
+		"Find NPC, enemy, item or event": "NPC, düşman, eşya veya olay bul",
+		"Find on map": "Haritada bul",
+		Finnish: "Fince",
+		"First / minimum": "İlk / minimum",
+		"First member. ": "İlk üye. ",
+		"Fit preview map": "Önizleme haritasını sığdır",
+		"Fit whole map": "Haritanın tamamını sığdır",
+		"Fit whole map (0)": "Haritanın tamamını sığdır (0)",
+		Flash: "Flaş",
+		"Flash Screen": "Flaş Ekranı",
+		"Flat amount / second value": "Sabit miktar / saniye değeri",
+		"Floating Minimap": "Yüzen Mini Harita",
+		"Floating minimap settings": "Kayan mini harita ayarları",
+		"Floor Damage": "Zemin Hasarı",
+		"Floor Damage Rate": "Zemin hasarı oranı",
+		"Focus destination": "Hedefe odaklan",
+		"Focus selected point": "Seçilen noktaya odaklan",
+		"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.": "Yönlü oynatıcı okunun merkezlerini takip edin. Tam haritaya uyuyor. Kaydırmak ve incelemek için mini haritanın imleç düğmesini kullanın; normal mod, tıklamaların oyuna ulaşmasını sağlar. Alt+N tuşlarına basarak istediğiniz zaman geçiş yapın.",
+		"Follow player": "Oyuncuyu takip et",
+		"Follow player (F)": "Oyuncuyu takip et (F)",
+		"For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Örneğin qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash veya deepseek-chat.",
+		"Force Action": "Eylemi Zorla",
+		"Force defeat from battle": "Savaşı zorla kaybettir",
+		"Force escape from battle": "Savaştan kaçmayı zorla",
+		"Force save": "Kaydetmeye zorla",
+		"Force Save: Disabled": "Kaydetmeye Zorla: Devre Dışı",
+		"Force Save: Enabled": "Kaydetmeye Zorla: Etkin",
+		"Force victory from battle": "Savaşı zorla kazandır",
+		"Forced abort battle": "Zorla savaş iptali",
+		"Forced defeat from battle...": "Savaşta zorla yenilgi...",
+		"Forced escape from battle": "Savaştan zorla kaçış",
+		"Forced victory from battle!": "Savaşta zorla zafer!",
+		Forget: "Unut",
+		"Forget ": "Unut ",
+		Formula: "Formül",
+		"Formula: ": "Formül: ",
+		"Formula: {formula}": "Formül: {formula}",
+		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "Formüller koddur. Önizleme olarak yürütülmezler; geçersiz kod savaş sırasında başarısız olabilir.",
+		"Four EXP parameters are required": "Dört EXP parametresi gereklidir",
+		Français: "Français",
+		French: "Fransızca",
+		"Full game text scans every map and common event. The first run can take longer.": "Tam oyun metni her haritayı ve ortak olayı tarar. İlk çalıştırma daha uzun sürebilir.",
+		"Gain TP": "TP kazan",
+		Galician: "Galiçyaca",
+		Game: "Oyun",
+		"Game artwork": "Oyun resmi",
+		"Game data:": "Oyun verileri:",
+		"Game feature runtime is not ready. Reload this panel after the game starts.": "Oyun özelliği çalışma zamanı hazır değil. Oyun başladıktan sonra bu paneli yeniden yükleyin.",
+		"Game font": "Oyun yazı tipi",
+		"Game font (default)": "Oyun yazı tipi (varsayılan)",
+		"Game Options": "Oyun seçenekleri",
+		"Game Over": "Oyun Bitti",
+		"Game scripts did not finish loading": "Oyun komut dosyalarının yüklenmesi tamamlanmadı",
+		"Game speed": "Oyun hızı",
+		"Game Speed": "Oyun Hızı",
+		"Game text reverted to original!": "Oyun metni orijinaline geri döndü!",
+		"Game Tilemap drawing methods unavailable": "Oyun Harita Haritası çizim yöntemleri kullanılamıyor",
+		"Game Timer": "Oyun Zamanlayıcısı",
+		"Game timer is unavailable": "Oyun zamanlayıcısı kullanılamıyor",
+		"Game unavailable": "Oyun kullanılamıyor",
+		Game_Actor: "Game_Actor",
+		Game_Enemy: "Game_Enemy",
+		Game_Message: "Game_Message",
+		Game_Party: "Game_Party",
+		Game_Switches: "Game_Switches",
+		Game_Timer: "Game_Timer",
+		Game_Variables: "Game_Variables",
+		"Game-realm encounter creation is unavailable.": "Oyun alanı karşılaşması oluşturma özelliği kullanılamıyor.",
+		"Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.": "Keşfedilmesi güvenli olduğunda ilk önce oyuna özel kontroller görünür. Yalnızca burada değiştirilen seçenekler taşınabilir yedeklemenize eklenir.",
+		GameAsset: "GameAsset",
+		GameEnd: "GameEnd",
+		GameFont: "GameFont",
+		Gameplay: "Oynanış",
+		"Gather Followers": "Takipçileri Toplayın",
+		General: "Genel",
+		German: "Almanca",
+		GET: "GET",
+		"Get Location Info": "Konum Bilgisini Al",
+		"Get on/off Vehicle": "Araçlara binmek/inmek",
+		"Global Script Error: ": "Genel Komut Dosyası Hatası: ",
+		"Go to title": "Başlığa git",
+		"God Mode": "Tanrı Modu",
+		Gold: "Altın",
+		"Gold ": "Altın ",
+		"Gold {gold}": "Altın {gold}",
+		"Gold Double": "Çift altın",
+		"Gold Reward": "Altın Ödül",
+		"Gold unavailable": "Altın mevcut değil",
+		"Good chunk size for reliable translation": "Güvenilir çeviri için iyi yığın boyutu",
+		Graphics: "Grafik",
+		Greek: "Yunanca",
+		Green: "Yeşil",
+		Grid: "Izgara",
+		"Grow Parameter": "Parametreyi Büyüt",
+		"Growth · Lv1 → Lv99": "Büyüme · Sv1 → Sv99",
+		Guard: "Savunma",
+		"Guard Rate": "Savunma oranı",
+		"has armor": "zırhı var",
+		"has skill": "yeteneğe sahip",
+		"has state": "durumu var",
+		"has weapon": "silahı var",
+		Head: "Kafa",
+		Hebrew: "İbranice",
+		"Height (px)": "Yükseklik (px)",
+		"Hidden from encyclopedia. ": "Ansiklopediden gizlenmiştir. ",
+		"Hidden Item A": "Gizli Eşya A",
+		"Hidden Item B": "Gizli Eşya B",
+		"Hidden items A": "Gizli eşyalar A",
+		"Hidden items B": "Gizli eşyalar B",
+		Hide: "Gizle",
+		"Hide Description Field": "Açıklama Alanını Gizle",
+		"Hide Nameless Items": "İsimsiz Eşyaları Gizle",
+		"Hide Nameless Switches": "İsimsiz Anahtarları Gizle",
+		"Hide Nameless Variables": "İsimsiz Değişkenleri Gizle",
+		"Hide other event conditions": "Diğer olay koşullarını gizle",
+		"Hide sidebar": "Kenar çubuğunu gizle",
+		Hindi: "Hintçe",
+		Hit: "İsabet",
+		"Hit points": "Can puanı",
+		"Hit Type": "Vuruş Türü",
+		"Hold Ctrl Speed Boost": "Ctrl Hız Artırma'yı basılı tutun",
+		"Hold left Ctrl for x2 speed": "X2 hızı için sol Ctrl'yi basılı tutun",
+		HP: "HP",
+		"HP ": "HP ",
+		"HP / ": "HP / ",
+		"HP / MP / Battle": "HP / MP / Savaş",
+		"HP Damage": "HP Hasarı",
+		"HP Drain": "HP emme",
+		"HP ratio (min / max)": "HP oranı (min/maks)",
+		"HP Recovery": "HP İyileştirme",
+		"HP Regen": "HP yenilenmesi",
+		"HP/MP/Battle": "HP/MP/Savaş",
+		"hue-rotate(": "renk döndürme(",
+		Hungarian: "Macarca",
+		IconSet: "IconSet",
+		"Identity & progression": "Kimlik ve ilerleme",
+		"Identity and vitals": "Kimlik ve hayati bilgiler",
+		"Image decode failed.": "Görüntünün kodu çözülemedi.",
+		"Image timed out": "Resim zaman aşımına uğradı",
+		"Image timed out.": "Resim zaman aşımına uğradı.",
+		"Image unavailable": "Resim kullanılamıyor",
+		"image/png": "resim/png",
+		ImageManager: "ImageManager",
+		"img/": "img/",
+		"in party": "grupta",
+		"In-game text": "Oyun içi metin",
+		"In-game translation": "Oyun içi çeviri",
+		"In-game translation re-applied!": "Oyun içi çeviri yeniden uygulandı!",
+		"Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.": "Değiştirilen oyun seçeneklerini, desteklenen görünüm tercihlerini ve kısayol bağlamalarını içerir. Kilitleri, sık kullanılanları, diyalogları ve veritabanı düzenlemelerini hariç miktar. Yükleyici iyileştirme yedeklemeleri ayrıdır.",
+		"Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.": "Grup dışı karakterleri içerir. Düzenleyicisini açmak için eşleşen kaydı seçin; bu seçilen olayı değiştirmez.",
+		"Increase game speed": "Oyun hızını artırın",
+		"Increase move speed": "Hareket hızını artırın",
+		Indigo: "Çivit mavisi",
+		Indonesian: "Endonezya dili",
+		"Inflict ": "zarar vermek ",
+		"Initialization Failed": "Başlatma Başarısız",
+		"Initially hidden. ": "Başlangıçta gizlendi. ",
+		Input: "Giriş",
+		"Input Number": "Giriş Numarası",
+		"Inspect details": "Ayrıntıları inceleyin",
+		"Inspect its switches and variables": "Anahtarlarını ve değişkenlerini inceleyin",
+		"Inspecting does not run this event.": "İnceleme bu olayı çalıştırmaz.",
+		Instant: "Anında",
+		"Interact with minimap": "Mini haritayla etkileşime gir",
+		"Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.": "İnteraktif oyun haritası. Kaydırmak için ok tuşlarını sürükleyin veya kullanın; artı ve eksi yakınlaştırma. Bir konumu incelemek için tıklayın.",
+		"Interface language": "Arayüz dili",
+		"Interval / second": "Aralık / saniye",
+		"Invalid ": "Geçersiz ",
+		"Invalid accent color": "Geçersiz vurgu rengi",
+		"Invalid action row": "Geçersiz işlem satırı",
+		"Invalid actor ID": "Geçersiz karakter kimliği",
+		"Invalid actor ID.": "Geçersiz karakter kimliği.",
+		"Invalid asset name": "Geçersiz eşya adı",
+		"Invalid boolean appearance preference": "Geçersiz boole görünüm tercihi",
+		"Invalid color theme": "Geçersiz renk teması",
+		"Invalid damage definition": "Geçersiz hasar tanımı",
+		"Invalid damage formula or critical flag": "Geçersiz hasar formülü veya kritik bayrağı",
+		"Invalid database edit": "Geçersiz veritabanı düzenlemesi",
+		"Invalid dependency manifest": "Geçersiz bağımlılık bildirimi",
+		"Invalid drop row": "Geçersiz ganimet satırı",
+		"Invalid edit list": "Geçersiz düzenleme listesi",
+		"Invalid effect row": "Geçersiz efekt satırı",
+		"Invalid learning row": "Geçersiz öğrenme satırı",
+		"Invalid lock kind": "Geçersiz kilit türü",
+		"Invalid map data.": "Geçersiz harita verileri.",
+		"Invalid map ID.": "Geçersiz harita kimliği.",
+		"Invalid opacity": "Geçersiz opaklık",
+		"Invalid persisted amount": "Geçersiz kalıcı miktar",
+		"Invalid picture id": "Geçersiz resim kimliği",
+		"Invalid profile key": "Geçersiz profil anahtarı",
+		"Invalid profile section": "Geçersiz profil bölümü",
+		"Invalid saved location.": "Geçersiz kayıtlı konum.",
+		"Invalid shortcut": "Geçersiz kısayol",
+		"Invalid shortcut keys": "Geçersiz kısayol tuşları",
+		"Invalid switch change.": "Geçersiz anahtar değişikliği.",
+		"Invalid target ID": "Geçersiz hedef kimliği",
+		"Invalid timer value": "Geçersiz zamanlayıcı değeri",
+		"Invalid trait row": "Geçersiz özellik satırı",
+		"Inventory unavailable": "Envanter kullanılamıyor",
+		Irish: "İrlandalı",
+		"is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.": "bu sunucuda yüklü değil. Başka bir dil seçin veya onu LT_LOAD_ONLY'ye ekleyin.",
+		Italian: "İtalyanca",
+		Item: "Eşya",
+		"Item Effect": "Eşya Etkisi",
+		"Item type": "Eşya türü",
+		ItemCategory: "ItemCategory",
+		Items: "Eşyalar",
+		"Items / treasure": "Eşyalar / hazine",
+		Japanese: "Japonca",
+		"JP→KR endpoints keep the original request method.": "JP→KR uç noktaları orijinal istek yöntemini korur.",
+		"Jump →": "Atla →",
+		"Jump to Label": "Etikete Git",
+		"Keep current value, exclude it from future backups": "Mevcut değeri koruyun, gelecekteki yedeklemelerden hariç tutun",
+		"Keep move speed fixed": "Hareket hızını sabit tutun",
+		"Keep place": "Yerini koru",
+		"Key item": "Anahtar eşya",
+		"Key Item": "Anahtar Eşya",
+		"Key items": "Anahtar eşyalar",
+		"Key mapping required": "Anahtar eşleme gerekli",
+		Korean: "Korece",
+		Kyrgyz: "Kırgız",
+		Language: "Dil",
+		"Language:": "Dil:",
+		"Language: ": "Dil: ",
+		"Large chunk size ({size}) may cause issues with {endpoint}. Recommended max: {max}": "Büyük parça boyutu ({size}), {endpoint} ile ilgili sorunlara neden olabilir. Önerilen maksimum: {max}",
+		"Large chunk size may be slower due to rate limiting": "Hız sınırlaması nedeniyle büyük parça boyutu daha yavaş olabilir",
+		"Latest 1,000 entries in this session. Loading or starting a game clears history.": "Bu oturumdaki son 1.000 giriş. Bir oyunu yüklemek veya başlatmak geçmişi temizler.",
+		"Latest 1,000 entries; a new session clears the log.": "En son 1.000 giriş; yeni bir oturum günlüğü temizler.",
+		"Latest Error:": "En Son Hata:",
+		"Latest Error: ": "En Son Hata: ",
+		Latvian: "Letonca",
+		"Layers & markers": "Katmanlar ve işaretleyiciler",
+		"Layers and markers": "Katmanlar ve işaretleyiciler",
+		Learn: "Öğren",
+		"Learn ": "Öğren ",
+		"Learn Skill": "Yetenek öğren",
+		"Learnable Skills": "Öğrenilebilir Yetenekler",
+		learned: "öğrenildi",
+		Learned: "Öğrenildi",
+		"Learning path checks OFF": "Öğrenme yolu kontrolleri KAPALI",
+		"Learning path checks ON": "Öğrenme yolu kontrolleri AÇIK",
+		Legacy: "Eski",
+		Legendary: "Efsanevi",
+		Level: "Seviye",
+		"Level / EXP": "Seviye / EXP",
+		"level-up skill": "seviye atlama yeteneksi",
+		"Level-up skills": "Seviye atlama yetenekleri",
+		"Level-up Skills": "Seviye Yükseltme Yetenekleri",
+		Library: "Kütüphane",
+		"LibreTranslate Public API (Auto-detect)": "LibreTranslate Genel API'si (Otomatik algılama)",
+		"LibreTranslate Public API (Japanese source)": "LibreTranslate Genel API'si (Japonca kaynak)",
+		"LibreTranslate returned no languages": "LibreTranslate hiçbir dil döndürmedi",
+		"LibreTranslate translates game text into": "LibreTranslate oyun metnini şu dile çevirir:",
+		"Linked by event commands; not necessarily required": "Olay komutlarıyla bağlantılı; mutlaka gerekli değil",
+		Lithuanian: "Litvanyalı",
+		Live: "Canlı",
+		LIVE: "LIVE",
+		"Live map artwork": "Canlı harita çizimi",
+		"Live picture, screen, audio and timer controls": "Canlı resim, ekran, ses ve zamanlayıcı kontrolleri",
+		"Load a game to see actors.": "Karakterleri görmek için bir oyun yükleyin.",
+		"Load screen": "Yükleme ekranı",
+		Loading: "Yükleniyor",
+		"Loading Components...": "Bileşenler Yükleniyor...",
+		"Loading destination...": "Hedef yükleniyor...",
+		"Loading event...": "Olay yükleniyor...",
+		"Loading events...": "Olaylar yükleniyor...",
+		"Loading map": "Harita yükleniyor",
+		"Loading map artwork...": "Harita resmi yükleniyor...",
+		"Loading...": "Yükleniyor...",
+		Local: "Yerel",
+		"Local LibreTranslate Docker (localhost:5000, Auto-detect)": "Yerel LibreTranslate Docker (localhost:5000, Otomatik algılama)",
+		"Local LibreTranslate Docker (localhost:5000, Japanese source)": "Local LibreTranslate Docker (localhost:5000, Japonca kaynak)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Auto-detect)": "Yerel LibreTranslate Docker (Bağlantı Noktaları 5000, 5001, 5002 Yük Dengeli, Otomatik Algılama)",
+		"Local LibreTranslate Docker (Ports 5000, 5001, 5002 Load Balanced, Japanese source)": "Yerel LibreTranslate Docker (Bağlantı Noktaları 5000, 5001, 5002 Yük Dengeli, Japonca kaynak)",
+		Location: "Konum",
+		Lock: "Kilit",
+		"Lock ": "Kilit ",
+		"Lock Equipment": "Kilit Ekipmanları",
+		"Lock the death state?": "Ölüm durumu kilitlensin mi?",
+		"Lock this value": "Bu değeri kilitle",
+		"Locked slots": "Kilitli yuvalar",
+		LockFavoriteControls: "LockFavoriteControls",
+		"Locking the death state can keep an actor dead or prevent normal recovery. Continue?": "Ölüm durumunu kilitlemek, karakterin ölmesine neden olabilir veya normal iyileşmeyi engelleyebilir. Devam etmek?",
+		"Locking the death state can prevent recovery or keep an actor dead.": "Ölüm durumunu kilitlemek iyileşmeyi engelleyebilir veya bir karakterin ölmesine neden olabilir.",
+		"Log font": "Günlük yazı tipi",
+		"Log Path:": "Günlük Yolu:",
+		"Log Path: ": "Günlük Yolu: ",
+		Loop: "Döngü",
+		Lose: "Kaybetmek",
+		Luck: "şans",
+		LUK: "LUK",
+		Lv: "Seviye",
+		"Lv ": "Seviye ",
+		"Lv{level}: {skill}": "Sv{level}: {skill}",
+		Magic: "Büyü",
+		"Magic Damage": "Büyü Hasarı",
+		"Magic Defense": "Büyü Savunması",
+		"Magic Evasion": "Büyü kaçınma",
+		"Magic points": "Sihirli noktalar",
+		"Magic Reflection": "Büyü yansıtma",
+		Magical: "Büyülü",
+		"Magical Damage Rate": "Büyülü hasar oranı",
+		"Magical HP": "Büyülü HP",
+		"Magical MP": "Büyülü MP",
+		Malay: "Malayca",
+		Map: "Harita",
+		"Map ": "Harita ",
+		"Map / Minimap": "Harita / Mini harita",
+		"Map #": "Harita #",
+		"Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.": "Harita ve savaş resimleri ayrı ayrı listelenir. Bir resmi silmek onu hemen kaldırır; onu gösteren olay tekrar çalışmaz.",
+		"Map and minimap settings": "Harita ve mini harita ayarları",
+		"Map background": "Harita arka planı",
+		"Map center": "Harita merkezi",
+		"Map controls": "Harita kontrolleri",
+		"Map display": "Harita ekranı",
+		"Map event": "Harita olayı",
+		"Map events": "Harita olayları",
+		"map events npc characters realistic minimap": "harita olayları npc karakterleri gerçekçi mini harita",
+		"Map file unavailable (": "Harita dosyası kullanılamıyor (",
+		"Map is busy.": "Harita meşgul.",
+		"Map layers": "Harita katmanları",
+		"Map navigation": "Harita navigasyonu",
+		"Map scan finished: ": "Harita taraması tamamlandı: ",
+		"Map settings": "Harita ayarları",
+		"Map:": "Harita:",
+		"Map: ": "Harita: ",
+		MapLayers: "MapLayers",
+		Maps: "Haritalar",
+		"marker legend": "işaretleyici efsane",
+		"Marker size": "İşaretleyici boyutu",
+		MAT: "MAT",
+		"Matching features": "Eşleşen özellikler",
+		"Matching Original Map Event (exact troop)": "Eşleşen Orijinal Harita Olayı (tam düşman grubu)",
+		"Max HP": "Maks. HP",
+		"Max level": "Maksimum seviye",
+		"Max MP": "Maks. MP",
+		"Maximum ratio (0..1)": "Maksimum oran (0..1)",
+		MDF: "MDF",
+		members: "üyeler",
+		"Members ·": "Üyeler ·",
+		Menu: "Menü",
+		"Menu Only": "Yalnızca Menü",
+		MenuCommand: "MenuCommand",
+		"Message Log": "Mesaj günlüğü",
+		MessagePortrait: "MessagePortrait",
+		MessageTextContent: "MessageTextContent",
+		Method: "Yöntem",
+		MHP: "MHP",
+		Might: "Olabilir",
+		"minimap map events overlay position size zoom": "mini harita haritası olaylar yer paylaşımı konum boyutu yakınlaştırma",
+		MinimapOverlay: "MinimapOverlay",
+		"Minimum ratio (0..1)": "Minimum oran (0..1)",
+		"Missing enemy definition. ": "Düşman tanımı eksik. ",
+		MMP: "MMP",
+		Mode: "Mod",
+		"Model name": "Model adı",
+		"money currency inventory lock": "para para birimi envanter kilidi",
+		"Mounting UI...": "Kullanıcı arayüzünün montajı...",
+		"Mouse controls": "Fare kontrolleri",
+		"mouse tele": "fare tele",
+		"Mouse Teleport": "Fare Işınlanması",
+		"Move minimap · Esc to finish": "Mini haritayı taşı · Bitirmek için Esc",
+		"Move minimap (drag handle or arrow keys)": "Mini haritayı taşıyın (tutma yeri veya ok tuşlarını sürükleyin)",
+		"Move minimap; arrow keys move, Escape finishes": "Mini haritayı taşıyın; ok tuşları hareket eder, Kaçış biter",
+		"Move Picture": "Resmi Taşı",
+		"Move speed": "Hareket hızı",
+		"Move Speed": "Hareket Hızı",
+		"Movement Route Step": "Hareket Rotası Adımı",
+		MP: "MP",
+		"MP ": "MP ",
+		"MP / ": "MP / ",
+		"MP Cost": "MP Maliyeti",
+		"MP Cost Rate": "MP maliyeti",
+		"MP Damage": "MP Hasarı",
+		"MP Drain": "MP emme",
+		"MP ratio (min / max)": "MP oranı (min/maks)",
+		"MP Recovery": "MP İyileştirme",
+		"MP Regen": "MP yenilenmesi",
+		"Music (BGM)": "Müzik (BGM)",
+		"music sound bgm bgs me se": "müzik ses bgm bgs me se",
+		"must be running before translation.": "çeviriden önce çalışıyor olması gerekir.",
+		Name: "Ad",
+		"Name Input Processing": "Ad Giriş İşleme",
+		"Name match; relationship is unverified": "İsim eşleşmesi; ilişki doğrulanmadı",
+		"Name or event ID": "Ad veya olay kimliği",
+		"Narration / unknown speaker": "Anlatım / bilinmeyen konuşmacı",
+		"Nearby events": "Yakındaki olaylar",
+		Negative: "Negatif",
+		Never: "Asla",
+		"New point · not saved": "Yeni nokta · kaydedilmedi",
+		Next: "İleri",
+		Nickname: "Takma ad",
+		No: "Hayır",
+		"No actions configured.": "Hiçbir eylem yapılandırılmadı.",
+		"No active game session.": "Aktif oyun oturumu yok.",
+		"No active map": "Aktif harita yok",
+		"No active map event references this exact troop.": "Hiçbir aktif harita olayı tam olarak bu düşman grubuna atıfta bulunmuyor.",
+		"No active map session.": "Aktif harita oturumu yok.",
+		"No active party.": "Etkin grup yok.",
+		"No active states": "Aktif durum yok",
+		"No active states.": "Aktif durum yok.",
+		"No actor records match.": "Hiçbir karakter kaydı eşleşmiyor.",
+		"No actor selected. Load a game to begin.": "Hiçbir karakter seçilmedi. Başlamak için bir oyun yükleyin.",
+		"No base parameters recorded.": "Hiçbir temel parametre kaydedilmedi.",
+		"No battle": "Savaş yok",
+		"No biography recorded.": "Biyografi kaydedilmedi.",
+		"No class": "Sınıf yok",
+		"No clip": "Çarpışmasız",
+		"No Clip": "Çarpışmasız",
+		"No commands on this page.": "Bu sayfada komut yok.",
+		"No data": "Veri yok",
+		"No description recorded for this entry.": "Bu giriş için herhangi bir açıklama kaydedilmedi.",
+		"No description recorded.": "Hiçbir açıklama kaydedilmedi.",
+		"No dialogue captured yet, or no search matches.": "Henüz diyalog yakalanmadı veya arama eşleşmesi yok.",
+		"No Disappear": "Kaybolmaz",
+		"No drops configured.": "Yapılandırılmış ganimet yok.",
+		"No equipment slots": "Ekipman yuvası yok",
+		"No events match this source.": "Bu kaynakla eşleşen olay yok.",
+		"No game": "Oyun yok",
+		"No learned skills.": "Öğrenilmiş yetenek yok.",
+		"No map events found here.": "Burada harita olayı bulunamadı.",
+		"No map is loaded.": "Hiçbir harita yüklenmedi.",
+		"No maps match your search.": "Aramanızla eşleşen harita yok.",
+		"No matching active event found on this map. You can still use Start Battle Here.": "Bu haritada eşleşen aktif olay bulunamadı. Savaşa Buradan Başla seçeneğini hâlâ kullanabilirsiniz.",
+		"No matching actors. Try another name or ID.": "Eşleşen karakter yok. Başka bir ad veya kimlik deneyin.",
+		"No matching features. Try a shorter word.": "Eşleşen özellik yok. Daha kısa bir kelime deneyin.",
+		"No matching places": "Eşleşen yer yok",
+		"No matching records. Try another name or ID.": "Eşleşen kayıt yok. Başka bir ad veya kimlik deneyin.",
+		"No matching skills. Try another name, ID, or filter.": "Eşleştirme yeteneksi yok. Başka bir ad, kimlik veya filtre deneyin.",
+		"No matching troops. Try an enemy name or troop ID.": "Eşleşen düşman grubu yok. Bir düşman adı veya grup kimliği deneyin.",
+		"No page conditions. This page does not require a switch or variable to be enabled.": "Sayfa koşulu yok. Bu sayfanın etkinleştirilmesi için bir anahtar veya değişken gerekmez.",
+		"No pending changes": "Bekleyen değişiklik yok",
+		"No pictures are showing.": "Gösterilen resim yok.",
+		"No related switches found in this scope. Try scanning other maps. Plugin scripts and dynamically chosen IDs may not be traceable.": "Bu kapsamda ilgili anahtar bulunamadı. Diğer haritaları taramayı deneyin. Eklenti komut dosyaları ve dinamik olarak seçilen kimlikler izlenemeyebilir.",
+		"No saved places yet": "Henüz kayıtlı yer yok",
+		"No Shortcut": "Kısayol Yok",
+		"No switch or variable references detected.": "Anahtar veya değişken referansı algılanmadı.",
+		"No traits from the actor, class, equipment or active states.": "Karakterden, sınıftan, ekipmandan veya aktif durumdan hiçbir özellik yok.",
+		"No traits on this enemy record.": "Bu düşman kaydında özellik yok.",
+		"No visible events match. Hidden layers are excluded.": "Hiçbir görünür olay eşleşmiyor. Gizli katmanlar hariç tutulur.",
+		"No watched values. Add them from Variables or Switches.": "İzlenen değer yok. Bunları Değişkenlerden veya Anahtarlardan ekleyin.",
+		"No. ": "Hayır. ",
+		"Node:": "Düğüm:",
+		"Node: ": "Düğüm: ",
+		"Non-zero": "Sıfır olmayan",
+		None: "Yok",
+		Normal: "Normal",
+		"Normal attack elements": "Normal saldırı unsurları",
+		"Normal attack states": "Normal saldırı durumları",
+		Norwegian: "Norveççe",
+		"Not in party": "Grupta değil",
+		"Not learned": "Öğrenilmedi",
+		"Not on map": "Haritada değil",
+		"Not playing": "Oynatılmıyor",
+		"Nothing in front": "Önünde hiçbir şey yok",
+		NPC: "NPC",
+		NPCs: "NPC'ler",
+		NULL: "NULL",
+		"Number must be ": "Sayı şu şekilde olmalıdır: ",
+		"Number of strings combined into one request. Higher values use fewer calls but longer requests.": "Tek bir istekte birleştirilen dizelerin sayısı. Daha yüksek değerler daha az çağrı ancak daha uzun istekler kullanır.",
+		"Numpad-": "Numpad-",
+		"Numpad.": "Numpad.",
+		"Numpad*": "Numpad*",
+		"Numpad/": "Numpad/",
+		"Numpad+": "Numpad+",
+		"NW.js Desktop": "NW.js Masaüstü",
+		"NW.js:": "NW.js:",
+		"NW.js: ": "NW.js: ",
+		Occasion: "fırsat",
+		of: "arasında",
+		OFF: "OFF",
+		OK: "Tamam",
+		ON: "ON",
+		"One Ally": "Tek Müttefik",
+		"One Ally (alive or dead)": "Bir Müttefik (canlı veya ölü)",
+		"One Ally (Dead)": "Bir Müttefik (Ölü)",
+		"One Ally or User": "Bir Müttefik veya Kullanıcı",
+		"One Dead Ally": "Bir Ölü Müttefik",
+		"One Enemy": "Bir Düşman",
+		"One-Hit Kill": "Tek Vuruşta Öldürme",
+		"Online caching requires the game's NW.js runtime": "Çevrimiçi önbelleğe alma, oyunun NW.js çalışma zamanını gerektirir",
+		"Only Owned Items": "Yalnızca Sahip Olunan Eşyalar",
+		Opacity: "Opaklık",
+		Open: "Aç",
+		"Open ": "Açık ",
+		"Open actor": "Karakteri aç",
+		"Open actor stats": "Karakter istatistiklerini aç",
+		"Open character sheet": "Karakter sayfasını aç",
+		"Open character sheet for ": "Şunun için karakter sayfasını aç: ",
+		"Open Chromium dev tool": "Chromium geliştirme aracını açın",
+		"Open Console": "Konsolu Aç",
+		"Open Debug Menu only works on Map screen": "Hata Ayıklama Menüsünü Aç yalnızca Harita ekranında çalışır",
+		"Open dev tool": "Geliştirme aracını aç",
+		"Open enemy profile for ": "Düşman profilini aç ",
+		"Open File": "Dosyayı Aç",
+		"Open in Event Analyzer": "Olay Çözümleyicisinde Aç",
+		"Open Load": "Yüklemeyi aç",
+		"Open load scene": "Yükleme ekranını aç",
+		"Open Menu Screen": "Menü Ekranını Aç",
+		"Open message log": "Mesaj günlüğünü aç",
+		"Open NW.js Developer Console": "NW.js Geliştirici Konsolunu açın",
+		"Open read-only enemy profile": "Salt okunur düşman profilini aç",
+		"Open RPG Maker Debug Menu (F9)": "RPG Maker Hata Ayıklama Menüsünü Aç (F9)",
+		"Open Save": "Kaydetmeyi aç",
+		"Open save scene": "Kayıt ekranını aç",
+		"Open Save Screen": "Kayıt ekranını aç",
+		"Open stats for ": "Şunun için istatistikleri aç: ",
+		"OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.": "OpenAI uyumlu uç nokta, örneğin http://localhost:11434/v1/chat/completions.",
+		"Opening Debug Menu (F9)": "Hata Ayıklama Menüsünü Açma (F9)",
+		"Option is not available for editing": "Seçenek düzenleme için mevcut değil",
+		"Option values must be boolean or finite numeric values": "Seçenek değerleri boole veya sonlu sayısal değerler olmalıdır",
+		"Optional. Only needed if you enabled API keys on your local server.": "İsteğe bağlı. Yalnızca yerel sunucunuzda API anahtarlarını etkinleştirdiyseniz gereklidir.",
+		Options: "Seçenekler",
+		Orange: "Turuncu",
+		Original: "Orijinal",
+		"Original battle events on this map": "Bu haritadaki orijinal savaş olayları",
+		"Original events may change quests, flags, items or location. Conditional branches may not enter combat. Script-only battles cannot be matched automatically.": "Orijinal olaylar görevleri, bayrakları, eşyaları veya konumu değiştirebilir. Koşullu dallar savaşa girmeyebilir. Yalnızca komut dosyasından oluşan savaşlar otomatik olarak eşleştirilemez.",
+		"Original map events": "Orijinal harita olayları",
+		"Original values": "Orijinal değerler",
+		"Other events": "Diğer olaylar",
+		"Other maps load when you select them.": "Diğer haritalar, onları seçtiğinizde yüklenir.",
+		"Other traits": "Diğer özellikler",
+		"Output language": "Çıktı dili",
+		Overlay: "Kaplama",
+		OverlayResize: "OverlayResize",
+		Overview: "Genel Bakış",
+		"Page 1": "Sayfa 1",
+		"Page requires ON": "Sayfanın AÇIK olması gerekiyor",
+		Parallel: "paralel",
+		Param: "Parametre",
+		"Param ": "Parametre ",
+		"Param {id}": "Parametre {id}",
+		"Parameter ": "Parametre ",
+		"Parameter curves": "Parametre eğrileri",
+		"Parameter curves must retain all existing levels": "Parametre eğrileri mevcut tüm seviyeleri korumalıdır",
+		"Parameter Rate": "Parametre Hızı",
+		"Parameter rates": "Parametre oranları",
+		Parameters: "Parametreler",
+		Params: "Parametreler",
+		"params curve ": "parametreler eğrisi ",
+		Party: "Grup",
+		"Party / Skills / Status": "Grup / Yetenekler / Durum",
+		"Party abilities": "Grup yetenekleri",
+		"Party Ability": "Grup yeteneği",
+		"Party ability {id}": "Grup yeteneği {id}",
+		"Party Details": "Grup ayrıntıları",
+		"Party editing is unavailable.": "Grup düzenleme kullanılamıyor.",
+		"Party gold": "Grup altını",
+		"Party level ": "Grup seviyesi ",
+		"Party level at least": "En az grup seviyesi",
+		"Party member": "Grup üyesi",
+		PartyCommand: "PartyCommand",
+		PartyRecruitment: "PartyRecruitment",
+		Paths: "Yollar",
+		"Pause/Break": "Duraklat/Mola",
+		"Performance and batching": "Performans ve toplu işlem",
+		Persian: "Farsça",
+		Pharmacology: "Farmakoloji",
+		Physical: "Fiziksel",
+		"Physical Damage": "Fiziksel hasar",
+		"Physical Damage Rate": "Fiziksel hasar oranı",
+		"Physical HP": "Fiziksel HP",
+		"Physical MP": "Fiziksel MP",
+		"Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.": "Bir sağlayıcı seçin, neyin çevrileceğini seçin ve ardından tek geçiş yapın. Ayarlar otomatik olarak kaydedilir.",
+		"picture image erase clear": "resim resim silme temizle",
+		Pictures: "Resimler",
+		"Pictures are unavailable": "Resimler kullanılamıyor",
+		Pink: "Pembe",
+		Play: "Oyna",
+		"Play BGM": "BGM'yi çal",
+		"Play BGS": "BGS'yi oyna",
+		"Play ME": "BENİ oyna",
+		"Play Movie": "Filmi Oynat",
+		"Play SE": "SE'yi oyna",
+		Player: "Oyuncu",
+		"Player marker": "Oyuncu işaretçisi",
+		playing: "oynuyor",
+		"Playtest:": "Oynatma testi:",
+		"Playtest: ": "Oynatma testi: ",
+		"Plugin Command": "Eklenti Komutu",
+		"Plugin Command (args)": "Eklenti Komutu (args)",
+		"Plugin Command (MV)": "Eklenti Komutu (MV)",
+		"Plugin font (fallback)": "Eklenti yazı tipi (geri dönüş)",
+		"Point name": "Nokta adı",
+		Polish: "Lehçe",
+		"Pop Out": "Dışarı Çık",
+		"Pop out Cheat Engine to a separate window": "Cheat Engine'i ayrı bir pencerede açın",
+		"Portable Settings Backup": "Taşınabilir Ayarların Yedeklenmesi",
+		Portrait: "Portre",
+		"Portrait unavailable": "Portre kullanılamıyor",
+		"Português (Brasil)": "Portekizce (Brezilya)",
+		Portuguese: "Portekizce",
+		"Portuguese (Brazil)": "Portekizce (Brezilya)",
+		Position: "Konum",
+		"Position:": "Konum:",
+		Positive: "Olumlu",
+		POST: "POST",
+		"Preload all maps": "Tüm haritaları önceden yükle",
+		"Preserve TP": "TP'yi koru",
+		"Preview Import": "İçe Aktarmayı Önizle",
+		"Preview map controls": "Harita kontrollerini önizleyin",
+		"Preview unavailable": "Önizleme kullanılamıyor",
+		Price: "Fiyat",
+		Profile: "Profil",
+		"profile import export restore": "profil içe aktarma dışa aktarma geri yükleme",
+		"Profile is too large (maximum 1 MiB)": "Profil çok büyük (maksimum 1 MiB)",
+		"Profile must be JSON text": "Profil JSON metni olmalıdır",
+		Progression: "İlerleme",
+		"Provider offline": "Sağlayıcı çevrimdışı",
+		"Provider ready": "Sağlayıcı hazır",
+		Purple: "Mor",
+		"px 0 ": "piksel 0 ",
+		"Quick facts": "Hızlı bilgiler",
+		"Quick load": "Hızlı yükle",
+		"Quick load from certain slot": "Belirli bir yuvadan hızlı yükleme",
+		"Quick save": "Hızlı kaydet",
+		"Quick save to certain slot": "Belirli bir yuvaya hızlı kaydetme",
+		"Radar / passability": "Radar / geçilebilirlik",
+		"Raise Preemptive": "Önceliği artır",
+		Rare: "Nadir",
+		"Rating (1..9)": "Derecelendirme (1..9)",
+		"Rating {rating}": "Derecelendirme {rating}",
+		"Re-apply": "Yeniden başisabet",
+		"Read and search captured dialogue": "Yakalanan diyaloğu okuyun ve arayın",
+		"Read-only summary · Edit values in the Actors panel.": "Salt okunur özet · Karakterler panelindeki değerleri düzenleyin.",
+		"Read-only summary · Edit values in the Enemy records panel.": "Salt okunur özet · Düşman kayıtları panelindeki değerleri düzenleyin.",
+		"Realistic Minimap": "Gerçekçi Mini Harita",
+		Recent: "Son",
+		"Recent Diagnostics": "Son Teşhisler",
+		"Recommended chunk size for {provider} : {size}": "{provider} için önerilen parça boyutu : {size}",
+		"Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.": "Önerilen: Ollama'da qwen3:8b veya gemma3:12b, gpt-4o-mini, gemini-2.0-flash veya deepseek-chat.",
+		Record: "Kayıt",
+		"Records are not available yet. Load a game, then try again.": "Kayıtlar henüz mevcut değil. Bir oyun yükleyin ve tekrar deneyin.",
+		"Recover All": "Tümünü iyileştir",
+		"Recover all enemies": "Tüm düşmanları iyileştir",
+		"Recover all party": "Tüm grubu iyileştir",
+		"Recover HP": "HP'yi iyileştir",
+		"Recover MP": "MP'yi iyileştir",
+		Recovery: "İyileştirme",
+		"Recovery all enemies": "Tüm düşmanları iyileştir",
+		"Recovery all party members": "Tüm grup üyelerini iyileştir",
+		"Recovery Rate": "İyileştirme oranı",
+		Recruit: "işe al",
+		"Recruit this actor? This may bypass story progression and does not override battle-party limits.": "Bu karakter işe alınsın mı? Bu, hikaye ilerlemesini atlayabilir ve savaş grubu sınırlarını geçersiz kılmaz.",
+		Rectangle: "Dikdörtgen",
+		Red: "Kırmızı",
+		reference: "referans",
+		Reference: "Referans",
+		"Referenced entry not found: ": "Başvurulan giriş bulunamadı: ",
+		"References from all pages of this event.": "Bu olayın tüm sayfalarından referanslar.",
+		"References on the selected event page.": "Seçilen olay sayfasındaki referanslar.",
+		"references, prioritizing event links over name-only matches.": "referanslar, olay bağlantılarına yalnızca ad eşleşmelerine göre öncelik verilmesi.",
+		Refresh: "Yenile",
+		"Refresh artwork": "Resmi yenile",
+		"Refresh environment info": "Ortam bilgilerini yenile",
+		"Refresh game data": "Oyun verilerini yenile",
+		"Refresh installed languages": "Kurulu dilleri yenile",
+		"Refresh log": "Günlüğü yenile",
+		"Refresh map events": "Harita olaylarıni yenile",
+		"Refresh review": "İncelemeyi yenile",
+		"Regular Item": "Normal Ürün",
+		"Regular items": "Normal eşyalar",
+		"Reinforcement failed: ": "Takviye başarısız oldu: ",
+		"Reinforcements require an active battle.": "Takviyeler aktif bir savaş gerektirir.",
+		"Releasing Ctrl restores the previous game speed. You can keep moving while boosted.": "Ctrl'yi serbest bırakmak önceki oyun hızını geri yükler. Güçlendirilmiş haldeyken hareket etmeye devam edebilirsiniz.",
+		Relic: "Kalıntı",
+		Reload: "Yeniden yükle",
+		"Reload ": "Yeniden yükle ",
+		"Reload actors": "Karakterleri yeniden yükle",
+		"Reload from game data": "Oyun verilerinden yeniden yükle",
+		"Reload game data": "Oyun verilerini yeniden yükle",
+		"Reload maps and translations": "Haritaları ve çevirileri yeniden yükle",
+		"Reload switches and translations": "Anahtarları ve çevirileri yeniden yükleyin",
+		"Reload troops": "Düşman gruplarını yeniden yükle",
+		"Reload utilities from the game": "Yardımcı programları oyundan yeniden yükleyin",
+		"Reload values from game data": "Oyun verilerinden değerleri yeniden yükle",
+		"Reload variables and translations": "Değişkenleri ve çevirileri yeniden yükle",
+		"Remember Commands": "Komutları Hatırla",
+		Remove: "Kaldır",
+		"Remove all status effects from this actor?": "Bu karakterdeki tüm durum efektleri kaldırılsın mı?",
+		"Remove Buff": "Takviyeyi Kaldır",
+		"Remove Debuff": "Zayıflatıcıyı Kaldır",
+		"Remove favorite": "Favoriyi kaldır",
+		"Remove from Party": "Gruptan kaldır",
+		"Remove from watch list": "İzleme listesinden kaldır",
+		"Remove row": "Satırı kaldır",
+		"Remove State": "Durumu Kaldır",
+		"Remove this actor from your party?": "Bu karakter gruptan çıkarılsın mı?",
+		Repeats: "Tekrarlar",
+		"Request body": "Talep gövdesi",
+		"request failed": "istek başarısız oldu",
+		"Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.": "Genel libretranslate.com API'si için gereklidir. Portal.libretranslate.com adresinden ücretsiz bir anahtar alın.",
+		Requires: "gerektirir",
+		Reset: "Sıfırla",
+		"Reset game speed to normal": "Oyun hızını normale sıfırla",
+		"Reset map layers": "Harita katmanlarını sıfırla",
+		"Reset position": "Konumu sıfırla",
+		"Reset text display": "Metin görünümünü sıfırla",
+		"Reset this record to its original values?": "Bu kayıt orijinal değerlerine sıfırlansın mı?",
+		"Reset to 880 x 660": "880 x 660'a sıfırla",
+		"Reset to normal speed": "Normal hıza sıfırla",
+		"Reset to Original": "Orijinale Sıfırla",
+		"Reset to original. Save the game to keep this reset.": "Orijinale sıfırlayın. Bu sıfırlamayı sürdürmek için oyunu kaydedin.",
+		"Resist ": "Diren ",
+		"Resize cheat overlay; arrow keys also resize": "Hile katmanını yeniden boyutlandırın; ok tuşları da yeniden boyutlandırılır",
+		Restorative: "onarıcı",
+		"Restore Settings?": "Ayarlar Geri Yüklensin mi?",
+		"Restore to default settings": "Varsayılan ayarlara geri yükle",
+		"Restriction ": "Kısıtlama ",
+		"Restriction {restriction}": "Kısıtlama {restriction}",
+		"Resume BGM": "BGM'yi devam ettir",
+		Retry: "Yeniden dene",
+		"Retry loading": "Yüklemeyi yeniden dene",
+		"Return to the map to start an encounter.": "Bir karşılaşma başlatmak için haritaya dönün.",
+		"Return to Title Screen": "Başlık Ekranına Dön",
+		"Reusable event": "Yeniden kullanılabilir olay",
+		Revert: "Geri al",
+		"Revert this record's saved overrides, not just the current draft.": "Yalnızca geçerli taslağı değil, bu kaydın kayıtlı geçersiz kılmalarını da geri alın.",
+		"Review switches": "Anahtarları incele",
+		"Review switches for ": "Şunun için anahtarları inceleyin: ",
+		Rewards: "Ödüller",
+		"rgba(0,0,0,0.5)": "rgba(0,0,0,0,5)",
+		"rgba(15,23,42,0.9)": "rgba(15,23,42,0,9)",
+		"rgba(255,255,255,0.18)": "rgba(255,255,255,0,18)",
+		"rgba(255,255,255,0.25)": "rgba(255,255,255,0,25)",
+		"rgba(56,189,248,": "rgba(56,189,248,",
+		Romanian: "Romen",
+		"Roofs / upper tiles": "Çatılar / üst kiremitler",
+		"Rotate Picture": "Resmi Döndür",
+		RPGMakerCheatUI: "RPGMakerCheatUI",
+		Run: "Çalıştır",
+		"Run commands": "Komutları çalıştır",
+		"Run game commands?": "Oyun komutları çalıştırılsın mı?",
+		"Run Map Event": "Harita Olayıni Çalıştır",
+		"run sprint options": "sprint seçeneklerini çalıştır",
+		"Run the original event? It may change story flags, quests, items and player location. Save first.": "Orijinal olay yürütülsün mü? Hikaye bayraklarını, görevleri, eşyaları ve oyuncunun konumunu değiştirebilir. Önce kaydet.",
+		"Run the original map event for troop #{id}? It may change story flags, quests, items and player location. Conditional branches may skip this battle. Save first.": "#{id} düşman grubu için orijinal harita olayı yürütülsün mü? Hikaye bayraklarını, görevleri, eşyaları ve oyuncunun konumunu değiştirebilir. Koşullu dallar bu savaşı atlayabilir. Önce kaydet.",
+		"Run translation": "Çeviriyi çalıştır",
+		running: "çalışıyor",
+		Running: "Çalışıyor",
+		"Running commands can change progress or start a battle. Reading the tree is safe.": "Çalıştırılan komutlar ilerlemeyi değiştirebilir veya bir savaş başlatabilir. Ağacı okumak güvenlidir.",
+		"Runs the original event, which may affect story flags, quests, items or location. Conditional branches may skip combat. Script-only battles cannot be matched automatically.": "Hikaye bayraklarını, görevleri, eşyaları veya konumu etkileyebilecek orijinal olayı çalıştırır. Koşullu dallar savaşı atlayabilir. Yalnızca komut dosyasından oluşan savaşlar otomatik olarak eşleştirilemez.",
+		Runtime: "Çalışma zamanı",
+		"Runtime and game diagnostics": "Çalışma zamanı ve oyun teşhisi",
+		"Runtime Mode:": "Çalışma Zamanı Modu:",
+		"Runtime Mode: ": "Çalışma Zamanı Modu: ",
+		Russian: "Rusça",
+		Save: "Kaydet",
+		"Save a copy": "Bir kopyasını kaydet",
+		"Save a place": "Bir yeri kaydet",
+		"Save BGM": "BGM'yi kaydet",
+		"Save current position": "Mevcut konumu kaydet",
+		"Save destination": "Hedefi kaydet",
+		"Save Locations": "Kayıt konumları",
+		"Save point": "Kayıt noktası",
+		"Save point · Map": "Kayıt noktası · Harita",
+		"Save screen": "Kayıt ekranı",
+		"Save your position to return to it later.": "Daha sonra geri dönmek için konumunuzu kaydedin.",
+		"Saved locations": "Kaydedilen konumlar",
+		"Saved place": "Kaydedilen yer",
+		"Saved places": "Kaydedilen yerler",
+		"Saved point": "Kaydedilen nokta",
+		"Saved points": "Kaydedilen puanlar",
+		SaveMapPoint: "SaveMapPoint",
+		"Scan all maps": "Tüm haritaları tara",
+		"Scan maps again": "Haritaları tekrar tarayın",
+		"Scan stopped: ": "Tarama durduruldu: ",
+		"Scanning map files...": "Harita dosyaları taranıyor...",
+		"Scanning maps ": "Haritalar taranıyor ",
+		"Scene:": "Sahne:",
+		"Scene: ": "Sahne: ",
+		SceneManager: "SceneManager",
+		Scope: "Kapsam",
+		"Screen controls are unavailable": "Ekran kontrolleri kullanılamıyor",
+		"Screen effects": "Ekran efektleri",
+		"Screen effects are unavailable": "Ekran efektleri kullanılamıyor",
+		Screens: "Ekranlar",
+		Script: "Senaryo",
+		"Scripts and plugin-specific conditions are not executed or inferred. A switch may be intended to stay OFF.": "Komut dosyaları ve eklentiye özgü koşullar yürütülmez veya çıkarılmaz. Bir anahtarın KAPALI kalması amaçlanmış olabilir.",
+		"Scroll Map": "Haritayı Kaydır",
+		"Seal ": "Mühür ",
+		"Seal Equipment": "Mühür Ekipmanları",
+		"Seal Skill": "Yeteneği mühürle",
+		"Seal Skill Type": "Mühür Yetenek Türü",
+		"Sealed slots": "Mühürlü yuvalar",
+		"Search actors by name or ID": "Karakterleri ada veya kimliğe göre arayın",
+		"Search actors or ID": "Karakterleri veya kimliği arayın",
+		"Search dialogue, speaker or map": "Diyalog, konuşmacı veya haritada arama yapın",
+		"Search name or ID": "Adı veya kimliği arayın",
+		"Search panels, settings and shortcuts": "Arama panelleri, ayarlar ve kısayollar",
+		"Search panels, settings, shortcuts": "Arama panelleri, ayarlar, kısayollar",
+		"Search skills by name or ID": "Ada veya kimliğe göre yetenekleri arayın",
+		"Search troop, enemy or ID": "Düşman grubu, düşman veya kimlik arayın",
+		"Search...": "Ara...",
+		Seconds: "Saniye",
+		"seconds,": "saniye,",
+		"See current values and change them here.": "Mevcut değerleri görün ve buradan değiştirin.",
+		"Select a database record first.": "Önce bir veritabanı kaydı seçin.",
+		"Select a map from the list to explore its destination.": "Hedefini keşfetmek için listeden bir harita seçin.",
+		"Select a record to edit.": "Düzenlemek için bir kayıt seçin.",
+		"Select a tile on the map. Nothing moves until you teleport.": "Haritada bir döşeme seçin. Siz ışınlanıncaya kadar hiçbir şey hareket etmez.",
+		"Select a troop to inspect its members and battle actions.": "Üyelerini ve savaş eylemlerini incelemek için bir düşman grubu seçin.",
+		"Select a valid database record.": "Geçerli bir veritabanı kaydı seçin.",
+		"Select all": "Tümünü seç",
+		"Select Item": "Eşya Seç",
+		selected: "seçilmiş",
+		Selected: "Seçili",
+		"Selected location": "Seçilen konum",
+		"Selected map character actions": "Seçilen harita karakteri eylemleri",
+		"Self Switch {key} (Event {event})": "Otomatik Geçiş {key} (Olay {event})",
+		Sell: "Sat",
+		"Sell Value": "Satış Değeri",
+		"Separate Window": "Ayrı Pencere",
+		"Separate window mode only works in NW.js (PC version).": "Ayrı pencere modu yalnızca NW.js'de (PC sürümü) çalışır.",
+		Serbian: "Sırpça",
+		"Server error (500): splitting in half": "Sunucu hatası (500): ikiye bölünme",
+		"Session:": "Oturum:",
+		"Session: ": "Oturum: ",
+		"Set #": "# Ayarla",
+		"Set 0": "0'ı ayarla",
+		"Set 1": "1'e ayarla",
+		"Set enemies HP to 1": "Düşmanların HP'sini 1 yap",
+		"Set Event Location": "Olay Konumunu Ayarla",
+		"Set Movement Route": "Hareket Rotasını Ayarla",
+		"Set party HP to 1": "Grubun HP'sini 1 yap",
+		"Set timer": "Zamanlayıcıyı ayarla",
+		"Set Vehicle Location": "Araç Konumunu Ayarla",
+		"Set Weather": "Hava Durumu Ayarla",
+		"Set Weather Effect": "Hava Durumu Efektini Ayarla",
+		Settings: "Ayarlar",
+		"Settings Backup": "Ayarlar Yedekleme",
+		"Settings Directory:": "Ayarlar Dizini:",
+		"Settings Directory: ": "Ayarlar Dizini: ",
+		"Settings JSON (paste or open a file)": "Ayarlar JSON (bir dosyayı yapıştırın veya açın)",
+		"Settings profile is too large (maximum 1 MiB)": "Ayarlar profili çok büyük (maksimum 1 MiB)",
+		"Setup guide": "Kurulum kılavuzu",
+		Shake: "Salla",
+		"Shake Screen": "Ekranı Sallayın",
+		"Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.": "Kayan mini haritayla paylaşıldı. Kategoriler aktif olay ipuçlarıdır, garantili ganimet değildir. Görüntülerdeki gölgeler ve eklenti aydınlatması burada kaldırılamaz.",
+		Shield: "Kalkan",
+		Shop: "Dükkan",
+		"Shop Processing": "Mağaza İşleme",
+		ShopCommand: "ShopCommand",
+		Shortcut: "Kısayol",
+		"Shortcut conflict: ": "Kısayol çakışması: ",
+		"Shortcut import unavailable": "Kısayolu içe aktarma kullanılamıyor",
+		Shortcuts: "Kısayollar",
+		"Shortcuts:": "Kısayollar:",
+		"Shortcuts: ": "Kısayollar: ",
+		Show: "Göster",
+		"Show {kind} card for {name}": "{name} için {kind} kartını göster",
+		"Show actual NPC / event sprites": "Gerçek NPC'yi / olay spritelarını göster",
+		"Show Animation": "Animasyonu Göster",
+		"Show Balloon": "Balonu Göster",
+		"Show Balloon Icon": "Balon Simgesini Göster",
+		"Show Battle Animation": "Savaş Animasyonunu Göster",
+		"Show Battle Animation (all)": "Savaş Animasyonunu Göster (tümü)",
+		"Show characters and event markers": "Karakterleri ve olay işaretleyicilerini göster",
+		"Show Choices": "Seçenekleri Göster",
+		"Show details": "Ayrıntıları göster",
+		"Show Details": "Ayrıntıları Göster",
+		"Show Effects": "Efektleri Göster",
+		"Show event on map": "Olayı haritada göster",
+		"Show front": "Ön tarafı göster",
+		"Show map paths": "Harita yollarını göster",
+		"Show minimap": "Mini haritayı göster",
+		"Show on map": "Haritada göster",
+		"Show other event conditions": "Diğer olay koşullarını göster",
+		"Show Params": "Parametreleri Göster",
+		"Show Picture": "Resmi Göster",
+		"Show Price": "Fiyatı Göster",
+		"Show Run actions": "Çalıştırma eylemlerini göster",
+		"Show Scrolling Text": "Kayan Metni Göster",
+		"Show Scrolling Text (cont.)": "Kayan Metni Göster (devam)",
+		"Show sidebar": "Kenar çubuğunu göster",
+		"Show Text": "Metni Göster",
+		"Show Text (cont.)": "Metni Göster (devam)",
+		"Show/hide the realistic minimap overlay": "Gerçekçi mini harita katmanını göster/gizle",
+		Showing: "Gösterilen",
+		Size: "Boyut",
+		"Size (px)": "Boyut (px)",
+		"Size is clamped to the game window.": "Boyut oyun penceresine sabitlenir.",
+		Skill: "Yetenek",
+		"Skill ": "Yetenek ",
+		"Skill {id}": "Yetenek {id}",
+		"Skill #": "Yetenek #",
+		"Skill #{id}": "Yetenek #{id}",
+		"Skill filter": "Yetenek filtresi",
+		"Skill is no longer available.": "Yetenek artık mevcut değil.",
+		"Skill switch review": "Yetenek değiştirme incelemesi",
+		"Skill type {id}": "Yetenek türü {id}",
+		"Skill types added": "Yetenek türleri eklendi",
+		"Skill types sealed": "Yetenek türleri mühürlendi",
+		Skills: "Yetenekler",
+		"Skills ·": "Yetenekler ·",
+		"Skills added": "Yetenekler eklendi",
+		"Skills sealed": "Yetenekler mühürlendi",
+		SkillSwitchInspector: "SkillSwitchInspector",
+		SkillType: "SkillType",
+		"Skip Message": "Mesajı Atla",
+		Skipped: "Atlandı",
+		Sky: "Gökyüzü",
+		Slate: "Arduvaz",
+		Slot: "Yuva",
+		"Slot ": "Yuva ",
+		"Slot {id}": "Yuva {id}",
+		"Slot for loaded": "Yüklenenler için yuva",
+		"Slot for saved": "Kayıt yuvası",
+		"Slot type": "Yuva türü",
+		"Slot Type": "Yuva türü",
+		"Slot type {id}": "Yuva türü {id}",
+		Slovak: "Slovakça",
+		Slovenian: "Slovence",
+		"Some results were limited: deep common-event chains and broad switch ranges are bounded for safety.": "Bazı sonuçlar sınırlıydı: Derin ortak olay zincirleri ve geniş anahtar aralıkları güvenlik amacıyla sınırlandırılmıştır.",
+		"Some tileset images are unavailable.": "Bazı döşeme seti görüntüleri kullanılamıyor.",
+		"Sound effects": "Ses efektleri",
+		"Sound Effects (SE)": "Ses Efektleri (SE)",
+		SoundManager: "SoundManager",
+		Source: "Kaynak",
+		"Sp-param {id}": "Sp parametresi {id}",
+		"Sp-parameters": "Sp parametreleri",
+		Spacebar: "Boşluk çubuğu",
+		Spanish: "İspanyolca",
+		"Special effect": "Özel efekt",
+		"Special Effect": "Özel Efekt",
+		"Special Flag": "Özel bayrak",
+		"Special flag {id}": "Özel bayrak {id}",
+		"Special flags": "Özel bayraklar",
+		"Special Parameter": "Özel Parametre",
+		"Special: Escape": "Özel: Kaçış",
+		Speed: "Hız",
+		"Speed Modifier": "Hız Değiştirici",
+		Speeds: "Hızlar",
+		Sprite_Enemy: "Sprite_Enemy",
+		"Standalone fights do not move the player.": "Bağımsız dövüşler oyuncuyu hareket ettirmez.",
+		"Start {name} (troop #{id})? Authored positions, hidden members and battle event pages are preserved. Troop battle events may affect the story although the map event will not run. Normal rewards and defeat apply. Save first.": "{name} (düşman grubu #{id}) başlatılsın mı? Yazılmış konumlar, gizli üyeler ve savaş olayı sayfaları korunur. Harita olayı çalışmasa da düşman grubu savaşı olayları hikayeyi etkileyebilir. Normal ödüller ve yenilgi geçerlidir. Önce kaydet.",
+		"Start {provider} before translating, then test the connection.": "Çeviriden önce {provider} işlemini başlatın, ardından bağlantıyı test edin.",
+		"Start a custom encounter with this roster?": "Bu kadroyla özel bir karşılaşma başlatılsın mı?",
+		"Start a standalone battle here? Normal defeat and rewards still apply; the original map event will not run.": "Burada bağımsız bir savaş mı başlatacaksınız? Normal yenilgi ve ödüller hâlâ geçerlidir; orijinal harita olayı çalışmayacaktır.",
+		"Start Battle Here": "Savaşa Buradan Başlayın",
+		"Start or load a game to save your position, or select a saved place from the list.": "Konumunuzu kaydetmek için bir oyun başlatın veya yükleyin ya da listeden kayıtlı bir yeri seçin.",
+		"Start or load a game to use gameplay controls. Other cheat panels remain available.": "Oyun kontrollerini kullanmak için bir oyunu başlatın veya yükleyin. Diğer hile panelleri mevcut olmaya devam ediyor.",
+		"Start or load a game to use these utilities.": "Bu yardımcı programları kullanmak için bir oyun başlatın veya yükleyin.",
+		"Start the selected troop encounter?": "Seçilen düşman grubu karşılaşması başlatılsın mı?",
+		"Start translation": "Çeviriyi başlat",
+		"Start Troop": "Düşman grubunu başlat",
+		"Starts by": "Başlangıç tarihi:",
+		State: "Durum",
+		"State ": "Durum ",
+		"State {id}": "Durum {id}",
+		"State Rate": "Durum oranı",
+		"State rates": "Durum oranları",
+		"State resist": "Durum direnci",
+		"State Resist": "Durum direnci",
+		"State: ": "Durum: ",
+		States: "Durumlar",
+		"Static destination artwork. Event pages, plugin lighting and screen effects are not executed.": "Statik hedef çizimi. Olay sayfaları, eklenti aydınlatması ve ekran efektleri yürütülmez.",
+		Stats: "İstatistikler",
+		"Stats/Level": "İstatistikler/Seviye",
+		Status: "Durum",
+		"Status:": "Durum:",
+		Stop: "Durdur",
+		"Stop a channel or silence everything that is currently playing.": "Bir kanalı durdurun veya o anda oynatılan her şeyi susturun.",
+		"Stop all audio": "Tüm sesi durdur",
+		"Stop Audio": "Sesi Durdur",
+		"Stop scan": "Taramayı durdur",
+		"Stop SE": "SE'yi durdur",
+		stopped: "durduruldu",
+		"strings patched": "dizeler yamalı",
+		Substitute: "Yerine geçme",
+		Success: "Başarı",
+		"Success ": "Başarı ",
+		"Success {rate}% / Repeats {repeats}": "Başarı {rate}% / Tekrarlar {repeats}",
+		"Success Rate (%)": "Başarı Oranı (%)",
+		"Success! Translated \"テスト\" to \"{result}\"": "Başarı! \"テスト\" \"{result}\" olarak çevrildi",
+		Summary: "Özet",
+		"Summon Selected": "Seçileni Çağır",
+		Swahili: "Svahili",
+		Swedish: "İsveççe",
+		Switch: "Anahtar",
+		"Switch ": "Anahtar ",
+		"Switch {id}": "{id}'ı değiştir",
+		"Switch {id}: {name} must be ON": "{id} anahtarı: {name} AÇIK olmalıdır",
+		"Switch #": "Anahtar #",
+		"Switch is ON": "Anahtar AÇIK",
+		"Switch to dark mode": "Karanlık moda geç",
+		"Switch to light mode": "Işık moduna geç",
+		"Switch: ": "Anahtar: ",
+		Switches: "Anahtarlar",
+		"Switches & variables": "Anahtarlar ve değişkenler",
+		"Switches unavailable": "Anahtarlar kullanılamıyor",
+		Sword: "Kılıç",
+		System: "Sistem",
+		"System Terms": "Sistem Şartları",
+		Tab: "Sekme",
+		"Table display options": "Tablo görüntüleme seçenekleri",
+		"Tactical points": "Taktik noktalar",
+		Tagalog: "Tagalogca",
+		"Tags (or type your own)": "Etiketler (veya kendinizinkini yazın)",
+		"Target ID is missing": "Hedef Kimliği eksik",
+		"Target is missing or unavailable": "Hedef eksik veya kullanılamıyor",
+		"Target Rate": "Hedef oranı",
+		"Target Scope": "Hedef Kapsamı",
+		Targeting: "Hedefleme",
+		"Targets:": "Hedefler:",
+		"Targets: ": "Hedefler: ",
+		TcgCard: "TcgCard",
+		TcgCardLayer: "TcgCardLayer",
+		Teal: "turkuaz",
+		Teleport: "Işınlanma",
+		"Teleport destination": "Işınlanma hedefi",
+		"Teleport here": "Buraya ışınlan",
+		"Teleport to mouse location on click when enabled": "Etkinleştirildiğinde tıklamayla fare konumuna ışınlanma",
+		"Teleport to selected location": "Seçilen konuma ışınlan",
+		Test: "Test",
+		"Testing {provider}…": "{provider} test ediliyor…",
+		"Testing translation... Please wait.": "Çeviri test ediliyor... Lütfen bekleyin.",
+		"Text / Other": "Metin / Diğer",
+		"Text is too long or invalid": "Metin çok uzun veya geçersiz",
+		"Text size": "Metin boyutu",
+		TextManager: "TextManager",
+		Thai: "Tay dili",
+		"The battle scene is busy.": "Savaş sahnesi meşgul.",
+		"The current map changed.": "Mevcut harita değişti.",
+		"The event changed or is no longer available. Refresh the list.": "Olay değişti veya artık mevcut değil. Listeyi yenileyin.",
+		"The game font falls back to a readable system font when unavailable.": "Oyun yazı tipi kullanılamadığında okunabilir bir sistem yazı tipine geri döner.",
+		"The game's party plugin rejected this change.": "Oyunun grup eklentisi bu değişikliği reddetti.",
+		"The overlay becomes fully opaque while the pointer is over it.": "İşaretçi üzerindeyken kaplama tamamen opak hale gelir.",
+		"The scene is busy or changing.": "Sahne meşgul veya değişiyor.",
+		"The selected enemy record is no longer available.": "Seçilen düşman kaydı artık mevcut değil.",
+		"The timer cannot be stopped": "Zamanlayıcı durdurulamıyor",
+		Theme: "Tema",
+		"These are references, not an activation recipe. Switches are global and can affect story progress and other actors. Learning a skill does not change them.": "Bunlar referanslardır, etkinleştirme tarifi değil. Anahtarlar geneldir ve hikaye ilerlemesini ve diğer karakterleri etkileyebilir. Bir yetenek öğrenmek bunları değiştirmez.",
+		"This battle renderer does not support safe reinforcements.": "Bu savaş oluşturucu güvenli takviyeleri desteklemiyor.",
+		"This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.": "Bu, oyunun ilerlemesini değiştirebilir, savaş başlatabilir veya mevcut olay akışını değiştirebilir. Ağacın incelenmesi onu çalıştırmayı gerektirmez.",
+		"This point is not saved yet. Save it to return here later.": "Bu nokta henüz kaydedilmedi. Daha sonra buraya dönmek için kaydedin.",
+		"This record could not be read completely. The rest of the game is unaffected.": "Bu kayıt tamamen okunamadı. Oyunun geri kalanı etkilenmez.",
+		"This record stores no further values.": "Bu kayıt başka değer saklamaz.",
+		"This switch changed in the game. Refresh and review it again.": "Bu anahtar oyunda değişti. Yenileyin ve tekrar inceleyin.",
+		"Tile shadows / dimming": "Döşeme gölgeleri / karartma",
+		tiles: "fayans",
+		"tiles away": "fayans uzakta",
+		"time countdown clock": "zaman geri sayım saati",
+		"Timer must be between 0 and 35791394 seconds": "Zamanlayıcı 0 ile 35791394 saniye arasında olmalıdır",
+		"Timer unavailable": "Zamanlayıcı kullanılamıyor",
+		"Tint Picture": "Renk Tonu Resmi",
+		"Tint Screen": "Renk Tonu Ekranı",
+		"Title:": "Başlık:",
+		"Title: ": "Başlık: ",
+		TitleCommand: "TitleCommand",
+		to: "için",
+		"to close": "kapatmak",
+		"to move": "hareket etmek",
+		"to open": "açmak",
+		"To Title": "Başlığa",
+		Toggle: "Değiştir",
+		"Toggle \"Map Events\" tab": "\"Olayları Haritala\" sekmesini açın/kapatın",
+		"Toggle \"Save Locations\" tab": "\"Konumları Kaydet\" sekmesini açın/kapatın",
+		"Toggle cheat window": "Hile penceresini değiştir",
+		"Toggle minimap": "Mini haritayı değiştir",
+		"Toggle mouse teleport": "Fare ışınlanmasını aç/kapat",
+		"Toggle no clip": "Hiçbir klibi aç/kapat",
+		Toggles: "Geçişler",
+		Tone: "Ton",
+		Tools: "Araçlar",
+		"Tools · Translation": "Araçlar · Çeviri",
+		TouchInput: "TouchInput",
+		TP: "TP",
+		"TP ": "TP ",
+		"TP Charge": "TP Ücreti",
+		"TP Cost": "TP Maliyeti",
+		"TP Cost Rate": "TP maliyeti",
+		"TP Gain": "TP Kazanımı",
+		"TP Regen": "TP yenilenmesi",
+		Trade: "Ticaret",
+		"Trading card: ": "Ticaret kartı: ",
+		"Trait {code}": "Özellik {code}",
+		"Trait {code} · {dataId}": "Özellik {code} · {dataId}",
+		Traits: "Özellikler",
+		"Traits ·": "Özellikler ·",
+		"Traits & effects": "Özellikler ve etkiler",
+		"Traits and effects": "Özellikler ve etkiler",
+		"Transfer Player": "Oyuncu Transferi",
+		Translate: "Çevir",
+		"Translate into": "Çevir",
+		"Translate selected content": "Seçilen içeriği çevir",
+		"Translate Settings:": "Çeviri Ayarları:",
+		"Translate Settings: ": "Çeviri Ayarları: ",
+		"translateBulk: Invalid or empty texts array": "TranslateBulk: Geçersiz veya boş metin dizisi",
+		Translated: "Çevrildi",
+		"Translating Pool ({done}/{total})": "Çeviri Havuzu ({done}/{total})",
+		"Translating... ({done}/{total})": "Çeviriliyor... ({done}/{total})",
+		Translation: "Çeviri",
+		"Translation bank": "Çeviri bankası",
+		"Translation bank cleared": "Çeviri bankası temizlendi",
+		"Translation bank exported": "Çeviri bankası ihraç edildi",
+		"Translation Bank:": "Çeviri Bankası:",
+		"Translation Bank: ": "Çeviri Bankası: ",
+		"Translation Complete! Translated {count} unique strings.": "Çeviri Tamamlandı! {count} benzersiz dize çevrildi.",
+		"Translation content": "Çeviri içeriği",
+		"Translation disabled": "Çeviri devre dışı bırakıldı",
+		"Translation pass": "Çeviri geçişi",
+		"Translation provider": "Çeviri sağlayıcı",
+		"Translation request failed:": "Çeviri isteği başarısız oldu:",
+		"Translation sections": "Çeviri bölümleri",
+		"Translation setup": "Çeviri kurulumu",
+		"Translations apply to menus, dialogue and battles automatically after a run.": "Çeviriler bir koşunun ardından menülere, diyaloglara ve savaşlara otomatik olarak uygulanır.",
+		"transparent visibility": "şeffaf görünürlük",
+		Treasure: "Hazine",
+		Troop: "Düşman grubu",
+		"Troop #": "Düşman grubu #",
+		"Troop event": "Düşman grubu olayı",
+		"Troop finder": "Düşman grubu arayıcı",
+		"Troop members": "Düşman grubu üyeleri",
+		"Troop sections": "Düşman grubu bölümleri",
+		Troops: "Düşman grupları",
+		"Troops & Reinforcements": "Düşman grupları ve Takviyeler",
+		"Troops.json": "Troops.json",
+		"Try another name, map or tag.": "Başka bir ad, harita veya etiket deneyin.",
+		Turkish: "Türkçe",
+		"Turn ": "Dönüş ",
+		"Turn (first / interval)": "Dönüş (ilk / aralık)",
+		"Turn Off": "Kapat",
+		"Turn off all filtered switches": "Tüm filtrelenen anahtarları kapat",
+		"Turn off all filtered switches?": "Tüm filtrelenen anahtarlar kapatılsın mı?",
+		"Turn On": "Aç",
+		"Turn on all filtered switches": "Tüm filtrelenen anahtarları aç",
+		"Turn on all filtered switches?": "Tüm filtrelenen anahtarlar açılsın mı?",
+		"Turn on translation to choose a provider and start.": "Bir sağlayıcı seçip başlamak için çeviriyi açın.",
+		Type: "Tür",
+		"Type ": "Tür ",
+		"Type {type} / Element {element}": "Tür {type} / Element {element}",
+		Ukrainian: "Ukraynaca",
+		"Unapplied changes": "Uygulanmamış değişiklikler",
+		Unavailable: "Kullanılamıyor",
+		"Unavailable in this game": "Bu oyunda kullanılamıyor",
+		Uncommon: "Yaygın olmayan",
+		Unknown: "Bilinmiyor",
+		"Unknown #": "Bilinmeyen #",
+		"Unknown #{id}": "Bilinmeyen #{id}",
+		"Unknown audio channel": "Bilinmeyen ses kanalı",
+		"Unknown chance": "Bilinmeyen şans",
+		"Unknown Map": "Bilinmeyen Harita",
+		"Unknown Scene": "Bilinmeyen Sahne",
+		"Unknown screen effect": "Bilinmeyen ekran efekti",
+		"Unlisted game settings are left unchanged.": "Listelenmeyen oyun ayarları değişmeden kalır.",
+		"Unlock value": "Değerin kilidini aç",
+		Unnamed: "İsimsiz",
+		"Unsafe dependency cache directory": "Güvenli olmayan bağımlılık önbellek dizini",
+		"Unsafe dependency cache directory: ": "Güvenli olmayan bağımlılık önbellek dizini: ",
+		"Unsafe dependency cache file": "Güvenli olmayan bağımlılık önbellek dosyası",
+		"Unsafe edit key": "Güvenli olmayan düzenleme anahtarı",
+		"Unsupported appearance preference": "Desteklenmeyen görünüm tercihi",
+		"Unsupported database kind.": "Desteklenmeyen veritabanı türü.",
+		"Unsupported field: ": "Desteklenmeyen alan: ",
+		"Unsupported profile section: ": "Desteklenmeyen profil bölümü: ",
+		"Unsupported settings profile version": "Desteklenmeyen ayarlar profili sürümü",
+		"Unsupported shortcut": "Desteklenmeyen kısayol",
+		"Untitled Game": "Başlıksız Oyun",
+		"Untrusted dependency redirect": "Güvenilmeyen bağımlılık yönlendirmesi",
+		Up: "Yukarı",
+		"Upper left": "Sol üst",
+		Urdu: "Urduca",
+		"URL pattern": "URL modeli",
+		Use: "Kullanım",
+		"Use a boolean value": "Boole değeri kullanın",
+		"Use a finite primitive variable value": "Sonlu bir temel değişken değeri kullanın",
+		"Use a non-negative number": "Negatif olmayan bir sayı kullanın",
+		"Used for selection, focus rings and primary actions.": "Seçim, odak halkaları ve birincil eylemler için kullanılır.",
+		User: "Kullanıcı",
+		"User-Agent": "Kullanıcı Aracısı",
+		Utilities: "Yardımcılar",
+		Utils: "Araçlar",
+		Value: "Değer",
+		"Value (rates: 1 = 100%)": "Değer (oranlar: 1 = %100)",
+		"Value / ratio (1 = 100%)": "Değer / oran (1 = %100)",
+		"Value Filter": "Değer Filtresi",
+		"Value must be a number": "Değer bir sayı olmalıdır",
+		"Variable {id}": "Değişken {id}",
+		Variables: "Değişkenler",
+		"Variables unavailable": "Değişkenler kullanılamıyor",
+		Variance: "Varyans",
+		"Variance ": "Varyans ",
+		"Variance (%)": "Fark (%)",
+		"Variance {variance}%": "Fark {variance}%",
+		"Version:": "Sürüm:",
+		"Version: ": "Sürüm: ",
+		Victory: "Zafer",
+		Vietnamese: "Vietnamca",
+		"View Mode:": "Görünüm Modu:",
+		"View Mode: ": "Görünüm Modu: ",
+		Vitals: "Hayati bilgiler",
+		"Vitals & progression": "Hayati bilgiler ve ilerleme",
+		Volume: "Hacim",
+		Wait: "Bekle",
+		"Wait for the map transfer or scene change to finish.": "Harita aktarımının veya sahne değişikliğinin bitmesini bekleyin.",
+		"Wait until the battle or event has finished.": "Savaş veya olay bitene kadar bekleyin.",
+		"Waiting for a game session": "Bir oyun seansını bekliyorum",
+		"walk run speed": "yürüyüş koşma hızı",
+		"walk walls collision": "yürümek duvar çarpışması",
+		Watch: "İzle",
+		"Watch list": "İzleme listesi",
+		"Watch List": "İzleme Listesi",
+		WatcherOverlay: "WatcherOverlay",
+		Weapon: "Silah",
+		"Weapon type": "Silah türü",
+		"Weapon Type": "Silah Türü",
+		"Weapon type {id}": "Silah türü {id}",
+		"Weapon types": "Silah türleri",
+		Weapons: "Silahlar",
+		Weather: "Hava Durumu",
+		"What makes this event available?": "Bu olayı mümkün kılan nedir?",
+		"What to translate": "Ne çevrilmeli",
+		"When [Choice]": "Ne zaman [Seçim]",
+		"When Cancel": "Ne zaman İptal Et",
+		"Width (px)": "Genişlik (px)",
+		"will be removed from your list. Game data is not changed.": "listenizden kaldırılacaktır. Oyun verileri değişmedi.",
+		Win: "Kazan",
+		Window: "Pencere",
+		"Window opacity": "Pencere opaklığı",
+		"Window Opacity": "Pencere Opaklığı",
+		"Window size, opacity and color theme": "Pencere boyutu, opaklık ve renk teması",
+		Window_Base: "Window_Base",
+		Window_BattleLog: "Window_BattleLog",
+		Window_ChoiceList: "Window_ChoiceList",
+		Window_Message: "Window_Message",
+		Window_Options: "Window_Options",
+		Window_ScrollText: "Window_ScrollText",
+		"Working Directory:": "Çalışma Dizini:",
+		"Working Directory: ": "Çalışma Dizini: ",
+		World: "Dünya",
+		"Writes OFF": "KAPALI yazar",
+		"Writes ON": "AÇIK yazıyor",
+		"www/cheat/": "www/hile/",
+		x: "x",
+		X: "X",
+		"X (px)": "X (px)",
+		Y: "Y",
+		"Y (px)": "Y (px)",
+		Yes: "Evet",
+		"Your custom server must be running before translation.": "Özel sunucunuzun çeviriden önce çalışıyor olması gerekir.",
+		"Your places, one click away": "Yerleriniz bir tık uzakta",
+		"Zero / Empty": "Sıfır / Boş",
+		Zoom: "Yakınlaştır",
+		"Zoom in": "Yakınlaştır",
+		"Zoom in (+)": "Yakınlaştır (+)",
+		"Zoom in preview": "Önizlemeyi yakınlaştır",
+		"Zoom out": "Uzaklaştır",
+		"Zoom out (-)": "Uzaklaştır (-)",
+		"Zoom out preview": "Önizlemeyi uzaklaştır"
+	};
+})), At, jt = t((() => {
+	At = {
 		" · command ": " · 命令 ",
 		" · Edited": " · 编辑",
 		" · Edited in this save": " · 在此保存中编辑",
@@ -5686,6 +15305,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Destination preview": "目的地预览",
 		"Destination preview.": "目的地预览。",
 		Details: "细节",
+		Deutsch: "Deutsch",
 		Developer: "开发商",
 		Diagnostics: "诊断",
 		"Diagnostics already initialized": "诊断已初始化",
@@ -5929,6 +15549,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Formula: {formula}": "公式：{formula}",
 		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "公式就是代码。它们不是作为预览执行的；无效的代码可能会在战斗中失败。",
 		"Four EXP parameters are required": "需要四个 EXP 参数",
+		Français: "Français",
 		French: "法语",
 		"Full game text scans every map and common event. The first run can take longer.": "完整的游戏文本扫描每张地图和常见事件。第一次运行可能需要更长的时间。",
 		"Gain TP": "增益TP",
@@ -7140,8 +16761,8 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Zoom out (-)": "缩小 (-)",
 		"Zoom out preview": "缩小预览"
 	};
-})), St, Ct = t((() => {
-	St = {
+})), Mt, Nt = t((() => {
+	Mt = {
 		" · command ": " ・コマンド ",
 		" · Edited": " · 編集済み",
 		" · Edited in this save": " · この保存で編集されました",
@@ -7607,6 +17228,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Destination preview": "目的地のプレビュー",
 		"Destination preview.": "目的地のプレビュー。",
 		Details: "詳細",
+		Deutsch: "Deutsch",
 		Developer: "開発者",
 		Diagnostics: "診断",
 		"Diagnostics already initialized": "診断はすでに初期化されています",
@@ -7850,6 +17472,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Formula: {formula}": "式: {formula}",
 		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "数式はコードです。これらはプレビューとして実行されません。無効なコードは戦闘中に失敗する可能性があります。",
 		"Four EXP parameters are required": "4 つの EXP パラメータが必要です",
+		Français: "Français",
 		French: "フランス語",
 		"Full game text scans every map and common event. The first run can take longer.": "ゲームテキスト全体をすべてのマップとコモンイベントをスキャンします。最初の実行にはさらに時間がかかる場合があります。",
 		"Gain TP": "TPを獲得する",
@@ -9061,8 +18684,8 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Zoom out (-)": "ズームアウト (-)",
 		"Zoom out preview": "プレビューをズームアウトする"
 	};
-})), wt, Tt = t((() => {
-	wt = {
+})), Pt, Ft = t((() => {
+	Pt = {
 		" · command ": " · 명령 ",
 		" · Edited": " · 수정됨",
 		" · Edited in this save": " · 이 저장 파일에서 편집됨",
@@ -9528,6 +19151,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Destination preview": "목적지 미리보기",
 		"Destination preview.": "목적지 미리보기.",
 		Details: "세부",
+		Deutsch: "Deutsch",
 		Developer: "개발자",
 		Diagnostics: "진단",
 		"Diagnostics already initialized": "진단이 이미 초기화되었습니다.",
@@ -9771,6 +19395,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 		"Formula: {formula}": "공식: {formula}",
 		"Formulas are code. They are not executed as a preview; invalid code can fail during battle.": "수식은 코드입니다. 미리보기로 실행되지 않습니다. 잘못된 코드는 전투 중에 실패할 수 있습니다.",
 		"Four EXP parameters are required": "4개의 EXP 매개변수가 필요합니다.",
+		Français: "Français",
 		French: "프랑스어",
 		"Full game text scans every map and common event. The first run can take longer.": "전체 게임 텍스트는 모든 지도와 일반적인 이벤트를 검사합니다. 첫 번째 실행에는 시간이 더 오래 걸릴 수 있습니다.",
 		"Gain TP": "TP 획득",
@@ -10985,7 +20610,7 @@ var ct, lt, ut, dt, ft, pt, mt, ht = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/i18n/I18n.js
-function Et() {
+function It() {
 	if (typeof window > "u") return null;
 	try {
 		let e = window;
@@ -10994,90 +20619,90 @@ function Et() {
 		return window;
 	}
 }
-function Dt(e) {
+function Lt(e) {
 	if (e == null) return null;
 	let t = String(e).trim().replace(/_/g, "-").toLowerCase();
-	return t ? t === "pt" || t.startsWith("pt-") ? "pt-BR" : t === "es" || t.startsWith("es-") ? "es" : t === "en" || t.startsWith("en-") ? "en" : t === "zh" || t === "zh-cn" || t === "zh-hans" || t.startsWith("zh-hans-") ? "zh-CN" : t === "ja" || t.startsWith("ja-") ? "ja" : t === "ko" || t.startsWith("ko-") ? "ko" : null : null;
+	return t ? t === "pt" || t.startsWith("pt-") ? "pt-BR" : t === "es" || t.startsWith("es-") ? "es" : t === "fr" || t.startsWith("fr-") ? "fr" : t === "de" || t.startsWith("de-") ? "de" : t === "ru" || t.startsWith("ru-") ? "ru" : t === "pl" || t.startsWith("pl-") ? "pl" : t === "tr" || t.startsWith("tr-") ? "tr" : t === "en" || t.startsWith("en-") ? "en" : t === "zh" || t === "zh-cn" || t === "zh-hans" || t.startsWith("zh-hans-") ? "zh-CN" : t === "ja" || t.startsWith("ja-") ? "ja" : t === "ko" || t.startsWith("ko-") ? "ko" : null : null;
 }
-function Ot() {
+function Rt() {
 	try {
 		if (typeof window < "u" && typeof navigator < "u") {
 			let e = Array.isArray(navigator.languages) ? navigator.languages : [navigator.language];
 			for (let t = 0; t < e.length; t += 1) {
-				let n = Dt(e[t]);
+				let n = Lt(e[t]);
 				if (n) return n;
 			}
 		}
 	} catch (e) {}
 	return "en";
 }
-function kt() {
-	return Ut ? Ut.locale : Wt;
+function zt() {
+	return $t ? $t.locale : en;
 }
-function At(e) {
-	return Ut || (Ut = e.observable({ locale: Wt })), Ut;
+function Bt(e) {
+	return $t || ($t = e.observable({ locale: en })), $t;
 }
-function jt() {
+function Vt() {
 	let e = null;
 	try {
-		e = S.getItem(Bt);
+		e = S.getItem(Xt);
 	} catch (t) {
 		e = null;
 	}
-	let t = Dt(e);
-	return t ? Wt = t : (Wt = Ot(), Ft(Wt)), Ut && (Ut.locale = Wt), Wt;
+	let t = Lt(e);
+	return t ? en = t : (en = Rt(), Gt(en)), $t && ($t.locale = en), en;
 }
-function Mt(e, t) {
-	let n = Dt(e) || "en";
-	if ((!t || t.persist !== !1) && Ft(n), n === Wt) return n;
-	Wt = n, Ut && (Ut.locale = n);
+function Ht(e, t) {
+	let n = Lt(e) || "en";
+	if ((!t || t.persist !== !1) && Gt(n), n === en) return n;
+	en = n, $t && ($t.locale = n);
 	try {
 		typeof window < "u" && typeof window.dispatchEvent == "function" && window.dispatchEvent(new CustomEvent("cheat-ui-locale-change", { detail: { locale: n } }));
-		let e = Et();
+		let e = It();
 		e && e !== (typeof window < "u" ? window : null) && typeof e.dispatchEvent == "function" && e.dispatchEvent(new e.CustomEvent("cheat-ui-locale-change", { detail: { locale: n } }));
 	} catch (e) {}
 	return n;
 }
-function Nt(e) {
+function Ut(e) {
 	let t = e && e.detail;
-	!t || !t.locale || Mt(t.locale, { persist: !1 });
+	!t || !t.locale || Ht(t.locale, { persist: !1 });
 }
-function Pt() {
+function Wt() {
 	if (typeof window > "u" || !window.addEventListener) return;
-	Gt !== window && (window.addEventListener("cheat-ui-locale-change", Nt), Gt = window);
-	let e = Et();
-	e && e !== window && e.addEventListener && Kt !== e && (e.addEventListener("cheat-ui-locale-change", Nt), Kt = e);
+	tn !== window && (window.addEventListener("cheat-ui-locale-change", Ut), tn = window);
+	let e = It();
+	e && e !== window && e.addEventListener && nn !== e && (e.addEventListener("cheat-ui-locale-change", Ut), nn = e);
 }
-function Ft(e) {
+function Gt(e) {
 	try {
-		S.setItem(Bt, e);
+		S.setItem(Xt, e);
 	} catch (e) {}
 }
-function It(e, t) {
+function Kt(e, t) {
 	return t ? e.replace(/\{(\w+)\}/g, function(e, n) {
 		return Object.prototype.hasOwnProperty.call(t, n) ? String(t[n]) : e;
 	}) : e;
 }
-function Lt(e, t, n) {
+function qt(e, t, n) {
 	if (typeof e != "string") return e;
-	let r = n || kt(), i = Ht[r], a = i && i[e];
-	return It(typeof a == "string" ? a : e, t);
+	let r = n || zt(), i = Qt[r], a = i && i[e];
+	return Kt(typeof a == "string" ? a : e, t);
 }
 function k(e, t) {
-	return Lt(e, t);
+	return qt(e, t);
 }
-function Rt(e, t, n, r) {
-	return Lt(n === 1 ? e : t, Object.assign({ count: n }, r || {}));
+function Jt(e, t, n, r) {
+	return qt(n === 1 ? e : t, Object.assign({ count: n }, r || {}));
 }
-function zt(e) {
-	jt(), Pt(), e && typeof e.observable == "function" && At(e), !(!e || !e.prototype) && (e.prototype.$cheatT = function(e, t) {
-		return kt(), Lt(e, t);
+function Yt(e) {
+	Vt(), Wt(), e && typeof e.observable == "function" && Bt(e), !(!e || !e.prototype) && (e.prototype.$cheatT = function(e, t) {
+		return zt(), qt(e, t);
 	}, e.prototype.$cheatLocale = function() {
-		return kt();
+		return zt();
 	});
 }
-var Bt, Vt, Ht, Ut, Wt, Gt, Kt, A = t((() => {
-	C(), _t(), yt(), xt(), Ct(), Tt(), Bt = "ui.locale", Vt = Object.freeze([
+var Xt, Zt, Qt, $t, en, tn, nn, A = t((() => {
+	C(), _t(), yt(), xt(), Ct(), Tt(), Dt(), kt(), jt(), Nt(), Ft(), Xt = "ui.locale", Zt = Object.freeze([
 		{
 			id: "en",
 			label: "English",
@@ -11094,6 +20719,31 @@ var Bt, Vt, Ht, Ut, Wt, Gt, Kt, A = t((() => {
 			shortLabel: "ES"
 		},
 		{
+			id: "fr",
+			label: "Français",
+			shortLabel: "FR"
+		},
+		{
+			id: "de",
+			label: "Deutsch",
+			shortLabel: "DE"
+		},
+		{
+			id: "ru",
+			label: "Русский",
+			shortLabel: "RU"
+		},
+		{
+			id: "pl",
+			label: "Polski",
+			shortLabel: "PL"
+		},
+		{
+			id: "tr",
+			label: "Türkçe",
+			shortLabel: "TR"
+		},
+		{
 			id: "zh-CN",
 			label: "简体中文",
 			shortLabel: "ZH"
@@ -11108,16 +20758,21 @@ var Bt, Vt, Ht, Ut, Wt, Gt, Kt, A = t((() => {
 			label: "한국어",
 			shortLabel: "KO"
 		}
-	]), Ht = Object.freeze({
+	]), Qt = Object.freeze({
 		"pt-BR": gt,
 		es: vt,
-		"zh-CN": bt,
-		ja: St,
-		ko: wt
-	}), Ut = null, Wt = "en", Gt = null, Kt = null;
+		fr: bt,
+		de: St,
+		ru: wt,
+		pl: Et,
+		tr: Ot,
+		"zh-CN": At,
+		ja: Mt,
+		ko: Pt
+	}), $t = null, en = "en", tn = null, nn = null;
 }));
 ht(), A();
-function qt(e, t) {
+function rn(e, t) {
 	return function() {
 		let n = { ...typeof t == "function" ? t.call(this) : t };
 		return Object.prototype.hasOwnProperty.call(n, "cheatRuntime") || Object.defineProperty(n, "cheatRuntime", {
@@ -11126,9 +20781,9 @@ function qt(e, t) {
 		}), n;
 	};
 }
-function Jt(e) {
+function an(e) {
 	let t = e.Vue, n = e.Vuetify, r = e.components || {}, i = e.options || {};
-	zt(t);
+	Yt(t);
 	let a = {
 		...i,
 		vuetify: new n({ theme: st() }),
@@ -11138,12 +20793,12 @@ function Jt(e) {
 		}
 	};
 	return typeof e.resolveRuntime == "function" && (a.beforeCreate = [].concat(i.beforeCreate || [], function() {
-		this.$options.provide = qt(e.resolveRuntime, this.$options.provide);
+		this.$options.provide = rn(e.resolveRuntime, this.$options.provide);
 	})), new t(a);
 }
 //#endregion
 //#region cheat-engine/www/cheat/js/AlertHelper.js
-var Yt = /* @__PURE__ */ n({ Alert: () => j }), j, M = t((() => {
+var on = /* @__PURE__ */ n({ Alert: () => j }), j, M = t((() => {
 	j = class {
 		static alertInternal(e, t, n = null, r = 1500) {
 			let i = e === "success" ? "info" : e, a = n ? t + " | cause=" + n : t;
@@ -11165,7 +20820,7 @@ var Yt = /* @__PURE__ */ n({ Alert: () => j }), j, M = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/movement/MovementCheat.js
-function Xt() {
+function sn() {
 	return {
 		getPlayer: () => $gamePlayer,
 		getTouchInput: () => TouchInput,
@@ -11175,8 +20830,8 @@ function Xt() {
 		getAlert: () => j
 	};
 }
-function Zt(e = {}) {
-	let t = Object.assign(Xt(), e), n = !1, r = !1, i = null, a = null;
+function cn(e = {}) {
+	let t = Object.assign(sn(), e), n = !1, r = !1, i = null, a = null;
 	function o(e, n) {
 		let r = t.getAlert();
 		r && typeof r[e] == "function" && r[e](n);
@@ -11290,16 +20945,16 @@ function Zt(e = {}) {
 		applyMapTouchPatch: f
 	});
 }
-var Qt = t((() => {
+var ln = t((() => {
 	M();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/actors/GodModeCheat.js
-function $t() {
+function un() {
 	return { getGameActor: () => Game_Actor };
 }
-function en(e = {}) {
-	let t = Object.assign($t(), e), n = /* @__PURE__ */ new WeakMap(), r = [];
+function dn(e = {}) {
+	let t = Object.assign(un(), e), n = /* @__PURE__ */ new WeakMap(), r = [];
 	function i() {
 		return {
 			godMode: !1,
@@ -11367,10 +21022,10 @@ function en(e = {}) {
 		toggleGodMode: d
 	});
 }
-var tn = t((() => {}));
+var fn = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/persistence/PersistenceCheat.js
-function nn() {
+function pn() {
 	return {
 		getGameSystemPrototype: () => typeof Game_System > "u" ? null : Game_System.prototype,
 		getWindowMenuCommand: () => typeof Window_MenuCommand > "u" ? null : Window_MenuCommand,
@@ -11382,8 +21037,8 @@ function nn() {
 		getAlert: () => j
 	};
 }
-function rn(e = {}) {
-	let t = Object.assign(nn(), e), n = !1, r = null, i = !1;
+function mn(e = {}) {
+	let t = Object.assign(pn(), e), n = !1, r = null, i = !1;
 	function a(e, n) {
 		let r = t.getAlert();
 		r && typeof r[e] == "function" && r[e](n);
@@ -11448,42 +21103,42 @@ function rn(e = {}) {
 		isForceSaveEnabled: s
 	});
 }
-var an = t((() => {
+var hn = t((() => {
 	M();
-})), on, sn, cn, N, ln = t((() => {
-	M(), Qt(), tn(), an(), on = Zt(), sn = en(), cn = rn(), N = class {
+})), gn, _n, vn, N, yn = t((() => {
+	M(), ln(), fn(), hn(), gn = cn(), _n = dn(), vn = mn(), N = class {
 		static openFeatureFinder() {}
 		static toggleCheatModal(e = null) {}
 		static openCheatModal(e = null) {}
 		static toggleNoClip(e = !1) {
-			on.toggleNoClip(e);
+			gn.toggleNoClip(e);
 		}
 		static changeName(e, t) {
 			e && typeof e.setName == "function" && e.setName(t);
 		}
 		static getGodModeOnActorIds() {
-			return sn.getGodModeOnActorIds();
+			return _n.getGodModeOnActorIds();
 		}
 		static getGodModeData(e) {
-			return sn.getGodModeData(e);
+			return _n.getGodModeData(e);
 		}
 		static godModeOn(e) {
-			sn.godModeOn(e);
+			_n.godModeOn(e);
 		}
 		static godModeOff(e) {
-			sn.godModeOff(e);
+			_n.godModeOff(e);
 		}
 		static toggleGodMode(e) {
-			sn.toggleGodMode(e);
+			_n.toggleGodMode(e);
 		}
 		static isGodMode(e) {
-			return sn.isGodMode(e);
+			return _n.isGodMode(e);
 		}
 		static forceEnableSave(e) {
-			cn.forceEnableSave(e);
+			vn.forceEnableSave(e);
 		}
 		static isForceSaveEnabled() {
-			return cn.isForceSaveEnabled();
+			return vn.isForceSaveEnabled();
 		}
 		static openConsole() {
 			try {
@@ -11504,23 +21159,23 @@ var an = t((() => {
 			}
 		}
 		static toggleMouseTeleport(e) {
-			on.toggleMouseTeleport(e);
+			gn.toggleMouseTeleport(e);
 		}
 		static isMouseTeleportEnabled() {
-			return on.isMouseTeleportEnabled();
+			return gn.isMouseTeleportEnabled();
 		}
 		static toggleMouseMove(e) {
-			on.toggleMouseMove(e);
+			gn.toggleMouseMove(e);
 		}
 		static isMouseMoveEnabled() {
-			return on.isMouseMoveEnabled();
+			return gn.isMouseMoveEnabled();
 		}
 		static isMouseInputPatchEnabled() {
-			return on.isMouseInputPatchEnabled();
+			return gn.isMouseInputPatchEnabled();
 		}
 	};
-})), un, dn = t((() => {
-	M(), un = class {
+})), bn, xn = t((() => {
+	M(), bn = class {
 		static gotoTitle() {
 			SceneManager.goto(Scene_Title);
 		}
@@ -11560,7 +21215,7 @@ var an = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/cheats/SpeedCheat.js
-async function fn(e, t, n) {
+async function Sn(e, t, n) {
 	let r = 0, i = setInterval(() => {
 		try {
 			++r, e();
@@ -11570,10 +21225,10 @@ async function fn(e, t, n) {
 		clearInterval(i);
 	}, t);
 }
-function pn() {
-	[mn.__readSettings, P.__readSettings].forEach((e) => fn(e, 500, 100));
+function Cn() {
+	[wn.__readSettings, P.__readSettings].forEach((e) => Sn(e, 500, 100));
 }
-var P, mn, hn, gn = t((() => {
+var P, wn, Tn, En = t((() => {
 	C(), d(), P = class e {
 		static sceneOptions() {
 			return this._sceneOptions || (this._sceneOptions = {
@@ -11629,7 +21284,7 @@ var P, mn, hn, gn = t((() => {
 			let n = JSON.parse(t);
 			e.setGameSpeed(n.rate, e.sceneOptions()[n.sceneOption]);
 		}
-	}, mn = class e {
+	}, wn = class e {
 		static getPlayer() {
 			return typeof $gamePlayer > "u" || !$gamePlayer || typeof $gamePlayer.setMoveSpeed != "function" ? null : $gamePlayer;
 		}
@@ -11674,7 +21329,7 @@ var P, mn, hn, gn = t((() => {
 			let n = JSON.parse(t);
 			n.fixed && e.setSpeed(n.speed, n.fixed);
 		}
-	}, mn.fixedSpeed = null, mn.origin_Game_Player_update = null, hn = class e {
+	}, wn.fixedSpeed = null, wn.origin_Game_Player_update = null, Tn = class e {
 		static initialize() {
 			this.skip = !1;
 			let t = Window_Message.prototype.updateShowFast;
@@ -11706,9 +21361,9 @@ var P, mn, hn, gn = t((() => {
 		static stopSkip() {
 			this.gameSpeedBackup && (P.setGameSpeed(this.gameSpeedBackup.rate, this.gameSpeedBackup.sceneOption), this.gameSpeedBackup = null), this.skip = !1;
 		}
-	}, pn();
-})), _n, vn = t((() => {
-	C(), d(), gn(), _n = class e {
+	}, Cn();
+})), Dn, On = t((() => {
+	C(), d(), En(), Dn = class e {
 		constructor(e, t) {
 			let n = t || {};
 			this.game = e || null, this.delay = Number.isFinite(n.delay) ? Number(n.delay) : 200, this.rate = Number.isFinite(n.rate) ? Number(n.rate) : 2, this.speed = n.speed || P, this.storage = n.storage || null, this.enabled = !0, this._attached = !1, this._ctrlDown = !1, this._active = !1, this._backup = null, this._boostRate = 0, this._boostSceneOption = null, this._timer = null, this._onKeyDown = this._handleKeyDown.bind(this), this._onKeyUp = this._handleKeyUp.bind(this), this._onBlur = this._handleBlur.bind(this);
@@ -11824,26 +21479,26 @@ var P, mn, hn, gn = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/PanelGameState.js
-function yn(e) {
+function kn(e) {
 	return $gameParty.members().find((t) => t._actorId === e) || null;
 }
-function bn(e) {
+function An(e) {
 	let t = [], n = e, r = Array.isArray(n._paramPlus) ? n._paramPlus.length : 0;
 	for (let e = 0; e < r; e++) t.push(n.param(e));
 	return t;
 }
-function xn(e) {
+function jn(e) {
 	return String(e || "").trim().toLowerCase();
 }
-function Sn(e, t) {
-	let n = xn(e);
+function Mn(e, t) {
+	let n = jn(e);
 	return !n || t.some((e) => String(e || "").toLowerCase().includes(n));
 }
 function F(e, t = {}) {
 	let { fallback: n = 0, integer: r = !1, min: i = -Infinity, max: a = Infinity } = t, o = Number(e);
 	return Number.isFinite(o) || (o = n), r && (o = Math.trunc(o)), o < i && (o = i), o > a && (o = a), o;
 }
-function Cn(e, t) {
+function Nn(e, t) {
 	if (!e || !t) return 0;
 	let n = 0;
 	for (let r of Object.keys(t)) {
@@ -11856,17 +21511,17 @@ function I(e, t) {
 	let n = t();
 	return e && typeof e.initializeVariables == "function" && e.initializeVariables(), n;
 }
-async function wn(e, t) {
+async function Pn(e, t) {
 	typeof t == "function" && t(), e && typeof e.initializeVariables == "function" && await e.initializeVariables();
 }
-function Tn(e) {
+function Fn(e) {
 	return JSON.parse(JSON.stringify(e));
 }
-function En(e, t) {
+function In(e, t) {
 	if (!e) return [];
 	let n = e.filter(Boolean), r = e.map((e) => e ? t(e.name || "") : "");
 	return n.map((t) => {
-		let n = Dn(e, t.id).map((e) => r[e] || "");
+		let n = Ln(e, t.id).map((e) => r[e] || "");
 		return {
 			id: t.id,
 			name: r[t.id] || "",
@@ -11875,7 +21530,7 @@ function En(e, t) {
 		};
 	});
 }
-function Dn(e, t) {
+function Ln(e, t) {
 	let n = [], r = /* @__PURE__ */ new Set(), i = t;
 	for (; i && !r.has(i);) {
 		let t = e[i];
@@ -11887,33 +21542,33 @@ function Dn(e, t) {
 var L = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/general/GeneralPanelState.js
-function On() {
+function Rn() {
 	return typeof $gameParty > "u" || !$gameParty ? 0 : Number($gameParty._gold || 0);
 }
-function kn() {
+function zn() {
 	return typeof $gamePlayer < "u" && !!$gamePlayer && typeof $gamePlayer.moveSpeed == "function" && typeof $gameParty < "u" && !!$gameParty;
 }
-function An() {
+function Bn() {
 	let e = typeof $gamePlayer > "u" ? null : $gamePlayer, t = P.getSceneOption(), n = t === P.sceneOptions().all;
 	return {
-		gameReady: kn(),
+		gameReady: zn(),
 		noClip: !!(e && e._through),
-		gold: On(),
-		moveSpeed: mn.isFixed() ? mn.fixedSpeed : e && typeof e.moveSpeed == "function" ? e.moveSpeed() : 4,
-		fixSpeed: mn.isFixed(),
+		gold: Rn(),
+		moveSpeed: wn.isFixed() ? wn.fixedSpeed : e && typeof e.moveSpeed == "function" ? e.moveSpeed() : 4,
+		fixSpeed: wn.isFixed(),
 		forceSave: N.isForceSaveEnabled(),
 		mouseMove: N.isMouseMoveEnabled(),
 		mouseTeleport: N.isMouseTeleportEnabled(),
 		gameSpeed: P.getRate(),
 		applyAllForGameSpeed: n,
 		applyBattleForGameSpeed: n || t === P.sceneOptions().battle,
-		holdSpeedBoost: _n.isEnabled(w())
+		holdSpeedBoost: Dn.isEnabled(w())
 	};
 }
-var jn = t((() => {
-	ln(), gn(), vn();
-})), Mn, Nn = t((() => {
-	E(), Mn = {
+var Vn = t((() => {
+	yn(), En(), On();
+})), Hn, Un = t((() => {
+	E(), Hn = {
 		name: "LockFavoriteControls",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -11972,10 +21627,10 @@ var jn = t((() => {
 			}
 		}
 	};
-})), Pn, Fn = t((() => {
-	ln(), dn(), gn(), vn(), E(), L(), jn(), Nn(), Pn = {
+})), Wn, Gn = t((() => {
+	yn(), xn(), En(), On(), E(), L(), Vn(), Un(), Wn = {
 		name: "GeneralPanel",
-		components: { LockFavoriteControls: Mn },
+		components: { LockFavoriteControls: Hn },
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">{{ $cheatT('Gameplay') }}</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? $cheatT('Changes apply to the running game immediately') : $cheatT('Waiting for a game session') }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            :title=\"$cheatT('Reload values from game data')\"\n            :aria-label=\"$cheatT('Reload values from game data')\"\n            @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>\n            {{ $cheatT('Refresh') }}\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        {{ $cheatT('Start or load a game to use gameplay controls. Other cheat panels remain available.') }}\n    </v-alert>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Toggles') }}</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"no-clip\"\n                v-model=\"noClip\"\n                :disabled=\"!gameReady\"\n                :label=\"$cheatT('No clip')\"\n                hide-details\n                dense\n                @change=\"onNoClipChange\" />\n            <v-checkbox\n                v-model=\"forceSave\"\n                :disabled=\"!gameReady\"\n                :label=\"$cheatT('Force save')\"\n                hide-details\n                dense\n                @change=\"onForceSaveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-controls\"\n                v-model=\"mouseMove\"\n                :disabled=\"!gameReady\"\n                :label=\"$cheatT('Mouse controls')\"\n                hide-details\n                dense\n                @change=\"onMouseMoveChange\" />\n            <v-checkbox\n                data-feature=\"mouse-teleport\"\n                v-model=\"mouseTeleport\"\n                :disabled=\"!gameReady\"\n                :label=\"$cheatT('Click to teleport')\"\n                hide-details\n                dense\n                @change=\"onMouseTeleportChange\" />\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Gold') }}</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                data-feature=\"gold\"\n                v-model=\"gold\"\n                :disabled=\"!gameReady\"\n                :label=\"$cheatT('Party gold')\"\n                outlined\n                dense\n                hide-details\n                class=\"cheat-field-gold\"\n                @keydown.self.stop\n                @change=\"onGoldChange\"\n                @focus=\"$event.target.select()\" />\n            <lock-favorite-controls v-if=\"gameReady\" :target=\"{kind:'gold'}\" :value=\"Number(gold)\" @change=\"initializeVariables\"/>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Speeds') }}</div>\n\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">{{ $cheatT('Move speed') }}</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" :aria-label=\"$cheatT('Decrease move speed')\" @click=\"addSpeed(-stepSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ speed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" :aria-label=\"$cheatT('Increase move speed')\" @click=\"addSpeed(stepSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"move-speed\"\n            v-model=\"speed\"\n            :disabled=\"!gameReady\"\n            :min=\"minSpeed\"\n            :max=\"maxSpeed\"\n            :step=\"stepSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onSpeedChange\" />\n        <v-checkbox\n            v-model=\"fixSpeed\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            :label=\"$cheatT('Keep move speed fixed')\"\n            @change=\"onSpeedChange\" />\n\n        <div class=\"cheat-slider__head cheat-slider__head--spaced\">\n            <span class=\"cheat-slider__label\">{{ $cheatT('Game speed') }}</span>\n            <span class=\"cheat-stepper-group\">\n                <button type=\"button\" class=\"cheat-stepper\" :aria-label=\"$cheatT('Decrease game speed')\" @click=\"addGameSpeed(-stepGameSpeed)\">\n                    <v-icon small>mdi-minus</v-icon>\n                </button>\n                <span class=\"cheat-value cheat-value--centre\">{{ $cheatT('x') }}{{ gameSpeed.toFixed(1) }}</span>\n                <button type=\"button\" class=\"cheat-stepper\" :aria-label=\"$cheatT('Increase game speed')\" @click=\"addGameSpeed(stepGameSpeed)\">\n                    <v-icon small>mdi-plus</v-icon>\n                </button>\n                <button type=\"button\" class=\"cheat-stepper cheat-stepper--reset\" :aria-label=\"$cheatT('Reset game speed to normal')\" :title=\"$cheatT('Reset to normal speed')\" @click=\"setGameSpeed(1)\">\n                    <v-icon small>mdi-restore</v-icon>\n                </button>\n            </span>\n        </div>\n        <v-slider\n            data-feature=\"game-speed\"\n            v-model=\"gameSpeed\"\n            :disabled=\"!gameReady\"\n            :min=\"minGameSpeed\"\n            :max=\"maxGameSpeed\"\n            :step=\"stepGameSpeed\"\n            color=\"primary\"\n            hide-details\n            class=\"cheat-slider\"\n            @change=\"onGameSpeedChange\" />\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-checkbox\n                v-model=\"applyAllForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                :label=\"$cheatT('All scenes')\"\n                @change=\"onApplyAllForGameSpeedChange\" />\n            <v-checkbox\n                v-model=\"applyBattleForGameSpeed\"\n                :disabled=\"!gameReady\"\n                class=\"cheat-checkbox\"\n                hide-details\n                dense\n                :label=\"$cheatT('Battle scenes')\"\n                @change=\"onApplyBattleForGameSpeedChange\" />\n        </div>\n        <v-checkbox\n            data-feature=\"hold-speed-boost\"\n            v-model=\"holdSpeedBoost\"\n            :disabled=\"!gameReady\"\n            class=\"cheat-checkbox\"\n            hide-details\n            dense\n            :label=\"$cheatT('Hold left Ctrl for x2 speed')\"\n            @change=\"onHoldSpeedBoostChange\" />\n        <div class=\"caption cheat-muted\">{{ $cheatT('Releasing Ctrl restores the previous game speed. You can keep moving while boosted.') }}</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Screens') }}</div>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"toggleSaveScene\">{{ $cheatT('Open Save') }}</v-btn>\n            <v-btn small outlined @click=\"toggleLoadScene\">{{ $cheatT('Open Load') }}</v-btn>\n            <v-btn small outlined @click=\"gotoTitle\">{{ $cheatT('To Title') }}</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Developer') }}</div>\n        <div class=\"cheat-actions\">\n            <v-btn\n                small\n                outlined\n                :disabled=\"!gameReady\"\n                :title=\"$cheatT('Open RPG Maker Debug Menu (F9)')\"\n                @click=\"openDebugMenu\">\n                {{ $cheatT('Debug Menu') }}\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                outlined\n                :title=\"$cheatT('Open NW.js Developer Console')\"\n                @click=\"openConsole\">\n                {{ $cheatT('Open Console') }}\n            </v-btn>\n            <v-btn\n                v-if=\"canOpenConsole\"\n                small\n                color=\"primary\"\n                :title=\"$cheatT('Pop out Cheat Engine to a separate window')\"\n                @click=\"openCheatWindow\">\n                {{ $cheatT('Pop Out') }}\n            </v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
 		data() {
 			return {
@@ -12006,7 +21661,7 @@ var jn = t((() => {
 		},
 		mounted() {
 			this._sessionCheck = setInterval(() => {
-				kn() !== this.gameReady && this.initializeVariables();
+				zn() !== this.gameReady && this.initializeVariables();
 			}, 500), window.addEventListener("cheat-move-speed-change", this.initializeVariables), window.addEventListener("cheat-game-speed-change", this.initializeVariables);
 		},
 		beforeDestroy() {
@@ -12014,14 +21669,14 @@ var jn = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				let { moveSpeed: e, ...t } = An();
-				Cn(this, {
+				let { moveSpeed: e, ...t } = Bn();
+				Nn(this, {
 					...t,
 					speed: e
 				});
 			},
 			runGameMutation(e) {
-				if (!kn()) {
+				if (!zn()) {
 					this.initializeVariables();
 					return;
 				}
@@ -12034,35 +21689,35 @@ var jn = t((() => {
 			},
 			onSpeedChange() {
 				this.runGameMutation(() => {
-					mn.setSpeed(this.speed, this.fixSpeed), mn.__writeSettings(this.speed, this.fixSpeed);
+					wn.setSpeed(this.speed, this.fixSpeed), wn.__writeSettings(this.speed, this.fixSpeed);
 				});
 			},
 			addSpeed(e) {
 				this.speed = Math.min(Math.max(this.speed + e, this.minSpeed), this.maxSpeed), this.onSpeedChange();
 			},
 			onGoldChange() {
-				if (!kn()) {
+				if (!zn()) {
 					this.initializeVariables();
 					return;
 				}
 				this.gold = F(this.gold, {
-					fallback: On(),
+					fallback: Rn(),
 					integer: !0,
 					min: 0
 				});
-				let e = On(), t = this.gold - e;
+				let e = Rn(), t = this.gold - e;
 				t < 0 ? $gameParty.loseGold(-t) : t > 0 && $gameParty.gainGold(t), I(this, () => {
-					this.gold = On();
+					this.gold = Rn();
 				});
 			},
 			gotoTitle() {
-				un.gotoTitle();
+				bn.gotoTitle();
 			},
 			toggleSaveScene() {
-				this.runGameMutation(() => un.toggleSaveScene());
+				this.runGameMutation(() => bn.toggleSaveScene());
 			},
 			toggleLoadScene() {
-				un.toggleLoadScene();
+				bn.toggleLoadScene();
 			},
 			onGameSpeedChange() {
 				let e = null;
@@ -12074,7 +21729,7 @@ var jn = t((() => {
 				this.gameSpeed = Math.min(Math.max(this.gameSpeed + e, this.minGameSpeed), this.maxGameSpeed), this.onGameSpeedChange();
 			},
 			onHoldSpeedBoostChange() {
-				this.holdSpeedBoost = _n.setEnabled(this.holdSpeedBoost, w());
+				this.holdSpeedBoost = Dn.setEnabled(this.holdSpeedBoost, w());
 			},
 			setGameSpeed(e) {
 				this.gameSpeed = 1, this.onGameSpeedChange();
@@ -12115,33 +21770,33 @@ var jn = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/actors/ActorPanelState.js
-function In(e) {
+function Kn(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function Ln(e) {
+function qn(e) {
 	try {
 		if (typeof $gameActors < "u" && $gameActors) return $gameActors.actor(e);
 	} catch (e) {}
 	return null;
 }
-function Rn(e) {
-	var t = In("$dataSkills")[e];
+function Jn(e) {
+	var t = Kn("$dataSkills")[e];
 	return t && t.name ? t.name : "Skill " + e;
 }
-function zn(e) {
-	var t = In("$dataStates")[e];
+function Yn(e) {
+	var t = Kn("$dataStates")[e];
 	return t && t.name ? t.name : "State " + e;
 }
-function Bn(e) {
-	var t = In("$dataClasses")[e];
+function Xn(e) {
+	var t = Kn("$dataClasses")[e];
 	return t && t.name ? t.name : "Class " + e;
 }
-function Vn(e) {
-	var t = Ln(e);
+function Zn(e) {
+	var t = qn(e);
 	if (!t) return null;
 	var n = t, r = "";
 	try {
@@ -12168,7 +21823,7 @@ function Vn(e) {
 			var u = c[l];
 			u && typeof u.id == "number" && s.push({
 				id: u.id,
-				name: u.name || Rn(u.id)
+				name: u.name || Jn(u.id)
 			});
 		}
 	} catch (e) {
@@ -12180,7 +21835,7 @@ function Vn(e) {
 			var m = f[p];
 			m && typeof m.id == "number" && d.push({
 				id: m.id,
-				name: m.name || zn(m.id)
+				name: m.name || Yn(m.id)
 			});
 		}
 	} catch (e) {
@@ -12210,16 +21865,16 @@ function Vn(e) {
 		tp: _,
 		mhp: v,
 		mmp: y,
-		param: bn(t),
+		param: An(t),
 		godMode: N.isGodMode(t),
 		learnedSkills: s,
 		activeStates: d
 	};
 }
 function R(e) {
-	return Ln(e);
+	return qn(e);
 }
-function Hn() {
+function Qn() {
 	var e = {}, t = {}, n = 0;
 	try {
 		for (var r = $gameParty.allMembers() || [], i = 0; i < r.length; i++) e[r[i].actorId()] = !0;
@@ -12237,10 +21892,10 @@ function Hn() {
 	} catch (e) {
 		n = 0;
 	}
-	for (var c = [], l = In("$dataActors"), u = 1; u < l.length; u++) {
+	for (var c = [], l = Kn("$dataActors"), u = 1; u < l.length; u++) {
 		var d = l[u];
 		if (!(!d || !d.name)) {
-			var f = Ln(u), p = {
+			var f = qn(u), p = {
 				id: u,
 				name: d.name,
 				nickname: "",
@@ -12273,8 +21928,8 @@ function Hn() {
 				} catch (e) {
 					p.classId = 0;
 				}
-				p.className = Bn(p.classId);
-			} else d.classId && (p.classId = d.classId, p.className = Bn(d.classId));
+				p.className = Xn(p.classId);
+			} else d.classId && (p.classId = d.classId, p.className = Xn(d.classId));
 			c.push(p);
 		}
 	}
@@ -12293,21 +21948,21 @@ function Hn() {
 			"LUK"
 		];
 	}
-	for (var g = [], _ = In("$dataClasses"), v = 1; v < _.length; v++) {
+	for (var g = [], _ = Kn("$dataClasses"), v = 1; v < _.length; v++) {
 		var y = _[v];
 		y && y.name && g.push({
 			id: y.id || v,
 			name: y.name
 		});
 	}
-	for (var ee = [], te = In("$dataSkills"), ne = 1; ne < te.length; ne++) {
+	for (var ee = [], te = Kn("$dataSkills"), ne = 1; ne < te.length; ne++) {
 		var b = te[ne];
 		b && b.name && ee.push({
 			id: b.id || ne,
 			name: b.name
 		});
 	}
-	for (var re = [], ie = In("$dataStates"), ae = 1; ae < ie.length; ae++) {
+	for (var re = [], ie = Kn("$dataStates"), ae = 1; ae < ie.length; ae++) {
 		var x = ie[ae];
 		x && x.name && re.push({
 			id: x.id || ae,
@@ -12322,147 +21977,147 @@ function Hn() {
 		allStates: re
 	};
 }
-function Un(e, t) {
-	var n = Ln(e);
+function $n(e, t) {
+	var n = qn(e);
 	n && N.changeName(n, t);
 }
-function Wn(e, t) {
-	var n = Ln(e);
+function er(e, t) {
+	var n = qn(e);
 	if (n) try {
 		n.setNickname(t);
 	} catch (e) {}
 }
-var Gn = t((() => {
-	ln(), L();
+var tr = t((() => {
+	yn(), L();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/TraitSummary.js
-function Kn(e) {
+function nr(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function qn(e, t) {
-	return Kn(e)[t] || null;
+function rr(e, t) {
+	return nr(e)[t] || null;
 }
-function Jn(e, t, n) {
-	var r = qn(e, t);
+function ir(e, t, n) {
+	var r = rr(e, t);
 	return r && r.name ? r.name : n;
 }
-function Yn(e, t) {
+function ar(e, t) {
 	try {
 		var n = window.$dataSystem && window.$dataSystem[e];
 		if (Array.isArray(n) && n.length) return n;
 	} catch (e) {}
 	return t;
 }
-function Xn(e, t) {
+function or(e, t) {
 	try {
 		var n = window.$dataSystem && window.$dataSystem.terms, r = n && n[e];
 		if (Array.isArray(r) && r.length) return r;
 	} catch (e) {}
 	return t;
 }
-function Zn(e, t, n) {
+function sr(e, t, n) {
 	var r = e[t];
 	return typeof r == "string" && r ? r : n;
 }
-function Qn() {
-	return Xn("params", yr);
+function cr() {
+	return or("params", kr);
 }
-function $n(e) {
+function lr(e) {
 	return e === 11 || e === 12 || e === 13 || e === 21 || e === 23;
 }
-function er(e) {
+function ur(e) {
 	return e === 22 || e === 32 || e === 33 || e === 34 || e === 61;
 }
-function tr(e) {
+function dr(e) {
 	return "×" + Math.round(Number(e) * 1e3) / 10 + "%";
 }
-function nr(e) {
+function fr(e) {
 	return Math.round(Number(e) * 1e3) / 10 + "%";
 }
-function rr(e) {
+function pr(e) {
 	var t = Math.round(Number(e) * 1e3) / 10;
 	return (t > 0 ? "+" : "") + t + "%";
 }
-function ir(e) {
+function mr(e) {
 	var t = Math.round(Number(e) * 100) / 100;
 	return (t > 0 ? "+" : "") + t;
 }
-function ar(e) {
-	return Jn("$dataStates", e, k("State {id}", { id: e }));
+function hr(e) {
+	return ir("$dataStates", e, k("State {id}", { id: e }));
 }
-function or(e) {
-	return Jn("$dataSkills", e, k("Skill {id}", { id: e }));
+function gr(e) {
+	return ir("$dataSkills", e, k("Skill {id}", { id: e }));
 }
-function sr(e) {
-	return Zn(Qn(), e, k("Param {id}", { id: e }));
+function _r(e) {
+	return sr(cr(), e, k("Param {id}", { id: e }));
 }
-function cr(e) {
-	return Zn(Yn("elements", [""]), e, k("Element {id}", { id: e }));
+function vr(e) {
+	return sr(ar("elements", [""]), e, k("Element {id}", { id: e }));
 }
-function lr(e) {
-	return Zn(Yn("skillTypes", [""]), e, k("Skill type {id}", { id: e }));
+function yr(e) {
+	return sr(ar("skillTypes", [""]), e, k("Skill type {id}", { id: e }));
 }
-function ur(e) {
-	return Zn(Yn("weaponTypes", Sr), e, k("Weapon type {id}", { id: e }));
+function br(e) {
+	return sr(ar("weaponTypes", Mr), e, k("Weapon type {id}", { id: e }));
 }
-function dr(e) {
-	return Zn(Yn("armorTypes", Cr), e, k("Armor type {id}", { id: e }));
+function xr(e) {
+	return sr(ar("armorTypes", Nr), e, k("Armor type {id}", { id: e }));
 }
-function fr(e) {
-	return Zn(Yn("equipTypes", wr), e, k("Slot {id}", { id: e }));
+function Sr(e) {
+	return sr(ar("equipTypes", Pr), e, k("Slot {id}", { id: e }));
 }
-function pr(e) {
-	return Zn(Xn("xparams", br), e, k("Ex-param {id}", { id: e }));
+function Cr(e) {
+	return sr(or("xparams", Ar), e, k("Ex-param {id}", { id: e }));
 }
-function mr(e) {
-	return Zn(Xn("sparams", xr), e, k("Sp-param {id}", { id: e }));
+function wr(e) {
+	return sr(or("sparams", jr), e, k("Sp-param {id}", { id: e }));
 }
-function hr(e, t, n) {
+function Tr(e, t, n) {
 	switch (e) {
-		case 11: return cr(t) + " " + tr(n);
-		case 12: return sr(t) + " " + tr(n);
-		case 13: return ar(t) + " " + tr(n);
-		case 14: return ar(t);
-		case 21: return sr(t) + " " + tr(n);
-		case 22: return pr(t) + " " + rr(n);
-		case 23: return mr(t) + " " + tr(n);
-		case 31: return cr(t);
-		case 32: return ar(t) + " " + nr(n);
-		case 33: return ir(n);
+		case 11: return vr(t) + " " + dr(n);
+		case 12: return _r(t) + " " + dr(n);
+		case 13: return hr(t) + " " + dr(n);
+		case 14: return hr(t);
+		case 21: return _r(t) + " " + dr(n);
+		case 22: return Cr(t) + " " + pr(n);
+		case 23: return wr(t) + " " + dr(n);
+		case 31: return vr(t);
+		case 32: return hr(t) + " " + fr(n);
+		case 33: return mr(n);
 		case 34: return "+" + Math.round(Number(n));
-		case 35: return or(t);
+		case 35: return gr(t);
 		case 41:
-		case 42: return lr(t);
+		case 42: return yr(t);
 		case 43:
-		case 44: return or(t);
-		case 51: return ur(t);
-		case 52: return dr(t);
+		case 44: return gr(t);
+		case 51: return br(t);
+		case 52: return xr(t);
 		case 53:
-		case 54: return fr(t);
-		case 55: return Or[t] ? k(Or[t]) : k("Slot type {id}", { id: t });
-		case 61: return nr(n);
-		case 62: return Tr[t] ? k(Tr[t]) : k("Special flag {id}", { id: t });
-		case 63: return Er[t] ? k(Er[t]) : k("Collapse type {id}", { id: t });
-		case 64: return Dr[t] ? k(Dr[t]) : k("Party ability {id}", { id: t });
+		case 54: return Sr(t);
+		case 55: return Rr[t] ? k(Rr[t]) : k("Slot type {id}", { id: t });
+		case 61: return fr(n);
+		case 62: return Fr[t] ? k(Fr[t]) : k("Special flag {id}", { id: t });
+		case 63: return Ir[t] ? k(Ir[t]) : k("Collapse type {id}", { id: t });
+		case 64: return Lr[t] ? k(Lr[t]) : k("Party ability {id}", { id: t });
 		default: return k("Trait {code} · {dataId}", {
 			code: e,
 			dataId: t
 		}) + (n ? " (" + n + ")" : "");
 	}
 }
-function gr(e) {
-	for (var t = 0; t < kr.length; t++) if (kr[t].codes.indexOf(e) >= 0) return kr[t];
+function Er(e) {
+	for (var t = 0; t < zr.length; t++) if (zr[t].codes.indexOf(e) >= 0) return zr[t];
 	return {
 		id: "other",
 		label: k("Other traits")
 	};
 }
-function _r(e, t) {
+function Dr(e, t) {
 	return [
 		13,
 		14,
@@ -12489,14 +22144,14 @@ function _r(e, t) {
 		55
 	].indexOf(e) >= 0 ? { icon: "mdi-sword-cross" } : e === 64 ? { icon: "mdi-account-group" } : e === 63 ? { icon: "mdi-skull" } : e === 62 ? { icon: "mdi-star" } : { dot: !0 };
 }
-function vr(e) {
+function Or(e) {
 	for (var t = Array.isArray(e) ? e : [], n = {}, r = [], i = 0; i < t.length; i++) {
 		var a = t[i];
 		if (!(!a || typeof a.code != "number")) {
 			var o = Number(a.code), s = Number(a.dataId) || 0, c = Number(a.value);
-			if (Number.isFinite(c) || (c = 0), !($n(o) && c === 1 || er(o) && c === 0)) {
+			if (Number.isFinite(c) || (c = 0), !(lr(o) && c === 1 || ur(o) && c === 0)) {
 				var l = o + ":" + s;
-				n[l] ? $n(o) ? n[l].value *= c : er(o) && (n[l].value += c) : (n[l] = {
+				n[l] ? lr(o) ? n[l].value *= c : ur(o) && (n[l].value += c) : (n[l] = {
 					code: o,
 					dataId: s,
 					value: c
@@ -12505,22 +22160,22 @@ function vr(e) {
 		}
 	}
 	for (var u = {}, d = 0; d < r.length; d++) {
-		var f = n[r[d]], p = gr(f.code);
+		var f = n[r[d]], p = Er(f.code);
 		u[p.id] || (u[p.id] = {
 			id: p.id,
 			label: k(p.label),
 			items: [],
 			itemIcons: []
-		}), u[p.id].items.push(hr(f.code, f.dataId, f.value)), u[p.id].itemIcons.push(_r(f.code, f.dataId));
+		}), u[p.id].items.push(Tr(f.code, f.dataId, f.value)), u[p.id].itemIcons.push(Dr(f.code, f.dataId));
 	}
-	for (var m = [], h = 0; h < kr.length; h++) {
-		var g = u[kr[h].id];
+	for (var m = [], h = 0; h < zr.length; h++) {
+		var g = u[zr[h].id];
 		g && g.items.length && m.push(g);
 	}
 	return u.other && u.other.items.length && m.push(u.other), m;
 }
-var yr, br, xr, Sr, Cr, wr, Tr, Er, Dr, Or, kr, Ar = t((() => {
-	A(), yr = [
+var kr, Ar, jr, Mr, Nr, Pr, Fr, Ir, Lr, Rr, zr, Br = t((() => {
+	A(), kr = [
 		"MHP",
 		"MMP",
 		"ATK",
@@ -12529,7 +22184,7 @@ var yr, br, xr, Sr, Cr, wr, Tr, Er, Dr, Or, kr, Ar = t((() => {
 		"MDF",
 		"AGI",
 		"LUK"
-	], br = [
+	], Ar = [
 		"Hit",
 		"Evasion",
 		"Critical",
@@ -12540,7 +22195,7 @@ var yr, br, xr, Sr, Cr, wr, Tr, Er, Dr, Or, kr, Ar = t((() => {
 		"HP Regen",
 		"MP Regen",
 		"TP Regen"
-	], xr = [
+	], jr = [
 		"Target Rate",
 		"Guard Rate",
 		"Recovery Rate",
@@ -12551,35 +22206,35 @@ var yr, br, xr, Sr, Cr, wr, Tr, Er, Dr, Or, kr, Ar = t((() => {
 		"Magical Damage Rate",
 		"Floor Damage Rate",
 		"Experience Rate"
-	], Sr = ["", "Sword"], Cr = ["", "Armor"], wr = [
+	], Mr = ["", "Sword"], Nr = ["", "Armor"], Pr = [
 		"",
 		"Weapon",
 		"Shield",
 		"Head",
 		"Body",
 		"Accessory"
-	], Tr = [
+	], Fr = [
 		"Auto Battle",
 		"Guard",
 		"Substitute",
 		"Preserve TP"
-	], Er = [
+	], Ir = [
 		"Normal",
 		"Boss",
 		"Instant",
 		"No Disappear"
-	], Dr = [
+	], Lr = [
 		"Encounter Half",
 		"Encounter None",
 		"Cancel Surprise",
 		"Raise Preemptive",
 		"Gold Double",
 		"Drop Item Double"
-	], Or = {
+	], Rr = {
 		0: "Normal",
 		1: "Dual Wield",
 		2: "Double Attack"
-	}, kr = [
+	}, zr = [
 		{
 			id: "elementRates",
 			label: "Element rates",
@@ -12709,41 +22364,41 @@ var yr, br, xr, Sr, Cr, wr, Tr, Er, Dr, Or, kr, Ar = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/actors/ActorProfileState.js
-function jr(e) {
+function Vr(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function Mr(e, t) {
-	return jr(e)[t] || null;
+function Hr(e, t) {
+	return Vr(e)[t] || null;
 }
-function Nr(e, t, n) {
-	var r = Mr(e, t);
+function Ur(e, t, n) {
+	var r = Hr(e, t);
 	return r && r.name ? r.name : n;
 }
-function Pr(e, t) {
+function Wr(e, t) {
 	try {
 		var n = window.$dataSystem && window.$dataSystem[e];
 		if (Array.isArray(n) && n.length) return n;
 	} catch (e) {}
 	return t;
 }
-function Fr(e, t) {
+function Gr(e, t) {
 	try {
 		var n = window.$dataSystem && window.$dataSystem.terms, r = n && n[e];
 		if (Array.isArray(r) && r.length) return r;
 	} catch (e) {}
 	return t;
 }
-function Ir() {
-	return Fr("params", qr);
+function Kr() {
+	return Gr("params", ri);
 }
-function Lr(e) {
-	return Nr("$dataClasses", e, e ? "Class " + e : "No class");
+function qr(e) {
+	return Ur("$dataClasses", e, e ? "Class " + e : "No class");
 }
-function Rr(e) {
+function Jr(e) {
 	try {
 		if (e && typeof e.maxTp == "function") {
 			var t = Number(e.maxTp());
@@ -12752,7 +22407,7 @@ function Rr(e) {
 	} catch (e) {}
 	return 100;
 }
-function zr(e, t) {
+function Yr(e, t) {
 	var n = typeof t.exp == "number" && Number.isFinite(t.exp) ? Math.max(0, t.exp) : 0, r = 0, i = !1, a = 0, o = !1, s = 0, c = !1, l = !1;
 	try {
 		e && typeof e.isMaxLevel == "function" && (l = !!e.isMaxLevel());
@@ -12796,14 +22451,14 @@ function zr(e, t) {
 		percent: c ? Math.round(p / s * 100) : 0
 	};
 }
-function Br(e, t) {
-	var n = Pr("equipTypes", Yr)[e];
+function Xr(e, t) {
+	var n = Wr("equipTypes", ai)[e];
 	return typeof n == "string" && n ? n : "Slot " + (t + 1);
 }
-function Vr(e) {
+function Zr(e) {
 	return e ? typeof e.wtypeId == "number" && e.wtypeId > 0 ? "weapon" : typeof e.atypeId == "number" && e.atypeId > 0 ? "armor" : typeof e.itypeId == "number" && e.itypeId > 0 ? "item" : "" : "";
 }
-function Hr(e) {
+function Qr(e) {
 	if (!e) return [];
 	var t = [];
 	try {
@@ -12821,17 +22476,17 @@ function Hr(e) {
 		var o = n[a] || null, s = o && typeof o.id == "number" ? o.id : 0;
 		i.push({
 			index: a,
-			slot: Br(t[a], a),
+			slot: Xr(t[a], a),
 			itemId: s,
 			name: o && o.name ? o.name : "Empty",
-			kind: Vr(o),
+			kind: Zr(o),
 			empty: !o
 		});
 	}
 	return i;
 }
-function Ur(e, t) {
-	var n = Ir(), r = [], i = Array.isArray(t) ? t : [], a = Math.max(i.length, n.length, 8);
+function $r(e, t) {
+	var n = Kr(), r = [], i = Array.isArray(t) ? t : [], a = Math.max(i.length, n.length, 8);
 	try {
 		var o = e && e._paramPlus;
 		Array.isArray(o) && o.length > a && (a = o.length);
@@ -12856,13 +22511,13 @@ function Ur(e, t) {
 			id: c,
 			name: n[c] || "Param " + c,
 			value: l,
-			icon: Jr[c] || "mdi-star"
+			icon: ii[c] || "mdi-star"
 		});
 	}
 	return r;
 }
-function Wr(e, t) {
-	var n = Mr("$dataActors", t) || {}, r = "", i = "", a = "";
+function ei(e, t) {
+	var n = Hr("$dataActors", t) || {}, r = "", i = "", a = "";
 	try {
 		e && typeof e.faceName == "function" && (r = e.faceName() || "");
 	} catch (e) {
@@ -12884,17 +22539,17 @@ function Wr(e, t) {
 		battler: !!(a || n.battlerName)
 	};
 }
-function Gr(e) {
+function ti(e) {
 	var t = [];
 	try {
 		e && typeof e.allTraits == "function" && (t = e.allTraits() || []);
 	} catch (e) {
 		t = [];
 	}
-	return vr(t);
+	return Or(t);
 }
-function Kr(e) {
-	var t = Vn(e);
+function ni(e) {
+	var t = Zn(e);
 	if (!t) return null;
 	var n = R(e);
 	return {
@@ -12904,25 +22559,25 @@ function Kr(e) {
 		profile: t.profile,
 		level: t.level,
 		classId: t.classId,
-		className: Lr(t.classId),
+		className: qr(t.classId),
 		godMode: t.godMode,
 		hp: t.hp,
 		mhp: t.mhp,
 		mp: t.mp,
 		mmp: t.mmp,
 		tp: t.tp,
-		maxTp: Rr(n),
-		exp: zr(n, t),
-		attributes: Ur(n, t.param),
-		art: Wr(n, e),
-		traits: Gr(n),
-		equipment: Hr(n),
+		maxTp: Jr(n),
+		exp: Yr(n, t),
+		attributes: $r(n, t.param),
+		art: ei(n, e),
+		traits: ti(n),
+		equipment: Qr(n),
 		skills: t.learnedSkills,
 		states: t.activeStates
 	};
 }
-var qr, Jr, Yr, Xr = t((() => {
-	Gn(), Ar(), qr = [
+var ri, ii, ai, oi = t((() => {
+	tr(), Br(), ri = [
 		"MHP",
 		"MMP",
 		"ATK",
@@ -12931,7 +22586,7 @@ var qr, Jr, Yr, Xr = t((() => {
 		"MDF",
 		"AGI",
 		"LUK"
-	], Jr = [
+	], ii = [
 		"mdi-heart",
 		"mdi-flask",
 		"mdi-sword",
@@ -12940,7 +22595,7 @@ var qr, Jr, Yr, Xr = t((() => {
 		"mdi-star",
 		"mdi-run-fast",
 		"mdi-star"
-	], Yr = [
+	], ai = [
 		"",
 		"Weapon",
 		"Shield",
@@ -12951,10 +22606,10 @@ var qr, Jr, Yr, Xr = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/DatabaseDetails.js
-function Zr(e) {
-	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || ii;
+function si(e) {
+	return e.$dataSystem && e.$dataSystem.terms && e.$dataSystem.terms.params || mi;
 }
-function Qr(e, t) {
+function ci(e, t) {
 	let n = e.$dataSystem || {}, r = "#" + t.dataId, i = {
 		13: "$dataStates",
 		14: "$dataStates",
@@ -12963,9 +22618,9 @@ function Qr(e, t) {
 		44: "$dataSkills"
 	}[t.code];
 	if (i) r = e[i] && e[i][t.dataId] ? e[i][t.dataId].name : r;
-	else if ([12, 21].includes(t.code)) r = Zr(e)[t.dataId] || r;
-	else if (t.code === 22) r = ai[t.dataId] || r;
-	else if (t.code === 23) r = oi[t.dataId] || r;
+	else if ([12, 21].includes(t.code)) r = si(e)[t.dataId] || r;
+	else if (t.code === 22) r = hi[t.dataId] || r;
+	else if (t.code === 23) r = gi[t.dataId] || r;
 	else {
 		let e = {
 			11: "elements",
@@ -12989,20 +22644,20 @@ function Qr(e, t) {
 		32,
 		61
 	].includes(t.code);
-	return (ni[t.code] ? k(ni[t.code]) : k("Trait {code}", { code: t.code })) + ": " + r + " = " + (a ? si(t.value) : t.value);
+	return (fi[t.code] ? k(fi[t.code]) : k("Trait {code}", { code: t.code })) + ": " + r + " = " + (a ? _i(t.value) : t.value);
 }
-function $r(e, t) {
+function li(e, t) {
 	let n = "";
-	return n = [11, 12].includes(t.code) ? si(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? k("Normal attack states") : "#" + t.dataId) + " " + si(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
+	return n = [11, 12].includes(t.code) ? _i(t.value1) + (t.value2 ? " + " + t.value2 : "") : [21, 22].includes(t.code) ? (e.$dataStates && e.$dataStates[t.dataId] ? e.$dataStates[t.dataId].name : t.dataId === 0 ? k("Normal attack states") : "#" + t.dataId) + " " + _i(t.value1) : t.code === 43 ? e.$dataSkills && e.$dataSkills[t.dataId] ? e.$dataSkills[t.dataId].name : "#" + t.dataId : t.code === 44 ? e.$dataCommonEvents && e.$dataCommonEvents[t.dataId] ? e.$dataCommonEvents[t.dataId].name : "#" + t.dataId : [
 		31,
 		32,
 		33,
 		34,
 		42
-	].includes(t.code) ? (Zr(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (ri[t.code] ? k(ri[t.code]) : k("Effect {code}", { code: t.code })) + ": " + n;
+	].includes(t.code) ? (si(e)[t.dataId] || "#" + t.dataId) + " " + t.value1 : String(t.value1 || 0), (pi[t.code] ? k(pi[t.code]) : k("Effect {code}", { code: t.code })) + ": " + n;
 }
-function ei(e, t, n) {
-	let r = Object.prototype.hasOwnProperty.call(ti, t) ? e[ti[t]] : null, i = r && r[n];
+function ui(e, t, n) {
+	let r = Object.prototype.hasOwnProperty.call(di, t) ? e[di[t]] : null, i = r && r[n];
 	if (!i) return null;
 	let a = [], o = (e, t) => {
 		t.length && a.push({
@@ -13015,7 +22670,7 @@ function ei(e, t, n) {
 		"weapon",
 		"armor"
 	].includes(t) && typeof i.price == "number" && o(k("Price"), [i.price + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")]), Array.isArray(i.params) && o(k("Parameters"), i.params.map((t, n) => {
-		let r = Zr(e)[n] || ii[n];
+		let r = si(e)[n] || mi[n];
 		return Array.isArray(t) ? r + ": Lv1 " + t[1] + " / Lv" + (t.length - 1) + " " + t[t.length - 1] : r + ": " + t;
 	})), t === "skill" && (o(k("Skill"), ["MP " + (i.mpCost || 0) + " / TP " + (i.tpCost || 0), k("Success {rate}% / Repeats {repeats}", {
 		rate: i.successRate,
@@ -13035,7 +22690,7 @@ function ei(e, t, n) {
 	})]), i.learnings && o(k("Level-up Skills"), i.learnings.map((t) => k("Lv{level}: {skill}", {
 		level: t.level,
 		skill: e.$dataSkills && e.$dataSkills[t.skillId] ? e.$dataSkills[t.skillId].name : "#" + t.skillId
-	}))), i.traits && o(k("Traits"), i.traits.map((t) => Qr(e, t))), i.effects && o(k("Effects"), i.effects.map((t) => $r(e, t))), t === "enemy" && (o(k("Base Rewards"), ["EXP " + (i.exp || 0), k("Gold {gold}", { gold: i.gold || 0 })]), o(k("Base Drops"), (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
+	}))), i.traits && o(k("Traits"), i.traits.map((t) => ci(e, t))), i.effects && o(k("Effects"), i.effects.map((t) => li(e, t))), t === "enemy" && (o(k("Base Rewards"), ["EXP " + (i.exp || 0), k("Gold {gold}", { gold: i.gold || 0 })]), o(k("Base Drops"), (i.dropItems || []).filter((e) => e.kind > 0).map((t) => {
 		let n = {
 			1: e.$dataItems,
 			2: e.$dataWeapons,
@@ -13053,8 +22708,8 @@ function ei(e, t, n) {
 		sections: a
 	};
 }
-var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
-	A(), ti = {
+var di, fi, pi, mi, hi, gi, _i, vi = t((() => {
+	A(), di = {
 		item: "$dataItems",
 		weapon: "$dataWeapons",
 		armor: "$dataArmors",
@@ -13062,7 +22717,7 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		class: "$dataClasses",
 		state: "$dataStates",
 		enemy: "$dataEnemies"
-	}, ni = {
+	}, fi = {
 		11: "Element Rate",
 		12: "Debuff Rate",
 		13: "State Rate",
@@ -13087,7 +22742,7 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		62: "Special Flag",
 		63: "Collapse Type",
 		64: "Party Ability"
-	}, ri = {
+	}, pi = {
 		11: "Recover HP",
 		12: "Recover MP",
 		13: "Gain TP",
@@ -13101,7 +22756,7 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		42: "Grow Parameter",
 		43: "Learn Skill",
 		44: "Common Event"
-	}, ii = [
+	}, mi = [
 		"Max HP",
 		"Max MP",
 		"Attack",
@@ -13110,7 +22765,7 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		"Magic Defense",
 		"Agility",
 		"Luck"
-	], ai = [
+	], hi = [
 		"Hit",
 		"Evasion",
 		"Critical",
@@ -13121,7 +22776,7 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		"HP Regen",
 		"MP Regen",
 		"TP Regen"
-	], oi = [
+	], gi = [
 		"Target Rate",
 		"Guard",
 		"Recovery",
@@ -13132,27 +22787,27 @@ var ti, ni, ri, ii, ai, oi, si, ci = t((() => {
 		"Magic Damage",
 		"Floor Damage",
 		"EXP Rate"
-	], si = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
+	], _i = (e) => Math.round(Number(e) * 1e4) / 100 + "%";
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/RecordNavigation.js
-function li(e, t) {
+function yi(e, t) {
 	let n = t || window;
 	!Number.isInteger(Number(e)) || Number(e) < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-actor", { detail: Number(e) }));
 }
-function ui(e, t, n) {
+function bi(e, t, n) {
 	let r = n || window;
 	[e, t].every((e) => Number.isInteger(e) && e > 0) && r.dispatchEvent(new r.CustomEvent("cheat-navigate-event", { detail: {
 		mapId: e,
 		eventId: t
 	} }));
 }
-function di(e, t) {
+function xi(e, t) {
 	let n = t || window;
 	!e || !Number.isInteger(e.mapId) || e.mapId < 1 || n.dispatchEvent(new n.CustomEvent("cheat-navigate-map", { detail: e }));
 }
-var fi = t((() => {})), z, B = t((() => {
-	E(), fi(), z = {
+var Si = t((() => {})), z, B = t((() => {
+	E(), Si(), z = {
 		name: "GameAsset",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -13198,7 +22853,7 @@ var fi = t((() => {})), z, B = t((() => {
 		},
 		methods: {
 			openActor(e) {
-				this.actorId && (e && e.stopPropagation(), li(this.actorId));
+				this.actorId && (e && e.stopPropagation(), yi(this.actorId));
 			},
 			async draw() {
 				var e = this;
@@ -13214,26 +22869,26 @@ var fi = t((() => {})), z, B = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/TcgCardController.js
-function pi() {
-	for (var e = V, t = 0; t < wi.length; t++) try {
-		wi[t](e);
+function Ci() {
+	for (var e = V, t = 0; t < Pi.length; t++) try {
+		Pi[t](e);
 	} catch (e) {
 		try {
 			typeof console < "u" && console.error && console.error("[Cheat] TCG card layer failed", e && e.stack || e);
 		} catch (e) {}
 	}
 }
-function mi() {
-	Ti && clearTimeout(Ti), Ei && clearTimeout(Ei), Ti = null, Ei = null;
+function wi() {
+	Fi && clearTimeout(Fi), Ii && clearTimeout(Ii), Fi = null, Ii = null;
 }
-function hi(e) {
-	return typeof e == "function" ? (wi.push(e), e(V), function() {
-		var t = wi.indexOf(e);
-		t >= 0 && wi.splice(t, 1);
+function Ti(e) {
+	return typeof e == "function" ? (Pi.push(e), e(V), function() {
+		var t = Pi.indexOf(e);
+		t >= 0 && Pi.splice(t, 1);
 	}) : function() {};
 }
-function gi(e) {
-	!e || !e.kind || (mi(), Ei && (Ei = null), V = {
+function Ei(e) {
+	!e || !e.kind || (wi(), Ii && (Ii = null), V = {
 		kind: e.kind,
 		recordId: Number(e.recordId),
 		label: e.label ? String(e.label) : "",
@@ -13243,40 +22898,40 @@ function gi(e) {
 		focusToken: 0,
 		closing: !1,
 		openedAt: Date.now()
-	}, pi());
+	}, Ci());
 }
-function _i() {
-	!V || V.closing || (mi(), V = Object.assign({}, V, { closing: !0 }), pi(), Ei = setTimeout(function() {
-		Ei = null, V = null, pi();
+function Di() {
+	!V || V.closing || (wi(), V = Object.assign({}, V, { closing: !0 }), Ci(), Ii = setTimeout(function() {
+		Ii = null, V = null, Ci();
 	}, 150));
 }
-function vi(e) {
-	!V || V.closing || (Ti && clearTimeout(Ti), Ti = setTimeout(function() {
-		Ti = null, _i();
+function Oi(e) {
+	!V || V.closing || (Fi && clearTimeout(Fi), Fi = setTimeout(function() {
+		Fi = null, Di();
 	}, Math.max(0, Number(e) || 0)));
 }
-function yi() {
-	Ti && clearTimeout(Ti), Ti = null;
+function ki() {
+	Fi && clearTimeout(Fi), Fi = null;
 }
-function bi(e) {
-	!V || e !== "front" && e !== "back" || V.side !== e && (V = Object.assign({}, V, { side: e }), pi());
+function Ai(e) {
+	!V || e !== "front" && e !== "back" || V.side !== e && (V = Object.assign({}, V, { side: e }), Ci());
 }
-function xi() {
-	V && bi(V.side === "back" ? "front" : "back");
+function ji() {
+	V && Ai(V.side === "back" ? "front" : "back");
 }
-function Si() {
+function Mi() {
 	V && (V = Object.assign({}, V, {
 		pinned: !0,
 		focusToken: (V.focusToken || 0) + 1
-	}), pi());
+	}), Ci());
 }
-function Ci() {
+function Ni() {
 	return !!(V && V.pinned);
 }
-var wi, V, Ti, Ei, Di = t((() => {
-	wi = [], V = null, Ti = null, Ei = null;
-})), Oi, ki, Ai, ji = t((() => {
-	B(), Di(), Oi = 150, ki = 160, Ai = {
+var Pi, V, Fi, Ii, Li = t((() => {
+	Pi = [], V = null, Fi = null, Ii = null;
+})), Ri, zi, Bi, Vi = t((() => {
+	B(), Li(), Ri = 150, zi = 160, Bi = {
 		name: "TcgCardTooltip",
 		components: { GameAsset: z },
 		props: {
@@ -13308,12 +22963,12 @@ var wi, V, Ti, Ei, Di = t((() => {
 				this.openTimer && clearTimeout(this.openTimer), this.openTimer = null;
 			},
 			scheduleOpen() {
-				this.cancelOpen(), yi(), this.openTimer = setTimeout(() => {
+				this.cancelOpen(), ki(), this.openTimer = setTimeout(() => {
 					this.openTimer = null, this.open(!1);
-				}, Oi);
+				}, Ri);
 			},
 			open(e) {
-				this.cancelOpen(), gi({
+				this.cancelOpen(), Ei({
 					kind: this.kind,
 					recordId: this.recordId,
 					label: this.label,
@@ -13322,30 +22977,30 @@ var wi, V, Ti, Ei, Di = t((() => {
 				});
 			},
 			openPinned() {
-				this.open(!0), Si();
+				this.open(!0), Mi();
 			},
 			onPointerLeave() {
-				this.cancelOpen(), Ci() || vi(ki);
+				this.cancelOpen(), Ni() || Oi(zi);
 			},
 			onFocus(e) {
 				let t = e && e.relatedTarget;
 				t && t.closest && t.closest(".tcg-card-layer") || this.open(!1);
 			},
 			onBlur() {
-				this.cancelOpen(), Ci() || vi(ki);
+				this.cancelOpen(), Ni() || Oi(zi);
 			},
 			closeNow() {
-				this.cancelOpen(), _i();
+				this.cancelOpen(), Di();
 			}
 		},
 		template: "<span\n    ref=\"anchor\"\n    class=\"database-detail-label tcg-card-anchor\"\n    tabindex=\"0\"\n    aria-haspopup=\"dialog\"\n    :aria-label=\"ariaLabel\"\n    @mouseenter=\"scheduleOpen\"\n    @mouseleave=\"onPointerLeave\"\n    @focus=\"onFocus\"\n    @blur=\"onBlur\"\n    @click.stop=\"openPinned\"\n    @keydown.enter.stop.prevent=\"openPinned\"\n    @keydown.space.stop.prevent=\"openPinned\"\n    @keydown.esc.stop.prevent=\"closeNow\"\n  >\n    <game-asset v-if=\"kind !== 'class'\" :kind=\"kind\" :record-id=\"recordId\" :label=\"label\" :size=\"20\" :navigate=\"false\"/>\n    <slot>{{ label }}</slot>\n  </span>"
 	};
-})), Mi, Ni = t((() => {
-	E(), ci(), A(), B(), ji(), Mi = {
+})), Hi, Ui = t((() => {
+	E(), vi(), A(), B(), Vi(), Hi = {
 		name: "DatabaseTooltip",
 		components: {
 			GameAsset: z,
-			TcgCardTooltip: Ai
+			TcgCardTooltip: Bi
 		},
 		props: {
 			kind: String,
@@ -13384,7 +23039,7 @@ var wi, V, Ti, Ei, Di = t((() => {
 		},
 		watch: { open(e) {
 			if (e && !this.isTcgKind) try {
-				this.details = ei(w(), this.kind, this.recordId);
+				this.details = ui(w(), this.kind, this.recordId);
 			} catch (e) {
 				this.details = null;
 			}
@@ -13394,10 +23049,10 @@ var wi, V, Ti, Ei, Di = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/locks/LockPanelState.js
-function Pi(e, t, n = T()) {
+function Wi(e, t, n = T()) {
 	return n ? n.locks.sortFavorites(e, t) : e;
 }
-function Fi(e, t, n, r, i = T()) {
+function Gi(e, t, n, r, i = T()) {
 	let a = e.slice();
 	return t && t.length && a.sort((e, r) => {
 		for (let i = 0; i < t.length; i++) {
@@ -13408,12 +23063,12 @@ function Fi(e, t, n, r, i = T()) {
 			if (s) return n && n[i] ? -s : s;
 		}
 		return 0;
-	}), Pi(a, r, i);
+	}), Wi(a, r, i);
 }
-var Ii = t((() => {
+var Ki = t((() => {
 	E();
-})), Li, Ri = t((() => {
-	Li = {
+})), qi, Ji = t((() => {
+	qi = {
 		name: "VirtualList",
 		props: {
 			items: {
@@ -13478,13 +23133,13 @@ var Ii = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/actors/SkillSwitchState.js
-function zi(e) {
+function Yi(e) {
 	return String(e || "").toLowerCase().replace(/[_\s\-.:()[\]]+/g, " ").trim();
 }
-function Bi(e, t) {
+function Xi(e, t) {
 	let n = e && e.$dataSkills && e.$dataSkills[t];
 	if (!n) throw Error("Skill is no longer available.");
-	let r = e.$dataSystem && e.$dataSystem.switches || [], i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Set(), o = /* @__PURE__ */ new Set(), s = /* @__PURE__ */ new Set(), c = !1, l = zi(n.name);
+	let r = e.$dataSystem && e.$dataSystem.switches || [], i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Set(), o = /* @__PURE__ */ new Set(), s = /* @__PURE__ */ new Set(), c = !1, l = Yi(n.name);
 	function u(e) {
 		return Number.isInteger(e) && e > 0 && e < r.length;
 	}
@@ -13510,7 +23165,7 @@ function Bi(e, t) {
 		}
 	}
 	r.forEach((e, t) => {
-		l && (" " + zi(e) + " ").indexOf(" " + l + " ") >= 0 && u(t) && (a.add(t), d(t, "name"));
+		l && (" " + Yi(e) + " ").indexOf(" " + l + " ") >= 0 && u(t) && (a.add(t), d(t, "name"));
 	});
 	function f(e) {
 		let t = [];
@@ -13618,14 +23273,14 @@ function Bi(e, t) {
 		}
 	};
 }
-function Vi(e, t, n, r) {
+function Zi(e, t, n, r) {
 	let i = e && e.$dataSystem && e.$dataSystem.switches;
 	if (!i || !Number.isInteger(t) || t < 1 || t >= i.length || typeof n != "boolean" || typeof r != "boolean" || !e.$gameSwitches || typeof e.$gameSwitches.setValue != "function") throw Error("Invalid switch change.");
 	if (!!e.$gameSwitches.value(t) !== r) throw Error("This switch changed in the game. Refresh and review it again.");
 	return e.$gameSwitches.setValue(t, n), !!e.$gameSwitches.value(t);
 }
-var Hi = t((() => {})), Ui, Wi = t((() => {
-	E(), Hi(), fi(), Ui = {
+var Qi = t((() => {})), $i, ea = t((() => {
+	E(), Qi(), Si(), $i = {
 		name: "SkillSwitchInspector",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -13668,7 +23323,7 @@ var Hi = t((() => {})), Ui, Wi = t((() => {
 				this._generation++, this.pending = null, this.error = "", this.scanning = !1, this.finished = !1, this.stopped = !1, this.progress = 0, this.failed = 0;
 				try {
 					let e = w();
-					this.skillName = String(e.$dataSkills[this.skillId].name || "Skill " + this.skillId), this._trace = Bi(e, this.skillId), this.rows = this._trace.result(), this.limited = this._trace.isLimited();
+					this.skillName = String(e.$dataSkills[this.skillId].name || "Skill " + this.skillId), this._trace = Xi(e, this.skillId), this.rows = this._trace.result(), this.limited = this._trace.isLimited();
 				} catch (e) {
 					this.rows = [], this._trace = null, this.error = e.message;
 				}
@@ -13716,7 +23371,7 @@ var Hi = t((() => {})), Ui, Wi = t((() => {
 					try {
 						if (e.skillId !== this.skillId || e.actorId !== this.actorId) throw Error("The selected skill or actor changed. Review again.");
 						if (w().$gameSwitches !== this._pendingSwitches) throw Error("The game session changed. Review again.");
-						Vi(w(), e.id, e.value, e.expected), this.error = "";
+						Zi(w(), e.id, e.value, e.expected), this.error = "";
 					} catch (e) {
 						this.error = e.message;
 					}
@@ -13724,17 +23379,17 @@ var Hi = t((() => {})), Ui, Wi = t((() => {
 				}
 			},
 			inspect(e) {
-				ui(e.mapId, e.eventId);
+				bi(e.mapId, e.eventId);
 			}
 		}
 	};
-})), Gi, Ki = t((() => {
-	Ni(), Ri(), Wi(), Gi = {
+})), ta, na = t((() => {
+	Ui(), Ji(), ea(), ta = {
 		name: "ActorSkillsEditor",
 		components: {
-			DatabaseTooltip: Mi,
-			VirtualList: Li,
-			SkillSwitchInspector: Ui
+			DatabaseTooltip: Hi,
+			VirtualList: qi,
+			SkillSwitchInspector: $i
 		},
 		props: {
 			actorId: Number,
@@ -13767,8 +23422,8 @@ var Hi = t((() => {})), Ui, Wi = t((() => {
 			});
 		} }
 	};
-})), qi, Ji = t((() => {
-	B(), qi = {
+})), ra, ia = t((() => {
+	B(), ra = {
 		name: "ActorProfileDialog",
 		components: { GameAsset: z },
 		props: {
@@ -13829,7 +23484,7 @@ var Hi = t((() => {})), Ui, Wi = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapActors.js
-function Yi(e) {
+function aa(e) {
 	let t = e && e.$gamePlayer, n = e && e.$gameParty;
 	if (!t || !n) return [];
 	let r = [];
@@ -13851,7 +23506,7 @@ function Yi(e) {
 	let a = t.followers && t.followers();
 	return (a && (a.visibleFollowers ? a.visibleFollowers() : a._data) || []).forEach((e) => i(e, e.actor && e.actor())), r;
 }
-function Xi(e, t, n) {
+function oa(e, t, n) {
 	try {
 		let r = t && typeof t.actor == "function" ? t.actor() : null, i = n && n.meta || {}, a = r && typeof r.actorId == "function" ? r.actorId() : t && t._actorId || i.ActorId || i.actorId, o = Number(a);
 		return Number.isInteger(o) && o > 0 && e.$dataActors && e.$dataActors[o] ? o : 0;
@@ -13859,23 +23514,23 @@ function Xi(e, t, n) {
 		return 0;
 	}
 }
-function Zi(e) {
+function sa(e) {
 	return (e && e.$dataActors || []).filter((e) => e && Number.isInteger(e.id) && e.id > 0).map((e) => ({
 		id: e.id,
 		name: String(e.name || "Actor " + e.id)
 	}));
 }
-var Qi = t((() => {})), $i, ea = t((() => {
-	ln(), L(), Gn(), Xr(), Ni(), Nn(), Ii(), B(), Ri(), Ki(), Ji(), E(), Qi(), fi(), $i = {
+var ca = t((() => {})), la, ua = t((() => {
+	yn(), L(), tr(), oi(), Ui(), Un(), Ki(), B(), Ji(), na(), ia(), E(), ca(), Si(), la = {
 		name: "ActorSettingPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			DatabaseTooltip: Mi,
-			LockFavoriteControls: Mn,
+			DatabaseTooltip: Hi,
+			LockFavoriteControls: Hn,
 			GameAsset: z,
-			VirtualList: Li,
-			ActorSkillsEditor: Gi,
-			ActorProfileDialog: qi
+			VirtualList: qi,
+			ActorSkillsEditor: ta,
+			ActorProfileDialog: ra
 		},
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <section class=\"record-workspace\">\n        <aside class=\"record-finder\" :aria-label=\"$cheatT('Actor roster')\">\n            <div class=\"workspace-rail-heading\"><strong>{{ $cheatT('Actors') }}</strong><span>{{ actorRows.length }} / {{ actors.length }}</span><button type=\"button\" class=\"workspace-icon\" :title=\"$cheatT('Reload actors')\" :aria-label=\"$cheatT('Reload actors')\" @click=\"initializeVariables\"><v-icon small>mdi-refresh</v-icon></button></div>\n            <v-text-field v-model=\"actorSearch\" :label=\"$cheatT('Search actors or ID')\" dense outlined hide-details clearable prepend-inner-icon=\"mdi-magnify\" @keydown.stop/>\n            <div class=\"workspace-segments mt-2\" role=\"group\" :aria-label=\"$cheatT('Actor filter')\"><button type=\"button\" :class=\"{'is-selected': actorFilter === 'all'}\" :aria-pressed=\"actorFilter === 'all'\" @click=\"actorFilter = 'all'\">{{ $cheatT('All') }}</button><button type=\"button\" :class=\"{'is-selected': actorFilter === 'party'}\" :aria-pressed=\"actorFilter === 'party'\" @click=\"actorFilter = 'party'\">{{ $cheatT('Party') }}</button></div>\n            <virtual-list v-if=\"actorRows.length\" :items=\"actorRows\" :height=\"Math.min(350, actorRows.length * 68)\" :item-size=\"68\">\n              <template v-slot=\"{item: actor}\"><button type=\"button\" class=\"workspace-choice record-choice\" :class=\"{'is-selected': actor.id === selectedActorId}\" :aria-pressed=\"actor.id === selectedActorId\" @click=\"selectActor(actor.id)\">\n                <game-asset kind=\"actor\" :record-id=\"actor.id\" :label=\"actor.name\" :size=\"34\" :navigate=\"false\"/>\n                <span class=\"record-choice__body\"><strong>{{ actor.name }}</strong><small>#{{ actor.id }} {{ $cheatT('· Lv') }}{{ actor.level }} · {{ actor.className }}</small><small>{{ actor.isLeader ? $cheatT('Controlled') : actor.isInParty ? $cheatT('Party member') : $cheatT('Not in party') }}</small></span>\n              </button></template>\n            </virtual-list>\n            <p v-else class=\"workspace-empty\">{{ actors.length ? $cheatT('No matching actors. Try another name or ID.') : $cheatT('Load a game to see actors.') }}</p>\n        </aside>\n        <div class=\"record-inspector\" v-if=\"detail\">\n            <header class=\"record-heading\"><game-asset kind=\"actor\" :record-id=\"detail.id\" :label=\"detail.name\" :size=\"52\" :navigate=\"false\" aria-hidden=\"true\"/><div class=\"record-heading__body\"><h3>{{ detail.name }}</h3><small>{{ $cheatT('Actor #') }}{{ detail.id }} · {{ selectedInParty ? $cheatT('Party member') : $cheatT('Not in party') }}</small></div></header>\n            <div class=\"record-actions\"><v-btn small outlined :title=\"$cheatT('Open character sheet')\" :aria-label=\"$cheatT('Open character sheet for ') + detail.name\" @click=\"openProfile\"><v-icon small left>mdi-file-document-outline</v-icon>{{ $cheatT('Profile') }}</v-btn><v-btn small :color=\"selectedInParty ? undefined : 'primary'\" @click=\"partyConfirmation = true\">{{ selectedInParty ? $cheatT('Remove from Party') : $cheatT('Add to Party') }}</v-btn><v-btn v-if=\"selectedMapActor\" small text @click=\"showOnMap\"><v-icon small left>mdi-map-marker</v-icon>{{ $cheatT('Show on map') }}</v-btn></div>\n            <p class=\"workspace-hint\">{{ $cheatT('Changes apply immediately. Save the game to keep them.') }}</p>\n            <div class=\"inspector-views\" role=\"group\" :aria-label=\"$cheatT('Actor sections')\"><button v-for=\"view in actorViews\" :key=\"view.value\" type=\"button\" :class=\"{'is-selected': detailView === view.value}\" :aria-pressed=\"detailView === view.value\" @click=\"detailView = view.value\">{{ $cheatT(view.label) }}</button></div>\n            <section v-show=\"detailView === 'overview'\" :aria-label=\"$cheatT('Identity and vitals')\">\n            <h4 class=\"record-section-title\">{{ $cheatT('Identity & progression') }}</h4>\n            <v-row dense class=\"ma-0\">\n                <v-col cols=\"12\" md=\"6\">\n                    <v-text-field\n                        :label=\"$cheatT('Name')\"\n                        v-model=\"detail.name\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onNameChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"12\" md=\"6\">\n                    <v-text-field\n                        :label=\"$cheatT('Nickname')\"\n                        v-model=\"detail.nickname\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onNicknameChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"6\">\n                    <v-text-field\n                        :label=\"$cheatT('Lv')\"\n                        v-model=\"detail.level\"\n                        type=\"number\" outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onLevelChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"6\">\n                    <v-text-field\n                        :label=\"$cheatT('EXP')\"\n                        v-model=\"detail.exp\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onExpChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"12\">\n                    <v-select\n                        :label=\"$cheatT('Class')\"\n                        v-model=\"detail.classId\"\n                        :items=\"classes\"\n                        item-text=\"name\"\n                        item-value=\"id\"\n                        outlined dense hide-details\n                        @change=\"onClassChange\"></v-select>\n                </v-col>\n                <v-col cols=\"12\">\n                    <v-checkbox\n                        v-model=\"detail.godMode\"\n                        :label=\"$cheatT('God Mode')\"\n                        dense hide-details class=\"my-0\"\n                        @change=\"onGodModeChange\"></v-checkbox>\n                </v-col>\n            </v-row>\n\n            <v-card-subtitle class=\"pa-1 mt-2\">{{ $cheatT('Vitals') }}</v-card-subtitle>\n            <v-row dense class=\"ma-0\">\n                <v-col cols=\"4\">\n                    <v-text-field\n                        :label=\"$cheatT('HP / ') + detail.mhp\"\n                        v-model=\"detail.hp\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onHpChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"4\">\n                    <v-text-field\n                        :label=\"$cheatT('MP / ') + detail.mmp\"\n                        v-model=\"detail.mp\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onMpChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"4\">\n                    <v-text-field\n                        :label=\"$cheatT('TP')\"\n                        v-model=\"detail.tp\"\n                        outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onTpChange\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n                <v-col cols=\"12\">\n                    <v-btn x-small @click=\"onRecoverAll\">{{ $cheatT('Recover All') }}</v-btn>\n                </v-col>\n            </v-row>\n\n            </section>\n            <section v-show=\"detailView === 'parameters'\" :aria-label=\"$cheatT('Actor parameters')\">\n            <h4 class=\"record-section-title\">{{ $cheatT('Parameters') }}</h4>\n            <p class=\"workspace-hint\">{{ $cheatT(\"Adjust this actor's values, including equipment and bonuses.\") }}</p>\n            <v-row dense class=\"ma-0\">\n                <v-col\n                    v-for=\"(_, paramIdx) in detail.param.length\"\n                    :key=\"paramIdx\"\n                    cols=\"6\">\n                    <v-text-field\n                        :label=\"paramNames[paramIdx] || ($cheatT('Param ') + paramIdx)\"\n                        v-model=\"detail.param[paramIdx]\"\n                        type=\"number\" outlined dense hide-details\n                        @keydown.self.stop\n                        @change=\"onParamChange(paramIdx)\"\n                        @focus=\"$event.target.select()\"></v-text-field>\n                </v-col>\n            </v-row>\n\n            </section>\n            <section v-show=\"detailView === 'skills'\" :aria-label=\"$cheatT('Actor skills')\">\n            <actor-skills-editor :actor-id=\"detail.id\" :skills=\"allSkills\" :learned=\"detail.learnedSkills\" @learn=\"onLearnSkill\" @forget=\"onForgetSkill\"/>\n\n            </section>\n            <section v-show=\"detailView === 'status'\" :aria-label=\"$cheatT('Actor status effects')\">\n            <h4 class=\"record-section-title\"><v-icon small left aria-hidden=\"true\">mdi-alert-circle</v-icon>{{ $cheatT('Active effects ·') }} {{ detail.activeStates.length }}</h4>\n            <div class=\"cheat-chip-row\">\n                <v-chip\n                    v-for=\"st in favoriteStates\"\n                    :key=\"st.id\"\n                    x-small label close color=\"warning\"\n                    @click:close=\"onRemoveState(st.id)\">\n                    <database-tooltip kind=\"state\" :record-id=\"st.id\" :label=\"st.name\"/>\n                    <lock-favorite-controls :target=\"{kind:'state',actorId:detail.id,id:st.id}\" :value=\"true\" @change=\"initializeVariables\"/>\n                </v-chip>\n                <span v-if=\"detail.activeStates.length === 0\" class=\"caption cheat-muted\">{{ $cheatT('No active states') }}</span>\n            </div>\n            <v-row dense class=\"ma-0 mt-1\">\n                <v-col cols=\"12\">\n                    <v-select\n                        :label=\"$cheatT('Add state')\"\n                        v-model=\"stateToAdd\"\n                        :items=\"allStates\"\n                        item-text=\"name\"\n                        item-value=\"id\"\n                        outlined dense hide-details>\n                        <template v-slot:selection=\"{ item }\"><game-asset kind=\"state\" :record-id=\"item.id\" :label=\"item.name\" :size=\"18\" :navigate=\"false\"/><span class=\"ml-1\">{{ item.name }}</span></template>\n                        <template v-slot:item=\"{ item }\"><game-asset kind=\"state\" :record-id=\"item.id\" :label=\"item.name\" :size=\"18\" :navigate=\"false\"/><span class=\"ml-1\">{{ item.name }}</span></template>\n                    </v-select>\n                </v-col>\n                <v-col cols=\"12\">\n                    <v-btn x-small :disabled=\"!stateToAdd\" @click=\"onAddState\">{{ $cheatT('Add') }}</v-btn>\n                    <v-btn x-small class=\"ml-2\" @click=\"clearStatesConfirmation = true\">{{ $cheatT('Clear All') }}</v-btn>\n                </v-col>\n            </v-row>\n            </section>\n        </div>\n        <div class=\"record-inspector workspace-empty\" v-else>{{ $cheatT('No actor selected. Load a game to begin.') }}</div>\n    </section>\n    <v-alert v-if=\"partyError\" type=\"error\" role=\"alert\" dense>{{ partyError }}</v-alert>\n    <v-dialog v-model=\"partyConfirmation\" max-width=\"400\"><v-card><v-card-text class=\"pt-4\">{{ selectedInParty ? $cheatT('Remove this actor from your party?') : $cheatT('Recruit this actor? This may bypass story progression and does not override battle-party limits.') }}</v-card-text><v-card-actions><v-btn text @click=\"partyConfirmation = false\">{{ $cheatT('Cancel') }}</v-btn><v-btn text @click=\"changeParty\">{{ $cheatT('Confirm') }}</v-btn></v-card-actions></v-card></v-dialog>\n    <v-dialog v-model=\"clearStatesConfirmation\" max-width=\"360\"><v-card><v-card-text class=\"pt-4\">{{ $cheatT('Remove all status effects from this actor?') }}</v-card-text><v-card-actions><v-btn text @click=\"clearStatesConfirmation = false\">{{ $cheatT('Cancel') }}</v-btn><v-btn text @click=\"clearStatesConfirmation = false; onClearStates()\">{{ $cheatT('Clear effects') }}</v-btn></v-card-actions></v-card></v-dialog>\n    <actor-profile-dialog v-model=\"profileOpen\" :profile=\"profile\"/>\n</v-card>\n    ",
 		data() {
@@ -13923,14 +23578,14 @@ var Qi = t((() => {})), $i, ea = t((() => {
 			},
 			selectedMapActor() {
 				let e = this.actors.find((e) => e.id === this.selectedActorId);
-				return !e || !e.isInParty ? null : Yi(w()).find((e) => e.actorId === this.selectedActorId) || null;
+				return !e || !e.isInParty ? null : aa(w()).find((e) => e.actorId === this.selectedActorId) || null;
 			},
 			selectedInParty() {
 				let e = this.actors.find((e) => e.id === this.selectedActorId);
 				return !!(e && e.isInParty);
 			},
 			favoriteStates() {
-				return this.detail ? Pi(this.detail.activeStates, (e) => ({
+				return this.detail ? Wi(this.detail.activeStates, (e) => ({
 					kind: "state",
 					actorId: this.detail.id,
 					id: e.id
@@ -13962,8 +23617,8 @@ var Qi = t((() => {})), $i, ea = t((() => {
 		},
 		methods: {
 			showOnMap() {
-				let e = w(), t = Yi(e).find((e) => e.actorId === this.selectedActorId);
-				t && di(Object.assign({ mapId: e.$gameMap.mapId() }, t));
+				let e = w(), t = aa(e).find((e) => e.actorId === this.selectedActorId);
+				t && xi(Object.assign({ mapId: e.$gameMap.mapId() }, t));
 			},
 			changeParty() {
 				this.partyConfirmation = !1;
@@ -13974,30 +23629,30 @@ var Qi = t((() => {})), $i, ea = t((() => {
 				}
 			},
 			initializeVariables() {
-				var e = this.selectedActorId, t = Hn();
-				if (Cn(this, t), this.actors.length > 0) {
+				var e = this.selectedActorId, t = Qn();
+				if (Nn(this, t), this.actors.length > 0) {
 					for (var n = !1, r = 0; r < this.actors.length; r++) if (this.actors[r].id === e) {
 						n = !0;
 						break;
 					}
-					this.selectedActorId = n ? e : this.actors[0].id, this.detail = Vn(this.selectedActorId);
+					this.selectedActorId = n ? e : this.actors[0].id, this.detail = Zn(this.selectedActorId);
 				} else this.selectedActorId = null, this.detail = null;
 			},
 			selectActor(e) {
-				this.selectedActorId = e, this.detail = Vn(e), this.stateToAdd = null;
+				this.selectedActorId = e, this.detail = Zn(e), this.stateToAdd = null;
 			},
 			openProfile() {
-				this.detail && (this.profile = Kr(this.detail.id), this.profileOpen = !!this.profile);
+				this.detail && (this.profile = ni(this.detail.id), this.profileOpen = !!this.profile);
 			},
 			liveActor() {
 				return R(this.selectedActorId);
 			},
 			onNameChange() {
 				var e = String(this.detail && this.detail.name || "").trim();
-				e && Un(this.selectedActorId, e), I(this, function() {});
+				e && $n(this.selectedActorId, e), I(this, function() {});
 			},
 			onNicknameChange() {
-				Wn(this.selectedActorId, String(this.detail && this.detail.nickname || "")), I(this, function() {});
+				er(this.selectedActorId, String(this.detail && this.detail.nickname || "")), I(this, function() {});
 			},
 			onLevelChange() {
 				var e = this.liveActor(), t = e ? e.level : 1, n = F(this.detail.level, {
@@ -14125,11 +23780,11 @@ var Qi = t((() => {})), $i, ea = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/health/HealthSettingTabState.js
-function ta(e) {
-	return Tn(e);
+function da(e) {
+	return Fn(e);
 }
-var na, ra = t((() => {
-	L(), O(), na = D([
+var fa, pa = t((() => {
+	L(), O(), fa = D([
 		{
 			text: "Name",
 			value: "name"
@@ -14143,8 +23798,8 @@ var na, ra = t((() => {
 			value: "mp"
 		}
 	]);
-})), ia, aa = t((() => {
-	ra(), B(), ia = {
+})), ma, ha = t((() => {
+	pa(), B(), ma = {
 		name: "HealthSettingTab",
 		components: { GameAsset: z },
 		template: "\n<div>\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        hide-default-footer\n        :headers=\"tableHeaders\"\n        :items=\"editingItems\">\n        <template\n            v-slot:item.name=\"{ item }\">\n            <game-asset v-if=\"item.actorId || item.enemyId\" :kind=\"item.actorId ? 'actor' : 'enemy'\" :record-id=\"item.actorId || item.enemyId\" :label=\"item.name\" :size=\"32\"/><span class=\"caption\">{{item.name}}</span>\n        </template>\n        <template\n            v-slot:item.hp=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex x-small-field caption cheat-field-w50\"\n                hide-details\n                solo\n                v-model=\"item.hp.hp\"\n                :label=\"$cheatT('Curr Hp')\"\n                dense\n                @keydown.self.stop\n                @change=\"onDataChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n            <span class=\"caption\">/ {{item.hp.mhp}}</span>\n        </template>\n        <template\n            v-slot:item.mp=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex x-small-field caption cheat-field-w50\"\n                hide-details\n                solo\n                v-model=\"item.mp.mp\"\n                :label=\"$cheatT('Curr Mp')\"\n                dense\n                @keydown.self.stop\n                @change=\"onDataChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n            <span class=\"caption\">/ {{item.mp.mmp}}</span>\n        </template>\n    </v-data-table>\n</div>\n    ",
@@ -14152,7 +23807,7 @@ var na, ra = t((() => {
 			return { editingItems: [] };
 		},
 		computed: { tableHeaders() {
-			return na.map((e) => ({
+			return fa.map((e) => ({
 				...e,
 				text: this.$cheatT(e.text)
 			}));
@@ -14164,14 +23819,14 @@ var na, ra = t((() => {
 		watch: { items: {
 			immediate: !0,
 			handler() {
-				this.editingItems = ta(this.items);
+				this.editingItems = da(this.items);
 			}
 		} },
 		methods: { onDataChange() {
 			this.$emit("change", this.editingItems);
 		} }
 	};
-})), H, oa = t((() => {
+})), H, ga = t((() => {
 	M(), H = class e {
 		static recover(e) {
 			e.setHp(e.mhp), e.setMp(e.mmp), e.setTp(e.maxTp());
@@ -14272,7 +23927,7 @@ var na, ra = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/health/HealthSettingPanelState.js
-function sa(e, t) {
+function _a(e, t) {
 	let n = e;
 	return {
 		id: t,
@@ -14289,23 +23944,23 @@ function sa(e, t) {
 		}
 	};
 }
-function ca() {
+function va() {
 	return {
-		enemy: $gameTroop.members().map((e, t) => sa(e, t)),
-		party: $gameParty.members().map((e) => sa(e, e.actorId())),
+		enemy: $gameTroop.members().map((e, t) => _a(e, t)),
+		party: $gameParty.members().map((e) => _a(e, e.actorId())),
 		oneHitKill: H.isOneHitKillEnabled(),
 		disableRandomEncounter: H.isDisableRandomEncounter()
 	};
 }
-function la(e, t) {
+function ya(e, t) {
 	return e === "party" ? $gameParty.members().find((e) => e.actorId() === t) || null : $gameTroop.members()[t] || null;
 }
-var ua = t((() => {
-	oa();
-})), da, fa = t((() => {
-	aa(), oa(), L(), ua(), da = {
+var ba = t((() => {
+	ga();
+})), xa, Sa = t((() => {
+	ha(), ga(), L(), ba(), xa = {
 		name: "HealthSettingPanel",
-		components: { HealthSettingTab: ia },
+		components: { HealthSettingTab: ma },
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">{{ $cheatT('HP / MP / Battle') }}</div>\n        </div>\n        <v-btn small text :title=\"$cheatT('Reload from game data')\" :aria-label=\"$cheatT('Reload from game data')\" @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>{{ $cheatT('Refresh') }}\n        </v-btn>\n    </div>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Battle') }}</div>\n        <div class=\"cheat-filter-bar\">\n            <v-checkbox\n                data-feature=\"random-encounters\"\n                v-model=\"disableRandomEncounter\"\n                hide-details\n                dense\n                x-small\n                class=\"my-0 py-0\"\n                @change=\"onDisableRandomEncounterChange\">\n                <template v-slot:label>\n                    <span class=\"caption\">{{ $cheatT('Disable Random Encounter') }}</span>\n                </template>\n            </v-checkbox>\n            <v-checkbox\n                data-feature=\"one-hit-kill\"\n                v-model=\"oneHitKill\"\n                hide-details\n                dense\n                x-small\n                class=\"my-0 py-0\"\n                @change=\"onOneHitKillChange\">\n                <template v-slot:label>\n                    <span class=\"caption\">{{ $cheatT('One-Hit Kill') }}</span>\n                </template>\n            </v-checkbox>\n        </div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"encounterBattle\">{{ $cheatT('Encounter') }}</v-btn>\n            <v-btn small @click.prevent=\"victory\">{{ $cheatT('Victory') }}</v-btn>\n            <v-btn small @click.prevent=\"defeat\">{{ $cheatT('Defeat') }}</v-btn>\n            <v-btn small @click.prevent=\"escape\">{{ $cheatT('Escape') }}</v-btn>\n            <v-btn small @click.prevent=\"abort\">{{ $cheatT('Abort') }}</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Enemy') }}</div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"changeAllEnemyHealth(0)\">{{ $cheatT('Set 0') }}</v-btn>\n            <v-btn small @click.prevent=\"changeAllEnemyHealth(1)\">{{ $cheatT('Set 1') }}</v-btn>\n            <v-btn small @click.prevent=\"recoverAllEnemy\">{{ $cheatT('Recovery') }}</v-btn>\n            <v-btn small @click.prevent=\"fillTpAllEnemy\">{{ $cheatT('Fill TP') }}</v-btn>\n            <v-btn small @click.prevent=\"clearStatesAllEnemy\">{{ $cheatT('Clear States') }}</v-btn>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Party') }}</div>\n        <div class=\"cheat-actions\">\n            <v-btn small @click.prevent=\"changeAllPartyHealth(0)\">{{ $cheatT('Set 0') }}</v-btn>\n            <v-btn small @click.prevent=\"changeAllPartyHealth(1)\">{{ $cheatT('Set 1') }}</v-btn>\n            <v-btn small @click.prevent=\"recoverAllParty\">{{ $cheatT('Recovery') }}</v-btn>\n            <v-btn small @click.prevent=\"fillTpAllParty\">{{ $cheatT('Fill TP') }}</v-btn>\n            <v-btn small @click.prevent=\"clearStatesAllParty\">{{ $cheatT('Clear States') }}</v-btn>\n        </div>\n    </section>\n\n    <template v-if=\"enemy && enemy.length > 0\">\n        <section class=\"cheat-section\">\n            <div class=\"cheat-section__title\">{{ $cheatT('Enemy Details') }}</div>\n            <health-setting-tab\n                :items=\"enemy\"\n                @change=\"onDetailChange($event, 'enemy')\">\n            </health-setting-tab>\n        </section>\n    </template>\n\n    <template v-if=\"party && party.length > 0\">\n        <section class=\"cheat-section\">\n            <div class=\"cheat-section__title\">{{ $cheatT('Party Details') }}</div>\n            <health-setting-tab\n                :items=\"party\"\n                @change=\"onDetailChange($event, 'party')\">\n            </health-setting-tab>\n        </section>\n    </template>\n</v-card>\n    ",
 		data() {
 			return {
@@ -14320,7 +23975,7 @@ var ua = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				Cn(this, ca());
+				Nn(this, va());
 			},
 			recoverAllEnemy() {
 				I(this, () => H.recoverAllEnemy());
@@ -14370,7 +24025,7 @@ var ua = t((() => {
 			onDetailChange(e, t) {
 				I(this, () => {
 					for (let n of e) {
-						let e = la(t, n.id);
+						let e = ya(t, n.id);
 						e && (e.setHp(F(n.hp.hp, {
 							fallback: e.hp,
 							integer: !0
@@ -14383,8 +24038,8 @@ var ua = t((() => {
 			}
 		}
 	};
-})), pa, ma = t((() => {
-	B(), E(), pa = {
+})), Ca, wa = t((() => {
+	B(), E(), Ca = {
 		name: "PartyRecruitment",
 		components: { GameAsset: z },
 		template: "\n<div class=\"stats-party-recruitment\" data-testid=\"stats-party-recruitment\">\n    <v-menu\n        v-model=\"menuOpen\"\n        offset-y\n        left\n        nudge-bottom=\"4\"\n        max-height=\"320\"\n        :close-on-content-click=\"false\">\n        <template v-slot:activator=\"{ on, attrs }\">\n            <v-btn\n                icon\n                small\n                class=\"stats-party-recruitment__add\"\n                :aria-label=\"$cheatT('Add party member')\"\n                :title=\"$cheatT('Add party member')\"\n                data-testid=\"stats-recruitment-add\"\n                v-bind=\"attrs\"\n                v-on=\"on\"\n                @click=\"refreshCandidates\">\n                <v-icon small>mdi-plus</v-icon>\n            </v-btn>\n        </template>\n        <v-list dense class=\"stats-party-recruitment__menu\">\n            <v-list-item\n                v-for=\"candidate in candidates\"\n                :key=\"candidate.id\"\n                :data-testid=\"'stats-recruitment-option-' + candidate.id\"\n                @click=\"selectCandidate(candidate.id)\">\n                <game-asset kind=\"actor\" :record-id=\"candidate.id\" :label=\"candidate.name\" :size=\"28\" :navigate=\"false\" class=\"mr-2\"/>\n                <v-list-item-content>\n                    <v-list-item-title>{{ candidate.name }}</v-list-item-title>\n                    <v-list-item-subtitle>{{ $cheatT('Actor #') }}{{ candidate.id }}</v-list-item-subtitle>\n                </v-list-item-content>\n            </v-list-item>\n            <v-list-item v-if=\"!candidates.length\" disabled>\n                <v-list-item-content>\n                    <v-list-item-title>{{ $cheatT('All actors are already in the party') }}</v-list-item-title>\n                </v-list-item-content>\n            </v-list-item>\n        </v-list>\n    </v-menu>\n    <v-snackbar v-model=\"errorVisible\" :timeout=\"6000\" color=\"error\">\n        {{ partyError }}\n    </v-snackbar>\n    <v-dialog v-model=\"partyConfirmation\" max-width=\"440\">\n        <v-card>\n            <v-card-title>{{ $cheatT('Confirm recruitment') }}</v-card-title>\n            <v-card-text>{{ $cheatT('Recruit') }} {{ pendingActorName }}{{ $cheatT('? Forced recruitment bypasses story progression and does not override battle-party limits. Save a backup first.') }}</v-card-text>\n            <v-card-actions>\n                <v-spacer/>\n                <v-btn text @click=\"cancelRecruitment\">{{ $cheatT('Cancel') }}</v-btn>\n                <v-btn text color=\"warning\" data-testid=\"stats-recruitment-confirm\" @click=\"confirmRecruitment\">{{ $cheatT('Confirm recruitment') }}</v-btn>\n            </v-card-actions>\n        </v-card>\n    </v-dialog>\n</div>",
@@ -14445,37 +24100,37 @@ var ua = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/stats/StatsSettingPanelState.js
-function ha(e) {
+function Ta(e) {
 	return {
 		id: e.actorId(),
 		name: e.name(),
 		godMode: N.isGodMode(e),
 		level: e.level,
 		exp: e.currentExp(),
-		param: bn(e)
+		param: An(e)
 	};
 }
-function ga() {
+function Ea() {
 	return {
 		paramNames: $dataSystem.terms.params,
-		actors: $gameParty.members().map((e) => ha(va(e)))
+		actors: $gameParty.members().map((e) => Ta(Oa(e)))
 	};
 }
-function _a(e, t) {
+function Da(e, t) {
 	let n = $gameActors.actor(e);
 	N.changeName(n, t);
 }
-function va(e) {
+function Oa(e) {
 	return e;
 }
-var ya = t((() => {
-	ln(), L();
-})), ba, xa = t((() => {
-	ln(), B(), ma(), fi(), L(), ya(), ba = {
+var ka = t((() => {
+	yn(), L();
+})), Aa, ja = t((() => {
+	yn(), B(), wa(), Si(), L(), ka(), Aa = {
 		name: "StatsSettingPanel",
 		components: {
 			GameAsset: z,
-			PartyRecruitment: pa
+			PartyRecruitment: Ca
 		},
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <div class=\"stats-actor-tabs\">\n        <v-tabs\n            v-model=\"selectedTab\"\n            class=\"stats-actor-tabs__strip\"\n            show-arrows>\n            <v-tab\n                v-for=\"(actor, actorIdx) in actors\"\n                :key=\"actor.id\">\n                <div\n                    v-if=\"editingNameActorId !== actor.id\"\n                    class=\"d-flex align-center\">\n                    <game-asset kind=\"actor\" :record-id=\"actor.id\" :label=\"actor.name\" :size=\"32\" class=\"mr-1\"/><span>{{actor.name}}</span>\n                    <v-icon\n                        x-small\n                        class=\"ml-2\"\n                        :title=\"$cheatT('Edit name')\"\n                        @click.stop.prevent=\"startNameEdit(actor, actorIdx)\">\n                        mdi-pencil\n                    </v-icon>\n                </div>\n                <v-text-field\n                    v-else\n                    ref=\"nameEditField\"\n                    v-model=\"nameEditDraft\"\n                    class=\"stats-actor-name-field\"\n                    solo\n                    dense\n                    flat\n                    hide-details\n                    single-line\n                    @click.stop\n                    @mousedown.stop\n                    @keydown.stop\n                    @keyup.enter.stop=\"finishNameEdit(actor)\"\n                    @keyup.esc.stop=\"cancelNameEdit\"\n                    @blur=\"finishNameEdit(actor)\">\n                </v-text-field>\n            </v-tab>\n        </v-tabs>\n        <party-recruitment @change=\"onPartyRecruitmentChange\"/>\n    </div>\n    <v-tabs-items\n        v-model=\"selectedTab\">\n        <v-tab-item\n            v-for=\"actor in actors\"\n            :key=\"actor.id\">\n            <v-card\n                flat\n                class=\"ma-0\">\n                <v-card-actions\n                    class=\"pa-0 \">\n                    <v-btn x-small text @click=\"manageActor(actor.id)\">{{ $cheatT('Party / Skills / Status') }}</v-btn>\n                    \n                    <v-spacer></v-spacer>\n                    <v-tooltip\n                        bottom>\n                        <span>{{ $cheatT('Reload from game data') }}</span>\n                        <template v-slot:activator=\"{ on, attrs }\">\n                            <v-btn\n                                small\n                                fab\n                                v-bind=\"attrs\"\n                                v-on=\"on\"\n                                @click=\"initializeVariables\">\n                                <v-icon>mdi-refresh</v-icon>\n                            </v-btn>\n                        </template>\n                    </v-tooltip>\n                </v-card-actions>\n\n                <div class=\"cheat-filter-bar\">\n                      <v-checkbox\n                          v-model=\"actor.godMode\"\n                          :label=\"$cheatT('God Mode')\"\n                          @change=\"onGodModeChange(actor)\">\n                      </v-checkbox>\n                    </div>    \n                    \n                <v-card-subtitle class=\"pa-0\">{{ $cheatT('Level / EXP') }}</v-card-subtitle>\n                <v-row class=\"mt-0\">\n                    <v-col>\n                        <v-text-field\n                            :label=\"$cheatT('Lv')\"\n                            v-model=\"actor.level\"\n                            type=\"number\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onLevelChange(actor)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                    <v-col>\n                        <v-text-field\n                            :label=\"$cheatT('EXP')\"\n                            v-model=\"actor.exp\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onExpChange(actor)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                </v-row>\n                \n                <v-card-subtitle class=\"pa-0 mt-4\">{{ $cheatT('Stats') }}</v-card-subtitle>\n                <v-row class=\"mt-0\">\n                    <v-col\n                        v-for=\"(_, paramIdx) in actor.param.length\"\n                        :key=\"paramIdx\"\n                        cols=\"6\"\n                        md=\"6\">\n                        <v-text-field\n                            :label=\"paramNames[paramIdx]\"\n                            v-model=\"actor.param[paramIdx]\"\n                            type=\"number\"\n                            outlined\n                            dense\n                            hide-details\n                            @keydown.self.stop\n                            @change=\"onParamChange(actor, paramIdx)\"\n                            @focus=\"$event.target.select()\"></v-text-field>\n                    </v-col>\n                </v-row>\n            </v-card>\n        </v-tab-item>\n    </v-tabs-items>\n</v-card>\n    ",
 		data() {
@@ -14498,10 +24153,10 @@ var ya = t((() => {
 				});
 			},
 			manageActor(e) {
-				li(e);
+				yi(e);
 			},
 			initializeVariables() {
-				Cn(this, ga());
+				Nn(this, Ea());
 			},
 			startNameEdit(e, t) {
 				this.selectedTab = t, this.editingNameActorId = e.id, this.nameEditDraft = e.name, this.$nextTick(() => {
@@ -14512,13 +24167,13 @@ var ya = t((() => {
 			finishNameEdit(e) {
 				if (this.editingNameActorId !== e.id) return;
 				let t = String(this.nameEditDraft || "").trim();
-				t && t !== e.name && (e.name = t, _a(e.id, t)), this.editingNameActorId = null, this.nameEditDraft = "";
+				t && t !== e.name && (e.name = t, Da(e.id, t)), this.editingNameActorId = null, this.nameEditDraft = "";
 			},
 			cancelNameEdit() {
 				this.editingNameActorId = null, this.nameEditDraft = "";
 			},
 			onLevelChange(e) {
-				let t = yn(e.id);
+				let t = kn(e.id);
 				I(this, () => {
 					t && t.changeLevel(F(e.level, {
 						fallback: t.level,
@@ -14527,7 +24182,7 @@ var ya = t((() => {
 				});
 			},
 			onExpChange(e) {
-				let t = yn(e.id);
+				let t = kn(e.id);
 				I(this, () => {
 					t && t.changeExp(F(e.exp, {
 						fallback: t.currentExp(),
@@ -14536,7 +24191,7 @@ var ya = t((() => {
 				});
 			},
 			onParamChange(e, t) {
-				let n = yn(e.id);
+				let n = kn(e.id);
 				I(this, () => {
 					if (n) {
 						let r = F(e.param[t], {
@@ -14548,7 +24203,7 @@ var ya = t((() => {
 				});
 			},
 			onGodModeChange(e) {
-				let t = yn(e.id);
+				let t = kn(e.id);
 				I(this, () => {
 					t && N.toggleGodMode(t);
 				});
@@ -14558,47 +24213,47 @@ var ya = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/LibreLanguages.js
-function Sa(e) {
-	let t = e.toLowerCase(), n = Aa[t];
+function Ma(e) {
+	let t = e.toLowerCase(), n = Ba[t];
 	if (n) return n;
-	let r = ka.find((e) => e.value.toLowerCase() === t);
+	let r = za.find((e) => e.value.toLowerCase() === t);
 	return r ? r.value : e;
 }
-function Ca(e) {
+function Na(e) {
 	if (!e || typeof e != "string") return "en";
 	let t = e.trim();
-	return !t || !/^[A-Za-z0-9_-]+$/.test(t) ? "en" : Sa(t);
+	return !t || !/^[A-Za-z0-9_-]+$/.test(t) ? "en" : Ma(t);
 }
-function wa(e) {
-	let t = Ca(e);
-	return ka.some((e) => e.value === t);
+function Pa(e) {
+	let t = Na(e);
+	return za.some((e) => e.value === t);
 }
-function Ta(e) {
-	let t = Ca(e);
-	return wa(t) ? t : "en";
+function Fa(e) {
+	let t = Na(e);
+	return Pa(t) ? t : "en";
 }
-function Ea(e, t) {
-	let n = Ca(e), r = (Array.isArray(t) && t.length > 0 ? t : ka).find((e) => e.value === n) || ka.find((e) => e.value === n);
+function Ia(e, t) {
+	let n = Na(e), r = (Array.isArray(t) && t.length > 0 ? t : za).find((e) => e.value === n) || za.find((e) => e.value === n);
 	return r ? r.name : n;
 }
-function Da(e) {
-	let t = ka.find((t) => t.value === e);
+function La(e) {
+	let t = za.find((t) => t.value === e);
 	return t ? t.name : null;
 }
-function Oa(e) {
+function Ra(e) {
 	if (!Array.isArray(e)) return [];
 	let t = /* @__PURE__ */ new Set(), n = [];
 	for (let r of e) {
 		if (!r || typeof r != "object") continue;
 		let e = typeof r.code == "string" ? r.code.trim() : "";
 		if (!e || !/^[A-Za-z0-9_-]+$/.test(e)) continue;
-		let i = Sa(e), a = i.toLowerCase();
+		let i = Ma(e), a = i.toLowerCase();
 		if (t.has(a)) continue;
 		t.add(a);
 		let o = typeof r.name == "string" && r.name.trim() ? r.name.trim() : i;
 		n.push({
 			value: i,
-			name: Da(i) || o
+			name: La(i) || o
 		});
 	}
 	return n.sort((e, t) => {
@@ -14606,8 +24261,8 @@ function Oa(e) {
 		return n < r ? -1 : +(n > r);
 	}), n;
 }
-var ka, Aa, ja = t((() => {
-	ka = Object.freeze([
+var za, Ba, Va = t((() => {
+	za = Object.freeze([
 		{
 			value: "sq",
 			name: "Albanian"
@@ -14812,7 +24467,7 @@ var ka, Aa, ja = t((() => {
 			value: "vi",
 			name: "Vietnamese"
 		}
-	]), Aa = Object.freeze({
+	]), Ba = Object.freeze({
 		zh: "zh-Hans",
 		"zh-cn": "zh-Hans",
 		zh_cn: "zh-Hans",
@@ -14833,15 +24488,15 @@ var ka, Aa, ja = t((() => {
 		"pt-br": "pt-BR",
 		pt_br: "pt-BR"
 	});
-})), Ma, Na, Pa, Fa, Ia, La, Ra = t((() => {
-	ja(), Ma = "${TEXT}", Na = {
+})), Ha, Ua, Wa, Ga, Ka, qa, Ja = t((() => {
+	Va(), Ha = "${TEXT}", Ua = {
 		ezTransWeb: {
 			id: "ezTransWeb",
 			name: "ezTransWeb (JP → KR)",
 			helpUrl: "https://github.com/HelloKS/ezTransWeb",
 			data: {
 				method: "get",
-				urlPattern: `http://localhost:5000/translate?text=${Ma}`
+				urlPattern: `http://localhost:5000/translate?text=${Ha}`
 			}
 		},
 		ezTransServer: {
@@ -14851,7 +24506,7 @@ var ka, Aa, ja = t((() => {
 			data: {
 				method: "post",
 				urlPattern: "http://localhost:8000",
-				body: Ma
+				body: Ha
 			}
 		},
 		libre: {
@@ -15002,7 +24657,7 @@ var ka, Aa, ja = t((() => {
 				targetLang: "English"
 			}
 		}
-	}, Pa = {
+	}, Wa = {
 		ezTransWeb: 500,
 		ezTransServer: 100,
 		libre: 20,
@@ -15015,7 +24670,7 @@ var ka, Aa, ja = t((() => {
 		openai: 100,
 		googleGemini: 100,
 		llmCustom: 100
-	}, Fa = {
+	}, Ga = {
 		ezTransWeb: 1e3,
 		ezTransServer: 500,
 		libre: 50,
@@ -15028,7 +24683,7 @@ var ka, Aa, ja = t((() => {
 		openai: 200,
 		googleGemini: 200,
 		llmCustom: 200
-	}, Ia = {
+	}, Ka = {
 		ezTransWeb: 50,
 		ezTransServer: 20,
 		libre: 1,
@@ -15041,7 +24696,7 @@ var ka, Aa, ja = t((() => {
 		openai: 10,
 		googleGemini: 10,
 		llmCustom: 3
-	}, La = {
+	}, qa = {
 		delimiter: " ⟨SEP⟩ ",
 		maxBatchLength: {
 			libre: 2e3,
@@ -15069,8 +24724,8 @@ var ka, Aa, ja = t((() => {
 		},
 		excludeFromBatch: ["ezTransWeb", "ezTransServer"]
 	};
-})), za, Ba = t((() => {
-	za = {
+})), Ya, Xa = t((() => {
+	Ya = {
 		isTranslating: !1,
 		progress: 0,
 		text: "",
@@ -15085,8 +24740,8 @@ var ka, Aa, ja = t((() => {
 			this.callbacks = this.callbacks.filter((t) => t !== e);
 		}
 	};
-})), Va, Ha, U, W, Ua = t((() => {
-	C(), d(), Va = class {
+})), Za, Qa, U, W, $a = t((() => {
+	C(), d(), Za = class {
 		constructor() {
 			this.storage = new ze(`./${s()}/cheat-settings/translation-bank.json`), this.cache = this.loadCache(), this.scopeResolver = null, this._dirty = !1, this._saveTimer = null;
 		}
@@ -15175,7 +24830,7 @@ var ka, Aa, ja = t((() => {
 				return console.error("Failed to import translation data:", e), !1;
 			}
 		}
-	}, Ha = class {
+	}, Qa = class {
 		constructor() {
 			this.reset();
 		}
@@ -15209,16 +24864,16 @@ var ka, Aa, ja = t((() => {
 			for (let [e, t] of Object.entries(this.requestsPerNode)) console.log(`    ${e}: ${t} requests`);
 			console.log(`${"=".repeat(60)}\n`);
 		}
-	}, U = new Va(), W = new Ha();
+	}, U = new Za(), W = new Qa();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationBatching.js
-function Wa(e, t, n) {
+function eo(e, t, n) {
 	if (e) return 999999;
-	let r = Fa[n] || 50;
+	let r = Ga[n] || 50;
 	return t <= r ? t : (console.warn(`Chunk size ${t} too large for ${n}. Using safe limit: ${r}`), r);
 }
-async function Ga(e, t, n) {
+async function to(e, t, n) {
 	console.log(`Using original translation method for ${e.length} texts`);
 	let r = [];
 	for (let i = 0; i < e.length; i += t) {
@@ -15228,8 +24883,8 @@ async function Ga(e, t, n) {
 	let i = [].concat(...r);
 	return console.log(`Original translation completed. Input: ${e.length}, Output: ${i.length}`), i;
 }
-function Ka(e, t) {
-	let n = La, r = n.maxBatchLength[t] || 1e3, i = n.maxBatchItems[t] || 20, a = n.delimiter, o = [], s = [], c = 0;
+function no(e, t) {
+	let n = qa, r = n.maxBatchLength[t] || 1e3, i = n.maxBatchItems[t] || 20, a = n.delimiter, o = [], s = [], c = 0;
 	for (let t of e) {
 		if (!t || !t.trim()) {
 			s.push("");
@@ -15240,8 +24895,8 @@ function Ka(e, t) {
 	}
 	return s.length > 0 && o.push(s), o;
 }
-async function qa(e, t) {
-	let n = La.delimiter, r = [], i = [];
+async function ro(e, t) {
+	let n = qa.delimiter, r = [], i = [];
 	if (e.forEach((e, t) => {
 		e && e.trim() ? (r.push({
 			originalIndex: t,
@@ -15269,24 +24924,24 @@ async function qa(e, t) {
 				t[n] = e || "";
 			}), t;
 		}
-		let s = Math.floor(i.length / 2), c = e.slice(0, s), l = e.slice(s), [u, d] = await Promise.all([qa(c, t), qa(l, t)]);
+		let s = Math.floor(i.length / 2), c = e.slice(0, s), l = e.slice(s), [u, d] = await Promise.all([ro(c, t), ro(l, t)]);
 		return [...u, ...d];
 	}
 }
-async function Ja(e, t, n) {
-	let r = Ka(e, t), i = La.delimiter;
+async function io(e, t, n) {
+	let r = no(e, t), i = qa.delimiter;
 	for (let e of r) {
 		let t = e.filter((e) => e && e.trim()), n = t.join(i).length;
 		W.recordBatch(t.length, n);
 	}
 	W.totalStrings = e.length, console.log(`[Translator] ${r.length} batches × ${t} — ${e.length} strings`);
-	let a = Array(r.length), o = Ia[t] || 5, s = 0, c = 0, l = e.length, u = -1, d = async () => {
+	let a = Array(r.length), o = Ka[t] || 5, s = 0, c = 0, l = e.length, u = -1, d = async () => {
 		for (; s < r.length;) {
 			let e = s++, t = r[e];
 			try {
 				a[e] = await n(t), c += t.length;
 				let r = Math.min(Math.round(c / l * 100), 99);
-				r >= u + 2 && (u = r, za.update(!0, r, k("Translating... ({done}/{total})", {
+				r >= u + 2 && (u = r, Ya.update(!0, r, k("Translating... ({done}/{total})", {
 					done: c,
 					total: l
 				})));
@@ -15298,30 +24953,30 @@ async function Ja(e, t, n) {
 	for (let e = 0; e < Math.min(o, r.length); e++) f.push(d());
 	return await Promise.all(f), [].concat(...a);
 }
-var Ya = t((() => {
-	Ra(), Ba(), Ua(), A();
+var ao = t((() => {
+	Ja(), Xa(), $a(), A();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationBasicRequest.js
-async function Xa(e, t) {
-	let n = encodeURI(t), r = e.urlPattern.replace(Ma, n), i;
+async function oo(e, t) {
+	let n = encodeURI(t), r = e.urlPattern.replace(Ha, n), i;
 	try {
 		if (e.method === "get") i = (await axios.get(r)).data;
 		else if (e.method === "post") {
 			let n = e.body ? e.body : "";
-			i = (await axios.post(r, n.replace(Ma, t))).data;
+			i = (await axios.post(r, n.replace(Ha, t))).data;
 		} else return t;
 	} catch (e) {
 		return console.warn("Translation request failed:", e.message), t;
 	}
 	return i || t;
 }
-var Za = t((() => {
-	Ra();
+var so = t((() => {
+	Ja();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationExtractors.js
-function Qa() {
+function co() {
 	let e = [], t = window.$dataSystem;
 	if (!t) return e;
 	if (t.terms && t.terms.basic && e.push(...t.terms.basic.filter((e) => e && typeof e == "string" && e.trim())), t.terms && t.terms.commands && e.push(...t.terms.commands.filter((e) => e && typeof e == "string" && e.trim())), t.terms && t.terms.params && e.push(...t.terms.params.filter((e) => e && typeof e == "string" && e.trim())), t.terms && t.terms.messages) for (let n in t.terms.messages) {
@@ -15336,7 +24991,7 @@ function Qa() {
 	]) t[n] && e.push(...t[n].filter((e) => e && typeof e == "string" && e.trim()));
 	return t.gameTitle && e.push(t.gameTitle), e;
 }
-function $a(e) {
+function lo(e) {
 	let t = [];
 	if (!e || !Array.isArray(e)) return t;
 	for (let n = 0; n < e.length; n++) {
@@ -15359,13 +25014,13 @@ function $a(e) {
 	}
 	return t;
 }
-function eo() {
+function uo() {
 	let e = [];
 	if (!window.$dataCommonEvents) return e;
-	for (let t of window.$dataCommonEvents) !t || !t.list || (e.push(...$a(t.list)), t.name && typeof t.name == "string" && t.name.trim() && e.push(t.name));
+	for (let t of window.$dataCommonEvents) !t || !t.list || (e.push(...lo(t.list)), t.name && typeof t.name == "string" && t.name.trim() && e.push(t.name));
 	return console.log(`[Translator] Extracted ${e.length} strings from Common Events`), e;
 }
-async function to(e) {
+async function fo(e) {
 	let t = [];
 	if (!a()) return console.warn("[Translator] Event dialogue extraction requires NW.js (desktop game)"), t;
 	try {
@@ -15379,7 +25034,7 @@ async function to(e) {
 			try {
 				let e = i.join(a, s), r = JSON.parse(n.readFileSync(e, "utf-8"));
 				if (r.displayName && typeof r.displayName == "string" && r.displayName.trim() && t.push(r.displayName), r.events) {
-					for (let e of r.events) if (!(!e || !e.pages)) for (let n of e.pages) !n || !n.list || t.push(...$a(n.list));
+					for (let e of r.events) if (!(!e || !e.pages)) for (let n of e.pages) !n || !n.list || t.push(...lo(n.list));
 				}
 			} catch (e) {
 				console.warn(`[Translator] Failed to read ${s}:`, e.message);
@@ -15389,7 +25044,7 @@ async function to(e) {
 			let e = i.join(a, "Troops.json");
 			if (n.existsSync(e)) {
 				let r = JSON.parse(n.readFileSync(e, "utf-8"));
-				for (let e of r) if (!(!e || !e.pages)) for (let n of e.pages) !n || !n.list || t.push(...$a(n.list));
+				for (let e of r) if (!(!e || !e.pages)) for (let n of e.pages) !n || !n.list || t.push(...lo(n.list));
 				console.log("[Translator] Also scanned Troops.json for battle events");
 			}
 		} catch (e) {
@@ -15401,7 +25056,7 @@ async function to(e) {
 	}
 	return t;
 }
-async function no(e, t) {
+async function po(e, t) {
 	let n = [];
 	if (e.variables && window.$dataSystem && window.$dataSystem.variables && n.push({
 		type: "Variables",
@@ -15451,7 +25106,7 @@ async function no(e, t) {
 		type: "Actors",
 		list: i(window.$dataActors)
 	}), e.system && window.$dataSystem) {
-		let e = Qa();
+		let e = co();
 		e.length > 0 && n.push({
 			type: "System Terms",
 			list: e
@@ -15459,14 +25114,14 @@ async function no(e, t) {
 	}
 	if (e.dialogues) {
 		t.update(!0, 0, "Scanning map files...");
-		let e = await to(t);
+		let e = await fo(t);
 		e.length > 0 && n.push({
 			type: "Dialogues",
 			list: e
 		});
 	}
 	if (e.dialogues && window.$dataCommonEvents) {
-		let e = eo();
+		let e = uo();
 		e.length > 0 && n.push({
 			type: "Common Events",
 			list: e
@@ -15474,64 +25129,64 @@ async function no(e, t) {
 	}
 	return n;
 }
-var ro = t((() => {
+var mo = t((() => {
 	d();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationLibreUrl.js
-function io(e) {
+function ho(e) {
 	return String(e || "").trim().replace(/\/+$/, "");
 }
-function ao(e) {
+function go(e) {
 	let t = e || {}, n = t.isLocal ? t.localDomain || "http://localhost:5000" : t.apiBase || "https://libretranslate.com";
-	return String(n).split(",").map(io).filter(Boolean);
+	return String(n).split(",").map(ho).filter(Boolean);
 }
-function oo(e) {
-	return `${io(e)}/translate`;
+function _o(e) {
+	return `${ho(e)}/translate`;
 }
-function so(e) {
-	return `${io(e)}/languages`;
+function vo(e) {
+	return `${ho(e)}/languages`;
 }
-function co(e, t, n, r) {
+function yo(e, t, n, r) {
 	let i = {
 		q: Array.isArray(n) ? n : String(n == null ? "" : n),
-		source: e ? Ca(e) : "auto",
-		target: Ca(t),
+		source: e ? Na(e) : "auto",
+		target: Na(t),
 		format: "text"
 	};
 	return r && (i.api_key = String(r)), i;
 }
-var lo = t((() => {
-	ja();
+var bo = t((() => {
+	Va();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationLibreRequest.js
-function uo(e) {
+function xo(e) {
 	return new Promise((t) => setTimeout(t, e));
 }
-function fo(e) {
+function So(e) {
 	return e && e.response && typeof e.response.status == "number" ? e.response.status : void 0;
 }
-function po(e) {
+function Co(e) {
 	let t = e && e.response && e.response.data;
 	return t && typeof t == "object" && typeof t.error == "string" ? t.error.trim() : "";
 }
-function mo(e) {
-	let t = e && typeof e.message == "string" && e.message ? e.message : "request failed", n = po(e);
+function wo(e) {
+	let t = e && typeof e.message == "string" && e.message ? e.message : "request failed", n = Co(e);
 	return n ? `${t}: ${n}` : t;
 }
-function ho(e, t) {
-	bo.has(e) || (bo.add(e), console.info(t));
+function To(e, t) {
+	Ao.has(e) || (Ao.add(e), console.info(t));
 }
-async function go(e, t, n) {
-	let r = await _o(e, [t], n);
+async function Eo(e, t, n) {
+	let r = await Do(e, [t], n);
 	return {
 		translated: r.translated[0] || t,
 		rrIndex: r.rrIndex
 	};
 }
-async function _o(e, t, n) {
-	let r = e || {}, i = r.sourceLang || "auto", a = r.targetLang || "en", o = r.apiKey || "", s = ao(r), c = !!r.isLocal, l = typeof n == "number" ? n : 0, u = c ? Math.max(s.length, 1) : 3;
+async function Do(e, t, n) {
+	let r = e || {}, i = r.sourceLang || "auto", a = r.targetLang || "en", o = r.apiKey || "", s = go(r), c = !!r.isLocal, l = typeof n == "number" ? n : 0, u = c ? Math.max(s.length, 1) : 3;
 	if (s.length === 0) return {
 		translated: t,
 		rrIndex: l
@@ -15547,13 +25202,13 @@ async function _o(e, t, n) {
 		let n = s[l % s.length];
 		if (l++, !c) {
 			let e = Date.now();
-			yo === void 0 && (yo = 0);
-			let t = e - yo;
-			t < xo && await uo(xo - t), yo = Date.now();
+			ko === void 0 && (ko = 0);
+			let t = e - ko;
+			t < jo && await xo(jo - t), ko = Date.now();
 		}
 		let r = Date.now();
 		try {
-			let e = await axios.post(oo(n), co(i, a, f, o), {
+			let e = await axios.post(_o(n), yo(i, a, f, o), {
 				timeout: 3e4,
 				headers: { Accept: "application/json" }
 			});
@@ -15573,16 +25228,16 @@ async function _o(e, t, n) {
 		} catch (t) {
 			let i = Date.now() - r;
 			W.recordRequest(n, i);
-			let a = fo(t), o = mo(t), s = t && t.code === "ECONNABORTED" || o.toLowerCase().includes("timeout");
+			let a = So(t), o = wo(t), s = t && t.code === "ECONNABORTED" || o.toLowerCase().includes("timeout");
 			if (a === 429 ? W.recordError("429") : a === 431 || a === 414 ? W.recordError("431") : a === 404 ? W.recordError("404") : typeof a == "number" && a >= 500 ? W.recordError("500") : s ? W.recordError("timeout") : W.recordError("other"), a === 429 && e < u - 1) {
-				await uo(Math.min(5e3 * 2 ** e, 3e4));
+				await xo(Math.min(5e3 * 2 ** e, 3e4));
 				continue;
 			}
 			if (c) {
-				ho(`local:${n}:${a || "error"}`, `[LibreTranslate] Local node ${n} failed (${o}); trying next node.`);
+				To(`local:${n}:${a || "error"}`, `[LibreTranslate] Local node ${n} failed (${o}); trying next node.`);
 				continue;
 			}
-			ho(`public:${a || "error"}`, `[LibreTranslate] Public API failed (${o}). Check your API key and rate limit.`);
+			To(`public:${a || "error"}`, `[LibreTranslate] Public API failed (${o}). Check your API key and rate limit.`);
 			break;
 		}
 	}
@@ -15591,27 +25246,27 @@ async function _o(e, t, n) {
 		rrIndex: l
 	};
 }
-async function vo(e) {
-	let t = e || {}, n = ao(t), r = t.apiKey || "", i = null;
+async function Oo(e) {
+	let t = e || {}, n = go(t), r = t.apiKey || "", i = null;
 	for (let e of n) try {
 		let t = {
 			timeout: 1e4,
 			headers: { Accept: "application/json" }
 		};
 		r && (t.params = { api_key: r });
-		let n = Oa((await axios.get(so(e), t)).data);
+		let n = Ra((await axios.get(vo(e), t)).data);
 		if (n.length > 0) return n;
 	} catch (e) {
 		i = e;
 	}
 	throw i || /* @__PURE__ */ Error("LibreTranslate returned no languages");
 }
-var yo, bo, xo, So = t((() => {
-	ja(), Ua(), lo(), yo = void 0, bo = /* @__PURE__ */ new Set(), xo = 1e3;
+var ko, Ao, jo, Mo = t((() => {
+	Va(), $a(), bo(), ko = void 0, Ao = /* @__PURE__ */ new Set(), jo = 1e3;
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationLlmRequest.js
-async function Co(e, t, n) {
+async function No(e, t, n) {
 	let r = t.apiUrl || e.apiUrl, i = t.model || e.model, a = t.apiKey || "", o = e.sourceLang || "Japanese", s = e.targetLang || "English", c = t.systemPrompt || `You are a professional RPG game translator. Translate the following ${o} game text to ${s}.\n\nRules:\n- Translate ONLY the text, output NOTHING else (no explanations, no notes)\n- Preserve the delimiter âŸ¨SEPâŸ© exactly as-is between translated segments\n- Keep game variables like \\V[123], \\N[1], %1, %2 unchanged\n- Keep newline characters (\\n) unchanged\n- Maintain the tone and personality of game dialogue\n- For RPG terms (skills, items, spells), use natural English equivalents\n- Do NOT add quotes around the translation`, l = {
 		"Content-Type": "application/json",
 		Accept: "application/json"
@@ -15655,12 +25310,12 @@ async function Co(e, t, n) {
 	}
 	return n;
 }
-var wo = t((() => {
-	Ua();
+var Po = t((() => {
+	$a();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationPool.js
-function To(e, t) {
+function Fo(e, t) {
 	let n = [], r = /* @__PURE__ */ new Map();
 	e.forEach((e) => {
 		let i = /* @__PURE__ */ new Set();
@@ -15678,13 +25333,13 @@ function To(e, t) {
 		totalUncached: i.length
 	};
 }
-var Eo = t((() => {}));
+var Io = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslationWorkflow.js
-async function Do(e, t, n, r, i, a, o) {
+async function Lo(e, t, n, r, i, a, o) {
 	let s = 0;
 	for (let [c, l] of e.entries()) {
-		if (za.update(!0, Math.round(s / t * 100), `${k(c)} (${s}/${t})`), r || !i) {
+		if (Ya.update(!0, Math.round(s / t * 100), `${k(c)} (${s}/${t})`), r || !i) {
 			for (let e = 0; e < l.length; e++) await a(l[e]), s++;
 			continue;
 		}
@@ -15694,12 +25349,12 @@ async function Do(e, t, n, r, i, a, o) {
 		}
 	}
 }
-var Oo = t((() => {
-	Ba(), A();
+var Ro = t((() => {
+	Xa(), A();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/TranslateSettingsData.js
-function ko() {
+function zo() {
 	return {
 		enabled: !1,
 		endPointSelection: "libre",
@@ -15707,7 +25362,7 @@ function ko() {
 		libreApiKey: "",
 		customEndPointData: {
 			method: "get",
-			urlPattern: `http://localhost:5000/translate?text=${Ma}`,
+			urlPattern: `http://localhost:5000/translate?text=${Ha}`,
 			body: ""
 		},
 		targets: {
@@ -15734,8 +25389,8 @@ function ko() {
 		}
 	};
 }
-function Ao(e) {
-	let t = ko();
+function Bo(e) {
+	let t = zo();
 	if (!e || typeof e != "object" || Array.isArray(e)) return t;
 	let n = {
 		...t,
@@ -15750,14 +25405,14 @@ function Ao(e) {
 	}, n.llmConfig = {
 		...t.llmConfig,
 		...e.llmConfig && typeof e.llmConfig == "object" ? e.llmConfig : {}
-	}, Mo[n.endPointSelection] && (n.endPointSelection = Mo[n.endPointSelection]), n.libreTargetLang = Ta(typeof e.libreTargetLang == "string" ? e.libreTargetLang : e.lingvaTargetLang), n.libreApiKey = typeof e.libreApiKey == "string" ? e.libreApiKey : "", delete n.lingvaTargetLang, n;
+	}, Ho[n.endPointSelection] && (n.endPointSelection = Ho[n.endPointSelection]), n.libreTargetLang = Fa(typeof e.libreTargetLang == "string" ? e.libreTargetLang : e.lingvaTargetLang), n.libreApiKey = typeof e.libreApiKey == "string" ? e.libreApiKey : "", delete n.lingvaTargetLang, n;
 }
-function jo(e) {
-	let t = Ca(e);
+function Vo(e) {
+	let t = Na(e);
 	return t === "en" ? "" : t;
 }
-var Mo, No = t((() => {
-	Ra(), ja(), Mo = Object.freeze({
+var Ho, Uo = t((() => {
+	Ja(), Va(), Ho = Object.freeze({
 		lingva: "libre",
 		lingvaJa: "libreJa",
 		lingvaLocal: "libreLocal",
@@ -15765,25 +25420,25 @@ var Mo, No = t((() => {
 		lingvaLocalBalanced: "libreLocalBalanced",
 		lingvaLocalBalancedAuto: "libreLocalBalancedAuto"
 	});
-})), Po, G, Fo = t((() => {
-	C(), d(), Ra(), ja(), No(), Po = class {
+})), Wo, G, Go = t((() => {
+	C(), d(), Ja(), Va(), Uo(), Wo = class {
 		constructor() {
 			this.kvStorage = new ze(`./${s()}/cheat-settings/translate.json`), this.data = null, this.__readSettings();
 		}
 		__readSettings() {
 			let e = this.kvStorage.getItem("data");
 			if (!e) {
-				this.data = ko();
+				this.data = zo();
 				return;
 			}
-			this.data = Ao(JSON.parse(e));
+			this.data = Bo(JSON.parse(e));
 		}
 		__writeSettings() {
 			this.kvStorage.setItem("data", JSON.stringify(this.data));
 		}
 		getEndPointData() {
 			if (this.getEndPointSelection() === "custom") return this.getCustomEndPointData();
-			let e = Na[this.getEndPointSelection()].data;
+			let e = Ua[this.getEndPointSelection()].data;
 			if (e.isLibreTranslate) return {
 				...e,
 				targetLang: this.getLibreTargetLang(),
@@ -15813,10 +25468,10 @@ var Mo, No = t((() => {
 			this.data.endPointSelection = e, this.__writeSettings();
 		}
 		getLibreTargetLang() {
-			return Ca(this.data.libreTargetLang);
+			return Na(this.data.libreTargetLang);
 		}
 		setLibreTargetLang(e) {
-			let t = Ca(e);
+			let t = Na(e);
 			return this.data.libreTargetLang = t, this.__writeSettings(), t;
 		}
 		getLibreApiKey() {
@@ -15828,7 +25483,7 @@ var Mo, No = t((() => {
 		}
 		getTranslationCacheScope() {
 			let e = this.getEndPointData();
-			return !e || !e.isLibreTranslate ? "" : jo(e.targetLang);
+			return !e || !e.isLibreTranslate ? "" : Vo(e.targetLang);
 		}
 		getCustomEndPointData() {
 			return this.data.customEndPointData;
@@ -15907,9 +25562,9 @@ var Mo, No = t((() => {
 		isDialogueTranslateEnabled() {
 			return this.isEnabled() && this.getTargets().dialogues;
 		}
-	}, G = new Po();
-})), Io, Lo, Ro = t((() => {
-	M(), Ra(), Ya(), Za(), ro(), So(), wo(), Eo(), Oo(), Ba(), Fo(), Ua(), A(), U.setScopeResolver(() => G.getTranslationCacheScope()), Io = class {
+	}, G = new Wo();
+})), Ko, qo, Jo = t((() => {
+	M(), Ja(), ao(), so(), mo(), Mo(), Po(), Io(), Ro(), Xa(), Go(), $a(), A(), U.setScopeResolver(() => G.getTranslationCacheScope()), Ko = class {
 		constructor(e) {
 			this.settings = e;
 		}
@@ -15919,7 +25574,7 @@ var Mo, No = t((() => {
 			if (t.isLibreTranslate) {
 				if (t.requiresApiKey && !t.apiKey) return !1;
 				try {
-					return (await vo(t)).length > 0;
+					return (await Oo(t)).length > 0;
 				} catch (e) {
 					return !1;
 				}
@@ -15933,16 +25588,16 @@ var Mo, No = t((() => {
 		async __translate(e) {
 			var t = this;
 			let n = t.settings.getEndPointData();
-			return n.isLibreTranslate ? await t.__translateLibre(e) : n.isLLM ? await t.__translateLLM(e) : await Xa(n, e);
+			return n.isLibreTranslate ? await t.__translateLibre(e) : n.isLLM ? await t.__translateLLM(e) : await oo(n, e);
 		}
 		async __translateLibre(e) {
 			var t = this;
-			let n = await go(t.settings.getEndPointData(), e, t._rrIndex);
+			let n = await Eo(t.settings.getEndPointData(), e, t._rrIndex);
 			return t._rrIndex = n.rrIndex, n.translated;
 		}
 		async __translateLLM(e) {
 			var t = this;
-			return await Co(t.settings.getEndPointData(), t.settings.getLLMConfig(), e);
+			return await No(t.settings.getEndPointData(), t.settings.getLLMConfig(), e);
 		}
 		async __translateBulk(e) {
 			return (await this.translate(e.join("\n"))).split("\n");
@@ -15959,7 +25614,7 @@ var Mo, No = t((() => {
 			}
 		}
 		getAdaptiveChunkSize(e, t) {
-			return Wa(this.settings.getEndPointData().isLibreTranslate, e, t);
+			return eo(this.settings.getEndPointData().isLibreTranslate, e, t);
 		}
 		async translateBulk(e) {
 			var t = this;
@@ -15975,29 +25630,29 @@ var Mo, No = t((() => {
 		}
 		async translateBulkOriginal(e) {
 			var t = this;
-			return await Ga(e, t.settings.getBulkTranslateChunkSize(), async (e) => t.__translateBulk(e));
+			return await to(e, t.settings.getBulkTranslateChunkSize(), async (e) => t.__translateBulk(e));
 		}
 		createBatches(e, t) {
-			return Ka(e, t);
+			return no(e, t);
 		}
 		async translateBatch(e) {
 			var t = this;
-			return await qa(e, async (e) => t.translate(e));
+			return await ro(e, async (e) => t.translate(e));
 		}
 		async translateBatchedChunk(e) {
 			var t = this;
 			let n = t.settings.getEndPointData(), r = n.id || t.settings.getEndPointSelection();
-			return n.isLibreTranslate ? await t.translateBatchLibre(e) : await Ja(e, r, async (e) => t.translateBatch(e));
+			return n.isLibreTranslate ? await t.translateBatchLibre(e) : await io(e, r, async (e) => t.translateBatch(e));
 		}
 		async translateBatchLibre(e) {
 			var t = this;
-			let n = t.settings.getEndPointData(), r = n.id || t.settings.getEndPointSelection(), i = Ka(e, r);
+			let n = t.settings.getEndPointData(), r = n.id || t.settings.getEndPointSelection(), i = no(e, r);
 			console.log(`[Translator] ${i.length} batches × ${r} (native batch) — ${e.length} strings`);
 			let a = Array(i.length), o = 0, s = 0, c = e.length, l = -1, u = async () => {
 				for (; o < i.length;) {
 					let e = o++, r = i[e];
 					try {
-						let i = await _o(n, r, t._rrIndex);
+						let i = await Do(n, r, t._rrIndex);
 						t._rrIndex = i.rrIndex;
 						let o = i.translated;
 						a[e] = o, s += r.length, r.forEach((e, t) => {
@@ -16005,7 +25660,7 @@ var Mo, No = t((() => {
 							n && n !== e && U.set(e, n);
 						});
 						let u = Math.min(Math.round(s / c * 100), 99);
-						u >= l + 2 && (l = u, za.update(!0, u, k("Translating... ({done}/{total})", {
+						u >= l + 2 && (l = u, Ya.update(!0, u, k("Translating... ({done}/{total})", {
 							done: s,
 							total: c
 						})));
@@ -16019,127 +25674,127 @@ var Mo, No = t((() => {
 		}
 		async translateAllGlobals() {
 			var e = this;
-			let t = e.settings.getTargets(), n = e.settings.getEndPointData(), r = n.id === "ezTransWeb" || n.id === "ezTransServer", i = e.settings.getBulkTranslateChunkSize(), a = localStorage.getItem("useBatchTranslation") !== "false", { uncachedSets: o, finalPool: s, totalUncached: c } = To(await no(t, za), U);
+			let t = e.settings.getTargets(), n = e.settings.getEndPointData(), r = n.id === "ezTransWeb" || n.id === "ezTransServer", i = e.settings.getBulkTranslateChunkSize(), a = localStorage.getItem("useBatchTranslation") !== "false", { uncachedSets: o, finalPool: s, totalUncached: c } = Fo(await po(t, Ya), U);
 			if (c === 0) {
-				za.update(!1, 100, k("All Cached")), j.success(k("All text already translated! Applying to game...")), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => za.update(!1, 0, ""), 2e3);
+				Ya.update(!1, 100, k("All Cached")), j.success(k("All text already translated! Applying to game...")), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => Ya.update(!1, 0, ""), 2e3);
 				return;
 			}
 			console.log(`[Translator] Total unique strings to translate: ${c}`), o.forEach((e, t) => {
 				console.log(`  ${t}: ${e.length} strings`);
-			}), za.update(!0, 0, k("Translating Pool ({done}/{total})", {
+			}), Ya.update(!0, 0, k("Translating Pool ({done}/{total})", {
 				done: 0,
 				total: c
 			})), W.reset(), W.totalStrings = c;
 			try {
-				n.isLibreTranslate ? await e.translateBulk(s) : await Do(o, c, i, r, a, async (t) => e.translate(t), async (t) => e.translateBulk(t));
+				n.isLibreTranslate ? await e.translateBulk(s) : await Lo(o, c, i, r, a, async (t) => e.translate(t), async (t) => e.translateBulk(t));
 			} catch (e) {
 				console.error("[Translator] Global translation failed", e);
 			}
-			W.printReport(), U.flushCache(), za.update(!1, 100, k("Complete - Applying to game...")), j.success(k("Translation Complete! Translated {count} unique strings.", { count: c })), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => za.update(!1, 0, ""), 3e3);
+			W.printReport(), U.flushCache(), Ya.update(!1, 100, k("Complete - Applying to game...")), j.success(k("Translation Complete! Translated {count} unique strings.", { count: c })), window.dispatchEvent(new CustomEvent("cheat-translate-finish")), setTimeout(() => Ya.update(!1, 0, ""), 3e3);
 		}
-	}, Lo = new Io(G), setTimeout(() => {
+	}, qo = new Ko(G), setTimeout(() => {
 		U.clearOldEntries();
 	}, 1e3);
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/PanelTranslation.js
-function zo(e) {
+function Yo(e) {
 	if (!e || !e.trim()) return e || "";
 	let t = U.get(e);
 	return t ? t.translated : e;
 }
-function Bo(e, t) {
-	return t ? zo(e) : e || "";
+function Xo(e, t) {
+	return t ? Yo(e) : e || "";
 }
-function Vo(e, t) {
+function Zo(e, t) {
 	return t ? {
-		name: zo(e.name),
-		desc: zo(e.description)
+		name: Yo(e.name),
+		desc: Yo(e.description)
 	} : {
 		name: e.name || "",
 		desc: e.description
 	};
 }
-function Ho(e, t) {
+function Qo(e, t) {
 	e._translateListener = () => {
 		t() && typeof e.initializeVariables == "function" && e.initializeVariables();
 	}, window.addEventListener("cheat-translate-finish", e._translateListener);
 }
-function Uo(e) {
+function $o(e) {
 	e._translateListener && (window.removeEventListener("cheat-translate-finish", e._translateListener), e._translateListener = null);
 }
-var Wo = t((() => {
-	Ro();
+var es = t((() => {
+	Jo();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/inventory/InventoryPanelState.js
-function Go(e, t) {
+function ts(e, t) {
 	return Array.isArray(e) ? e.filter((e) => !!e).map((e) => ({
 		_itemId: Number(e.id) || 0,
 		_itemKind: t
 	})) : [];
 }
-function Ko(e, t) {
+function ns(e, t) {
 	return {
-		...Vo(e, t),
-		params: Yo(e),
-		paramsSort: Xo(e),
-		effects: Zo(e),
-		effectsSort: Qo(e),
+		...Zo(e, t),
+		params: as(e),
+		paramsSort: os(e),
+		effects: ss(e),
+		effectsSort: cs(e),
 		price: typeof e.price == "number" ? e.price : 0
 	};
 }
-function qo(e) {
+function rs(e) {
 	return e && $dataItems && $dataItems[e.id] === e ? "item" : e && $dataWeapons && $dataWeapons[e.id] === e ? "weapon" : e && $dataArmors && $dataArmors[e.id] === e ? "armor" : "";
 }
-function Jo() {
+function is() {
 	let e = $dataSystem && $dataSystem.terms && Array.isArray($dataSystem.terms.params) ? $dataSystem.terms.params : null;
-	return e && e.length === os.length ? e : os;
+	return e && e.length === gs.length ? e : gs;
 }
-function Yo(e) {
+function as(e) {
 	if (!Array.isArray(e.params)) return "";
-	let t = Jo();
+	let t = is();
 	return e.params.map((e, n) => {
 		if (!e) return "";
 		let r = e > 0 ? "+" : "";
-		return `${t[n] || os[n] || `P${n}`}: ${r}${e}`;
+		return `${t[n] || gs[n] || `P${n}`}: ${r}${e}`;
 	}).filter(Boolean).join(", ");
 }
-function Xo(e) {
+function os(e) {
 	return Array.isArray(e.params) ? e.params.reduce((e, t) => {
 		let n = Math.abs(Number(t) || 0);
 		return n > e ? n : e;
 	}, 0) : 0;
 }
-function Zo(e) {
-	return Array.isArray(e.effects) ? e.effects.map((e) => $o(e)).filter(Boolean).join(", ") : "";
+function ss(e) {
+	return Array.isArray(e.effects) ? e.effects.map((e) => ls(e)).filter(Boolean).join(", ") : "";
 }
-function Qo(e) {
+function cs(e) {
 	return Array.isArray(e.effects) ? e.effects.reduce((e, t) => {
-		let n = es(t);
+		let n = us(t);
 		return n > e ? n : e;
 	}, 0) : 0;
 }
-function $o(e) {
+function ls(e) {
 	if (!e || typeof e.code != "number") return "";
 	switch (e.code) {
-		case 11: return ts("HP", e);
-		case 12: return ts("MP", e);
+		case 11: return ds("HP", e);
+		case 12: return ds("MP", e);
 		case 13: return e.value1 ? `TP +${Math.round(e.value1)}` : "";
-		case 21: return ns("Add State", e.dataId, e.value1);
-		case 22: return ns("Remove State", e.dataId, e.value1);
-		case 31: return rs("Buff", e.dataId, e.value1);
-		case 32: return rs("Debuff", e.dataId, e.value1);
-		case 33: return rs("Clear Buff", e.dataId, e.value1);
-		case 34: return rs("Clear Debuff", e.dataId, e.value1);
+		case 21: return fs("Add State", e.dataId, e.value1);
+		case 22: return fs("Remove State", e.dataId, e.value1);
+		case 31: return ps("Buff", e.dataId, e.value1);
+		case 32: return ps("Debuff", e.dataId, e.value1);
+		case 33: return ps("Clear Buff", e.dataId, e.value1);
+		case 34: return ps("Clear Debuff", e.dataId, e.value1);
 		case 41: return "Special: Escape";
-		case 42: return is(e.dataId, e.value1);
-		case 43: return as(e.dataId);
+		case 42: return ms(e.dataId, e.value1);
+		case 43: return hs(e.dataId);
 		case 44: return e.dataId ? `Common Event #${e.dataId}` : "Common Event";
 		default: return `Effect #${e.code}`;
 	}
 }
-function es(e) {
+function us(e) {
 	if (!e || typeof e.code != "number") return 0;
 	switch (e.code) {
 		case 11:
@@ -16155,7 +25810,7 @@ function es(e) {
 		default: return 0;
 	}
 }
-function ts(e, t) {
+function ds(e, t) {
 	let n = [];
 	if (t.value1 && n.push(`${Math.round(t.value1 * 100)}%`), t.value2) {
 		let e = Math.round(t.value2), r = e > 0 ? "+" : "";
@@ -16163,23 +25818,23 @@ function ts(e, t) {
 	}
 	return n.length ? `${e} ${n.join(" + ")}` : "";
 }
-function ns(e, t, n) {
+function fs(e, t, n) {
 	let r = t && $dataStates && $dataStates[t] && $dataStates[t].name ? $dataStates[t].name : t ? `#${t}` : "", i = typeof n == "number" && n > 0 ? ` ${Math.round(n * 100)}%` : "";
 	return r ? `${e}: ${r}${i}` : e;
 }
-function rs(e, t, n) {
-	return `${e}: ${Jo()[t || 0] || `P${t || 0}`}${typeof n == "number" && n > 0 ? ` ${Math.round(n)}t` : ""}`;
+function ps(e, t, n) {
+	return `${e}: ${is()[t || 0] || `P${t || 0}`}${typeof n == "number" && n > 0 ? ` ${Math.round(n)}t` : ""}`;
 }
-function is(e, t) {
-	let n = Jo()[e || 0] || `P${e || 0}`, r = Math.round(t || 0);
+function ms(e, t) {
+	let n = is()[e || 0] || `P${e || 0}`, r = Math.round(t || 0);
 	return `Grow: ${n} ${r > 0 ? "+" : ""}${r}`;
 }
-function as(e) {
+function hs(e) {
 	let t = e && $dataSkills && $dataSkills[e] && $dataSkills[e].name ? $dataSkills[e].name : e ? `#${e}` : "";
 	return t ? `Learn: ${t}` : "Learn Skill";
 }
-var os, ss = t((() => {
-	Wo(), os = [
+var gs, _s = t((() => {
+	es(), gs = [
 		"MHP",
 		"MMP",
 		"ATK",
@@ -16192,11 +25847,11 @@ var os, ss = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/inventory/ItemTableTabState.js
-function cs(e) {
+function vs(e) {
 	let t = $dataSystem && $dataSystem.equipTypes || [], n = $dataSystem && $dataSystem.armorTypes || [], r = String(t[e.etypeId] || ""), i = String(n[e.atypeId] || "");
 	return Number(e.etypeId) === 5 || /accessor/i.test(r) || /accessor/i.test(i);
 }
-function ls(e, t, n) {
+function ys(e, t, n) {
 	let r = e.slice(0);
 	return r.push({
 		text: "Price",
@@ -16212,14 +25867,14 @@ function ls(e, t, n) {
 	}), {
 		tableHeaders: r,
 		tableItems: t.filter((e) => !!e).map((e) => {
-			let t = us(e);
+			let t = bs(e);
 			if (!t) return null;
 			let r = n(t);
-			return r._itemId = t.id, r._itemKind = qo(t), r._itemType = 0, r._accessory = !1, r._itemKind === "item" ? r._itemType = Number(t.itypeId) || 1 : r._itemKind === "weapon" ? r._itemType = Number(t.wtypeId) || 0 : r._itemKind === "armor" && (r._itemType = Number(t.atypeId) || 0, r._accessory = cs(t)), r.amount = $gameParty.numItems(t), r;
+			return r._itemId = t.id, r._itemKind = rs(t), r._itemType = 0, r._accessory = !1, r._itemKind === "item" ? r._itemType = Number(t.itypeId) || 1 : r._itemKind === "weapon" ? r._itemType = Number(t.wtypeId) || 0 : r._itemKind === "armor" && (r._itemType = Number(t.atypeId) || 0, r._accessory = vs(t)), r.amount = $gameParty.numItems(t), r;
 		}).filter((e) => !!e)
 	};
 }
-function us(e) {
+function bs(e) {
 	let t = Number(e && e._itemId) || 0;
 	switch (e && e._itemKind) {
 		case "item": return $dataItems && $dataItems[t];
@@ -16228,21 +25883,21 @@ function us(e) {
 		default: return null;
 	}
 }
-var ds = t((() => {
-	ss();
-})), fs, ps, ms = t((() => {
-	L(), ds(), Je(), Nn(), Ni(), Ii(), fs = "itemTable.hideNamelessItems", ps = {
+var xs = t((() => {
+	_s();
+})), Ss, Cs, ws = t((() => {
+	L(), xs(), Je(), Un(), Ui(), Ki(), Ss = "itemTable.hideNamelessItems", Cs = {
 		name: "ItemTableTab",
 		components: {
-			LockFavoriteControls: Mn,
-			DatabaseTooltip: Mi
+			LockFavoriteControls: Hn,
+			DatabaseTooltip: Hi
 		},
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"visibleTableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortTableItems\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    :label=\"$cheatT('Search...')\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>{{ $cheatT('Reload from game data') }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            :aria-label=\"$cheatT('Reload from game data')\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"initializeVariables\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            {{ $cheatT('Reload') }}\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"cheat-filter-bar\" role=\"group\" :aria-label=\"$cheatT('Table display options')\">\n                <v-select\n                    v-if=\"hasTypeFilter\"\n                    v-model=\"typeFilter\"\n                    class=\"cheat-filter-select\"\n                    :items=\"typeFilterOptions\"\n                    item-text=\"text\"\n                    item-value=\"value\"\n                    :label=\"typeFilterLabel\"\n                    prepend-inner-icon=\"mdi-format-list-bulleted\"\n                    dense\n                    solo\n                    hide-details>\n                </v-select>\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    :label=\"$cheatT('Hide Nameless Items')\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-model=\"onlyOwnedItems\"\n                    dense\n                    hide-details\n                    :label=\"$cheatT('Only Owned Items')\"\n                    @change=\"onTableFilterChange\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasPriceColumn\"\n                    v-model=\"showPriceColumn\"\n                    dense\n                    hide-details\n                    :label=\"$cheatT('Show Price')\">\n                </v-checkbox>\n                <v-checkbox\n                    v-if=\"hasDetailColumn\"\n                    v-model=\"showDetailColumn\"\n                    dense\n                    hide-details\n                    :label=\"detailColumnToggleLabel\">\n                </v-checkbox>\n            </div>\n        </template>\n        <template\n            v-slot:item.name=\"{ item }\">\n            <div class=\"cheat-cell-clamp cheat-cell-clamp--sm\">\n                <database-tooltip :kind=\"item._itemKind\" :record-id=\"item._itemId\" :label=\"item.name\"/>\n            </div>\n        </template>\n        <template\n            v-slot:item.desc=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--lg\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.desc }}\n                    </div>\n                </template>\n                <span>{{ item.desc }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.effects=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.effects }}\n                    </div>\n                </template>\n                <span>{{ item.effects }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.params=\"{ item }\">\n            <v-tooltip\n                bottom\n                max-width=\"420\">\n                <template v-slot:activator=\"{ on, attrs }\">\n                    <div\n                        class=\"cheat-cell-clamp cheat-cell-clamp--md\"\n                        v-bind=\"attrs\"\n                        v-on=\"on\">\n                        {{ item.params }}\n                    </div>\n                </template>\n                <span>{{ item.params }}</span>\n            </v-tooltip>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:item._itemKind,id:item._itemId}\" :value=\"item.amount\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.amount=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                :value=\"item.amount\"\n                :label=\"$cheatT('Amount')\"\n                dense\n                @keydown.self.stop\n                @click.native.stop\n                @change=\"onItemChange(item, $event)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
 				search: "",
 				typeFilter: "all",
-				excludeNameless: We(fs, !0),
+				excludeNameless: We(Ss, !0),
 				onlyOwnedItems: !1,
 				showPriceColumn: !1,
 				showDetailColumn: !1,
@@ -16350,10 +26005,10 @@ var ds = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				Cn(this, ls(this.headers, this.items, this.asTableData));
+				Nn(this, ys(this.headers, this.items, this.asTableData));
 			},
 			onItemChange(e, t) {
-				let n = us(e);
+				let n = bs(e);
 				if (!n) return;
 				t !== void 0 && (e.amount = F(t, {
 					fallback: e.amount,
@@ -16364,16 +26019,16 @@ var ds = t((() => {
 				r !== 0 && $gameParty.gainItem(n, r), e.amount = $gameParty.numItems(n);
 			},
 			onTableFilterChange() {
-				Ge(fs, this.excludeNameless);
+				Ge(Ss, this.excludeNameless);
 			},
 			tableItemFilter(e, t, n) {
-				return Sn(t, this.searchableAttrs.map((e) => n[e]));
+				return Mn(t, this.searchableAttrs.map((e) => n[e]));
 			},
 			sortTableItems(e, t, n) {
-				return !Array.isArray(t) || !t.length ? Pi(e, (e) => ({
+				return !Array.isArray(t) || !t.length ? Wi(e, (e) => ({
 					kind: e._itemKind,
 					id: e._itemId
-				})) : Pi(e.slice().sort((e, r) => {
+				})) : Wi(e.slice().sort((e, r) => {
 					for (let i = 0; i < t.length; i += 1) {
 						let a = t[i], o = !!n[i], s = this.getSortableTableValue(e, a), c = this.getSortableTableValue(r, a), l = this.compareTableValues(s, c);
 						if (l !== 0) return o ? -l : l;
@@ -16401,8 +26056,8 @@ var ds = t((() => {
 			}
 		}
 	};
-})), hs, gs, _s = t((() => {
-	ms(), Ro(), Wo(), ss(), O(), hs = D([
+})), Ts, Es, Ds = t((() => {
+	ws(), Jo(), es(), _s(), O(), Ts = D([
 		{
 			text: "Name",
 			value: "name"
@@ -16415,33 +26070,33 @@ var ds = t((() => {
 			text: "Effects",
 			value: "effects"
 		}
-	]), gs = {
+	]), Es = {
 		name: "ItemSettingPanel",
-		components: { ItemTableTab: ps },
+		components: { ItemTableTab: Cs },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <item-table-tab\n        :items=\"items\"\n        :headers=\"headers\"\n        :as-table-data=\"convertToTableData\"\n        :searchable-attrs=\"['name', 'desc', 'effects']\">\n        \n    </item-table-tab>\n</v-card>\n    ",
 		data() {
 			return {
 				items: [],
-				headers: hs
+				headers: Ts
 			};
 		},
 		created() {
-			this.initializeVariables(), Ho(this, () => G.isItemTranslateEnabled());
+			this.initializeVariables(), Qo(this, () => G.isItemTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		methods: {
 			initializeVariables() {
-				this.items = Go($dataItems, "item");
+				this.items = ts($dataItems, "item");
 			},
 			convertToTableData(e) {
-				return Ko(e, !!G.getTargets().items);
+				return ns(e, !!G.getTargets().items);
 			}
 		}
 	};
-})), vs, ys, bs = t((() => {
-	ms(), Ro(), Wo(), ss(), O(), vs = D([
+})), Os, ks, As = t((() => {
+	ws(), Jo(), es(), _s(), O(), Os = D([
 		{
 			text: "Name",
 			value: "name"
@@ -16454,33 +26109,33 @@ var ds = t((() => {
 			text: "Params",
 			value: "params"
 		}
-	]), ys = {
+	]), ks = {
 		name: "WeaponSettingPanel",
-		components: { ItemTableTab: ps },
+		components: { ItemTableTab: Cs },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <item-table-tab\n        :items=\"items\"\n        :headers=\"headers\"\n        :as-table-data=\"convertToTableData\"\n        :searchable-attrs=\"['name', 'desc', 'params']\">\n        \n    </item-table-tab>\n</v-card>\n    ",
 		data() {
 			return {
 				items: [],
-				headers: vs
+				headers: Os
 			};
 		},
 		created() {
-			this.initializeVariables(), Ho(this, () => G.isWeaponTranslateEnabled());
+			this.initializeVariables(), Qo(this, () => G.isWeaponTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		methods: {
 			initializeVariables() {
-				this.items = Go($dataWeapons, "weapon");
+				this.items = ts($dataWeapons, "weapon");
 			},
 			convertToTableData(e) {
-				return Ko(e, !!G.getTargets().weapons);
+				return ns(e, !!G.getTargets().weapons);
 			}
 		}
 	};
-})), xs, Ss, Cs = t((() => {
-	ms(), Ro(), Wo(), ss(), O(), xs = D([
+})), js, Ms, Ns = t((() => {
+	ws(), Jo(), es(), _s(), O(), js = D([
 		{
 			text: "Name",
 			value: "name"
@@ -16493,120 +26148,120 @@ var ds = t((() => {
 			text: "Params",
 			value: "params"
 		}
-	]), Ss = {
+	]), Ms = {
 		name: "ArmorSettingPanel",
-		components: { ItemTableTab: ps },
+		components: { ItemTableTab: Cs },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <item-table-tab\n        :items=\"items\"\n        :headers=\"headers\"\n        :as-table-data=\"convertToTableData\"\n        :searchable-attrs=\"['name', 'desc', 'params']\">\n        \n    </item-table-tab>\n</v-card>\n    ",
 		data() {
 			return {
 				items: [],
-				headers: xs
+				headers: js
 			};
 		},
 		created() {
-			this.initializeVariables(), Ho(this, () => G.isArmorTranslateEnabled());
+			this.initializeVariables(), Qo(this, () => G.isArmorTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		methods: {
 			initializeVariables() {
-				this.items = Go($dataArmors, "armor");
+				this.items = ts($dataArmors, "armor");
 			},
 			convertToTableData(e) {
-				return Ko(e, !!G.getTargets().armors);
+				return ns(e, !!G.getTargets().armors);
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/watcher/WatcherPanelState.js
-function ws() {
+function Ps() {
 	try {
-		let e = As(nc), t = e ? JSON.parse(e) : [];
-		return Array.isArray(t) ? t.filter(Hs) : [];
+		let e = Bs(fc), t = e ? JSON.parse(e) : [];
+		return Array.isArray(t) ? t.filter(Qs) : [];
 	} catch (e) {
 		return console.warn("[WatcherPanel] Failed to read watch list", e), [];
 	}
 }
-function Ts(e) {
-	js(nc, JSON.stringify(e));
+function Fs(e) {
+	Vs(fc, JSON.stringify(e));
 }
-function Es(e, t) {
-	let n = ws();
+function Is(e, t) {
+	let n = Ps();
 	return !n.some((n) => n.type === e && n.id === t) && t > 0 && (n.push({
 		type: e,
 		id: t
-	}), Ts(n)), n;
+	}), Fs(n)), n;
 }
-function Ds(e, t) {
-	let n = ws().filter((n) => !(n.type === e && n.id === t));
-	return Ts(n), n;
+function Ls(e, t) {
+	let n = Ps().filter((n) => !(n.type === e && n.id === t));
+	return Fs(n), n;
 }
-function Os() {
-	return As(rc) === "true";
+function Rs() {
+	return Bs(pc) === "true";
 }
-function ks(e) {
-	js(rc, e ? "true" : "false");
+function zs(e) {
+	Vs(pc, e ? "true" : "false");
 }
-function As(e) {
-	let t = ic.getItem(e);
+function Bs(e) {
+	let t = mc.getItem(e);
 	if (t != null) return t;
 	let n = localStorage.getItem(e);
-	return n !== null && ic.setItem(e, n), n;
+	return n !== null && mc.setItem(e, n), n;
 }
-function js(e, t) {
-	ic.setItem(e, t), localStorage.setItem(e, t);
+function Vs(e, t) {
+	mc.setItem(e, t), localStorage.setItem(e, t);
 }
-function Ms(e) {
-	return e.map((e) => Ns(e.type, e.id));
+function Hs(e) {
+	return e.map((e) => Us(e.type, e.id));
 }
-function Ns(e, t, n) {
-	let r = n || Is(e, t), i = Fs(e, t);
+function Us(e, t, n) {
+	let r = n || Ks(e, t), i = Gs(e, t);
 	return {
 		type: e,
 		id: t,
 		name: r,
-		label: Rs(e, t, r),
+		label: Js(e, t, r),
 		value: i,
-		valueText: Bs(e, i)
+		valueText: Xs(e, i)
 	};
 }
-function Ps(e, t, n) {
-	return e === "selfSwitch" ? n : e === "switch" ? ($gameSwitches.setValue(t, !!n), $gameSwitches.value(t)) : ($gameVariables.setValue(t, Vs(n)), $gameVariables.value(t));
+function Ws(e, t, n) {
+	return e === "selfSwitch" ? n : e === "switch" ? ($gameSwitches.setValue(t, !!n), $gameSwitches.value(t)) : ($gameVariables.setValue(t, Zs(n)), $gameVariables.value(t));
 }
-function Fs(e, t) {
+function Gs(e, t) {
 	return e === "selfSwitch" ? !1 : e === "switch" ? $gameSwitches ? $gameSwitches.value(t) : !1 : $gameVariables ? $gameVariables.value(t) : 0;
 }
-function Is(e, t) {
-	return Ls(e)[t] || zs(e, t);
+function Ks(e, t) {
+	return qs(e)[t] || Ys(e, t);
 }
-function Ls(e) {
+function qs(e) {
 	return typeof $dataSystem > "u" || !$dataSystem ? [] : e === "switch" ? ($dataSystem.switches || []).slice() : ($dataSystem.variables || []).slice();
 }
-function Rs(e, t, n) {
-	return `${e === "switch" ? "Switch" : "Variable"} ${t}: ${n || zs(e, t)}`;
+function Js(e, t, n) {
+	return `${e === "switch" ? "Switch" : "Variable"} ${t}: ${n || Ys(e, t)}`;
 }
-function zs(e, t) {
+function Ys(e, t) {
 	return `${e === "switch" ? "Switch" : "Variable"} ${t}`;
 }
-function Bs(e, t) {
+function Xs(e, t) {
 	return e === "switch" ? t ? "ON" : "OFF" : String(t);
 }
-function Vs(e) {
+function Zs(e) {
 	if (typeof e == "number" || typeof e != "string") return e;
 	let t = e.trim();
 	if (t === "") return 0;
 	let n = Number(t);
 	return Number.isNaN(n) ? e : n;
 }
-function Hs(e) {
+function Qs(e) {
 	return e && (e.type === "variable" || e.type === "switch") && Number.isInteger(e.id) && e.id > 0;
 }
-function Us(e, t) {
+function $s(e, t) {
 	if (e.type === "selfSwitch") {
 		if (!e.mapId || !e.eventId || !e.selfSwitchKey) return !1;
-		let n = Qs();
+		let n = cc();
 		if (!n) return !1;
 		let r = [
 			e.mapId,
@@ -16615,86 +26270,86 @@ function Us(e, t) {
 		];
 		return n.setValue(r, !!t), n.value(r);
 	}
-	return Ps(e.type, e.id, t);
+	return Ws(e.type, e.id, t);
 }
-function Ws() {
-	return Gs() && typeof $gameMap.mapId == "function" ? $gameMap.mapId() : 0;
+function ec() {
+	return tc() && typeof $gameMap.mapId == "function" ? $gameMap.mapId() : 0;
 }
-function Gs() {
+function tc() {
 	if (!$gameMap || !$gamePlayer || !$dataMap) return !1;
 	let e = $dataMap;
 	return typeof e.scrollType == "number" && Array.isArray(e.events);
 }
-function Ks(e, t, n = null, r = Ws()) {
-	let i = [], a = e.id, o = ec(t, e.name || `Event ${a}`, n);
+function nc(e, t, n = null, r = ec()) {
+	let i = [], a = e.id, o = uc(t, e.name || `Event ${a}`, n);
 	for (let t of e.pages || []) {
-		qs(i, t, r, a, o, n);
-		for (let e of t.list || []) Js(i, e, r, a, o, n);
+		rc(i, t, r, a, o, n);
+		for (let e of t.list || []) ic(i, e, r, a, o, n);
 	}
 	return i.forEach((e) => {
 		e.mapId = r, e.eventId = a;
-	}), tc(i);
+	}), dc(i);
 }
-function qs(e, t, n, r, i, a) {
+function rc(e, t, n, r, i, a) {
 	let o = t.conditions;
-	o && (o.switch1Valid && e.push(Xs("switch", o.switch1Id, {
+	o && (o.switch1Valid && e.push(oc("switch", o.switch1Id, {
 		source: `${i} page condition`,
 		distance: a
-	})), o.switch2Valid && e.push(Xs("switch", o.switch2Id, {
+	})), o.switch2Valid && e.push(oc("switch", o.switch2Id, {
 		source: `${i} page condition`,
 		distance: a
-	})), o.variableValid && e.push(Xs("variable", o.variableId, {
+	})), o.variableValid && e.push(oc("variable", o.variableId, {
 		source: `${i} page condition >= ${o.variableValue}`,
 		distance: a
-	})), o.selfSwitchValid && e.push(Zs(n, r, o.selfSwitchCh, {
+	})), o.selfSwitchValid && e.push(sc(n, r, o.selfSwitchCh, {
 		source: `${i} page condition`,
 		distance: a
 	})));
 }
-function Js(e, t, n, r, i, a) {
+function ic(e, t, n, r, i, a) {
 	let o = t.parameters || [];
 	if (t.code === 121) {
 		let t = Number(o[0] || 0), n = Number(o[1] || t);
-		for (let r = t; r <= n; r++) e.push(Xs("switch", r, {
+		for (let r = t; r <= n; r++) e.push(oc("switch", r, {
 			source: `${i} controls switch`,
 			distance: a
 		}));
 	}
 	if (t.code === 122) {
 		let t = Number(o[0] || 0), n = Number(o[1] || t);
-		for (let r = t; r <= n; r++) e.push(Xs("variable", r, {
+		for (let r = t; r <= n; r++) e.push(oc("variable", r, {
 			source: `${i} controls variable`,
 			distance: a
 		}));
 	}
-	t.code === 123 && e.push(Zs(n, r, String(o[0] || "A"), {
+	t.code === 123 && e.push(sc(n, r, String(o[0] || "A"), {
 		source: `${i} controls self switch`,
 		distance: a
-	})), t.code === 111 && Ys(e, o, n, r, i, a);
+	})), t.code === 111 && ac(e, o, n, r, i, a);
 }
-function Ys(e, t, n, r, i, a) {
+function ac(e, t, n, r, i, a) {
 	let o = Number(t[0]);
-	o === 0 && e.push(Xs("switch", Number(t[1] || 0), {
+	o === 0 && e.push(oc("switch", Number(t[1] || 0), {
 		source: `${i} conditional branch`,
 		distance: a
-	})), o === 1 && e.push(Xs("variable", Number(t[1] || 0), {
+	})), o === 1 && e.push(oc("variable", Number(t[1] || 0), {
 		source: `${i} conditional branch`,
 		distance: a
-	})), o === 2 && e.push(Zs(n, r, String(t[1] || "A"), {
+	})), o === 2 && e.push(sc(n, r, String(t[1] || "A"), {
 		source: `${i} conditional branch`,
 		distance: a
 	}));
 }
-function Xs(e, t, n = {}) {
-	let r = Ns(e, t);
+function oc(e, t, n = {}) {
+	let r = Us(e, t);
 	return r.source = n.source || "", r.distance = n.distance, r;
 }
-function Zs(e, t, n, r = {}) {
+function sc(e, t, n, r = {}) {
 	let i = [
 		e,
 		t,
 		n
-	], a = Qs(), o = a ? a.value(i) : !1;
+	], a = cc(), o = a ? a.value(i) : !1;
 	return {
 		type: "selfSwitch",
 		id: t,
@@ -16707,21 +26362,21 @@ function Zs(e, t, n, r = {}) {
 			event: t
 		}),
 		value: o,
-		valueText: Bs("switch", o),
+		valueText: Xs("switch", o),
 		source: r.source || "",
 		distance: r.distance
 	};
 }
-function Qs() {
+function cc() {
 	return typeof $gameSelfSwitches < "u" ? $gameSelfSwitches : null;
 }
-function $s(e) {
+function lc(e) {
 	return Number.isFinite(e) ? `${e} tile${e === 1 ? "" : "s"}` : "? tiles";
 }
-function ec(e, t, n) {
-	return `${e}${n === null ? "" : ` (${$s(n)})`}: ${t}`;
+function uc(e, t, n) {
+	return `${e}${n === null ? "" : ` (${lc(n)})`}: ${t}`;
 }
-function tc(e) {
+function dc(e) {
 	let t = /* @__PURE__ */ new Set(), n = [];
 	for (let r of e) {
 		let e = r.type === "selfSwitch" ? `${r.type}:${r.mapId}:${r.eventId}:${r.selfSwitchKey}` : `${r.type}:${r.id}`;
@@ -16729,10 +26384,10 @@ function tc(e) {
 	}
 	return n;
 }
-var nc, rc, ic, ac = t((() => {
-	d(), C(), A(), nc = "cheat.variableSwitchWatcher.items", rc = "cheat.variableSwitchWatcher.overlayEnabled", ic = new ze(`./${s()}/cheat-settings/watcher.json`);
-})), oc, sc, cc, lc = t((() => {
-	Ro(), L(), Wo(), ac(), Nn(), Ii(), O(), A(), oc = D([
+var fc, pc, mc, hc = t((() => {
+	d(), C(), A(), fc = "cheat.variableSwitchWatcher.items", pc = "cheat.variableSwitchWatcher.overlayEnabled", mc = new ze(`./${s()}/cheat-settings/watcher.json`);
+})), gc, _c, vc, yc = t((() => {
+	Jo(), L(), es(), hc(), Un(), Ki(), O(), A(), gc = D([
 		{
 			text: "All Values",
 			value: "all"
@@ -16757,7 +26412,7 @@ var nc, rc, ic, ac = t((() => {
 			text: "Text / Other",
 			value: "other"
 		}
-	]), sc = D([
+	]), _c = D([
 		{
 			text: "",
 			value: "controls",
@@ -16778,9 +26433,9 @@ var nc, rc, ic, ac = t((() => {
 			sortable: !1,
 			width: 36
 		}
-	]), cc = {
+	]), vc = {
 		name: "VariableSettingPanel",
-		components: { LockFavoriteControls: Mn },
+		components: { LockFavoriteControls: Hn },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    :label=\"$cheatT('Search...')\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>{{ $cheatT('Reload variables and translations') }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            :aria-label=\"$cheatT('Reload variables and translations')\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            {{ $cheatT('Reload') }}\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n              <div class=\"d-flex px-3 pt-3 pb-3\">\n                  <v-checkbox\n                      v-model=\"excludeNameless\"\n                      dense\n                      hide-details\n                      :label=\"$cheatT('Hide Nameless Variables')\">\n                  </v-checkbox>\n                  <v-spacer></v-spacer>\n                  <v-select\n                      v-model=\"valueFilter\"\n                      :items=\"valueFilterOptions\"\n                      dense\n                      hide-details\n                      solo\n                      class=\"cheat-field-filter\"\n                      :label=\"$cheatT('Value Filter')\">\n                  </v-select>\n                </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-text-field\n                class=\"d-inline-flex cheat-field-w60\"\n                height=\"10\"\n                hide-details\n                solo\n                v-model=\"item.value\"\n                :label=\"$cheatT('Value')\"\n                dense\n                @keydown.self.stop\n                @change=\"onItemChange(item)\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'variable',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                :title=\"$cheatT('Add variable to Watch')\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -16793,20 +26448,20 @@ var nc, rc, ic, ac = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), Ho(this, () => G.isVariableTranslateEnabled());
+			this.initializeVariables(), Qo(this, () => G.isVariableTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		computed: {
 			valueFilterOptions() {
-				return oc.map((e) => ({
+				return gc.map((e) => ({
 					text: this.$cheatT(e.text),
 					value: e.value
 				}));
 			},
 			tableHeaders() {
-				return sc.map((e) => ({
+				return _c.map((e) => ({
 					...e,
 					text: this.$cheatT(e.text)
 				}));
@@ -16817,7 +26472,7 @@ var nc, rc, ic, ac = t((() => {
 		},
 		methods: {
 			sortRows(e, t, n) {
-				return Fi(e, t, n, (e) => ({
+				return Gi(e, t, n, (e) => ({
 					kind: "variable",
 					id: e.id
 				}));
@@ -16841,7 +26496,7 @@ var nc, rc, ic, ac = t((() => {
 						} catch (e) {
 							console.warn(`Could not read variable ${n}:`, e.message);
 						}
-						return t && e && e.trim() && (i = Bo(e, t)), {
+						return t && e && e.trim() && (i = Xo(e, t)), {
 							id: n,
 							originalName: e || "",
 							displayName: i,
@@ -16854,11 +26509,11 @@ var nc, rc, ic, ac = t((() => {
 				}
 			},
 			onItemChange(e) {
-				let t = Vs(e.value);
+				let t = Zs(e.value);
 				$gameVariables.setValue(e.id, t), e.value = $gameVariables.value(e.id);
 			},
 			addToWatchList(e) {
-				Es("variable", e.id);
+				Is("variable", e.id);
 			},
 			matchesValueFilter(e) {
 				let t = typeof e == "number" ? e : typeof e == "string" && e.trim() !== "" ? Number(e) : NaN, n = Number.isFinite(t), r = e == null || e === "" || n && t === 0 || e === !1;
@@ -16873,12 +26528,12 @@ var nc, rc, ic, ac = t((() => {
 			},
 			async manualRefresh() {
 				var e = this;
-				await wn(e, () => {
+				await Pn(e, () => {
 					e.isInitialized = !1, e.tableItems = [];
 				});
 			},
 			tableItemFilter(e, t, n) {
-				return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), Sn(t, [
+				return t === null || t.trim() === "" ? !0 : (t = t.toLowerCase(), Mn(t, [
 					n.displayName,
 					n.originalName,
 					n.value
@@ -16886,13 +26541,13 @@ var nc, rc, ic, ac = t((() => {
 			}
 		}
 	};
-})), uc, dc = t((() => {
-	uc = class {
+})), bc, xc = t((() => {
+	bc = class {
 		static show(e) {}
 		static close() {}
 	};
-})), fc, pc, mc = t((() => {
-	dc(), Ro(), L(), Wo(), ac(), Nn(), Ii(), O(), A(), fc = D([
+})), Sc, Cc, wc = t((() => {
+	xc(), Jo(), L(), es(), hc(), Un(), Ki(), O(), A(), Sc = D([
 		{
 			text: "",
 			value: "controls",
@@ -16913,9 +26568,9 @@ var nc, rc, ic, ac = t((() => {
 			sortable: !1,
 			width: 36
 		}
-	]), pc = {
+	]), Cc = {
 		name: "SwitchSettingPanel",
-		components: { LockFavoriteControls: Mn },
+		components: { LockFavoriteControls: Hn },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-data-table\n        v-if=\"tableHeaders\"\n        dense\n        :headers=\"tableHeaders\"\n        :items=\"filteredTableItems\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :custom-sort=\"sortRows\"\n        :items-per-page=\"10\">\n        <template v-slot:top>\n            <div class=\"cheat-table-top\">\n                <v-text-field\n                    :label=\"$cheatT('Search...')\"\n                    solo\n                    v-model=\"search\"\n                    dense\n                    hide-details\n                    @keydown.self.stop\n                    @focus=\"$event.target.select()\">\n                </v-text-field>\n                <v-tooltip bottom>\n                    <span>{{ $cheatT('Reload switches and translations') }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            small\n                            text\n                            class=\"cheat-table-top__action\"\n                            :aria-label=\"$cheatT('Reload switches and translations')\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            @click=\"manualRefresh\">\n                            <v-icon small left>mdi-refresh</v-icon>\n                            {{ $cheatT('Reload') }}\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n            <div class=\"d-flex px-3 pt-3 pb-3\">\n                <v-checkbox\n                    v-model=\"excludeNameless\"\n                    dense\n                    hide-details\n                    :label=\"$cheatT('Hide Nameless Switches')\">\n                </v-checkbox>\n                <v-spacer></v-spacer>\n                <v-tooltip\n                    bottom>\n                    <span>{{ allSwitchOn ? $cheatT('Turn off all filtered switches') : $cheatT('Turn on all filtered switches') }}</span>\n                    <template v-slot:activator=\"{ on, attrs }\">\n                        <v-btn\n                            color=\"primary\"\n                            v-bind=\"attrs\"\n                            v-on=\"on\"\n                            fab\n                            x-small\n                            @click=\"toggleAllSwitches\">\n                            <v-icon v-text=\"allSwitchIcon\"></v-icon>\n                        </v-btn>\n                    </template>\n                </v-tooltip>\n            </div>\n        </template>\n        <template\n            v-slot:item.value=\"{ item }\">\n            <v-switch\n                v-model=\"item.value\"\n                dense\n                hide-details\n                @click.self.stop\n                @change=\"onItemChange(item)\">\n            </v-switch>\n        </template>\n        <template\n            v-slot:item.controls=\"{ item }\">\n            <lock-favorite-controls :target=\"{kind:'switch',id:item.id}\" :value=\"item.value\" @change=\"initializeVariables\"/>\n        </template>\n        <template\n            v-slot:item.watch=\"{ item }\">\n            <v-btn\n                x-small\n                icon\n                :title=\"$cheatT('Add switch to Watch')\"\n                @click=\"addToWatchList(item)\">\n                <v-icon small>mdi-eye-plus</v-icon>\n            </v-btn>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -16926,14 +26581,14 @@ var nc, rc, ic, ac = t((() => {
 			};
 		},
 		created() {
-			this.initializeVariables(), Ho(this, () => G.isSwitchTranslateEnabled());
+			this.initializeVariables(), Qo(this, () => G.isSwitchTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		computed: {
 			tableHeaders() {
-				return fc.map((e) => Object.assign({}, e, { text: k(e.text) }));
+				return Sc.map((e) => Object.assign({}, e, { text: k(e.text) }));
 			},
 			filteredTableItems() {
 				return this.tableItems.filter((e) => !(e.id === 0 || this.excludeNameless && !e.hasName || !this.tableItemFilter(e.name, this.search, e)));
@@ -16947,7 +26602,7 @@ var nc, rc, ic, ac = t((() => {
 		},
 		methods: {
 			sortRows(e, t, n) {
-				return Fi(e, t, n, (e) => ({
+				return Gi(e, t, n, (e) => ({
 					kind: "switch",
 					id: e.id
 				}));
@@ -16976,11 +26631,11 @@ var nc, rc, ic, ac = t((() => {
 			},
 			getSwitchDisplayName(e, t, n) {
 				let r = G.isSwitchTranslateEnabled();
-				return Bo(n ? e : k("Switch {id}", { id: t }), r);
+				return Xo(n ? e : k("Switch {id}", { id: t }), r);
 			},
 			async manualRefresh() {
 				var e = this;
-				await wn(e, () => {
+				await Pn(e, () => {
 					e.switchNames = [], e.tableItems = [];
 				});
 			},
@@ -16988,10 +26643,10 @@ var nc, rc, ic, ac = t((() => {
 				$gameSwitches.setValue(e.id, e.value), e.value = $gameSwitches.value(e.id);
 			},
 			addToWatchList(e) {
-				Es("switch", e.id);
+				Is("switch", e.id);
 			},
 			tableItemFilter(e, t, n) {
-				return Sn(t, [
+				return Mn(t, [
 					n.name,
 					n.originalName,
 					n.id
@@ -16999,14 +26654,14 @@ var nc, rc, ic, ac = t((() => {
 			},
 			toggleAllSwitches() {
 				let e = this;
-				uc.show({
+				bc.show({
 					width: 450,
 					message: (this.allSwitchOn ? k("Turn off all filtered switches?") : k("Turn on all filtered switches?")) + "\n" + k("(CAUTION: Potential to give fatal errors to save data)"),
 					actions: [{
 						icon: "mdi-close",
 						label: k("Cancel"),
 						color: "white",
-						action: uc.close
+						action: bc.close
 					}, {
 						icon: this.allSwitchIcon,
 						color: "green",
@@ -17015,15 +26670,15 @@ var nc, rc, ic, ac = t((() => {
 							let t = !e.allSwitchOn;
 							e.filteredTableItems.forEach((e) => {
 								$gameSwitches.setValue(e.id, t);
-							}), e.initializeVariables(), uc.close();
+							}), e.initializeVariables(), bc.close();
 						}
 					}]
 				});
 			}
 		}
 	};
-})), hc, gc = t((() => {
-	ac(), hc = {
+})), Tc, Ec = t((() => {
+	hc(), Tc = {
 		name: "WatcherPanel",
 		template: "<v-card flat class=\"ma-0 pa-0\">\n    <div class=\"cheat-panel__head\"><div class=\"cheat-panel__title\">{{ $cheatT('Watch list') }}</div><div class=\"cheat-inline\"><v-checkbox v-model=\"overlayEnabled\" :label=\"$cheatT('Overlay')\" dense hide-details class=\"ma-0\" @change=\"onOverlayEnabledChange\"/><v-checkbox v-model=\"autoRefresh\" :label=\"$cheatT('Live')\" dense hide-details class=\"ma-0\" @change=\"onAutoRefreshChange\"/><v-btn small text @click=\"refreshWatchedRows\">{{ $cheatT('Reload') }}</v-btn></div></div>\n    <v-data-table dense item-key=\"label\" :headers=\"watchHeaders\" :items=\"watchedRows\" :items-per-page=\"8\" :no-data-text=\"$cheatT('No watched values. Add them from Variables or Switches.')\">\n      <template v-slot:item.value=\"{item}\"><v-switch v-if=\"item.type==='switch'\" v-model=\"item.value\" dense hide-details class=\"ma-0 pa-0\" @change=\"onWatchedValueChange(item)\"/><v-text-field v-else v-model=\"item.value\" dense solo hide-details class=\"cheat-field-max130\" @keydown.stop @change=\"onWatchedValueChange(item)\" @focus=\"$event.target.select()\"/></template>\n      <template v-slot:item.remove=\"{item}\"><v-btn icon x-small :title=\"$cheatT('Remove from watch list')\" :aria-label=\"$cheatT('Remove from watch list')\" @click=\"removeTarget(item)\"><v-icon small>mdi-close</v-icon></v-btn></template>\n    </v-data-table>\n  </v-card>",
 		data() {
@@ -17063,19 +26718,19 @@ var nc, rc, ic, ac = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				this.refreshWatchedRows(), this.overlayEnabled = Os();
+				this.refreshWatchedRows(), this.overlayEnabled = Rs();
 			},
 			refreshWatchedRows() {
-				this.watchedRows = Ms(ws());
+				this.watchedRows = Hs(Ps());
 			},
 			removeTarget(e) {
-				Ds(e.type, e.id), this.refreshWatchedRows();
+				Ls(e.type, e.id), this.refreshWatchedRows();
 			},
 			onWatchedValueChange(e) {
-				e.value = Ps(e.type, e.id, e.value), this.refreshWatchedRows();
+				e.value = Ws(e.type, e.id, e.value), this.refreshWatchedRows();
 			},
 			onOverlayEnabledChange() {
-				ks(this.overlayEnabled);
+				zs(this.overlayEnabled);
 			},
 			onAutoRefreshChange() {
 				this.startAutoRefresh();
@@ -17093,7 +26748,7 @@ var nc, rc, ic, ac = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/PreviewGeometry.js
-function _c(e, t, n) {
+function Dc(e, t, n) {
 	if (!e || !(e.unit > 0)) return null;
 	let r = Math.floor((t - e.ox) / e.unit), i = Math.floor((n - e.oy) / e.unit);
 	return r >= 0 && i >= 0 && r < e.mapWidth && i < e.mapHeight ? {
@@ -17101,11 +26756,11 @@ function _c(e, t, n) {
 		y: i
 	} : null;
 }
-var vc = t((() => {}));
+var Oc = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapCamera.js
-function yc(e) {
-	let t = Math.max(1, wc(e.mapWidth, 1)), n = Math.max(1, wc(e.mapHeight, 1)), r = Math.max(1, wc(e.width, 1)), i = Math.max(1, wc(e.height, 1)), a = Cc(wc(e.zoom, 1), 1, 64), o = Math.min(r / t, i / n) * a, s = (e, t, n) => n >= t ? t / 2 : Cc(e, n / 2, t - n / 2), c = s(wc(e.x, t / 2), t, r / o), l = s(wc(e.y, n / 2), n, i / o);
+function kc(e) {
+	let t = Math.max(1, Pc(e.mapWidth, 1)), n = Math.max(1, Pc(e.mapHeight, 1)), r = Math.max(1, Pc(e.width, 1)), i = Math.max(1, Pc(e.height, 1)), a = Nc(Pc(e.zoom, 1), 1, 64), o = Math.min(r / t, i / n) * a, s = (e, t, n) => n >= t ? t / 2 : Nc(e, n / 2, t - n / 2), c = s(Pc(e.x, t / 2), t, r / o), l = s(Pc(e.y, n / 2), n, i / o);
 	return {
 		mapWidth: t,
 		mapHeight: n,
@@ -17119,7 +26774,7 @@ function yc(e) {
 		oy: i / 2 - l * o
 	};
 }
-function bc(e, t, n) {
+function Ac(e, t, n) {
 	if (t < 0 || n < 0 || t >= e.width || n >= e.height) return null;
 	let r = {
 		x: (t - e.ox) / e.unit,
@@ -17127,38 +26782,38 @@ function bc(e, t, n) {
 	};
 	return r.x >= 0 && r.y >= 0 && r.x < e.mapWidth && r.y < e.mapHeight ? r : null;
 }
-function xc(e, t, n) {
-	return yc(Object.assign({}, e, {
+function jc(e, t, n) {
+	return kc(Object.assign({}, e, {
 		x: e.x - t / e.unit,
 		y: e.y - n / e.unit
 	}));
 }
-function Sc(e, t, n) {
+function Mc(e, t, n) {
 	let r = n || {
 		x: e.width / 2,
 		y: e.height / 2
 	}, i = {
 		x: (r.x - e.ox) / e.unit,
 		y: (r.y - e.oy) / e.unit
-	}, a = yc(Object.assign({}, e, { zoom: e.zoom * t }));
-	return yc(Object.assign({}, a, {
+	}, a = kc(Object.assign({}, e, { zoom: e.zoom * t }));
+	return kc(Object.assign({}, a, {
 		x: i.x - (r.x - e.width / 2) / a.unit,
 		y: i.y - (r.y - e.height / 2) / a.unit
 	}));
 }
-var Cc, wc, Tc = t((() => {
-	Cc = (e, t, n) => Math.max(t, Math.min(n, e)), wc = (e, t) => Number.isFinite(e) ? e : t;
+var Nc, Pc, Fc = t((() => {
+	Nc = (e, t, n) => Math.max(t, Math.min(n, e)), Pc = (e, t) => Number.isFinite(e) ? e : t;
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/LayoutGeometry.js
-function Ec(e, t, n, r) {
+function Ic(e, t, n, r) {
 	let i = Math.max(1, Number(n) || K.width), a = Math.max(1, Number(r) || K.height);
 	return {
 		width: Math.round(Math.min(i, Math.max(Math.min(320, i), Number(e) || K.width))),
 		height: Math.round(Math.min(a, Math.max(Math.min(240, a), Number(t) || K.height)))
 	};
 }
-function Dc(e, t, n) {
+function Lc(e, t, n) {
 	if (e.button !== void 0 && e.button !== 0) return () => {};
 	let r = e.currentTarget.ownerDocument, i = r.defaultView, a = e.currentTarget, o = !0, s = e.pointerId, c = (e) => {
 		e.cancelable && e.preventDefault(), e.stopPropagation();
@@ -17183,7 +26838,7 @@ function Dc(e, t, n) {
 	};
 	return r.addEventListener("pointermove", l, !0), r.addEventListener("pointerup", p, !0), r.addEventListener("pointercancel", p, !0), r.addEventListener("visibilitychange", f, !0), a.addEventListener && a.addEventListener("lostpointercapture", p, !0), i && i.addEventListener("blur", d, !0), u;
 }
-var K, Oc = t((() => {
+var K, Rc = t((() => {
 	K = Object.freeze({
 		width: 880,
 		height: 660
@@ -17191,15 +26846,15 @@ var K, Oc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/SavedLocationState.js
-function kc(e) {
-	return Mc.find((t) => (e || []).includes(t.value)) || {
+function zc(e) {
+	return Hc.find((t) => (e || []).includes(t.value)) || {
 		value: "Saved point",
 		icon: "mdi-tag-outline",
 		color: "#fbbf24",
 		symbol: "bookmark"
 	};
 }
-function Ac(e, t) {
+function Bc(e, t) {
 	return !e || !Number.isInteger(e.mapId) || e.mapId < 1 || !Number.isInteger(e.x) || !Number.isInteger(e.y) || e.x < 0 || e.y < 0 ? null : {
 		id: typeof e.id == "string" && e.id ? e.id : "legacy-" + t,
 		name: String(e.name || "Saved point"),
@@ -17209,12 +26864,12 @@ function Ac(e, t) {
 		flags: Array.isArray(e.flags) ? e.flags.filter((e) => typeof e == "string") : []
 	};
 }
-function jc(e, t = () => {}) {
+function Vc(e, t = () => {}) {
 	let n = "cheat.locations";
 	function r() {
 		try {
 			let t = JSON.parse(e.getItem(n) || "[]");
-			return Array.isArray(t) ? t.map(Ac).filter(Boolean) : [];
+			return Array.isArray(t) ? t.map(Bc).filter(Boolean) : [];
 		} catch (e) {
 			return [];
 		}
@@ -17227,7 +26882,7 @@ function jc(e, t = () => {}) {
 		add(e, t) {
 			let n = r(), a = "point-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 9);
 			for (; n.some((e) => e.id === a);) a += "x";
-			let o = Ac(Object.assign({}, e, { id: a }), n.length);
+			let o = Bc(Object.assign({}, e, { id: a }), n.length);
 			if (!o) throw Error("Invalid saved location.");
 			if (t && (!Number.isInteger(t.width) || !Number.isInteger(t.height) || t.width < 1 || t.height < 1 || o.x >= t.width || o.y >= t.height)) throw Error("Choose a point inside the map.");
 			return i(n.concat([o])), o;
@@ -17237,8 +26892,8 @@ function jc(e, t = () => {}) {
 		}
 	};
 }
-var Mc, Nc = t((() => {
-	Mc = Object.freeze([
+var Hc, Uc = t((() => {
+	Hc = Object.freeze([
 		{
 			value: "Boss Area",
 			icon: "mdi-sword-cross",
@@ -17279,18 +26934,18 @@ var Mc, Nc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/LocationPins.js
-function Pc(e, t, n, r, i = 1) {
-	let a = kc(r);
+function Wc(e, t, n, r, i = 1) {
+	let a = zc(r);
 	e.save(), e.translate(t, n - 12 * i), e.scale(i, i), e.beginPath(), e.moveTo(0, 13), e.lineTo(-8, 5), e.quadraticCurveTo(-15, -13, 0, -13), e.quadraticCurveTo(15, -13, 8, 5), e.closePath(), e.fillStyle = a.color, e.strokeStyle = "#0f172a", e.lineWidth = 2, e.fill(), e.stroke(), e.beginPath();
 	let o = (t, n, r, i) => {
 		e.moveTo(t, n), e.lineTo(r, i);
 	};
 	a.symbol === "shop" ? (e.rect(-6, -4, 12, 9), o(-7, -4, -5, -8), o(-5, -8, 5, -8), o(5, -8, 7, -4), e.rect(-2, 0, 4, 5)) : a.symbol === "flag" ? (o(-4, 6, -4, -9), o(-4, -9, 6, -9), o(6, -9, 3, -5), o(3, -5, 6, -2), o(6, -2, -4, -2)) : a.symbol === "boss" ? (o(-6, -8, 6, 5), o(6, -8, -6, 5), o(-7, 1, -3, 5), o(3, 5, 7, 1)) : a.symbol === "person" ? (e.arc(0, -6, 3, 0, Math.PI * 2), e.moveTo(-6, 5), e.quadraticCurveTo(-6, -2, 0, -2), e.quadraticCurveTo(6, -2, 6, 5)) : a.symbol === "leaf" ? (e.moveTo(-5, 4), e.quadraticCurveTo(-9, -8, 7, -9), e.quadraticCurveTo(9, 4, -5, 4), o(-5, 5, 4, -5)) : a.symbol === "danger" ? (e.moveTo(0, -9), e.lineTo(7, 4), e.lineTo(-7, 4), e.closePath(), o(0, -5, 0, -1), o(0, 1, 0, 2)) : (e.moveTo(-5, 5), e.lineTo(-5, -9), e.lineTo(5, -9), e.lineTo(5, 5), e.lineTo(0, 1), e.closePath()), e.stroke(), e.restore();
 }
-var Fc = t((() => {
-	Nc();
-})), Ic, Lc = t((() => {
-	E(), vc(), Tc(), Oc(), Fc(), A(), Ic = {
+var Gc = t((() => {
+	Uc();
+})), Kc, qc = t((() => {
+	E(), Oc(), Fc(), Rc(), Gc(), A(), Kc = {
 		name: "MapPreview",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -17370,7 +27025,7 @@ var Fc = t((() => {
 				let r = this.$refs.preview, i = r.getContext("2d");
 				if (i.clearRect(0, 0, r.width, r.height), this._view = null, !t) return;
 				this.ready = !0;
-				let a = yc({
+				let a = kc({
 					width: r.width,
 					height: r.height,
 					mapWidth: this.width,
@@ -17379,13 +27034,13 @@ var Fc = t((() => {
 					y: this._center ? this._center.y : this.height / 2,
 					zoom: this.zoom
 				});
-				this._view = a, i.imageSmoothingEnabled = !1, i.drawImage(t, a.ox, a.oy, this.width * a.unit, this.height * a.unit), this.points.filter((e) => e.mapId === this.mapId).forEach((e) => Pc(i, a.ox + (e.x + .5) * a.unit, a.oy + (e.y + .5) * a.unit, e.flags, 1));
+				this._view = a, i.imageSmoothingEnabled = !1, i.drawImage(t, a.ox, a.oy, this.width * a.unit, this.height * a.unit), this.points.filter((e) => e.mapId === this.mapId).forEach((e) => Wc(i, a.ox + (e.x + .5) * a.unit, a.oy + (e.y + .5) * a.unit, e.flags, 1));
 				let o = Number.isFinite(this.x) ? this.x : Math.floor(this.width / 2), s = Number.isFinite(this.y) ? this.y : Math.floor(this.height / 2);
 				o < 0 || s < 0 || o >= this.width || s >= this.height || (i.strokeStyle = "#ffffff", i.lineWidth = 3, i.strokeRect(a.ox + o * a.unit, a.oy + s * a.unit, a.unit, a.unit), i.strokeStyle = "#f43f5e", i.lineWidth = 1, i.strokeRect(a.ox + o * a.unit, a.oy + s * a.unit, a.unit, a.unit), i.fillStyle = "#f43f5e", i.beginPath(), i.arc(a.ox + (o + .5) * a.unit, a.oy + (s + .5) * a.unit, 4, 0, Math.PI * 2), i.fill());
 			},
 			choose(e) {
 				if (!this.interactive || !this._view || Date.now() < this._suppressClick) return;
-				let t = this.$refs.preview, n = t.getBoundingClientRect(), r = _c(this._view, (e.clientX - n.left) * t.width / n.width, (e.clientY - n.top) * t.height / n.height);
+				let t = this.$refs.preview, n = t.getBoundingClientRect(), r = Dc(this._view, (e.clientX - n.left) * t.width / n.width, (e.clientY - n.top) * t.height / n.height);
 				r && this.$emit("select", Object.assign({ mapId: this.mapId }, r));
 			},
 			key(e) {
@@ -17412,7 +27067,7 @@ var Fc = t((() => {
 			},
 			zoomBy(e, t) {
 				if (!this._view) return;
-				let n = Sc(this._view, e, t);
+				let n = Mc(this._view, e, t);
 				this.zoom = n.zoom, this._center = {
 					x: n.x,
 					y: n.y
@@ -17439,10 +27094,10 @@ var Fc = t((() => {
 				if (!this.interactive || !this._view || e.button !== 0) return;
 				this._stopPan && this._stopPan(), this.$refs.preview.focus();
 				let t = this._view, n = this.$refs.preview.getBoundingClientRect(), r = !1;
-				this._stopPan = Dc(e, (e, i) => {
+				this._stopPan = Lc(e, (e, i) => {
 					if (!r && Math.abs(e) + Math.abs(i) < 4) return;
 					r = !0;
-					let a = xc(t, e * 480 / n.width, i * 300 / n.height);
+					let a = jc(t, e * 480 / n.width, i * 300 / n.height);
 					this._center = {
 						x: a.x,
 						y: a.y
@@ -17453,12 +27108,12 @@ var Fc = t((() => {
 			}
 		}
 	};
-})), Rc, zc = t((() => {
-	C(), Nc(), Rc = jc(S, () => {
+})), Jc, Yc = t((() => {
+	C(), Uc(), Jc = Vc(S, () => {
 		window.dispatchEvent(new CustomEvent("cheat-locations-change"));
 	});
-})), Bc, Vc = t((() => {
-	zc(), Nc(), E(), Bc = {
+})), Xc, Zc = t((() => {
+	Yc(), Uc(), E(), Xc = {
 		name: "SaveMapPoint",
 		props: { point: Object },
 		data() {
@@ -17467,7 +27122,7 @@ var Fc = t((() => {
 				flags: [],
 				error: "",
 				busy: !1,
-				tags: Mc
+				tags: Hc
 			};
 		},
 		template: "<form v-if=\"point\" class=\"save-map-point\" @submit.prevent=\"save\" @keydown.stop>\n    <div class=\"caption\">{{ $cheatT('Save point · Map') }} {{point.mapId}} {{ $cheatT('· X') }} {{point.x}}{{ $cheatT(', Y') }} {{point.y}}</div>\n    <v-text-field v-model=\"name\" :label=\"$cheatT('Point name')\" dense outlined hide-details maxlength=\"120\"/>\n    <div class=\"cheat-chip-row\"><v-chip v-for=\"tag in tags\" :key=\"tag.value\" small :outlined=\"flags.indexOf(tag.value) < 0\" :color=\"flags.indexOf(tag.value) >= 0 ? tag.color : undefined\" @click=\"toggle(tag.value)\"><v-icon left small>{{tag.icon}}</v-icon>{{tag.value}}</v-chip></div>\n    <v-combobox v-model=\"flags\" :items=\"tags.map(t => t.value)\" :label=\"$cheatT('Tags (or type your own)')\" multiple small-chips dense outlined hide-details/>\n    <div class=\"cheat-inline\"><v-btn type=\"submit\" small color=\"primary\" :loading=\"busy\" :disabled=\"busy\">{{ $cheatT('Save point') }}</v-btn><v-btn type=\"button\" small text @click=\"$emit('cancel')\">{{ $cheatT('Cancel') }}</v-btn><span class=\"caption error--text\" role=\"alert\">{{error}}</span></div>\n  </form>",
@@ -17498,7 +27153,7 @@ var Fc = t((() => {
 						flags: e.flags.slice()
 					}), r = w(), i = r.$gameMap && r.$gameMap.mapId() === n.mapId && r.$dataMap ? r.$dataMap : await T().previews.load(n.mapId);
 					if (e._saveRequest !== t) return;
-					let a = Rc.add(n, i);
+					let a = Jc.add(n, i);
 					e.$emit("saved", a);
 				} catch (n) {
 					e._saveRequest === t && (e.error = n.message);
@@ -17511,16 +27166,16 @@ var Fc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/DestinationState.js
-function Hc(e, t) {
+function Qc(e, t) {
 	return !!(e && t && e.mapId === t.mapId && Number.isInteger(e.x) && Number.isInteger(e.y) && e.x >= 0 && e.y >= 0 && e.x < t.width && e.y < t.height);
 }
-var Uc = t((() => {})), Wc, Gc = t((() => {
-	Lc(), Vc(), Ri(), zc(), Nc(), Uc(), E(), M(), Ro(), Wo(), Wc = {
+var $c = t((() => {})), el, tl = t((() => {
+	qc(), Zc(), Ji(), Yc(), Uc(), $c(), E(), M(), Jo(), es(), el = {
 		name: "SaveRecallPanel",
 		components: {
-			MapPreview: Ic,
-			SaveMapPoint: Bc,
-			VirtualList: Li
+			MapPreview: Kc,
+			SaveMapPoint: Xc,
+			VirtualList: qi
 		},
 		data() {
 			return {
@@ -17544,7 +27199,7 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 		computed: {
 			rows() {
 				let e = w();
-				return this.locations.map((t) => Object.assign({}, t, { mapName: Bo((e.$dataMapInfos[t.mapId] || {}).name || "Map " + t.mapId, G.isMapTranslateEnabled()) }));
+				return this.locations.map((t) => Object.assign({}, t, { mapName: Xo((e.$dataMapInfos[t.mapId] || {}).name || "Map " + t.mapId, G.isMapTranslateEnabled()) }));
 			},
 			filteredRows() {
 				let e = String(this.search || "").toLowerCase().trim();
@@ -17555,11 +27210,11 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 				].concat(t.flags).join(" ").toLowerCase().includes(e));
 			},
 			validDestination() {
-				return Hc(this.selected, this.dimensions);
+				return Qc(this.selected, this.dimensions);
 			}
 		},
 		methods: {
-			tagStyle: kc,
+			tagStyle: zc,
 			refresh() {
 				let e = w(), t = e.$gamePlayer, n = e.$gameMap, r = t && n && n.mapId() ? {
 					mapId: n.mapId(),
@@ -17567,7 +27222,7 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 					y: t.y
 				} : null;
 				JSON.stringify(r) !== JSON.stringify(this.currentPosition) && (this.currentPosition = r);
-				let i = Rc.read();
+				let i = Jc.read();
 				if (JSON.stringify(i) !== JSON.stringify(this.locations) && (this.locations = i), !this.selected) {
 					let e = this.locations.find((e) => r && e.mapId === r.mapId) || this.locations[this.locations.length - 1];
 					e ? this.select(e) : r && (this.selected = Object.assign({ name: "Current position" }, r));
@@ -17590,12 +27245,12 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 				this.saving = !1, this.refresh(), this.select(e), j.success("Location saved");
 			},
 			remove(e) {
-				Rc.remove(e), this.selected && this.selected.id === e && (this.selected = null), this.refresh();
+				Jc.remove(e), this.selected && this.selected.id === e && (this.selected = null), this.refresh();
 			},
 			async teleport(e) {
 				try {
 					let t = await T().previews.load(e.mapId);
-					if (!Hc(e, Object.assign({ mapId: e.mapId }, t))) throw Error("Saved point is outside this map.");
+					if (!Qc(e, Object.assign({ mapId: e.mapId }, t))) throw Error("Saved point is outside this map.");
 					let n = w().$gamePlayer;
 					if (!n) throw Error("Start or load a game before teleporting.");
 					n.reserveTransfer(e.mapId, e.x, e.y, n.direction(), 0), j.success("Teleporting to saved point");
@@ -17605,13 +27260,13 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 			}
 		}
 	};
-})), Kc, qc = t((() => {
-	Lc(), Vc(), Ri(), Ro(), M(), zc(), E(), L(), Wo(), Uc(), Kc = {
+})), nl, rl = t((() => {
+	qc(), Zc(), Ji(), Jo(), M(), Yc(), E(), L(), es(), $c(), nl = {
 		name: "TeleportPanel",
 		components: {
-			MapPreview: Ic,
-			SaveMapPoint: Bc,
-			VirtualList: Li
+			MapPreview: Kc,
+			SaveMapPoint: Xc,
+			VirtualList: qi
 		},
 		data() {
 			return {
@@ -17629,10 +27284,10 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 		},
 		template: "<section class=\"destination-workspace\" :aria-label=\"$cheatT('Teleport destination')\">\n    <aside class=\"destination-rail\">\n      <div class=\"workspace-rail-heading\"><strong>{{ $cheatT('Maps') }}</strong><span>{{maps.length}}</span><button type=\"button\" class=\"workspace-icon\" :title=\"$cheatT('Reload maps and translations')\" :aria-label=\"$cheatT('Reload maps and translations')\" @click=\"manualRefresh\"><v-icon small>mdi-refresh</v-icon></button></div>\n      <v-text-field v-model=\"search\" :label=\"$cheatT('Find a map')\" dense outlined hide-details clearable @keydown.stop/>\n      <virtual-list v-if=\"filteredMaps.length\" :items=\"filteredMaps\" :item-size=\"56\" :height=\"330\"><template v-slot:default=\"{item}\"><button type=\"button\" class=\"workspace-choice destination-map-choice\" :class=\"{'is-selected':previewMap && previewMap.id===item.id}\" :aria-pressed=\"String(!!previewMap && previewMap.id===item.id)\" @click=\"selectMap(item)\" :title=\"item.fullPathJoin\"><strong>{{item.name || $cheatT('Map ')+item.id}}</strong><small>#{{item.id}}<template v-if=\"showPaths\"> · {{item.fullPathJoin}}</template></small></button></template></virtual-list>\n      <p v-if=\"!filteredMaps.length\" class=\"workspace-empty\">{{ $cheatT('No maps match your search.') }}</p>\n      <v-checkbox v-model=\"showPaths\" :label=\"$cheatT('Show map paths')\" dense hide-details class=\"workspace-toggle\"/>\n    </aside>\n    <main class=\"destination-inspector\">\n      <template v-if=\"previewMap\">\n        <header class=\"workspace-inspector-heading\"><div><span class=\"workspace-eyebrow\">{{ $cheatT('Destination · Map #') }}{{previewMap.id}}</span><h3 :title=\"previewMap.name\">{{previewMap.name}}</h3></div><span class=\"workspace-status\">{{dimensions ? $cheatT('Choose a point') : $cheatT('Loading')}}</span></header>\n        <map-preview ref=\"mapPreview\" :map-id=\"previewMap.id\" :x=\"Number(inputX)\" :y=\"Number(inputY)\" :points=\"savedPoints\" interactive @select=\"choosePoint\" @loaded=\"onPreviewLoaded\"/>\n        <div class=\"destination-point-bar\">\n          <div class=\"teleport-coordinates\"><v-text-field v-model=\"inputX\" :label=\"$cheatT('X')\" type=\"number\" min=\"0\" :max=\"dimensions ? dimensions.width-1 : undefined\" class=\"cheat-field-w80\" dense outlined hide-details @input=\"pointTouched=true\" @keydown.self.stop @focus=\"$event.target.select()\"/><v-text-field v-model=\"inputY\" :label=\"$cheatT('Y')\" type=\"number\" min=\"0\" :max=\"dimensions ? dimensions.height-1 : undefined\" class=\"cheat-field-w80\" dense outlined hide-details @input=\"pointTouched=true\" @keydown.self.stop @focus=\"$event.target.select()\"/></div>\n          <button type=\"button\" class=\"workspace-text-action\" :disabled=\"!dimensions\" @click=\"selectMapCenter\"><v-icon small>mdi-crosshairs-gps</v-icon>{{ $cheatT('Map center') }}</button>\n        </div>\n        <div class=\"workspace-validation\" :class=\"{'workspace-validation--error':dimensions && !validDestination}\" role=\"status\">{{dimensions && !validDestination ? $cheatT('Choose whole-number X/Y coordinates inside this map.') : $cheatT('Select a tile on the map. Nothing moves until you teleport.')}}</div>\n        <footer class=\"destination-actions\"><v-btn small color=\"primary\" :disabled=\"!validDestination\" @click=\"teleportLocation(previewMap.id,Number(inputX),Number(inputY))\"><v-icon small left>mdi-map-marker</v-icon>{{ $cheatT('Teleport here') }}</v-btn><v-btn small outlined :disabled=\"!validDestination\" @click=\"saving=true\"><v-icon small left>mdi-map-marker-plus</v-icon>{{ $cheatT('Save point') }}</v-btn></footer>\n      </template><div v-else class=\"workspace-empty\"><v-icon>mdi-map-outline</v-icon><h3>{{ $cheatT('Choose a map') }}</h3><p>{{ $cheatT('Select a map from the list to explore its destination.') }}</p></div>\n    </main>\n    <v-dialog v-model=\"saving\" max-width=\"460\"><v-card><v-card-title class=\"subtitle-1\">{{ $cheatT('Save destination') }}</v-card-title><v-card-text><save-map-point v-if=\"saving\" :point=\"selectedPoint\" @saved=\"onPointSaved\" @cancel=\"saving=false\"/></v-card-text></v-card></v-dialog>\n  </section>",
 		created() {
-			this.initializeVariables(), this.savedPoints = Rc.read(), Ho(this, () => G.isMapTranslateEnabled());
+			this.initializeVariables(), this.savedPoints = Jc.read(), Qo(this, () => G.isMapTranslateEnabled());
 		},
 		beforeDestroy() {
-			Uo(this);
+			$o(this);
 		},
 		computed: {
 			selectedPoint() {
@@ -17643,10 +27298,10 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 				};
 			},
 			validDestination() {
-				return Hc(this.selectedPoint, this.dimensions);
+				return Qc(this.selectedPoint, this.dimensions);
 			},
 			filteredMaps() {
-				return this.maps.filter((e) => Sn(this.search, [
+				return this.maps.filter((e) => Mn(this.search, [
 					e.id,
 					e.name,
 					e.fullPathJoin
@@ -17677,16 +27332,16 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 				}), this.$refs.mapPreview && this.$nextTick(() => this.$refs.mapPreview.focusPoint()));
 			},
 			onPointSaved() {
-				this.saving = !1, this.savedPoints = Rc.read(), j.success("Map point saved");
+				this.saving = !1, this.savedPoints = Jc.read(), j.success("Map point saved");
 			},
 			initializeVariables() {
-				if (this.maps = En(w().$dataMapInfos, (e) => Bo(e, G.isMapTranslateEnabled())), !this.previewMap) {
+				if (this.maps = In(w().$dataMapInfos, (e) => Xo(e, G.isMapTranslateEnabled())), !this.previewMap) {
 					let e = w(), t = this.maps.find((t) => e.$gameMap && t.id === e.$gameMap.mapId()) || this.maps[0];
 					t && this.selectMap(t);
 				}
 			},
 			manualRefresh() {
-				this.initializeVariables(), this.savedPoints = Rc.read(), this.$refs.mapPreview && this.$refs.mapPreview.load();
+				this.initializeVariables(), this.savedPoints = Jc.read(), this.$refs.mapPreview && this.$refs.mapPreview.load();
 			},
 			loadMapData(e) {
 				let t = w();
@@ -17696,7 +27351,7 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 				var r = this;
 				try {
 					let i = await r.loadMapData(e);
-					if (!Hc({
+					if (!Qc({
 						mapId: e,
 						x: t,
 						y: n
@@ -17722,24 +27377,24 @@ var Uc = t((() => {})), Wc, Gc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapLayersState.js
-function Jc(e = T()) {
+function il(e = T()) {
 	return e && e.mapLayers ? e.mapLayers.read() : Object.assign({}, je);
 }
-function Yc(e, t, n = T()) {
+function al(e, t, n = T()) {
 	n && n.mapLayers && n.mapLayers.write(e, t);
 }
-function Xc(e = T()) {
+function ol(e = T()) {
 	e && e.mapLayers && e.mapLayers.reset();
 }
-var Zc = t((() => {
+var sl = t((() => {
 	Me(), E();
-})), Qc, $c = t((() => {
-	Zc(), Qc = {
+})), cl, ll = t((() => {
+	sl(), cl = {
 		name: "MapLayers",
 		props: { inline: Boolean },
 		data() {
 			return {
-				layers: Jc(),
+				layers: il(),
 				toggles: [
 					{
 						key: "sprites",
@@ -17794,7 +27449,7 @@ var Zc = t((() => {
 		},
 		mounted() {
 			this._poll = setInterval(() => {
-				this.layers = Jc();
+				this.layers = il();
 			}, 1e3);
 		},
 		beforeDestroy() {
@@ -17802,10 +27457,10 @@ var Zc = t((() => {
 		},
 		methods: {
 			change(e, t) {
-				Yc(e, t), this.layers = Jc(), this.$emit("change");
+				al(e, t), this.layers = il(), this.$emit("change");
 			},
 			reset() {
-				Xc(), this.layers = Jc(), this.$emit("change");
+				ol(), this.layers = il(), this.$emit("change");
 			}
 		},
 		template: "<div class=\"map-settings map-layer-settings\"><component :is=\"inline ? 'div' : 'details'\"><summary v-if=\"!inline\">{{ $cheatT('Map layers') }}</summary><div class=\"map-layer-settings__toggles\"><v-switch v-for=\"toggle in toggles\" :key=\"toggle.key\" :input-value=\"layers[toggle.key]\" :label=\"$cheatT(toggle.label)\" :data-layer=\"toggle.key\" dense hide-details class=\"my-0\" @change=\"change(toggle.key,$event)\"/></div><v-slider :value=\"layers.markerScale\" :label=\"$cheatT('Marker size')\" min=\"0.5\" max=\"2\" step=\"0.25\" thumb-label class=\"mt-4\" @change=\"change('markerScale',$event)\"/><v-btn x-small text @click=\"reset\">{{ $cheatT('Reset map layers') }}</v-btn><p class=\"caption mb-0\">{{ $cheatT('Shared with the floating minimap. Categories are active-event hints, not guaranteed loot. Shadows baked into images and plugin lighting cannot be removed here.') }}</p></component></div>"
@@ -17813,9 +27468,9 @@ var Zc = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/minimap/MinimapPanelState.js
-function el() {
+function ul() {
 	let e = w();
-	if (!e) return Dl;
+	if (!e) return Ll;
 	try {
 		return e.__cheatMinimapSettings || Object.defineProperty(e, "__cheatMinimapSettings", {
 			value: {
@@ -17825,13 +27480,13 @@ function el() {
 			configurable: !0
 		}), e.__cheatMinimapSettings;
 	} catch (t) {
-		return Ol.has(e) || Ol.set(e, {
+		return Rl.has(e) || Rl.set(e, {
 			storage: S,
 			snapshot: null
-		}), Ol.get(e);
+		}), Rl.get(e);
 	}
 }
-function tl(e, t, n) {
+function dl(e, t, n) {
 	let r;
 	try {
 		r = e.storage.getItem(t);
@@ -17846,74 +27501,74 @@ function tl(e, t, n) {
 	}
 	return r ? String(r) : n;
 }
-function nl(e, t) {
-	let n = el();
+function fl(e, t) {
+	let n = ul();
 	n.storage.setItem(e, t), n.snapshot = null;
 }
-function rl() {
-	let e = el();
+function pl() {
+	let e = ul();
 	return e.snapshot || (e.snapshot = {
-		enabled: tl(e, hl, !1),
-		moveMode: tl(e, gl, !1),
-		position: tl(e, _l, "top-right"),
-		customX: tl(e, vl, 8),
-		customY: tl(e, yl, 8),
-		size: tl(e, bl, 176),
-		zoom: tl(e, xl, 1),
-		mode: tl(e, Sl, "follow"),
-		opacity: tl(e, Cl, .85),
-		showEvents: tl(e, wl, !0)
+		enabled: dl(e, Tl, !1),
+		moveMode: dl(e, El, !1),
+		position: dl(e, Dl, "top-right"),
+		customX: dl(e, Ol, 8),
+		customY: dl(e, kl, 8),
+		size: dl(e, Al, 176),
+		zoom: dl(e, jl, 1),
+		mode: dl(e, Ml, "follow"),
+		opacity: dl(e, Nl, .85),
+		showEvents: dl(e, Pl, !0)
 	}), Object.assign({}, e.snapshot);
 }
-function il(e) {
-	nl(hl, e ? "true" : "false");
-}
-function al(e) {
-	nl(gl, e ? "true" : "false");
-}
-function ol() {
-	var e = !rl().enabled;
-	return il(e), e;
-}
-function sl(e) {
-	nl(_l, String(e));
-}
-function cl(e) {
-	nl(vl, String(e));
-}
-function ll(e) {
-	nl(yl, String(e));
-}
-function ul(e) {
-	nl(bl, String(e));
-}
-function dl(e) {
-	nl(xl, String(e));
-}
-function fl(e) {
-	nl(Sl, String(e));
-}
-function pl(e) {
-	nl(Cl, String(e));
-}
 function ml(e) {
-	nl(wl, e ? "true" : "false");
+	fl(Tl, e ? "true" : "false");
 }
-var hl, gl, _l, vl, yl, bl, xl, Sl, Cl, wl, Tl, El, Dl, Ol, kl = t((() => {
-	C(), E(), O(), hl = "minimap.enabled", gl = "minimap.moveMode", _l = "minimap.position", vl = "minimap.customX", yl = "minimap.customY", bl = "minimap.size", xl = "minimap.zoom", Sl = "minimap.mode", Cl = "minimap.opacity", wl = "minimap.showEvents", Tl = D([
+function hl(e) {
+	fl(El, e ? "true" : "false");
+}
+function gl() {
+	var e = !pl().enabled;
+	return ml(e), e;
+}
+function _l(e) {
+	fl(Dl, String(e));
+}
+function vl(e) {
+	fl(Ol, String(e));
+}
+function yl(e) {
+	fl(kl, String(e));
+}
+function bl(e) {
+	fl(Al, String(e));
+}
+function xl(e) {
+	fl(jl, String(e));
+}
+function Sl(e) {
+	fl(Ml, String(e));
+}
+function Cl(e) {
+	fl(Nl, String(e));
+}
+function wl(e) {
+	fl(Pl, e ? "true" : "false");
+}
+var Tl, El, Dl, Ol, kl, Al, jl, Ml, Nl, Pl, Fl, Il, Ll, Rl, zl = t((() => {
+	C(), E(), O(), Tl = "minimap.enabled", El = "minimap.moveMode", Dl = "minimap.position", Ol = "minimap.customX", kl = "minimap.customY", Al = "minimap.size", jl = "minimap.zoom", Ml = "minimap.mode", Nl = "minimap.opacity", Pl = "minimap.showEvents", Fl = D([
 		"top-right",
 		"top-left",
 		"bottom-right",
 		"bottom-left",
 		"custom"
-	]), El = D(["follow", "full"]), Dl = {
+	]), Il = D(["follow", "full"]), Ll = {
 		storage: S,
 		snapshot: null
-	}, Ol = /* @__PURE__ */ new WeakMap();
+	}, Rl = /* @__PURE__ */ new WeakMap();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapCharacters.js
-function Al(e, t) {
+function Bl(e, t) {
 	let n = /* @__PURE__ */ new Map(), r, i = /* @__PURE__ */ new Map();
 	function a(t, n) {
 		if (!n.characterName && !n.tileId) return null;
@@ -17987,17 +27642,17 @@ function Al(e, t) {
 		}
 	};
 }
-function jl(e = T()) {
+function Vl(e = T()) {
 	let t = w();
-	return t ? (t.__cheatMapCharacters || (t.__cheatMapCharacters = Al(t, e && e.assets || be(t))), t.__cheatMapCharacters) : null;
+	return t ? (t.__cheatMapCharacters || (t.__cheatMapCharacters = Bl(t, e && e.assets || be(t))), t.__cheatMapCharacters) : null;
 }
-var Ml = t((() => {
+var Hl = t((() => {
 	Ee(), E();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapMarkers.js
-function Nl(e, t) {
-	let n = e.$dataMap, r = e.$dataCommonEvents, i = e.SceneManager && e.SceneManager._scene, a = t._mapId, o = zl.get(e);
+function Ul(e, t) {
+	let n = e.$dataMap, r = e.$dataCommonEvents, i = e.SceneManager && e.SceneManager._scene, a = t._mapId, o = Yl.get(e);
 	return (!o || o.map !== t || o.mapId !== a || o.dataMap !== n || o.commonEvents !== r || o.scene !== i) && (o = {
 		map: t,
 		mapId: a,
@@ -18005,20 +27660,20 @@ function Nl(e, t) {
 		commonEvents: r,
 		scene: i,
 		pages: /* @__PURE__ */ new WeakMap()
-	}, zl.set(e, o)), o.pages;
+	}, Yl.set(e, o)), o.pages;
 }
-function Pl(e, t, n, r) {
-	if (!n || typeof n != "object") return Fl(e, n, r);
+function Wl(e, t, n, r) {
+	if (!n || typeof n != "object") return Gl(e, n, r);
 	let i = t.get(n);
 	if (i && i.list === n.list && i.characterName === r) return i.category;
-	let a = Fl(e, n, r);
+	let a = Gl(e, n, r);
 	return t.set(n, {
 		list: n.list,
 		characterName: r,
 		category: a
 	}), a;
 }
-function Fl(e, t, n) {
+function Gl(e, t, n) {
 	let r = [t && t.list || []], i = /* @__PURE__ */ new Set(), a = !1, o = 2048;
 	for (let t = 0; t < r.length && o > 0; t++) {
 		let n = r[t];
@@ -18036,23 +27691,23 @@ function Fl(e, t, n) {
 	}
 	return a ? "treasure" : n ? "npc" : "event";
 }
-function Il(e) {
+function Kl(e) {
 	let t = e && e.$gameMap;
-	if (!t) return e && typeof e == "object" && zl.delete(e), [];
-	let n = Nl(e, t);
+	if (!t) return e && typeof e == "object" && Yl.delete(e), [];
+	let n = Ul(e, t);
 	return (typeof t.events == "function" ? t.events() : t._events || []).reduce((t, r) => {
 		if (!r || r._erased || r._pageIndex === -1) return t;
 		try {
-			let i = Number(r._eventId || r.eventId && r.eventId()) || 0, a = e.$dataMap && e.$dataMap.events && e.$dataMap.events[i], o = typeof r.page == "function" ? r.page() : a && a.pages && a.pages[r._pageIndex || 0], s = o && o.image, c = String(a && a.name || "Event " + i), l = String(typeof r.characterName == "function" ? r.characterName() : r._characterName === void 0 ? s && s.characterName || "" : r._characterName), u = Pl(e, n, o, l), d = Number.isFinite(r._realX) ? r._realX : r.x === void 0 ? r._x : r.x, f = Number.isFinite(r._realY) ? r._realY : r.y === void 0 ? r._y : r.y;
+			let i = Number(r._eventId || r.eventId && r.eventId()) || 0, a = e.$dataMap && e.$dataMap.events && e.$dataMap.events[i], o = typeof r.page == "function" ? r.page() : a && a.pages && a.pages[r._pageIndex || 0], s = o && o.image, c = String(a && a.name || "Event " + i), l = String(typeof r.characterName == "function" ? r.characterName() : r._characterName === void 0 ? s && s.characterName || "" : r._characterName), u = Wl(e, n, o, l), d = Number.isFinite(r._realX) ? r._realX : r.x === void 0 ? r._x : r.x, f = Number.isFinite(r._realY) ? r._realY : r.y === void 0 ? r._y : r.y;
 			if (!Number.isFinite(d) || !Number.isFinite(f)) return t;
-			let p = Xi(e, r, a);
+			let p = oa(e, r, a);
 			t.push({
 				id: i,
 				name: c,
 				x: d,
 				y: f,
 				kind: u,
-				color: Rl[u],
+				color: Jl[u],
 				erased: !1,
 				characterName: l,
 				tileId: Number(typeof r.tileId == "function" ? r.tileId() : r._tileId || s && s.tileId) || 0,
@@ -18070,7 +27725,7 @@ function Il(e) {
 		return t;
 	}, []);
 }
-function Ll(e, t) {
+function ql(e, t) {
 	if (e.kind === "actor") return t.player !== !1;
 	if (e.kind === "saved") return t.saved !== !1;
 	let n = {
@@ -18081,37 +27736,37 @@ function Ll(e, t) {
 	}[e.kind] || "events";
 	return !e.erased && !e.transparent && e.opacity !== 0 && t[n] !== !1;
 }
-var Rl, zl, Bl = t((() => {
-	Qi(), Rl = {
+var Jl, Yl, Xl = t((() => {
+	ca(), Jl = {
 		npc: "#ffd700",
 		enemy: "#ff8c00",
 		treasure: "#0066ff",
 		event: "#ffd700"
-	}, zl = /* @__PURE__ */ new WeakMap();
+	}, Yl = /* @__PURE__ */ new WeakMap();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/minimap/MinimapRenderer.js
-function Vl() {
+function Zl() {
 	let e = w();
 	return e ? (e.__cheatMapArtwork || (e.__cheatMapArtwork = ke(e)), e.__cheatMapArtwork) : null;
 }
-function Hl() {
-	let e = Vl();
+function Ql() {
+	let e = Zl();
 	return e ? e.status() : {
 		stage: "idle",
 		detail: "Game unavailable",
 		cacheKey: ""
 	};
 }
-function Ul() {
-	let e = Vl();
-	return e && e.render(void 0, void 0, Jc());
+function $l() {
+	let e = Zl();
+	return e && e.render(void 0, void 0, il());
 }
-function Wl() {
-	let e = Vl();
+function eu() {
+	let e = Zl();
 	e && e.clear();
 }
-function Gl() {
+function tu() {
 	let e = {
 		onMap: !1,
 		playerX: 0,
@@ -18123,23 +27778,23 @@ function Gl() {
 		if (!t.Scene_Map || !(t.SceneManager._scene instanceof t.Scene_Map)) return e;
 		e.onMap = !0;
 		let n = t.$gamePlayer;
-		e.playerX = Number.isFinite(n._realX) ? n._realX : n.x, e.playerY = Number.isFinite(n._realY) ? n._realY : n.y, e.direction = typeof n.direction == "function" ? n.direction() : n._direction || 2, e.events = Il(t);
+		e.playerX = Number.isFinite(n._realX) ? n._realX : n.x, e.playerY = Number.isFinite(n._realY) ? n._realY : n.y, e.direction = typeof n.direction == "function" ? n.direction() : n._direction || 2, e.events = Kl(t);
 	} catch (e) {}
 	return e;
 }
-var Kl = t((() => {
-	E(), Ae(), Zc(), Ml(), Bl();
-})), ql, Jl = t((() => {
-	L(), kl(), Kl(), $c(), ql = {
+var nu = t((() => {
+	E(), Ae(), sl(), Hl(), Xl();
+})), ru, iu = t((() => {
+	L(), zl(), nu(), ll(), ru = {
 		name: "MinimapPanel",
 		props: { embedded: Boolean },
-		components: { MapLayers: Qc },
+		components: { MapLayers: cl },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-card-subtitle class=\"pa-1\">{{ $cheatT('Realistic Minimap') }}</v-card-subtitle>\n    <map-layers v-if=\"!embedded\"/>\n    <v-row dense class=\"ma-0\">\n        <v-col cols=\"12\"><v-switch v-model=\"settings.moveMode\" :label=\"$cheatT('Move minimap (drag handle or arrow keys)')\" dense hide-details @change=\"onMoveModeChange\"/><v-btn x-small text @click=\"resetPosition\">{{ $cheatT('Reset position') }}</v-btn><div class=\"caption\">{{ $cheatT('Close the cheat overlay, move the minimap, then press Escape on its handle to finish. Normal mode is click-through.') }}</div></v-col>\n        <v-col cols=\"12\">\n            <v-switch\n                v-model=\"settings.enabled\"\n                :label=\"$cheatT('Show minimap')\"\n                dense hide-details class=\"my-0\"\n                @change=\"onEnabledChange\"></v-switch>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-switch\n                v-model=\"settings.showEvents\"\n                :label=\"$cheatT('Show characters and event markers')\"\n                dense hide-details class=\"my-0\"\n                @change=\"onShowEventsChange\"></v-switch>\n        </v-col>\n        <v-col cols=\"12\" md=\"6\">\n            <v-select\n                :label=\"$cheatT('Position')\"\n                v-model=\"settings.position\"\n                :items=\"positions\"\n                outlined dense hide-details\n                @change=\"onPositionChange\"></v-select>\n        </v-col>\n        <v-col cols=\"12\" md=\"6\">\n            <v-select\n                :label=\"$cheatT('Mode')\"\n                v-model=\"settings.mode\"\n                :items=\"modes\"\n                outlined dense hide-details\n                @change=\"onModeChange\"></v-select>\n        </v-col>\n        <v-col cols=\"6\" v-if=\"settings.position === 'custom'\">\n            <v-text-field\n                :label=\"$cheatT('X (px)')\"\n                v-model=\"settings.customX\"\n                outlined dense hide-details\n                @keydown.self.stop\n                @change=\"onCustomXChange\"\n                @focus=\"$event.target.select()\"></v-text-field>\n        </v-col>\n        <v-col cols=\"6\" v-if=\"settings.position === 'custom'\">\n            <v-text-field\n                :label=\"$cheatT('Y (px)')\"\n                v-model=\"settings.customY\"\n                outlined dense hide-details\n                @keydown.self.stop\n                @change=\"onCustomYChange\"\n                @focus=\"$event.target.select()\"></v-text-field>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.size\"\n                :label=\"$cheatT('Size')\"\n                min=\"96\"\n                max=\"320\"\n                step=\"8\"\n                thumb-label=\"always\"\n                @change=\"onSizeChange\">\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.zoom\"\n                :label=\"$cheatT('Zoom')\"\n                min=\"0.5\"\n                max=\"4\"\n                step=\"0.25\"\n                thumb-label=\"always\"\n                @change=\"onZoomChange\">\n                <template v-slot:thumb-label=\"{ value }\">\n                    {{ Math.round(value * 100) }}%\n                </template>\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <v-slider\n                v-model=\"settings.opacity\"\n                :label=\"$cheatT('Opacity')\"\n                min=\"0.2\"\n                max=\"1.0\"\n                step=\"0.05\"\n                thumb-label=\"always\"\n                @change=\"onOpacityChange\">\n                <template v-slot:thumb-label=\"{ value }\">\n                    {{ Math.round(value * 100) }}%\n                </template>\n            </v-slider>\n        </v-col>\n        <v-col cols=\"12\">\n            <p class=\"caption cheat-muted mb-0\">{{ $cheatT(\"Follow centers on the directional player arrow. Full fits the map. Use the minimap's cursor button to pan and inspect; normal mode lets clicks reach the game. Toggle anytime with Alt+N.\") }}</p>\n            <p class=\"caption mb-0\">{{ $cheatT('Status:') }} {{ statusText }}</p>\n        </v-col>\n    </v-row>\n</v-card>\n    ",
 		data() {
 			return {
-				settings: rl(),
-				positions: Tl,
-				modes: El,
+				settings: pl(),
+				positions: Fl,
+				modes: Il,
 				statusText: "unknown"
 			};
 		},
@@ -18157,34 +27812,34 @@ var Kl = t((() => {
 		},
 		methods: {
 			onMoveModeChange() {
-				al(this.settings.moveMode);
+				hl(this.settings.moveMode);
 			},
 			resetPosition() {
-				sl("top-right"), cl(8), ll(8), al(!1), this.initializeVariables();
+				_l("top-right"), vl(8), yl(8), hl(!1), this.initializeVariables();
 			},
 			initializeVariables() {
-				this.settings = rl(), this.refreshStatus();
+				this.settings = pl(), this.refreshStatus();
 			},
 			refreshStatus() {
-				this.settings.moveMode = rl().moveMode;
+				this.settings.moveMode = pl().moveMode;
 				try {
-					var e = Hl();
+					var e = Ql();
 					this.statusText = e.stage + (e.detail ? " - " + e.detail : "");
 				} catch (e) {
 					this.statusText = "unavailable";
 				}
 			},
 			onEnabledChange() {
-				il(this.settings.enabled), I(this, function() {});
+				ml(this.settings.enabled), I(this, function() {});
 			},
 			onShowEventsChange() {
-				ml(this.settings.showEvents), I(this, function() {});
+				wl(this.settings.showEvents), I(this, function() {});
 			},
 			onPositionChange() {
-				sl(this.settings.position), I(this, function() {});
+				_l(this.settings.position), I(this, function() {});
 			},
 			onModeChange() {
-				fl(this.settings.mode), I(this, function() {});
+				Sl(this.settings.mode), I(this, function() {});
 			},
 			onCustomXChange() {
 				var e = F(this.settings.customX, {
@@ -18192,7 +27847,7 @@ var Kl = t((() => {
 					integer: !0,
 					min: 0
 				});
-				this.settings.customX = e, cl(e);
+				this.settings.customX = e, vl(e);
 			},
 			onCustomYChange() {
 				var e = F(this.settings.customY, {
@@ -18200,7 +27855,7 @@ var Kl = t((() => {
 					integer: !0,
 					min: 0
 				});
-				this.settings.customY = e, ll(e);
+				this.settings.customY = e, yl(e);
 			},
 			onSizeChange() {
 				var e = F(this.settings.size, {
@@ -18209,7 +27864,7 @@ var Kl = t((() => {
 					min: 96,
 					max: 320
 				});
-				this.settings.size = e, ul(e);
+				this.settings.size = e, bl(e);
 			},
 			onZoomChange() {
 				var e = F(this.settings.zoom, {
@@ -18217,7 +27872,7 @@ var Kl = t((() => {
 					min: .5,
 					max: 4
 				});
-				this.settings.zoom = e, dl(e);
+				this.settings.zoom = e, xl(e);
 			},
 			onOpacityChange() {
 				var e = F(this.settings.opacity, {
@@ -18225,18 +27880,18 @@ var Kl = t((() => {
 					min: .2,
 					max: 1
 				});
-				this.settings.opacity = e, pl(e);
+				this.settings.opacity = e, Cl(e);
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapScene.js
-function Yl(e, t, n, r, i) {
-	let a = Ql[r.kind] || Ql.event, o = 8 * i;
+function au(e, t, n, r, i) {
+	let a = cu[r.kind] || cu.event, o = 8 * i;
 	e.save(), e.translate(t, n), e.beginPath(), e.moveTo(0, o + 5), e.lineTo(-o * .8, o * .6), e.quadraticCurveTo(-o * 1.5, -o, 0, -o), e.quadraticCurveTo(o * 1.5, -o, o * .8, o * .6), e.closePath(), e.fillStyle = a.color, e.strokeStyle = "#0f172a", e.lineWidth = 2, e.fill(), e.stroke(), e.fillStyle = "#0f172a", e.font = "bold " + Math.round(10 * i) + "px sans-serif", e.textAlign = "center", e.textBaseline = "middle", e.fillText(a.glyph, 0, 0), e.restore();
 }
-function Xl(e, t, n, r, i, a, o) {
+function ou(e, t, n, r, i, a, o) {
 	let s = 9 * i;
 	e.save(), e.translate(t, n);
 	let c = o ? 0 : (Math.sin((a || 0) / 350) + 1) / 2;
@@ -18247,7 +27902,7 @@ function Xl(e, t, n, r, i, a, o) {
 		8: 0
 	}[r] || 0), e.beginPath(), e.moveTo(0, -s), e.lineTo(s * .72, s * .8), e.lineTo(0, s * .38), e.lineTo(-s * .72, s * .8), e.closePath(), e.fillStyle = "#38bdf8", e.strokeStyle = "#ffffff", e.lineWidth = 2, e.fill(), e.stroke(), e.restore();
 }
-function Zl(e) {
+function su(e) {
 	let t = e.ownerDocument.createElement("canvas"), n, r, i = "";
 	function a(a, o) {
 		let s = o.camera, c = o.layers, l = o.game, u = e.getContext("2d");
@@ -18294,18 +27949,18 @@ function Zl(e) {
 			n = a, r = l.$dataMap, i = d;
 		}
 		u.clearRect(0, 0, s.width, s.height), u.drawImage(t, 0, 0);
-		let f = c.sprites ? jl() : null;
+		let f = c.sprites ? Vl() : null;
 		f && f.beginFrame(), (o.markers || []).forEach((e) => {
-			if (!Ll(e, c) || e.isPlayer) return;
+			if (!ql(e, c) || e.isPlayer) return;
 			let t = s.ox + (e.x + .5) * s.unit, n = s.oy + (e.y + .5) * s.unit;
 			if (t < -40 || n < -64 || t > s.width + 40 || n > s.height + 64) return;
 			let r = !1;
-			if (e.kind === "saved" ? (Pc(u, t, n, e.flags, c.markerScale || 1), r = !0) : f && (r = f.draw(u, e, {
+			if (e.kind === "saved" ? (Wc(u, t, n, e.flags, c.markerScale || 1), r = !0) : f && (r = f.draw(u, e, {
 				unit: s.unit,
 				ox: s.ox,
 				oy: s.oy,
 				scale: c.markerScale
-			})), r || Yl(u, t, n, e, c.markerScale || 1), c.labels) {
+			})), r || au(u, t, n, e, c.markerScale || 1), c.labels) {
 				let r = (e.name || "Event") + (e.kind === "saved" ? "" : " #" + (e.actorId || e.id));
 				u.font = "11px sans-serif", u.textAlign = "left", u.textBaseline = "bottom";
 				let i = Math.min(220, u.measureText(r).width + 10);
@@ -18315,7 +27970,7 @@ function Zl(e) {
 		let p = o.selection;
 		p && (u.strokeStyle = "#ffffff", u.lineWidth = 2, u.strokeRect(s.ox + p.x * s.unit, s.oy + p.y * s.unit, s.unit, s.unit));
 		let m = o.player;
-		c.player && m && Xl(u, s.ox + (m.x + .5) * s.unit, s.oy + (m.y + .5) * s.unit, m.direction, c.markerScale || 1, o.time, o.reducedMotion);
+		c.player && m && ou(u, s.ox + (m.x + .5) * s.unit, s.oy + (m.y + .5) * s.unit, m.direction, c.markerScale || 1, o.time, o.reducedMotion);
 	}
 	return {
 		draw: a,
@@ -18324,8 +27979,8 @@ function Zl(e) {
 		}
 	};
 }
-var Ql, $l = t((() => {
-	Ml(), Bl(), O(), Fc(), Ql = D({
+var cu, lu = t((() => {
+	Hl(), Xl(), O(), Gc(), cu = D({
 		actor: {
 			label: "Party member",
 			color: "#34d399",
@@ -18360,7 +28015,7 @@ var Ql, $l = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapFrames.js
-function eu(e, t) {
+function uu(e, t) {
 	let n = !1, r, i = (a) => {
 		n || (r = e.requestAnimationFrame(i), (!e.document || !e.document.hidden) && t(a));
 	};
@@ -18368,13 +28023,13 @@ function eu(e, t) {
 		n = !0, e.cancelAnimationFrame(r);
 	};
 }
-var tu = t((() => {}));
+var du = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/map/MapSelection.js
-function nu(e, t, n, r, i = 0) {
+function fu(e, t, n, r, i = 0) {
 	let a = Math.max(.65, i > 0 ? 10 * (n.markerScale || 1) / i : 0), o = null, s = Infinity;
 	t.forEach((t) => {
-		if (!Ll(t, n)) return;
+		if (!ql(t, n)) return;
 		let r = t.x + .5 - e.x, c = t.y + .5 - e.y, l = t.kind === "saved" && i > 0 ? c - 12 * (n.markerScale || 1) / i : c, u = Math.min(r * r + c * c, r * r + l * l);
 		u <= a * a && u < s && (o = t, s = u);
 	});
@@ -18388,19 +28043,19 @@ function nu(e, t, n, r, i = 0) {
 	};
 	return o && o.actorId && (c.actorId = o.actorId), o && o.kind === "saved" && (c.flags = o.flags || []), c;
 }
-function ru(e, t) {
+function pu(e, t) {
 	if (!e || !t || !e.Scene_Map || !(e.SceneManager && e.SceneManager._scene instanceof e.Scene_Map)) return !1;
 	let n = e.$gamePlayer, r = e.$dataMap;
 	if (!n || !r || !e.$gameMap || e.$gameMap.mapId() !== t.mapId) return !1;
 	let i = t.x, a = t.y;
 	return !Number.isInteger(i) || !Number.isInteger(a) || i < 0 || a < 0 || i >= r.width || a >= r.height ? !1 : (n.setPosition(i, a), n.center && n.center(i, a), n.makeEncounterCount && n.makeEncounterCount(), !0);
 }
-var iu = t((() => {
-	Bl();
+var mu = t((() => {
+	Xl();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/components/InteractiveMap.js
-function au() {
+function hu() {
 	try {
 		let e = JSON.parse(S.getItem("map.interactiveView") || "null");
 		return {
@@ -18416,13 +28071,13 @@ function au() {
 		};
 	}
 }
-var ou, su = t((() => {
-	$c(), Vc(), zc(), Qi(), B(), fi(), Jl(), E(), C(), A(), Zc(), Bl(), Kl(), Tc(), $l(), tu(), iu(), Oc(), kl(), ou = {
+var gu, _u = t((() => {
+	ll(), Zc(), Yc(), ca(), B(), Si(), iu(), E(), C(), A(), sl(), Xl(), nu(), Fc(), lu(), du(), mu(), Rc(), zl(), gu = {
 		name: "InteractiveMap",
 		components: {
-			MapLayers: Qc,
-			MinimapPanel: ql,
-			SaveMapPoint: Bc,
+			MapLayers: cl,
+			MinimapPanel: ru,
+			SaveMapPoint: Xc,
 			GameAsset: z
 		},
 		props: {
@@ -18433,7 +28088,7 @@ var ou, su = t((() => {
 			}
 		},
 		data() {
-			let e = au();
+			let e = hu();
 			return {
 				zoom: e.zoom,
 				follow: e.follow,
@@ -18457,7 +28112,7 @@ var ou, su = t((() => {
 				height: 380,
 				playerLabel: "",
 				message: "",
-				markerStyles: Ql,
+				markerStyles: cu,
 				legend: !1
 			};
 		},
@@ -18477,7 +28132,7 @@ var ou, su = t((() => {
 		} },
 		template: "\n<section class=\"interactive-map\" :class=\"{ 'interactive-map--compact': compact, 'interactive-map--locked': !interactionEnabled }\" :style=\"{height: compact ? '100%' : surfaceHeight + 'px'}\"\n @keydown.stop @keyup.stop @mousedown.stop @mouseup.stop @touchstart.stop @touchend.stop @click.stop @contextmenu.prevent.stop>\n  <canvas ref=\"mapCanvas\" class=\"interactive-map__canvas\" :width=\"width\" :height=\"height\" tabindex=\"0\" :aria-label=\"$cheatT('Interactive game map. Drag or use arrow keys to pan; plus and minus zoom. Click to inspect a location.')\"\n   :style=\"{pointerEvents: interactionEnabled ? 'auto' : 'none'}\" @pointerdown.stop.prevent=\"startPan\" @wheel.stop.prevent=\"wheelZoom\" @click=\"onCanvasClick\" @mousemove=\"onCanvasMouseMove\" @mouseleave=\"hoverInfo = ''\" @keydown.prevent=\"mapKey\"/>\n  <div class=\"interactive-map__heading\"><v-icon small>mdi-map-outline</v-icon><span>{{mapName}}</span><span class=\"interactive-map__live\" v-if=\"onMap\">{{ $cheatT('LIVE') }}</span></div>\n  <div class=\"interactive-map__tools\" role=\"toolbar\" :aria-label=\"$cheatT('Map controls')\" @pointerdown.stop>\n    <button v-if=\"compact\" type=\"button\" class=\"map-tool\" :class=\"{'is-active': interactionEnabled}\" :aria-pressed=\"String(interactionEnabled)\" :aria-label=\"$cheatT('Interact with minimap')\" :title=\"$cheatT('Enable pan and selection; off lets clicks reach the game')\" @click=\"interactionEnabled = !interactionEnabled\"><v-icon small>mdi-cursor-default-outline</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'find'}\" :aria-label=\"$cheatT('Find map event')\" :title=\"$cheatT('Find NPC, enemy, item or event')\" @click=\"openDrawer('find')\"><v-icon small>mdi-magnify</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'layers'}\" :aria-label=\"$cheatT('Map layers')\" :title=\"$cheatT('Layers and markers')\" @click=\"openDrawer('layers')\"><v-icon small>mdi-layers-outline</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': drawer === 'display'}\" :aria-label=\"$cheatT('Map settings')\" :title=\"$cheatT('Map and minimap settings')\" @click=\"openDrawer('display')\"><v-icon small>mdi-tune</v-icon></button>\n  </div>\n  <div class=\"interactive-map__navigation\" role=\"toolbar\" :aria-label=\"$cheatT('Map navigation')\" @pointerdown.stop>\n    <button type=\"button\" class=\"map-tool\" :aria-label=\"$cheatT('Zoom in')\" :title=\"$cheatT('Zoom in (+)')\" @click=\"zoomBy(1.3)\"><v-icon small>mdi-plus</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :aria-label=\"$cheatT('Zoom out')\" :title=\"$cheatT('Zoom out (-)')\" @click=\"zoomBy(1/1.3)\"><v-icon small>mdi-minus</v-icon></button>\n    <span class=\"map-tool__divider\"></span>\n    <button type=\"button\" class=\"map-tool\" :class=\"{'is-active': follow}\" :aria-pressed=\"String(follow)\" :aria-label=\"$cheatT('Follow player')\" :title=\"$cheatT('Follow player (F)')\" @click=\"followPlayer\"><v-icon small>mdi-navigation</v-icon></button>\n    <button type=\"button\" class=\"map-tool\" :aria-label=\"$cheatT('Fit whole map')\" :title=\"$cheatT('Fit whole map (0)')\" @click=\"fitMap\"><v-icon small>mdi-fit-to-screen-outline</v-icon></button>\n  </div>\n  <aside v-if=\"drawer\" class=\"interactive-map__drawer\" :aria-label=\"drawer === 'layers' ? $cheatT('Map layers') : drawer === 'find' ? $cheatT('Find on map') : $cheatT('Map settings')\" @pointerdown.stop @wheel.stop>\n    <header><strong>{{drawer === 'layers' ? $cheatT('Layers & markers') : drawer === 'find' ? $cheatT('Find on map') : drawer === 'floating' ? $cheatT('Floating minimap settings') : $cheatT('Map settings')}}</strong><button type=\"button\" class=\"map-tool\" :aria-label=\"$cheatT('Close map settings')\" @click=\"drawer = ''\"><v-icon small>mdi-close</v-icon></button></header>\n    <map-layers v-if=\"drawer === 'layers'\" inline @change=\"renderMap\"/>\n    <div v-else-if=\"drawer === 'find'\" class=\"map-settings\">\n      <v-text-field v-model=\"search\" :label=\"$cheatT('Name or event ID')\" dense outlined hide-details @input=\"updateSearch\"/>\n      <button v-for=\"row in searchRows\" :key=\"row.id\" type=\"button\" class=\"map-result\" @click=\"selectEvent(row)\"><span class=\"map-result__kind\" :style=\"{color: markerStyles[row.kind].color}\">{{ $cheatT(markerStyles[row.kind].label) }}</span><strong>{{row.name}}</strong><small>#{{row.id}} · {{Math.floor(row.x)}}, {{Math.floor(row.y)}}</small></button>\n      <p v-if=\"!searchRows.length\" class=\"caption\">{{ $cheatT('No visible events match. Hidden layers are excluded.') }}</p>\n    </div>\n    <minimap-panel v-else-if=\"drawer === 'floating'\" embedded/>\n    <div v-else class=\"map-settings\">\n      <v-select v-model=\"renderMode\" :items=\"[{text:$cheatT('Game artwork'),value:'realistic'},{text:$cheatT('Radar / passability'),value:'radar'}]\" :label=\"$cheatT('Map display')\" outlined dense hide-details @change=\"saveView\"/>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"drawer = 'floating'\" data-feature=\"floating-minimap\"><v-icon small>mdi-picture-in-picture-bottom-right-outline</v-icon> {{ $cheatT('Floating minimap settings') }} <v-icon small>mdi-chevron-right</v-icon></button>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"legend = !legend\"><v-icon small>mdi-map-legend</v-icon> {{legend ? $cheatT('Hide') : $cheatT('Show')}} {{ $cheatT('marker legend') }}</button>\n      <button type=\"button\" class=\"map-settings__link\" @click=\"refreshArtwork\"><v-icon small>mdi-refresh</v-icon> {{ $cheatT('Refresh artwork') }}</button>\n      <p class=\"caption\">{{ $cheatT('Drag to pan · Scroll to zoom · F to follow · 0 to fit. Click to inspect; use Teleport to move.') }}</p>\n      <p class=\"caption\" role=\"status\">{{renderStatus}}</p>\n    </div>\n  </aside>\n  <div v-if=\"legend && !drawer\" class=\"interactive-map__legend\"><span v-for=\"(style,kind) in markerStyles\" :key=\"kind\"><i :style=\"{background:style.color}\"></i>{{ $cheatT(style.label) }}</span></div>\n  <div v-if=\"selection && !drawer\" class=\"interactive-map__selection\" @pointerdown.stop>\n    <div class=\"interactive-map__selection-header\"><div><span class=\"map-result__kind\">{{selection.kind === 'location' ? $cheatT('Location') : $cheatT(markerStyles[selection.kind].label)}}</span><strong>{{selection.name}}</strong><small>{{ $cheatT('X') }} {{selection.x}} {{ $cheatT('· Y') }} {{selection.y}}<template v-if=\"selection.id\"> · #{{selection.id}}</template></small></div><button type=\"button\" class=\"map-tool\" :aria-label=\"$cheatT('Clear map selection')\" @click=\"selection = null\"><v-icon small>mdi-close</v-icon></button></div>\n    <div class=\"interactive-map__selection-actions\" role=\"toolbar\" :aria-label=\"$cheatT('Selected map character actions')\">\n    <button type=\"button\" class=\"map-teleport\" @click=\"teleportSelection\" :aria-label=\"$cheatT('Teleport to selected location')\"><v-icon small>mdi-map-marker</v-icon> {{ $cheatT('Teleport') }}</button>\n    <button v-if=\"selection.actorId || (selection.id && selection.kind !== 'saved')\" type=\"button\" class=\"map-teleport\" @click=\"openActor\"><v-icon small>mdi-account</v-icon> {{selection.actorId ? $cheatT('Open actor') : $cheatT('Actors...')}}</button>\n    <button v-if=\"selection.id && selection.kind !== 'actor' && selection.kind !== 'saved'\" type=\"button\" class=\"map-teleport\" @click=\"analyzeSelection\"><v-icon small>mdi-magnify-scan</v-icon> {{ $cheatT('Analyze') }}</button>\n    <button type=\"button\" class=\"map-teleport\" @click=\"savingPoint = !savingPoint\"><v-icon small>mdi-map-marker-plus</v-icon> {{ $cheatT('Save point') }}</button>\n    </div>\n  </div>\n  <v-dialog v-model=\"actorPicker\" max-width=\"440\" scrollable><v-card><v-card-title class=\"subtitle-1\">{{ $cheatT('All actors') }}</v-card-title><v-card-text class=\"map-actor-picker\"><p class=\"caption\">{{ $cheatT('Includes non-party characters. Choose the matching record to open its editor; this does not change the selected event.') }}</p><v-text-field v-model=\"actorSearch\" :label=\"$cheatT('Search actors by name or ID')\" dense outlined hide-details @keydown.stop/><v-list dense class=\"map-actor-picker__list\"><v-list-item v-for=\"actor in filteredActors\" :key=\"actor.id\" @click=\"openActorRecord(actor.id)\"><game-asset kind=\"actor\" :record-id=\"actor.id\" :label=\"actor.name\" :size=\"28\" :navigate=\"false\" class=\"mr-2\"/><v-list-item-content><v-list-item-title>{{actor.name}}</v-list-item-title></v-list-item-content><v-list-item-action>#{{actor.id}}</v-list-item-action></v-list-item><div v-if=\"!filteredActors.length\" class=\"caption pa-2\">{{ $cheatT('No actor records match.') }}</div></v-list></v-card-text><v-card-actions><v-btn text @click=\"actorPicker=false\">{{ $cheatT('Close') }}</v-btn></v-card-actions></v-card></v-dialog>\n  <div class=\"interactive-map__status\" aria-live=\"off\"><span>{{onMap ? (hoverInfo || playerLabel) : $cheatT('No active map')}}</span><span v-if=\"!compact\">{{Math.round(zoom*100)}}%</span></div>\n  <div v-if=\"selection && savingPoint && !drawer\" class=\"interactive-map__point-form\" @pointerdown.stop @wheel.stop><save-map-point :point=\"selection\" @saved=\"pointSaved\" @cancel=\"savingPoint=false\"/></div>\n  <div v-if=\"message\" class=\"interactive-map__message\" role=\"status\">{{message}}</div>\n</section>",
 		mounted() {
-			this._scene = Zl(this.$refs.mapCanvas), this._game = w(), this._reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)"), this._resize = () => this.measure(), window.addEventListener("resize", this._resize), window.addEventListener("cheat-layout-change", this._resize), window.ResizeObserver && (this._observer = new window.ResizeObserver(this._resize), this._observer.observe(this.$el.parentElement)), this.measure(), this.renderMap(), this._stopFrames = eu(window, (e) => {
+			this._scene = su(this.$refs.mapCanvas), this._game = w(), this._reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)"), this._resize = () => this.measure(), window.addEventListener("resize", this._resize), window.addEventListener("cheat-layout-change", this._resize), window.ResizeObserver && (this._observer = new window.ResizeObserver(this._resize), this._observer.observe(this.$el.parentElement)), this.measure(), this.renderMap(), this._stopFrames = uu(window, (e) => {
 				this.active && (!this._observer && (!this._measureTime || e - this._measureTime > 250) && (this._measureTime = e, this.measure()), this.renderMap(e));
 			});
 		},
@@ -18486,16 +28141,16 @@ var ou, su = t((() => {
 		},
 		methods: {
 			analyzeSelection() {
-				this.selection && this.selection.mapId === this.currentMapId && ui(this.selection.mapId, this.selection.id);
+				this.selection && this.selection.mapId === this.currentMapId && bi(this.selection.mapId, this.selection.id);
 			},
 			openActor() {
 				if (this.selection) {
 					if (this.selection.actorId) return this.openActorRecord(this.selection.actorId);
-					this.actorChoices = Zi(this._game), this.actorSearch = "", this.actorPicker = !0;
+					this.actorChoices = sa(this._game), this.actorSearch = "", this.actorPicker = !0;
 				}
 			},
 			openActorRecord(e) {
-				this.actorPicker = !1, li(e);
+				this.actorPicker = !1, yi(e);
 			},
 			pointSaved() {
 				this.savingPoint = !1, this._pointsTime = 0, this.message = "Map point saved", this._messageUntil = Date.now() + 2200, this.renderMap();
@@ -18532,7 +28187,7 @@ var ou, su = t((() => {
 			},
 			renderMap(e) {
 				if (!this._scene || !this._game || !this.$el.getClientRects().length) return;
-				let t = Gl();
+				let t = tu();
 				if (this._frame = t, !t.onMap) {
 					this.onMap = !1;
 					return;
@@ -18541,13 +28196,13 @@ var ou, su = t((() => {
 				if (!r) return;
 				let i = n.$gameMap.mapId(), a = this.currentMapId !== i || this._mapIdentity !== r;
 				a && (this.currentMapId = i, this._mapIdentity = r, this._mapGeneration = (this._mapGeneration || 0) + 1, this._center = null, this.selection = null, this.savingPoint = !1, this.searchRows = [], this._scene.invalidate());
-				let o = this.compact ? rl() : null, s = o ? o.mode === "follow" : this.follow, c = o ? o.zoom * (s ? Math.max(1, r.width / 35, r.height / 35) : 1) : this.zoom;
+				let o = this.compact ? pl() : null, s = o ? o.mode === "follow" : this.follow, c = o ? o.zoom * (s ? Math.max(1, r.width / 35, r.height / 35) : 1) : this.zoom;
 				this.compact && (this.follow = s);
 				let l = s || !this._center ? {
 					x: t.playerX + .5,
 					y: t.playerY + .5
 				} : this._center;
-				this._camera = yc({
+				this._camera = kc({
 					mapWidth: r.width,
 					mapHeight: r.height,
 					width: this.width,
@@ -18556,9 +28211,9 @@ var ou, su = t((() => {
 					y: l.y,
 					zoom: c
 				});
-				let u = Jc();
-				this._visibleEvents = o && !o.showEvents ? [] : t.events, (!this._pointsTime || Date.now() - this._pointsTime > 1e3) && (this._savedPoints = Rc.read(), this._pointsTime = Date.now()), this._selectionMarkers = Yi(n).concat(this._visibleEvents, (this._savedPoints || []).filter((e) => e.mapId === i).map((e) => Object.assign({}, e, { kind: "saved" })));
-				let d = u.background && this.renderMode === "realistic" ? Ul() : null;
+				let u = il();
+				this._visibleEvents = o && !o.showEvents ? [] : t.events, (!this._pointsTime || Date.now() - this._pointsTime > 1e3) && (this._savedPoints = Jc.read(), this._pointsTime = Date.now()), this._selectionMarkers = aa(n).concat(this._visibleEvents, (this._savedPoints || []).filter((e) => e.mapId === i).map((e) => Object.assign({}, e, { kind: "saved" })));
+				let d = u.background && this.renderMode === "realistic" ? $l() : null;
 				this._scene.draw(d, {
 					game: n,
 					camera: this._camera,
@@ -18573,10 +28228,10 @@ var ou, su = t((() => {
 					selection: this.selection,
 					time: e || 0,
 					reducedMotion: !!(this._reducedMotion && this._reducedMotion.matches)
-				}), (a || !this._metaTime || Date.now() - this._metaTime > 100) && (this._metaTime = Date.now(), this.onMap = !0, this.mapName = String(n.$dataMapInfos && n.$dataMapInfos[i] && n.$dataMapInfos[i].name || "Map " + i), this.playerLabel = "You · X " + Math.floor(t.playerX) + " · Y " + Math.floor(t.playerY), this.renderStatus = u.background ? this.renderMode === "radar" ? "Passability radar" : d ? "Live map artwork" : Hl().detail || "Loading artwork; radar shown" : "Map background hidden", this.message && Date.now() > this._messageUntil && (this.message = ""));
+				}), (a || !this._metaTime || Date.now() - this._metaTime > 100) && (this._metaTime = Date.now(), this.onMap = !0, this.mapName = String(n.$dataMapInfos && n.$dataMapInfos[i] && n.$dataMapInfos[i].name || "Map " + i), this.playerLabel = "You · X " + Math.floor(t.playerX) + " · Y " + Math.floor(t.playerY), this.renderStatus = u.background ? this.renderMode === "radar" ? "Passability radar" : d ? "Live map artwork" : Ql().detail || "Loading artwork; radar shown" : "Map background hidden", this.message && Date.now() > this._messageUntil && (this.message = ""));
 			},
 			refreshArtwork() {
-				Wl(), this._scene && this._scene.invalidate(), this.renderMap();
+				eu(), this._scene && this._scene.invalidate(), this.renderMap();
 			},
 			openDrawer(e) {
 				this.drawer = this.drawer === e ? "" : e, e === "find" && this.updateSearch();
@@ -18585,8 +28240,8 @@ var ou, su = t((() => {
 				this.drawer = e === "floating-minimap" ? "floating" : "display";
 			},
 			updateSearch() {
-				let e = this._frame, t = this.search.toLowerCase().trim(), n = Jc();
-				this.searchRows = e ? (this._visibleEvents || []).filter((e) => Ll(e, n) && (!t || (e.name + " #" + e.id).toLowerCase().includes(t))).slice(0, 40).map((e) => Object.assign({}, e, {
+				let e = this._frame, t = this.search.toLowerCase().trim(), n = il();
+				this.searchRows = e ? (this._visibleEvents || []).filter((e) => ql(e, n) && (!t || (e.name + " #" + e.id).toLowerCase().includes(t))).slice(0, 40).map((e) => Object.assign({}, e, {
 					mapId: this.currentMapId,
 					mapRevision: this._mapGeneration
 				})) : [];
@@ -18597,14 +28252,14 @@ var ou, su = t((() => {
 					this.searchRows = [];
 					return;
 				}
-				let t = Jc(), n = Gl(), r = n.onMap && n.events.find((n) => n.id === e.id && Ll(n, t));
-				!r || this.compact && !rl().showEvents || (this.selection = nu({
+				let t = il(), n = tu(), r = n.onMap && n.events.find((n) => n.id === e.id && ql(n, t));
+				!r || this.compact && !pl().showEvents || (this.selection = fu({
 					x: r.x + .5,
 					y: r.y + .5
 				}, [r], t, this.currentMapId), this.follow = !1, this._center = {
 					x: r.x + .5,
 					y: r.y + .5
-				}, this.compact && (dl(Math.max(2, this._camera ? this._camera.zoom : 1)), fl("full")), this.zoom = Math.max(this.zoom, 2), this.drawer = "", this.saveView(), this.renderMap());
+				}, this.compact && (xl(Math.max(2, this._camera ? this._camera.zoom : 1)), Sl("full")), this.zoom = Math.max(this.zoom, 2), this.drawer = "", this.saveView(), this.renderMap());
 			},
 			point(e) {
 				let t = this.$refs.mapCanvas.getBoundingClientRect();
@@ -18615,26 +28270,26 @@ var ou, su = t((() => {
 			},
 			onCanvasMouseMove(e) {
 				if (!this._camera) return;
-				let t = this.point(e), n = bc(this._camera, t.x, t.y);
+				let t = this.point(e), n = Ac(this._camera, t.x, t.y);
 				this.hoverInfo = n ? "X " + Math.floor(n.x) + " · Y " + Math.floor(n.y) : "";
 			},
 			onCanvasClick(e) {
 				if (!this.interactionEnabled || !this._camera || Date.now() < this._suppressClickUntil) return;
-				let t = this.point(e), n = bc(this._camera, t.x, t.y);
-				n && (this.selection = nu(n, this._selectionMarkers || [], Jc(), this.currentMapId, this._camera.unit)), this.drawer = "";
+				let t = this.point(e), n = Ac(this._camera, t.x, t.y);
+				n && (this.selection = fu(n, this._selectionMarkers || [], il(), this.currentMapId, this._camera.unit)), this.drawer = "";
 			},
 			teleportSelection() {
-				let e = ru(this._game, this.selection);
+				let e = pu(this._game, this.selection);
 				this.message = e ? "Teleported to X " + this.selection.x + ", Y " + this.selection.y : "Location unavailable; select a location on the current map.", this._messageUntil = Date.now() + 2200, this.renderMap();
 			},
 			startPan(e) {
 				if (!this.interactionEnabled || !this._camera || e.button !== 0) return;
 				this._stopPan && this._stopPan(), this.$refs.mapCanvas.focus();
 				let t = this._camera, n = !1;
-				this._stopPan = Dc(e, (e, r) => {
+				this._stopPan = Lc(e, (e, r) => {
 					if (Math.abs(e) + Math.abs(r) < 4 && !n) return;
-					!n && this.compact && (fl("full"), dl(t.zoom)), n = !0, this.follow = !1;
-					let i = xc(t, e, r);
+					!n && this.compact && (Sl("full"), xl(t.zoom)), n = !0, this.follow = !1;
+					let i = jc(t, e, r);
 					this._center = {
 						x: i.x,
 						y: i.y
@@ -18647,10 +28302,10 @@ var ou, su = t((() => {
 				this.follow = !1, this.zoom = e.zoom, this._center = {
 					x: e.x,
 					y: e.y
-				}, this.compact && (fl("full"), dl(e.zoom)), this.saveView(), this.renderMap();
+				}, this.compact && (Sl("full"), xl(e.zoom)), this.saveView(), this.renderMap();
 			},
 			zoomBy(e, t) {
-				this._camera && this.applyCamera(Sc(this._camera, e, t));
+				this._camera && this.applyCamera(Mc(this._camera, e, t));
 			},
 			wheelZoom(e) {
 				this.interactionEnabled && this.zoomBy(e.deltaY < 0 ? 1.15 : 1 / 1.15, this.point(e));
@@ -18659,15 +28314,15 @@ var ou, su = t((() => {
 				this.zoom = 1, this.follow = !1, this._camera && (this._center = {
 					x: this._camera.mapWidth / 2,
 					y: this._camera.mapHeight / 2
-				}), this.compact && (fl("full"), dl(1)), this.saveView(), this.renderMap();
+				}), this.compact && (Sl("full"), xl(1)), this.saveView(), this.renderMap();
 			},
 			followPlayer() {
 				if (this.follow = !0, this.compact) {
-					if (this._camera && rl().mode !== "follow") {
+					if (this._camera && pl().mode !== "follow") {
 						let e = Math.max(1, this._camera.mapWidth / 35, this._camera.mapHeight / 35);
-						dl(Math.max(1, this._camera.zoom / e));
+						xl(Math.max(1, this._camera.zoom / e));
 					}
-					fl("follow");
+					Sl("follow");
 				} else this._camera && (this.zoom = Math.max(this.zoom, this._camera.mapWidth / 25, this._camera.mapHeight / 25));
 				this.saveView(), this.renderMap();
 			},
@@ -18677,14 +28332,14 @@ var ou, su = t((() => {
 					"ArrowRight",
 					"ArrowUp",
 					"ArrowDown"
-				].includes(e.key) && this.applyCamera(xc(this._camera, e.key === "ArrowLeft" ? 40 : e.key === "ArrowRight" ? -40 : 0, e.key === "ArrowUp" ? 40 : e.key === "ArrowDown" ? -40 : 0)));
+				].includes(e.key) && this.applyCamera(jc(this._camera, e.key === "ArrowLeft" ? 40 : e.key === "ArrowRight" ? -40 : 0, e.key === "ArrowUp" ? 40 : e.key === "ArrowDown" ? -40 : 0)));
 			}
 		}
 	};
-})), cu, lu = t((() => {
-	su(), cu = {
+})), vu, yu = t((() => {
+	_u(), vu = {
 		name: "MapEventPanel",
-		components: { InteractiveMap: ou },
+		components: { InteractiveMap: gu },
 		template: "<interactive-map ref=\"view\"/>",
 		methods: {
 			focusPoint(e) {
@@ -18695,8 +28350,8 @@ var ou, su = t((() => {
 			}
 		}
 	};
-})), uu, du = t((() => {
-	oe(), uu = {
+})), bu, xu = t((() => {
+	oe(), bu = {
 		name: "ShortcutPanel",
 		template: "\n<v-text-field\n    class=\"cheat-shortcut-input\"\n    v-model=\"showingText\"\n    :label=\"label\"\n    :solo=\"solo\"\n    :outlined=\"outlined\"\n    :background-color=\"backgroundColor\"\n    dense\n    hide-details\n    @keydown.self.stop.prevent=\"onShortcutInput\"\n    @focus=\"$event.target.select()\">\n    <template v-slot:append>\n        <v-btn \n            v-if=\"deletable\"\n            :disabled=\"shortcut.isEmpty()\"\n            small\n            :style=\"deleteBtnStyle\"\n            icon\n            @click=\"onDeleteClick\">\n            <v-icon small>mdi-close-circle</v-icon>\n        </v-btn>\n    </template>\n</v-text-field>\n    ",
 		data() {
@@ -18755,8 +28410,8 @@ var ou, su = t((() => {
 			}
 		}
 	};
-})), fu, pu = t((() => {
-	oe(), fu = class e {
+})), Su, Cu = t((() => {
+	oe(), Su = class e {
 		constructor() {
 			this.actionTable = Array(16 * 257);
 		}
@@ -18803,15 +28458,15 @@ var ou, su = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/Tools.js
-function mu(e) {
+function wu(e) {
 	let t = {};
-	for (let n in e) typeof e[n] == "object" && e[n] !== null ? t[n] = mu(e[n]) : t[n] = e[n];
+	for (let n in e) typeof e[n] == "object" && e[n] !== null ? t[n] = wu(e[n]) : t[n] = e[n];
 	return t;
 }
-var hu = t((() => {}));
+var Tu = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutConfig.js
-function gu(e, t, n) {
+function Eu(e, t, n) {
 	try {
 		e = Number(e);
 	} catch (e) {
@@ -18819,18 +28474,18 @@ function gu(e, t, n) {
 	}
 	return isNaN(e) || !Number.isInteger(e) ? "Value must be a number" : e < t || n < e ? `Value must be between [${t}, ${n}]` : !1;
 }
-function _u(e) {
-	let t = mu(e);
+function Du(e) {
+	let t = wu(e);
 	for (let n of Object.keys(e)) t[n].shortcut = x.fromString(e[n].shortcut);
 	return t;
 }
-function vu(e) {
-	let t = mu(e);
+function Ou(e) {
+	let t = wu(e);
 	for (let n of Object.keys(e)) t[n].shortcut = e[n].shortcut.asString();
 	return t;
 }
-var yu, bu, xu, Su = t((() => {
-	oe(), hu(), gn(), kl(), dn(), oa(), ln(), d(), yu = {
+var ku, Au, ju, Mu = t((() => {
+	oe(), Tu(), En(), zl(), xn(), ga(), yn(), d(), ku = {
 		openFeatureFinder: { shortcut: "ctrl p" },
 		openMessageLog: { shortcut: "ctrl h" },
 		toggleCheatModal: { shortcut: "ctrl c" },
@@ -18873,7 +28528,7 @@ var yu, bu, xu, Su = t((() => {
 			param: { accelerate: 1 }
 		},
 		openDevTool: { shortcut: "f12" }
-	}, bu = {
+	}, Au = {
 		openFeatureFinder: {
 			name: "Find a feature",
 			desc: "Search panels, settings and shortcuts",
@@ -18914,7 +28569,7 @@ var yu, bu, xu, Su = t((() => {
 			name: "Toggle minimap",
 			desc: "Show/hide the realistic minimap overlay",
 			enterAction(e) {
-				ol();
+				gl();
 			}
 		},
 		quickSave: {
@@ -18924,14 +28579,14 @@ var yu, bu, xu, Su = t((() => {
 				name: "Slot",
 				desc: "Slot for saved",
 				isInvalidValue(e) {
-					return gu(e, 1, DataManager.maxSavefiles());
+					return Eu(e, 1, DataManager.maxSavefiles());
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				un.quickSave(e.slot);
+				bn.quickSave(e.slot);
 			}
 		},
 		quickLoad: {
@@ -18941,35 +28596,35 @@ var yu, bu, xu, Su = t((() => {
 				name: "Slot",
 				desc: "Slot for loaded",
 				isInvalidValue(e) {
-					return gu(e, 1, DataManager.maxSavefiles());
+					return Eu(e, 1, DataManager.maxSavefiles());
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				un.quickLoad(e.slot);
+				bn.quickLoad(e.slot);
 			}
 		},
 		openSaveScene: {
 			name: "Open save scene",
 			desc: "",
 			enterAction(e) {
-				un.toggleSaveScene();
+				bn.toggleSaveScene();
 			}
 		},
 		openLoadScene: {
 			name: "Open load scene",
 			desc: "",
 			enterAction(e) {
-				un.toggleLoadScene();
+				bn.toggleLoadScene();
 			}
 		},
 		gotoTitle: {
 			name: "Go to title",
 			desc: "",
 			enterAction(e) {
-				un.gotoTitle();
+				bn.gotoTitle();
 			}
 		},
 		forceVictory: {
@@ -19049,7 +28704,7 @@ var yu, bu, xu, Su = t((() => {
 			name: `Set speed to ${t}`,
 			desc: `Set move speed to ${t}`,
 			enterAction() {
-				mn.removeFixSpeedInterval(), mn.setSpeed(t);
+				wn.removeFixSpeedInterval(), wn.setSpeed(t);
 			}
 		}, e), {}),
 		skipMessage: {
@@ -19060,17 +28715,17 @@ var yu, bu, xu, Su = t((() => {
 				name: "Accelerate game speed",
 				desc: "Accelerate game speed while skipping message",
 				isInvalidValue(e) {
-					return gu(e, 1, 50);
+					return Eu(e, 1, 50);
 				},
 				convertValue(e) {
 					return Number(e);
 				}
 			} },
 			enterAction(e) {
-				hn.startSkip(e.accelerate);
+				Tn.startSkip(e.accelerate);
 			},
 			leaveAction(e) {
-				hn.stopSkip();
+				Tn.stopSkip();
 			}
 		},
 		openDevTool: {
@@ -19080,7 +28735,7 @@ var yu, bu, xu, Su = t((() => {
 				a() && r("nw.gui").Window.get().showDevTools();
 			}
 		}
-	}, xu = class {
+	}, ju = class {
 		constructor(e, t) {
 			this.id = e;
 			for (let e of [
@@ -19114,10 +28769,10 @@ var yu, bu, xu, Su = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutMigration.js
-function Cu(e, t) {
+function Nu(e, t) {
 	let n = !1, r = null, i = new Set(Object.values(e).map((e) => e.shortcut.asString()));
 	for (let a of Object.values(t)) if (!Object.hasOwnProperty.call(e, a.id)) {
-		r || (r = _u(yu));
+		r || (r = Du(ku));
 		let t = r[a.id];
 		!t.shortcut.isEmpty() && i.has(t.shortcut.asString()) && (console.warn(`key conflicts while migrating : ${a.name} - ${t.shortcut.asString()}`), t.shortcut = x.createEmpty()), i.add(t.shortcut.asString()), e[a.id] = r[a.id], n = !0;
 	}
@@ -19126,10 +28781,10 @@ function Cu(e, t) {
 		shortcutSettings: e
 	};
 }
-var wu = t((() => {
-	oe(), Su();
-})), Tu, Eu = t((() => {
-	M(), d(), Tu = class {
+var Pu = t((() => {
+	oe(), Mu();
+})), Fu, Iu = t((() => {
+	M(), d(), Fu = class {
 		constructor(e, t) {
 			this.settingsFile = e, this.defaultSettings = t;
 		}
@@ -19165,28 +28820,28 @@ var wu = t((() => {
 			} catch (e) {}
 		}
 	};
-})), Du = /* @__PURE__ */ n({
+})), Lu = /* @__PURE__ */ n({
 	GLOBAL_SHORTCUT: () => q,
-	ShortcutConfig: () => xu,
-	defaultShortcutSettings: () => yu,
-	isInValueInRange: () => gu,
-	parseKeyObjectToString: () => vu,
-	parseStringToKeyObject: () => _u,
-	shortcutConfig: () => bu
-}), Ou, ku, q, Au = t((() => {
-	M(), oe(), pu(), wu(), Eu(), d(), Su(), Ou = class {
+	ShortcutConfig: () => ju,
+	defaultShortcutSettings: () => ku,
+	isInValueInRange: () => Eu,
+	parseKeyObjectToString: () => Ou,
+	parseStringToKeyObject: () => Du,
+	shortcutConfig: () => Au
+}), Ru, zu, q, Bu = t((() => {
+	M(), oe(), Cu(), Pu(), Iu(), d(), Mu(), Ru = class {
 		constructor() {
 			this.initialize();
 		}
 		initialize() {
-			console.log("__global shortcut initialized"), this.shortcutSettingsFile = `./${s()}/cheat-settings/shortcuts.json`, this.storage = new Tu(this.shortcutSettingsFile, yu), this.shortcutSettings = {}, this.readShortcutSettings(), this.shortcutConfig = {}, this.initializeShortcutConfig(), this.migrateShortcutSettings(), this.shortcutMap = new fu(), this.initializeShortcutMap();
+			console.log("__global shortcut initialized"), this.shortcutSettingsFile = `./${s()}/cheat-settings/shortcuts.json`, this.storage = new Fu(this.shortcutSettingsFile, ku), this.shortcutSettings = {}, this.readShortcutSettings(), this.shortcutConfig = {}, this.initializeShortcutConfig(), this.migrateShortcutSettings(), this.shortcutMap = new Su(), this.initializeShortcutMap();
 		}
 		initializeShortcutConfig() {
 			this.shortcutConfig = {};
-			for (let e of Object.keys(bu)) this.shortcutConfig[e] = new xu(e, bu[e]);
+			for (let e of Object.keys(Au)) this.shortcutConfig[e] = new ju(e, Au[e]);
 		}
 		migrateShortcutSettings() {
-			let e = Cu(this.shortcutSettings, this.shortcutConfig);
+			let e = Nu(this.shortcutSettings, this.shortcutConfig);
 			this.shortcutSettings = e.shortcutSettings, e.migrated && (console.warn("__settings migrated"), this.writeShortcutSettings());
 		}
 		initializeShortcutMap() {
@@ -19211,11 +28866,11 @@ var wu = t((() => {
 			let e = this.readRawShortcutSettings();
 			this.shortcutSettings = {};
 			try {
-				this.shortcutSettings = _u(e);
+				this.shortcutSettings = Du(e);
 			} catch (e) {
 				j.warn("Can't parse shortcut settings. Use default settings instead.\n(You can use cheat plugin anyway)", e);
 				try {
-					this.shortcutSettings = _u(yu);
+					this.shortcutSettings = Du(ku);
 				} catch (e) {
 					j.error("Can't parse shortcut settings. Cheat plugin will not work properly", e);
 				}
@@ -19225,7 +28880,7 @@ var wu = t((() => {
 			this.storage.writeRawSettings(e);
 		}
 		writeShortcutSettings() {
-			this.writeRawShortcutSettings(vu(this.shortcutSettings));
+			this.writeRawShortcutSettings(Ou(this.shortcutSettings));
 		}
 		restoreDefaultSettings() {
 			this.storage.restoreDefaults(), this.initialize();
@@ -19260,11 +28915,11 @@ var wu = t((() => {
 			if (i) throw Error(i);
 			this.getSettings(e).param[t] = r.convertValue(n), this.writeShortcutSettings();
 		}
-	}, ku = typeof window < "u" ? window : null, q = ku && ku.__cheatOpener && ku.__cheatOpener.__cheatShortcutManager || new Ou(), ku && (ku.__cheatShortcutManager = q);
+	}, zu = typeof window < "u" ? window : null, q = zu && zu.__cheatOpener && zu.__cheatOpener.__cheatShortcutManager || new Ru(), zu && (zu.__cheatShortcutManager = q);
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/shortcuts/ShortcutPanelState.js
-function ju(e) {
+function Vu(e) {
 	let t = {};
 	if (!e) return t;
 	for (let n of Object.keys(e)) t[n] = {
@@ -19273,7 +28928,7 @@ function ju(e) {
 	};
 	return t;
 }
-function Mu(e, t, n) {
+function Hu(e, t, n) {
 	return {
 		id: e,
 		name: n.name || "",
@@ -19282,16 +28937,16 @@ function Mu(e, t, n) {
 		combiningKeyAlone: !!n.combiningKeyAlone,
 		paramDesc: n.param || {},
 		shortcut: x.fromKey(t.shortcut),
-		param: ju(t.param)
+		param: Vu(t.param)
 	};
 }
-function Nu(e, t) {
-	return Object.keys(t).map((n) => Mu(n, e[n], t[n]));
+function Uu(e, t) {
+	return Object.keys(t).map((n) => Hu(n, e[n], t[n]));
 }
-var Pu = t((() => {
+var Wu = t((() => {
 	oe();
-})), Fu, Iu, Lu = t((() => {
-	du(), Au(), oe(), M(), L(), Pu(), O(), Fu = D([
+})), Gu, Ku, qu = t((() => {
+	xu(), Bu(), oe(), M(), L(), Wu(), O(), Gu = D([
 		{
 			text: "Name",
 			value: "name"
@@ -19308,9 +28963,9 @@ var Pu = t((() => {
 			text: "Param",
 			value: "param"
 		}
-	]), Iu = {
+	]), Ku = {
 		name: "ShortcutPanel",
-		components: { KeyInputField: uu },
+		components: { KeyInputField: bu },
 		template: "\n<v-card flat class=\"ma-0 pa-0\">\n    <v-row>\n        <v-col\n            cols=\"12\"\n            md=\"8\">\n            <v-text-field\n                :label=\"$cheatT('Search...')\"\n                solo\n                v-model=\"search\"\n                dense\n                hide-details\n                @keydown.self.stop\n                @input=\"onSearchChange\"\n                @focus=\"$event.target.select()\">\n            </v-text-field>\n        </v-col>\n        <v-col\n            cols=\"12\"\n            md=\"4\">\n            <key-input-field\n                v-model=\"shortcutSearch\"\n                :label=\"$cheatT('Shortcut')\"\n                solo\n                dense\n                hide-details\n                combining-key-alone\n                @change=\"onShortcutSearchChange\">\n            </key-input-field>\n        </v-col>\n    </v-row>\n    <v-card-text\n        class=\"pa-0 d-flex justify-space-between align-center\">\n        <v-checkbox\n            class=\"d-inline-flex\"\n            v-model=\"hideDesc\"\n            :label=\"$cheatT('Hide Description Field')\">\n        </v-checkbox>\n        <v-tooltip\n            bottom>\n            <span>{{ $cheatT('Restore to default settings') }}</span>\n            <template v-slot:activator=\"{ on, attrs }\">\n                <v-btn\n                    color=\"success\"\n                    v-bind=\"attrs\"\n                    v-on=\"on\"\n                    x-small\n                    fab\n                    @click=\"restoreToDefault\">\n                    <v-icon small>mdi-restore</v-icon>\n                </v-btn>\n            </template>\n        </v-tooltip>\n    </v-card-text>\n    <v-data-table\n        class=\"mt-2\"\n        dense\n        single-expand\n        :headers=\"filteredHeaders\"\n        :expanded.sync=\"tableExpanded\"\n        :items=\"filteredShortcuts\"\n        :search=\"search\"\n        :custom-filter=\"tableItemFilter\"\n        :page.sync=\"tablePage\"\n        :items-per-page=\"10\">\n        <template\n            v-slot:item.shortcut=\"{ item }\">\n            <div :data-feature=\"'shortcut-' + item.id\">\n            <key-input-field\n                class=\"cheat-field-w170\"\n                v-model=\"item.shortcut\"\n                :deletable=\"!item.necessary\"\n                :label=\"$cheatT('No Shortcut')\"\n                solo\n                dense\n                :combining-key-alone=\"item.combiningKeyAlone\"\n                hide-details\n                @change=\"onShortcutChange($event, item)\">\n            </key-input-field>\n            </div>\n        </template>\n        <template\n            v-slot:item.param=\"{ item, index }\">\n            <v-btn\n                v-if=\"Object.keys(item.paramDesc).length > 0\"\n                color=\"secondary\"\n                x-small\n                fab\n                @click=\"changeExpanded(item)\">\n                <v-icon small>mdi-cog</v-icon>\n            </v-btn>\n        </template>\n        <template v-slot:expanded-item=\"{ headers, item }\">\n            <td :colspan=\"headers.length\" class=\"ma-0 pa-0\">\n                <v-card \n                    flat\n                    class=\"ma-0 py-2 px-0\"\n                    v-if=\"Object.keys(item.paramDesc).length > 0\">\n                    <v-card-subtitle\n                        class=\"py-0 mb-1\">\n                        {{ $cheatT('Parameters') }}\n                    </v-card-subtitle>\n                    <v-card-text\n                        class=\"py-0 my-0 mb-1\"\n                        v-for=\"paramKey in Object.keys(item.paramDesc)\"\n                        :key=\"paramKey\">\n                        <v-row\n                            class=\"ma-0 pa-0\">\n                            <v-col\n                                class=\"pa-0\"\n                                cols=\"12\"\n                                md=\"3\">\n                                <v-text-field\n                                    v-model=\"item.param[paramKey].value\"\n                                    outlined\n                                    dense\n                                    hide-details\n                                    @keydown.self.stop\n                                    @change=\"onParameterChange($event, item, paramKey)\"\n                                    :label=\"item.paramDesc[paramKey].name\"\n                                    @focus=\"$event.target.select()\">\n                                </v-text-field>\n                            </v-col>\n                            <v-col\n                                class=\"pa-0 d-inline-flex align-center\"\n                                cols=\"12\"\n                                md=\"9\">\n                                <span class=\"ml-3\">: {{item.paramDesc[paramKey].desc}}</span>\n                            </v-col>\n                        </v-row>\n                    </v-card-text>\n                </v-card>\n            </td>\n        </template>\n    </v-data-table>\n</v-card>\n    ",
 		data() {
 			return {
@@ -19320,7 +28975,7 @@ var Pu = t((() => {
 				hideDesc: !0,
 				search: "",
 				shortcutSearch: x.createEmpty(),
-				tableHeaders: Fu
+				tableHeaders: Gu
 			};
 		},
 		created() {
@@ -19368,10 +29023,10 @@ var Pu = t((() => {
 				t.param[n].value = q.getParam(t.id, n);
 			},
 			initializeVariables() {
-				this.shortcuts = Nu(q.shortcutSettings, q.shortcutConfig);
+				this.shortcuts = Uu(q.shortcutSettings, q.shortcutConfig);
 			},
 			tableItemFilter(e, t, n) {
-				return Sn(t, [
+				return Mn(t, [
 					n.name,
 					n.desc,
 					n.shortcut.asDisplayString()
@@ -19382,7 +29037,7 @@ var Pu = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationData.js
-function Ru(e, t, n) {
+function Ju(e, t, n) {
 	if (!n[t] || !e) return 0;
 	let r = 0;
 	for (let t of e) if (t) {
@@ -19412,7 +29067,7 @@ function Ru(e, t, n) {
 	}
 	return r;
 }
-function zu() {
+function Yu() {
 	let e = 0, t = window.$dataSystem;
 	if (!t) return e;
 	if (t.terms && t.terms.basic) {
@@ -19476,15 +29131,15 @@ function zu() {
 	}
 	return e;
 }
-function Bu() {
+function Xu() {
 	if (!G.isEnabled()) return 0;
 	let e = G.getTargets(), t = 0;
-	if (window.$dataItems && (t += Ru(window.$dataItems, "items", e)), window.$dataWeapons && (t += Ru(window.$dataWeapons, "weapons", e)), window.$dataArmors && (t += Ru(window.$dataArmors, "armors", e)), window.$dataSkills && (t += Ru(window.$dataSkills, "skills", e)), window.$dataStates && (t += Ru(window.$dataStates, "states", e)), window.$dataClasses && (t += Ru(window.$dataClasses, "classes", e)), window.$dataEnemies && (t += Ru(window.$dataEnemies, "enemies", e)), window.$dataActors && e.actors && (t += Ru(window.$dataActors, "actors", e)), window.$dataMapInfos && e.maps) for (let e of window.$dataMapInfos) {
+	if (window.$dataItems && (t += Ju(window.$dataItems, "items", e)), window.$dataWeapons && (t += Ju(window.$dataWeapons, "weapons", e)), window.$dataArmors && (t += Ju(window.$dataArmors, "armors", e)), window.$dataSkills && (t += Ju(window.$dataSkills, "skills", e)), window.$dataStates && (t += Ju(window.$dataStates, "states", e)), window.$dataClasses && (t += Ju(window.$dataClasses, "classes", e)), window.$dataEnemies && (t += Ju(window.$dataEnemies, "enemies", e)), window.$dataActors && e.actors && (t += Ju(window.$dataActors, "actors", e)), window.$dataMapInfos && e.maps) for (let e of window.$dataMapInfos) {
 		if (!e || !e.name) continue;
 		let n = U.get(e.name);
 		n && (e._originalName || (e._originalName = e.name), e.name = n.translated, t++);
 	}
-	if (window.$dataSystem && e.system && (t += zu()), window.$dataSystem) {
+	if (window.$dataSystem && e.system && (t += Yu()), window.$dataSystem) {
 		if (e.variables && window.$dataSystem.variables) for (let e = 0; e < window.$dataSystem.variables.length; e++) {
 			let n = window.$dataSystem.variables[e];
 			if (n && typeof n == "string" && n.trim()) {
@@ -19502,7 +29157,7 @@ function Bu() {
 	}
 	return window.dispatchEvent(new CustomEvent("cheat-data-patched", { detail: { patchCount: t } })), t;
 }
-function Vu(e) {
+function Zu(e) {
 	if (e) {
 		for (let t of e) if (t) {
 			t._originalName && (t.name = t._originalName, delete t._originalName), t._originalDescription && (t.description = t._originalDescription, delete t._originalDescription), t._originalNickname && (t.nickname = t._originalNickname, delete t._originalNickname), t._originalProfile && (t.profile = t._originalProfile, delete t._originalProfile);
@@ -19513,8 +29168,8 @@ function Vu(e) {
 		}
 	}
 }
-function Hu() {
-	if (Vu(window.$dataItems), Vu(window.$dataWeapons), Vu(window.$dataArmors), Vu(window.$dataSkills), Vu(window.$dataStates), Vu(window.$dataClasses), Vu(window.$dataEnemies), Vu(window.$dataActors), window.$dataMapInfos) for (let e of window.$dataMapInfos) e && e._originalName && (e.name = e._originalName, delete e._originalName);
+function Qu() {
+	if (Zu(window.$dataItems), Zu(window.$dataWeapons), Zu(window.$dataArmors), Zu(window.$dataSkills), Zu(window.$dataStates), Zu(window.$dataClasses), Zu(window.$dataEnemies), Zu(window.$dataActors), window.$dataMapInfos) for (let e of window.$dataMapInfos) e && e._originalName && (e.name = e._originalName, delete e._originalName);
 	if (window.$dataSystem) {
 		let e = window.$dataSystem;
 		e._originalTermsBasic && (e.terms.basic = e._originalTermsBasic, delete e._originalTermsBasic), e._originalTermsCommands && (e.terms.commands = e._originalTermsCommands, delete e._originalTermsCommands), e._originalTermsParams && (e.terms.params = e._originalTermsParams, delete e._originalTermsParams), e._originalTermsMessages && (e.terms.messages = e._originalTermsMessages, delete e._originalTermsMessages), e._originalGameTitle && (e.gameTitle = e._originalGameTitle, delete e._originalGameTitle), e._originalVariables && (e.variables = e._originalVariables, delete e._originalVariables), e._originalSwitches && (e.switches = e._originalSwitches, delete e._originalSwitches);
@@ -19526,12 +29181,12 @@ function Hu() {
 		]) e[`_original_${t}`] && (e[t] = e[`_original_${t}`], delete e[`_original_${t}`]);
 	}
 }
-var Uu = t((() => {
-	Ro();
+var $u = t((() => {
+	Jo();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationLists.js
-function Wu(e, t) {
+function ed(e, t) {
 	if (e) {
 		for (let n of e) if (n.name && typeof n.name == "string" && n.name.trim()) {
 			let e = t.get(n.name);
@@ -19539,21 +29194,21 @@ function Wu(e, t) {
 		}
 	}
 }
-var Gu = t((() => {}));
+var td = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/translation/in-game/InGameTranslationText.js
-function Ku(e) {
+function nd(e) {
 	return !e || typeof e != "string" ? e : e.replace(/\\C\[\d+\]/gi, "").replace(/\\I\[\d+\]/gi, "").replace(/\\V\[\d+\]/gi, "").replace(/\\N\[\d+\]/gi, "").replace(/\\P\[\d+\]/gi, "").replace(/\\G/gi, "").replace(/\\{/g, "").replace(/\\}/g, "").replace(/\\!/g, "").replace(/\\\./g, "").replace(/\\\|/g, "").replace(/\\>/g, "").replace(/\\</g, "").replace(/\\\^/g, "").replace(/\x1b[A-Za-z]\[\d+\]/g, "").replace(/\x1b[A-Za-z]/g, "").trim();
 }
-function qu(e, t) {
+function rd(e, t) {
 	if (!e || typeof e != "string" || !e.trim()) return e;
-	let n = Ku(e), r = t.get(n);
+	let n = nd(e), r = t.get(n);
 	if (r) return r.translated;
 	let i = t.get(e);
 	return i ? i.translated : e;
 }
-var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
-	Ro(), Uu(), Gu(), Ju(), Yu = class {
+var id = t((() => {})), ad, od, sd = t((() => {
+	Jo(), $u(), td(), id(), ad = class {
 		constructor() {
 			this._initialized = !1, this._dataPatched = !1, this._originalData = /* @__PURE__ */ new Map();
 		}
@@ -19564,11 +29219,11 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 		}
 		applyTranslationsToGameData() {
 			if (!G.isEnabled()) return;
-			let e = Bu();
+			let e = Xu();
 			this._dataPatched = !0, console.log(`[InGameTranslator] Patched ${e} game data strings`);
 		}
 		revertGameData() {
-			Hu(), this._dataPatched = !1, console.log("[InGameTranslator] Game data reverted to original text");
+			Qu(), this._dataPatched = !1, console.log("[InGameTranslator] Game data reverted to original text");
 		}
 		_hookWindowMessage() {
 			let e = Window_Message.prototype.startMessage;
@@ -19576,7 +29231,7 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 				let t = $gameMessage;
 				if (G.isEnabled()) {
 					let e = t._texts;
-					for (let t = 0; t < e.length; t++) e[t] && typeof e[t] == "string" && e[t].trim() && (e[t] = qu(e[t], U));
+					for (let t = 0; t < e.length; t++) e[t] && typeof e[t] == "string" && e[t].trim() && (e[t] = rd(e[t], U));
 					if (t._speakerName) {
 						let e = U.get(t._speakerName);
 						e && (t._speakerName = e.translated);
@@ -19598,7 +29253,7 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 		_hookDrawTextEx() {
 			let e = Window_Base.prototype.drawTextEx;
 			Window_Base.prototype.drawTextEx = function(t, n, r, i) {
-				return G.isEnabled() && typeof t == "string" && t.trim() && (t = qu(t, U)), e.call(this, t, n, r, i);
+				return G.isEnabled() && typeof t == "string" && t.trim() && (t = rd(t, U)), e.call(this, t, n, r, i);
 			};
 		}
 		_hookDrawItemName() {
@@ -19618,7 +29273,7 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 		_hookChoiceList() {
 			let e = Window_ChoiceList.prototype.makeCommandList;
 			Window_ChoiceList.prototype.makeCommandList = function() {
-				e.call(this), G.isEnabled() && this._list && Wu(this._list, U);
+				e.call(this), G.isEnabled() && this._list && ed(this._list, U);
 			};
 		}
 		_hookActorEnemyNames() {
@@ -19707,7 +29362,7 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 				if (e === void 0) return;
 				let n = e.prototype.makeCommandList;
 				n && (e.prototype.makeCommandList = function() {
-					n.call(this), G.isEnabled() && this._list && Wu(this._list, U);
+					n.call(this), G.isEnabled() && this._list && ed(this._list, U);
 				});
 			};
 			try {
@@ -19744,11 +29399,11 @@ var Ju = t((() => {})), Yu, Xu, Zu = t((() => {
 		isDataPatched() {
 			return this._dataPatched;
 		}
-	}, Xu = new Yu();
+	}, od = new ad();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/translation-settings/TranslateSettingsPanelState.js
-function Qu() {
+function cd() {
 	let e = U.getStats(), t = {
 		totalEntries: e.totalEntries,
 		ageText: k("No data")
@@ -19759,8 +29414,8 @@ function Qu() {
 	}
 	return t;
 }
-function $u(e, t) {
-	let n = Number(e), r = Fa[t] || 50;
+function ld(e, t) {
+	let n = Number(e), r = Ga[t] || 50;
 	return n <= 0 ? {
 		message: k("Chunk size must be greater than 0"),
 		class: "caption font-weight-bold cheat-text-error"
@@ -19779,8 +29434,8 @@ function $u(e, t) {
 		class: "caption font-weight-bold cheat-text-success"
 	};
 }
-function ed() {
-	let e = Object.values(Na).map((e) => ({
+function ud() {
+	let e = Object.values(Ua).map((e) => ({
 		id: e.id,
 		name: e.name
 	}));
@@ -19789,58 +29444,58 @@ function ed() {
 		name: k("Custom")
 	}), e;
 }
-function td(e) {
+function dd(e) {
 	return e === "custom";
 }
-function nd(e) {
-	let t = Na[e];
+function fd(e) {
+	let t = Ua[e];
 	return !!(t && t.data && t.data.isLLM);
 }
-function rd(e) {
-	let t = Na[e];
+function pd(e) {
+	let t = Ua[e];
 	return !!(t && t.data && t.data.isLibreTranslate);
 }
-function id(e) {
-	return Na[e];
+function md(e) {
+	return Ua[e];
 }
-function ad(e) {
-	return td(e) || !Pa[e] ? null : k("Recommended chunk size for {provider} : {size}", {
-		provider: id(e).name,
-		size: Pa[e]
+function hd(e) {
+	return dd(e) || !Wa[e] ? null : k("Recommended chunk size for {provider} : {size}", {
+		provider: md(e).name,
+		size: Wa[e]
 	});
 }
-function od(e) {
+function gd(e) {
 	return e === "ezTransWeb" || e === "ezTransServer";
 }
-function sd() {
+function _d() {
 	let e = G.getEndPointSelection(), t = G.getLibreTargetLang();
 	return {
 		enabled: G.isEnabled(),
 		targets: G.getTargets(),
 		endPointSelection: e,
 		libreTargetLang: t,
-		libreTargetLanguageName: Ea(t),
+		libreTargetLanguageName: Ia(t),
 		libreApiKey: G.getLibreApiKey(),
 		customEndPointData: G.getCustomEndPointData(),
 		llmConfig: G.getLLMConfig(),
 		bulkTranslateChunkSize: G.getBulkTranslateChunkSize(),
 		useBatchTranslation: localStorage.getItem("useBatchTranslation") !== "false",
-		bankStats: Qu(),
-		chunkSizeWarning: $u(G.getBulkTranslateChunkSize(), e),
-		isDataPatched: Xu.isDataPatched(),
-		inGamePatchCount: Xu.patchCount || 0
+		bankStats: cd(),
+		chunkSizeWarning: ld(G.getBulkTranslateChunkSize(), e),
+		isDataPatched: od.isDataPatched(),
+		inGamePatchCount: od.patchCount || 0
 	};
 }
-var cd, ld = t((() => {
-	Ro(), Zu(), ja(), O(), A(), cd = D([{
+var vd, yd = t((() => {
+	Jo(), sd(), Va(), O(), A(), vd = D([{
 		name: "GET",
 		value: "get"
 	}, {
 		name: "POST",
 		value: "post"
 	}]);
-})), ud, dd = t((() => {
-	Ro(), Au(), M(), Zu(), ld(), L(), So(), A(), ud = {
+})), bd, xd = t((() => {
+	Jo(), Bu(), M(), sd(), yd(), L(), Mo(), A(), bd = {
 		name: "TranslateSettingsPanel",
 		template: "\n<v-card flat class=\"ma-0 pa-0 translation-panel\">\n    <header class=\"translation-hero\">\n        <div class=\"translation-hero__copy\">\n            <span class=\"translation-hero__eyebrow\">{{ $cheatT('Tools · Translation') }}</span>\n            <h2 class=\"translation-hero__title\">{{ $cheatT('In-game translation') }}</h2>\n            <p class=\"translation-hero__text\">{{ $cheatT('Pick a provider, choose what to translate, then run one pass. Settings are saved automatically.') }}</p>\n        </div>\n        <v-switch\n            v-model=\"enabled\"\n            :label=\"$cheatT('Enabled')\"\n            class=\"translation-hero__switch\"\n            dense\n            hide-details\n            @click.self.stop\n            @change=\"onChangeEnabled\">\n        </v-switch>\n    </header>\n\n    <div class=\"translation-status\" :class=\"translatorStatusClass\" role=\"status\">\n        <v-icon class=\"translation-status__icon\" aria-hidden=\"true\">{{ translatorStatusIcon }}</v-icon>\n        <div class=\"translation-status__body\">\n            <strong>{{ translatorStatusTitle }}</strong>\n            <span>{{ translatorStatusDetail }}</span>\n        </div>\n        <v-btn\n            small\n            text\n            class=\"translation-status__action\"\n            :loading=\"isTestingTranslation\"\n            :disabled=\"!enabled\"\n            @click=\"testTranslationEndpoint\">\n            <v-icon small left>mdi-flask</v-icon>{{ $cheatT('Test') }}\n        </v-btn>\n    </div>\n\n    <div class=\"workspace-segments translation-tabs\" role=\"tablist\" :aria-label=\"$cheatT('Translation sections')\">\n        <button\n            v-for=\"item in tabs\"\n            :key=\"item.value\"\n            type=\"button\"\n            role=\"tab\"\n            :class=\"{ 'is-selected': tab === item.value }\"\n            :aria-selected=\"tab === item.value ? 'true' : 'false'\"\n            @click=\"tab = item.value\">\n            {{ $cheatT(item.label) }}\n        </button>\n    </div>\n\n    <div class=\"translation-body\">\n        <section v-show=\"tab === 'setup'\" class=\"translation-section\" :aria-label=\"$cheatT('Translation setup')\">\n            <h3 class=\"record-section-title\">{{ $cheatT('Connection') }}</h3>\n            <v-select\n                v-model=\"endPointSelection\"\n                :items=\"endPointList\"\n                item-text=\"name\"\n                item-value=\"id\"\n                :label=\"$cheatT('Translation provider')\"\n                dense\n                outlined\n                hide-details\n                :disabled=\"!enabled\"\n                @change=\"onChangeEndPoint\">\n            </v-select>\n            <p class=\"translation-help\">\n                <template v-if=\"selectedDefaultEndPoint\">\n                    {{ selectedDefaultEndPoint.name }} {{ $cheatT('must be running before translation.') }}\n                    <a v-if=\"selectedDefaultEndPoint.helpUrl\" :href=\"selectedDefaultEndPoint.helpUrl\" target=\"_blank\" rel=\"noopener\">{{ $cheatT('Setup guide') }}</a>\n                </template>\n                <template v-else>\n                    {{ $cheatT('Your custom server must be running before translation.') }}\n                </template>\n            </p>\n\n            <div v-if=\"isLibreEndPoint\" class=\"translation-config\">\n                <div class=\"translation-config__title\"><v-icon small aria-hidden=\"true\">mdi-translate</v-icon>{{ $cheatT('Output language') }}</div>\n                <v-autocomplete\n                    v-model=\"libreTargetLang\"\n                    :items=\"libreTargetLanguages\"\n                    item-text=\"name\"\n                    item-value=\"value\"\n                    :label=\"$cheatT('Translate into')\"\n                    dense\n                    outlined\n                    hide-details\n                    :menu-props=\"{ maxHeight: 320 }\"\n                    :disabled=\"!enabled\"\n                    :loading=\"isLoadingLibreLanguages\"\n                    @change=\"onChangeLibreTargetLang\">\n                    <template v-slot:append-outer>\n                        <v-btn icon small :disabled=\"!enabled || isLoadingLibreLanguages\" :title=\"$cheatT('Refresh installed languages')\" @click=\"loadLibreLanguages\">\n                            <v-icon small>mdi-refresh</v-icon>\n                        </v-btn>\n                    </template>\n                </v-autocomplete>\n                <p class=\"translation-help\">{{ $cheatT('LibreTranslate translates game text into') }} {{ libreTargetLanguageName }}{{ $cheatT('. Local nodes only list languages installed with LT_LOAD_ONLY.') }}</p>\n                <p v-if=\"libreTargetUnavailable\" class=\"translation-warning\"><v-icon small aria-hidden=\"true\">mdi-alert</v-icon>{{ libreTargetLanguageName }} {{ $cheatT('is not installed on this server. Pick another language or add it to LT_LOAD_ONLY.') }}</p>\n                <v-text-field\n                    class=\"mt-3\"\n                    v-model=\"libreApiKey\"\n                    dense\n                    outlined\n                    hide-details\n                    :label=\"$cheatT('API key')\"\n                    type=\"password\"\n                    :hint=\"libreApiKeyHint\"\n                    persistent-hint\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeLibreApiKey\">\n                </v-text-field>\n            </div>\n\n            <div v-if=\"isCustomEndPoint\" class=\"translation-config\">\n                <div class=\"translation-config__title\"><v-icon small aria-hidden=\"true\">mdi-cog</v-icon>{{ $cheatT('Custom endpoint') }}</div>\n                <v-row dense>\n                    <v-col cols=\"12\" md=\"3\">\n                        <v-select\n                            v-model=\"customEndPointData.method\"\n                            dense\n                            outlined\n                            hide-details\n                            :items=\"restApiMethods\"\n                            item-value=\"value\"\n                            item-text=\"name\"\n                            :label=\"$cheatT('Method')\"\n                            :disabled=\"!enabled\"\n                            @change=\"onChangeCustomEndPointMethod\">\n                        </v-select>\n                    </v-col>\n                    <v-col cols=\"12\" md=\"9\">\n                        <v-text-field\n                            v-model=\"customEndPointData.urlPattern\"\n                            dense\n                            outlined\n                            hide-details\n                            :label=\"$cheatT('URL pattern')\"\n                            :disabled=\"!enabled\"\n                            @keydown.self.stop\n                            @change=\"onChangeCustomEndPointUrlPattern\">\n                        </v-text-field>\n                    </v-col>\n                </v-row>\n                <v-textarea\n                    class=\"mt-2\"\n                    v-model=\"customEndPointData.body\"\n                    dense\n                    outlined\n                    hide-details\n                    row-height=\"1\"\n                    auto-grow\n                    :label=\"$cheatT('Request body')\"\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeCustomEndPointBody\">\n                </v-textarea>\n            </div>\n\n            <div v-if=\"isLLMEndPoint\" class=\"translation-config\">\n                <div class=\"translation-config__title\"><v-icon small aria-hidden=\"true\">mdi-cog</v-icon>{{ $cheatT('AI model') }}</div>\n                <v-text-field\n                    v-model=\"llmConfig.model\"\n                    dense\n                    outlined\n                    hide-details\n                    :label=\"$cheatT('Model name')\"\n                    :hint=\"$cheatT('For example qwen3:8b, gemma3:12b, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.')\"\n                    persistent-hint\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeLLMConfig\">\n                </v-text-field>\n                <v-text-field\n                    v-if=\"selectedDefaultEndPoint && selectedDefaultEndPoint.data.requiresApiKey || llmConfig.apiKey\"\n                    class=\"mt-3\"\n                    v-model=\"llmConfig.apiKey\"\n                    dense\n                    outlined\n                    hide-details\n                    :label=\"$cheatT('API key')\"\n                    type=\"password\"\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeLLMConfig\">\n                </v-text-field>\n                <v-text-field\n                    v-if=\"endPointSelection === 'llmCustom'\"\n                    class=\"mt-3\"\n                    v-model=\"llmConfig.apiUrl\"\n                    dense\n                    outlined\n                    hide-details\n                    :label=\"$cheatT('API URL')\"\n                    :hint=\"$cheatT('OpenAI-compatible endpoint, for example http://localhost:11434/v1/chat/completions.')\"\n                    persistent-hint\n                    :disabled=\"!enabled\"\n                    @keydown.self.stop\n                    @change=\"onChangeLLMConfig\">\n                </v-text-field>\n                <p class=\"translation-help\">{{ $cheatT('Recommended: qwen3:8b or gemma3:12b on Ollama, gpt-4o-mini, gemini-2.0-flash or deepseek-chat.') }}</p>\n            </div>\n\n            <v-expansion-panels flat class=\"translation-advanced\">\n                <v-expansion-panel>\n                    <v-expansion-panel-header>\n                        <span class=\"translation-config__title\"><v-icon small aria-hidden=\"true\">mdi-tune</v-icon>{{ $cheatT('Performance and batching') }}</span>\n                    </v-expansion-panel-header>\n                    <v-expansion-panel-content>\n                        <v-text-field\n                            v-model=\"bulkTranslateChunkSize\"\n                            dense\n                            outlined\n                            hide-details\n                            :label=\"$cheatT('Chunk size')\"\n                            :disabled=\"!enabled\"\n                            @keydown.self.stop\n                            @change=\"onChnageBulkTranslateChunkSize\">\n                        </v-text-field>\n                        <p class=\"translation-help\">\n                            {{ $cheatT('Number of strings combined into one request. Higher values use fewer calls but longer requests.') }}\n                            <strong v-if=\"recommendChunkSizeDesc\" class=\"cheat-text-success\">{{ recommendChunkSizeDesc }}</strong>\n                        </p>\n                        <p v-if=\"chunkSizeWarning.message\" :class=\"chunkSizeWarning.class\">{{ chunkSizeWarning.message }}</p>\n\n                        <v-switch\n                            v-model=\"useBatchTranslation\"\n                            :label=\"$cheatT('Batch requests')\"\n                            :disabled=\"!enabled\"\n                            dense\n                            hide-details\n                            class=\"mt-2\"\n                            @change=\"onChangeBatchTranslation\">\n                        </v-switch>\n                        <p class=\"translation-help\">{{ $cheatT('Combines several strings per request, so large databases need far fewer calls.') }}</p>\n                        <p v-if=\"isJpToKrEndpoint\" class=\"translation-warning\"><v-icon small aria-hidden=\"true\">mdi-alert</v-icon>{{ $cheatT('JP→KR endpoints keep the original request method.') }}</p>\n                    </v-expansion-panel-content>\n                </v-expansion-panel>\n            </v-expansion-panels>\n        </section>\n\n        <section v-show=\"tab === 'content'\" class=\"translation-section\" :aria-label=\"$cheatT('Translation content')\">\n            <div class=\"translation-content-head\">\n                <div>\n                    <h3 class=\"record-section-title\">{{ $cheatT('What to translate') }}</h3>\n                    <p class=\"translation-help\">{{ $cheatT('Database records and full game text are translated in the same pass. Everything is selected by default.') }}</p>\n                </div>\n                <span class=\"translation-count\">{{ selectedTargetCount }} {{ $cheatT('of') }} {{ targetCount }} {{ $cheatT('selected') }}</span>\n            </div>\n\n            <div class=\"translation-target-actions\">\n                <v-btn x-small outlined :disabled=\"!enabled\" @click=\"selectAllTargets\">{{ $cheatT('Select all') }}</v-btn>\n                <v-btn x-small text :disabled=\"!enabled\" @click=\"selectDatabaseTargets\">{{ $cheatT('Database only') }}</v-btn>\n                <v-btn x-small text :disabled=\"!enabled\" @click=\"clearAllTargets\">{{ $cheatT('None') }}</v-btn>\n            </div>\n\n            <div v-for=\"group in targetGroups\" :key=\"group.id\" class=\"translation-target-group\">\n                <div class=\"translation-target-group__head\">\n                    <v-icon small aria-hidden=\"true\">{{ group.icon }}</v-icon>\n                    <strong>{{ $cheatT(group.title) }}</strong>\n                    <span v-if=\"group.note\" class=\"translation-help\">{{ $cheatT(group.note) }}</span>\n                </div>\n                <div class=\"translation-targets\">\n                    <v-checkbox\n                        v-for=\"target in group.targets\"\n                        :key=\"target.key\"\n                        v-model=\"targets[target.key]\"\n                        dense\n                        hide-details\n                        class=\"translation-target\"\n                        :disabled=\"!enabled\"\n                        @change=\"onChangeTargetsValue\">\n                        <template v-slot:label>\n                            <span class=\"translation-target__label\"><v-icon small aria-hidden=\"true\">{{ target.icon }}</v-icon>{{ $cheatT(target.label) }}</span>\n                        </template>\n                    </v-checkbox>\n                </div>\n            </div>\n\n            <p class=\"translation-help\">{{ $cheatT('Full game text scans every map and common event. The first run can take longer.') }}</p>\n        </section>\n\n        <section v-show=\"tab === 'run'\" class=\"translation-section\" :aria-label=\"$cheatT('Run translation')\">\n            <div class=\"translation-run\">\n                <div class=\"translation-run__copy\">\n                    <span class=\"translation-run__eyebrow\">{{ $cheatT('Translation pass') }}</span>\n                    <h3>{{ $cheatT('Translate selected content') }}</h3>\n                    <p v-if=\"selectedTargetCount\">{{ selectedTargetCount }} {{ $cheatT('content types selected. Cached strings are reused automatically.') }}</p>\n                    <p v-else class=\"translation-warning\"><v-icon small aria-hidden=\"true\">mdi-alert</v-icon>{{ $cheatT('Choose at least one content type in Content.') }}</p>\n                </div>\n                <v-btn\n                    color=\"success\"\n                    large\n                    :disabled=\"!enabled || isTranslatingGlobals || !selectedTargetCount\"\n                    :loading=\"isTranslatingGlobals\"\n                    @click=\"startGlobalTranslation\">\n                    <v-icon left>mdi-play</v-icon>{{ $cheatT('Start translation') }}\n                </v-btn>\n            </div>\n\n            <div v-if=\"isTranslatingGlobals\" class=\"translation-progress\">\n                <v-progress-linear :value=\"globalTranslationProgress\" height=\"8\" rounded color=\"success\"></v-progress-linear>\n                <div class=\"translation-progress__meta\"><span>{{ globalTranslationText }}</span><strong>{{ Math.round(globalTranslationProgress) }}%</strong></div>\n            </div>\n\n            <div class=\"translation-cards\">\n                <div class=\"translation-card\">\n                    <div class=\"translation-card__title\"><v-icon small aria-hidden=\"true\">mdi-translate</v-icon>{{ $cheatT('In-game text') }}</div>\n                    <div class=\"translation-chip-row\">\n                        <v-chip small outlined :color=\"isDataPatched ? 'success' : 'secondary'\">\n                            <v-icon small left>{{ isDataPatched ? 'mdi-check-circle' : 'mdi-close-circle' }}</v-icon>\n                            {{ $cheatT('Game data:') }} {{ isDataPatched ? $cheatT('Translated') : $cheatT('Original') }}\n                        </v-chip>\n                        <v-chip small outlined color=\"info\">\n                            <v-icon small left>mdi-translate</v-icon>\n                            {{ inGamePatchCount }} {{ $cheatT('strings patched') }}\n                        </v-chip>\n                    </div>\n                    <p class=\"translation-help\">{{ $cheatT('Translations apply to menus, dialogue and battles automatically after a run.') }}</p>\n                    <div class=\"translation-actions\">\n                        <v-btn small color=\"success\" :disabled=\"!enabled || bankStats.totalEntries === 0\" @click=\"reapplyInGameTranslation\">\n                            <v-icon small left>mdi-refresh</v-icon>{{ $cheatT('Re-apply') }}\n                        </v-btn>\n                        <v-btn small color=\"warning\" :disabled=\"!isDataPatched\" @click=\"revertInGameTranslation\">\n                            <v-icon small left>mdi-undo</v-icon>{{ $cheatT('Revert') }}\n                        </v-btn>\n                    </div>\n                </div>\n\n                <div class=\"translation-card\">\n                    <div class=\"translation-card__title\"><v-icon small aria-hidden=\"true\">mdi-database</v-icon>{{ $cheatT('Translation bank') }}</div>\n                    <div class=\"translation-chip-row\">\n                        <v-chip small outlined color=\"success\">\n                            <v-icon small left>mdi-database</v-icon>\n                            {{ bankStats.totalEntries }} {{ $cheatT('cached') }}\n                        </v-chip>\n                        <v-chip small outlined color=\"info\">\n                            <v-icon small left>mdi-timer-sand</v-icon>\n                            {{ bankStats.ageText }}\n                        </v-chip>\n                    </div>\n                    <p class=\"translation-help\">{{ $cheatT('Cached strings load instantly and skip API calls.') }}</p>\n                    <div class=\"translation-actions\">\n                        <v-btn small color=\"info\" :disabled=\"!enabled\" @click=\"exportTranslationBank\">\n                            <v-icon small left>mdi-export</v-icon>{{ $cheatT('Export') }}\n                        </v-btn>\n                        <v-btn small color=\"warning\" :disabled=\"!enabled\" @click=\"clearTranslationBank\">\n                            <v-icon small left>mdi-delete</v-icon>{{ $cheatT('Clear') }}\n                        </v-btn>\n                    </div>\n                </div>\n            </div>\n        </section>\n    </div>\n</v-card>\n  ",
 		data() {
@@ -19962,7 +29617,7 @@ var cd, ld = t((() => {
 				libreLanguages: [],
 				libreLanguagesFromServer: !1,
 				isLoadingLibreLanguages: !1,
-				restApiMethods: cd,
+				restApiMethods: vd,
 				customEndPointData: {},
 				llmConfig: {
 					apiKey: "",
@@ -19991,14 +29646,14 @@ var cd, ld = t((() => {
 		created() {
 			this.initializeVariables(), this._progressTracker = (e) => {
 				this.isTranslatingGlobals = e.isTranslating, this.globalTranslationProgress = e.progress, this.globalTranslationText = e.text;
-			}, za.subscribe(this._progressTracker), this._dataPatchListener = (e) => {
-				this.isDataPatched = Xu.isDataPatched(), this.inGamePatchCount = e.detail ? e.detail.patchCount : 0;
+			}, Ya.subscribe(this._progressTracker), this._dataPatchListener = (e) => {
+				this.isDataPatched = od.isDataPatched(), this.inGamePatchCount = e.detail ? e.detail.patchCount : 0;
 			}, window.addEventListener("cheat-data-patched", this._dataPatchListener), this._localeListener = () => {
 				this.updateBankStats(), this.checkChunkSize();
 			}, window.addEventListener("cheat-ui-locale-change", this._localeListener);
 		},
 		beforeDestroy() {
-			this._progressTracker && za.unsubscribe(this._progressTracker), this._dataPatchListener && window.removeEventListener("cheat-data-patched", this._dataPatchListener), this._localeListener && window.removeEventListener("cheat-ui-locale-change", this._localeListener);
+			this._progressTracker && Ya.unsubscribe(this._progressTracker), this._dataPatchListener && window.removeEventListener("cheat-data-patched", this._dataPatchListener), this._localeListener && window.removeEventListener("cheat-ui-locale-change", this._localeListener);
 		},
 		computed: {
 			providerName() {
@@ -20024,26 +29679,26 @@ var cd, ld = t((() => {
 				return this.targetGroups.reduce((e, t) => e + t.targets.length, 0);
 			},
 			endPointList() {
-				return ed();
+				return ud();
 			},
 			isCustomEndPoint() {
-				return td(this.endPointSelection);
+				return dd(this.endPointSelection);
 			},
 			isLLMEndPoint() {
-				return nd(this.endPointSelection);
+				return fd(this.endPointSelection);
 			},
 			isLibreEndPoint() {
-				return rd(this.endPointSelection);
+				return pd(this.endPointSelection);
 			},
 			libreTargetLanguages() {
-				let e = (this.libreLanguages && this.libreLanguages.length > 0 ? this.libreLanguages : ka).slice(), t = this.libreTargetLang;
+				let e = (this.libreLanguages && this.libreLanguages.length > 0 ? this.libreLanguages : za).slice(), t = this.libreTargetLang;
 				return t && !e.some((e) => e.value === t) && e.push({
 					value: t,
-					name: Ea(t)
+					name: Ia(t)
 				}), e;
 			},
 			libreTargetLanguageName() {
-				return Ea(this.libreTargetLang, this.libreTargetLanguages);
+				return Ia(this.libreTargetLang, this.libreTargetLanguages);
 			},
 			libreTargetUnavailable() {
 				if (!this.isLibreEndPoint || !this.libreLanguagesFromServer) return !1;
@@ -20055,19 +29710,19 @@ var cd, ld = t((() => {
 				return e && e.data && e.data.requiresApiKey ? k("Required for the public libretranslate.com API. Get a free key at portal.libretranslate.com.") : k("Optional. Only needed if you enabled API keys on your local server.");
 			},
 			selectedDefaultEndPoint() {
-				return id(this.endPointSelection);
+				return md(this.endPointSelection);
 			},
 			recommendChunkSizeDesc() {
-				return ad(this.endPointSelection);
+				return hd(this.endPointSelection);
 			},
 			isJpToKrEndpoint() {
-				return od(this.endPointSelection);
+				return gd(this.endPointSelection);
 			}
 		},
 		methods: {
 			async initializeVariables() {
 				var e = this;
-				Cn(e, sd()), e.isLibreEndPoint && e.loadLibreLanguages(), e.checkTranslatorAvailable();
+				Nn(e, _d()), e.isLibreEndPoint && e.loadLibreLanguages(), e.checkTranslatorAvailable();
 			},
 			onChangeEnabled() {
 				G.setEnabled(this.enabled);
@@ -20098,7 +29753,7 @@ var cd, ld = t((() => {
 				var e = this;
 				let t = Date.now();
 				e.translatorChecking = !0;
-				let n = await Lo.isAvailable();
+				let n = await qo.isAvailable();
 				e.translatorStatusChangedTime < t && (e.translatorStatusChangedTime = t, e.translatorChecking = !1, e.translatorRunning = n);
 			},
 			onChangeEndPoint() {
@@ -20110,7 +29765,7 @@ var cd, ld = t((() => {
 				let t = (e._libreLanguagesRequestId || 0) + 1;
 				e._libreLanguagesRequestId = t, e.isLoadingLibreLanguages = !0;
 				try {
-					let n = await vo(G.getEndPointData());
+					let n = await Oo(G.getEndPointData());
 					if (t !== e._libreLanguagesRequestId) return;
 					n && n.length > 0 && (e.libreLanguages = n, e.libreLanguagesFromServer = !0);
 				} catch (n) {
@@ -20139,10 +29794,10 @@ var cd, ld = t((() => {
 				G.setLLMConfig(this.llmConfig);
 			},
 			checkChunkSize() {
-				this.chunkSizeWarning = $u(this.bulkTranslateChunkSize, this.endPointSelection);
+				this.chunkSizeWarning = ld(this.bulkTranslateChunkSize, this.endPointSelection);
 			},
 			onChnageBulkTranslateChunkSize() {
-				let e = gu(this.bulkTranslateChunkSize, 1, 2e3);
+				let e = Eu(this.bulkTranslateChunkSize, 1, 2e3);
 				if (e) {
 					j.error(e), this.bulkTranslateChunkSize = 500;
 					return;
@@ -20153,7 +29808,7 @@ var cd, ld = t((() => {
 				localStorage.setItem("useBatchTranslation", this.useBatchTranslation.toString()), console.log(`Batch translation ${this.useBatchTranslation ? "enabled" : "disabled"}`);
 			},
 			updateBankStats() {
-				this.bankStats = Qu();
+				this.bankStats = cd();
 			},
 			clearTranslationBank() {
 				confirm(k("Clear all cached translations? This cannot be undone.")) && (U.cache = {}, U.saveCache(), this.updateBankStats(), j.success(k("Translation bank cleared")));
@@ -20171,7 +29826,7 @@ var cd, ld = t((() => {
 				e.isTestingTranslation = !0;
 				try {
 					j.success(k("Testing translation... Please wait."));
-					let e = await Lo.__translate("テスト");
+					let e = await qo.__translate("テスト");
 					e && e !== "テスト" ? j.success(k("Success! Translated \"テスト\" to \"{result}\"", { result: e })) : j.error(k("Failed: End point returned original text or empty. Check F8 console."));
 				} catch (e) {
 					j.error(k("Connection error: {message}", { message: e.message })), console.error("Test Translation Error:", e);
@@ -20181,20 +29836,20 @@ var cd, ld = t((() => {
 			},
 			async startGlobalTranslation() {
 				var e = this;
-				e.enabled && (e.tab = "run", console.log("Starting global pre-translation module"), await Lo.translateAllGlobals(), e.updateBankStats(), e.isDataPatched = Xu.isDataPatched());
+				e.enabled && (e.tab = "run", console.log("Starting global pre-translation module"), await qo.translateAllGlobals(), e.updateBankStats(), e.isDataPatched = od.isDataPatched());
 			},
 			reapplyInGameTranslation() {
-				Xu.applyTranslationsToGameData(), this.isDataPatched = Xu.isDataPatched(), j.success(k("In-game translation re-applied!"));
+				od.applyTranslationsToGameData(), this.isDataPatched = od.isDataPatched(), j.success(k("In-game translation re-applied!"));
 			},
 			revertInGameTranslation() {
-				Xu.revertGameData(), this.isDataPatched = !1, this.inGamePatchCount = 0, j.success(k("Game text reverted to original!"));
+				od.revertGameData(), this.isDataPatched = !1, this.inGamePatchCount = 0, j.success(k("Game text reverted to original!"));
 			}
 		}
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/about/AboutPanelState.js
-function fd() {
+function Sd() {
 	if (!a()) return null;
 	try {
 		let e = r("fs").readFileSync(l(), "utf-8");
@@ -20203,7 +29858,7 @@ function fd() {
 		return null;
 	}
 }
-function pd(e) {
+function Cd(e) {
 	if (!a()) return "Browser localStorage";
 	try {
 		return r("path").resolve(e);
@@ -20211,35 +29866,35 @@ function pd(e) {
 		return e;
 	}
 }
-function md(e) {
+function wd(e) {
 	try {
 		return typeof process != "object" || !process || !process.versions ? "Unavailable" : process.versions[e] || "Unavailable";
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function hd() {
+function Td() {
 	try {
 		return typeof process != "object" || !process || !process.execPath ? "Unavailable" : process.execPath;
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function gd() {
+function Ed() {
 	try {
 		return typeof process != "object" || !process || typeof process.cwd != "function" ? "Unavailable" : process.cwd();
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function _d() {
+function Dd() {
 	try {
 		return typeof $dataSystem > "u" || !$dataSystem ? "Unavailable" : $dataSystem.gameTitle || "Untitled Game";
 	} catch (e) {
 		return "Unavailable";
 	}
 }
-function vd() {
+function Od() {
 	try {
 		let e = SceneManager._scene;
 		return !e || !e.constructor ? "Unavailable" : e.constructor.name || "Unknown Scene";
@@ -20247,7 +29902,7 @@ function vd() {
 		return "Unavailable";
 	}
 }
-function yd() {
+function kd() {
 	try {
 		if (typeof $gameMap > "u" || !$gameMap) return {
 			id: null,
@@ -20274,17 +29929,17 @@ function yd() {
 		};
 	}
 }
-function bd() {
+function Ad() {
 	try {
 		return typeof Utils.isOptionValid == "function" && Utils.isOptionValid("test");
 	} catch (e) {
 		return !1;
 	}
 }
-function xd(e) {
-	return e === "custom" ? "Custom" : e && Object.prototype.hasOwnProperty.call(Na, e) ? Na[e].name : e || "Unavailable";
+function jd(e) {
+	return e === "custom" ? "Custom" : e && Object.prototype.hasOwnProperty.call(Ua, e) ? Ua[e].name : e || "Unavailable";
 }
-function Sd() {
+function Md() {
 	try {
 		let e = G.getTargets();
 		return Object.keys(e).filter((t) => e[t]);
@@ -20292,44 +29947,44 @@ function Sd() {
 		return [];
 	}
 }
-function Cd() {
+function Nd() {
 	try {
 		return String(window.location.pathname || "").toLowerCase().indexOf("window.html") >= 0 ? "Separate Window" : "Overlay";
 	} catch (e) {
 		return "Unknown";
 	}
 }
-function wd() {
-	let e = yd(), t = U.getStats(), n = G.getEndPointSelection(), r = Sd();
+function Pd() {
+	let e = kd(), t = U.getStats(), n = G.getEndPointSelection(), r = Md();
 	return {
-		cheatVersion: fd() || "Unknown",
-		gameTitle: _d(),
+		cheatVersion: Sd() || "Unknown",
+		gameTitle: Dd(),
 		engineName: o() ? "MV" : "MZ",
-		viewMode: Cd(),
+		viewMode: Nd(),
 		runtimeMode: a() ? "NW.js Desktop" : "Browser",
-		currentScene: vd(),
+		currentScene: Od(),
 		currentMapText: e.text,
 		currentMapId: e.id,
 		currentMapName: e.name,
-		isPlaytest: bd(),
+		isPlaytest: Ad(),
 		language: navigator.language || "Unavailable",
 		userAgent: navigator.userAgent || "Unavailable",
-		nwjsVersion: md("node-webkit"),
-		chromiumVersion: md("chromium"),
-		nodeVersion: md("node"),
-		executablePath: hd(),
-		workingDirectory: gd(),
+		nwjsVersion: wd("node-webkit"),
+		chromiumVersion: wd("chromium"),
+		nodeVersion: wd("node"),
+		executablePath: Td(),
+		workingDirectory: Ed(),
 		cheatRootDir: c(),
 		gameRootDir: s(),
 		gameDataDir: u(),
-		cheatVersionPath: pd(l()),
-		settingsDir: pd(Ed.settingsDir),
-		translateSettingsPath: pd(Ed.translateSettings),
-		translationBankPath: pd(Ed.translationBank),
-		shortcutSettingsPath: pd(Ed.shortcuts),
+		cheatVersionPath: Cd(l()),
+		settingsDir: Cd(Id.settingsDir),
+		translateSettingsPath: Cd(Id.translateSettings),
+		translationBankPath: Cd(Id.translationBank),
+		shortcutSettingsPath: Cd(Id.shortcuts),
 		translationEnabled: G.isEnabled(),
 		translationEndpointSelection: n,
-		translationEndpointName: xd(n),
+		translationEndpointName: jd(n),
 		translationChunkSize: G.getBulkTranslateChunkSize(),
 		translationBankEntries: t.totalEntries,
 		enabledTranslationTargets: r,
@@ -20340,7 +29995,7 @@ function wd() {
 		recentDiagnosticsText: v.getRecentLogText(20)
 	};
 }
-function Td(e) {
+function Fd(e) {
 	return [
 		"[Cheat]",
 		k("Version:") + " " + e.cheatVersion,
@@ -20383,19 +30038,19 @@ function Td(e) {
 		k("Shortcuts:") + " " + e.shortcutSettingsPath
 	].join("\n");
 }
-var Ed, Dd = t((() => {
-	Ro(), d(), y(), A(), Ed = {
+var Id, Ld = t((() => {
+	Jo(), d(), y(), A(), Id = {
 		settingsDir: `./${s()}/cheat-settings`,
 		translateSettings: `./${s()}/cheat-settings/translate.json`,
 		translationBank: `./${s()}/cheat-settings/translation-bank.json`,
 		shortcuts: `./${s()}/cheat-settings/shortcuts.json`
 	};
-})), Od, kd = t((() => {
-	M(), A(), Dd(), Od = {
+})), Rd, zd = t((() => {
+	M(), A(), Ld(), Rd = {
 		name: "AboutPanel",
 		template: "\n<v-card flat class=\"cheat-panel about-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">{{ $cheatT('About') }}</div>\n            <div class=\"cheat-panel__meta\">{{ $cheatT('Runtime and game diagnostics') }}</div>\n        </div>\n        <v-btn small text :title=\"$cheatT('Refresh environment info')\" :aria-label=\"$cheatT('Refresh environment info')\" @click=\"initializeVariables\">\n            <v-icon left small>mdi-refresh</v-icon>{{ $cheatT('Refresh') }}\n        </v-btn>\n    </div>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Overview') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-chip small outlined color=\"success\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-information-outline</v-icon>\n            {{ $cheatT('Cheat') }} {{ info.cheatVersion }}\n        </v-chip>\n        <v-chip small outlined color=\"info\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-controller-classic-outline</v-icon>\n            {{ info.engineName }}\n        </v-chip>\n        <v-chip small outlined color=\"primary\" class=\"mr-2 mb-2\">\n            <v-icon small left>mdi-monitor-dashboard</v-icon>\n            {{ info.viewMode }}\n        </v-chip>\n        <v-chip small outlined color=\"accent\" class=\"mb-2\">\n            <v-icon small left>mdi-translate</v-icon>\n            {{ info.translationEndpointName }}\n        </v-chip>\n    </v-card-text>\n\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-btn small color=\"primary\" @click=\"copySummary\">\n            <v-icon small left>mdi-content-copy</v-icon>\n            {{ $cheatT('Copy Summary') }}\n        </v-btn>\n        <v-btn small color=\"secondary\" class=\"ml-2\" @click=\"copyDiagnostics\">\n            <v-icon small left>mdi-file-document-outline</v-icon>\n            {{ $cheatT('Copy Diagnostics') }}\n        </v-btn>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Cheat') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in cheatRows\" :key=\"'cheat-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Game') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in gameRows\" :key=\"'game-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Runtime') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in runtimeRows\" :key=\"'runtime-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Translation') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in translationRows\" :key=\"'translation-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Diagnostics') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in diagnosticsRows\" :key=\"'diagnostics-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Paths') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0 pb-2\">\n        <v-simple-table dense>\n            <tbody>\n                <tr v-for=\"row in pathRows\" :key=\"'path-' + row.label\">\n                    <td class=\"caption font-weight-bold pr-4 about-panel__cell-label\">{{ $cheatT(row.label) }}</td>\n                    <td class=\"caption about-panel__cell-value\">{{row.value}}</td>\n                </tr>\n            </tbody>\n        </v-simple-table>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Summary') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0\">\n        <v-textarea\n            :value=\"summaryText\"\n            readonly\n            auto-grow\n            solo\n            dense\n            hide-details>\n        </v-textarea>\n    </v-card-text>\n\n    <v-card-subtitle class=\"pb-0 font-weight-bold\">{{ $cheatT('Recent Diagnostics') }}</v-card-subtitle>\n    <v-card-text class=\"pt-0\">\n        <v-textarea\n            :value=\"diagnosticsText\"\n            readonly\n            auto-grow\n            solo\n            dense\n            hide-details>\n        </v-textarea>\n    </v-card-text>\n</v-card>\n    ",
 		data() {
-			return { info: wd() };
+			return { info: Pd() };
 		},
 		created() {
 			this.initializeVariables();
@@ -20558,7 +30213,7 @@ var Ed, Dd = t((() => {
 				];
 			},
 			summaryText() {
-				return Td(this.info);
+				return Fd(this.info);
 			},
 			diagnosticsText() {
 				return this.info.recentDiagnosticsText || "No diagnostics recorded yet.";
@@ -20566,7 +30221,7 @@ var Ed, Dd = t((() => {
 		},
 		methods: {
 			initializeVariables() {
-				this.info = wd();
+				this.info = Pd();
 			},
 			copySummary() {
 				this.copyText(this.summaryText, "About summary copied");
@@ -20597,8 +30252,8 @@ var Ed, Dd = t((() => {
 			}
 		}
 	};
-})), Ad, jd = t((() => {
-	d(), Ad = class {
+})), Bd, Vd = t((() => {
+	d(), Bd = class {
 		constructor() {
 			this._commonEvents = /* @__PURE__ */ new Map(), this._mapEvents = /* @__PURE__ */ new Map(), this._battleTroops = /* @__PURE__ */ new Map(), this._loadedMaps = /* @__PURE__ */ new Set(), this._mapInfos = /* @__PURE__ */ new Map(), this._currentMapId = 0;
 		}
@@ -20718,7 +30373,7 @@ var Ed, Dd = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/event-analyzer/EventExplorerState.js
-function Md(e) {
+function Hd(e) {
 	let t = e && e.$gameMap, n = e && e.$gamePlayer, r = e && e.$dataMap;
 	return !t || !n || !r || !Array.isArray(r.events) ? [] : r.events.filter(Boolean).map((e) => {
 		let r = t.event ? t.event(e.id) : null, i = r && Number.isFinite(r.x) ? r.x : e.x, a = r && Number.isFinite(r.y) ? r.y : e.y;
@@ -20733,7 +30388,7 @@ function Md(e) {
 		};
 	}).sort((e, t) => e.distance - t.distance || e.id - t.id);
 }
-function Nd(e) {
+function Ud(e) {
 	try {
 		let t = e.$gameMap, n = e.$gamePlayer, r = n.direction(), i = t.eventsXy(t.roundXWithDirection(n.x, r), t.roundYWithDirection(n.y, r)), a = i && i[0];
 		return a ? Number(a._eventId || a.eventId()) : 0;
@@ -20741,11 +30396,11 @@ function Nd(e) {
 		return 0;
 	}
 }
-function Pd(e, t) {
+function Wd(e, t) {
 	let n = e || {}, r = [];
 	return n.turnEnding && r.push("At the end of a turn"), n.turnValid && r.push(n.turnB ? "Turn " + n.turnA + ", then every " + n.turnB + " turns" : "Turn " + n.turnA), n.enemyValid && r.push("Enemy slot " + (n.enemyIndex + 1) + " HP is " + n.enemyHp + "% or lower"), n.actorValid && r.push("Actor #" + n.actorId + " HP is " + n.actorHp + "% or lower"), n.switchValid && r.push("Switch #" + n.switchId + ": " + (t && t.switches && t.switches[n.switchId] || "") + " must be ON"), r;
 }
-function Fd(e, t, n) {
+function Gd(e, t, n) {
 	if (!e) return [];
 	if (t === "common") return [{
 		list: e.list || [],
@@ -20762,10 +30417,10 @@ function Fd(e, t, n) {
 		switch1Id: i.switchId
 	}) })];
 }
-var Id = t((() => {})), Ld, Rd = t((() => {
-	Id(), E(), Ri(), Ld = {
+var Kd = t((() => {})), qd, Jd = t((() => {
+	Kd(), E(), Ji(), qd = {
 		name: "EventContext",
-		components: { VirtualList: Li },
+		components: { VirtualList: qi },
 		props: {
 			mode: String,
 			selectedEventId: Number,
@@ -20801,7 +30456,7 @@ var Id = t((() => {})), Ld, Rd = t((() => {
 		},
 		methods: {
 			refresh() {
-				let e = w(), t = Md(e), n = Nd(e), r = {
+				let e = w(), t = Hd(e), n = Ud(e), r = {
 					facingEvent: t.find((e) => e.id === n) || null,
 					currentMapId: e.$gameMap ? e.$gameMap.mapId() : 0,
 					mapEventCount: t.length,
@@ -20818,8 +30473,8 @@ var Id = t((() => {})), Ld, Rd = t((() => {
 			}
 		}
 	};
-})), zd, Bd = t((() => {
-	ac(), zd = {
+})), Yd, Xd = t((() => {
+	hc(), Yd = {
 		name: "EventReferenceTable",
 		props: {
 			rows: Array,
@@ -20856,19 +30511,19 @@ var Id = t((() => {})), Ld, Rd = t((() => {
 		} },
 		template: "<v-data-table class=\"watcher-context-table event-reference-table\" :class=\"{'event-reference-table--compact':compact}\" dense item-key=\"label\" :headers=\"visibleHeaders\" :items=\"rows || []\" :items-per-page=\"8\" :footer-props=\"{'items-per-page-options':[8,16,32]}\" :no-data-text=\"$cheatT('No switch or variable references detected.')\">\n    <template v-slot:item.label=\"{item}\"><span class=\"watcher-cell watcher-name-cell\" :title=\"item.label\">{{item.label}}</span></template>\n    <template v-slot:item.value=\"{item}\"><v-switch v-if=\"item.type==='switch' || item.type==='selfSwitch'\" v-model=\"item.value\" class=\"ma-0 pa-0\" dense hide-details @change=\"change(item)\"/><v-text-field v-else v-model=\"item.value\" dense outlined hide-details class=\"cheat-field-watcher\" @keydown.stop @change=\"change(item)\" @focus=\"$event.target.select()\"/></template>\n    <template v-slot:item.source=\"{item}\"><button v-if=\"item.eventId\" type=\"button\" class=\"event-reference-source\" :title=\"item.source\" @click=\"$emit('inspect',{mapId:item.mapId,eventId:item.eventId})\">{{item.source}}</button><span v-else class=\"watcher-cell\" :title=\"item.source\">{{item.source}}</span></template>\n  </v-data-table>",
 		methods: { change(e) {
-			e.value = Us(e, e.value), this.$emit("change");
+			e.value = $s(e, e.value), this.$emit("change");
 		} }
 	};
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/event-analyzer/EventAnalyzerCommands.js
-function Vd(e) {
-	return Yd[e] || Xd;
+function Zd(e) {
+	return of[e] || sf;
 }
-function Hd(e) {
-	return Kd[e] || `Command ${e}`;
+function Qd(e) {
+	return nf[e] || `Command ${e}`;
 }
-function Ud(e, t) {
+function $d(e, t) {
 	let n = Number(e[0]), r = (e) => t && t.switches && t.switches[e] || `Switch ${e}`, i = (e) => t && t.variables && t.variables[e] || `Variable ${e}`;
 	try {
 		switch (n) {
@@ -20920,12 +30575,12 @@ function Ud(e, t) {
 		return `Condition type ${n}`;
 	}
 }
-function Wd(e, t) {
+function ef(e, t) {
 	if (!e) return [];
 	let n = [], r = (e) => t && t.switches && t.switches[e] || `Switch ${e}`;
 	return e.switch1Valid && n.push(`Switch [${e.switch1Id}: ${r(e.switch1Id)}] = ON`), e.switch2Valid && n.push(`Switch [${e.switch2Id}: ${r(e.switch2Id)}] = ON`), e.variableValid && n.push(`Variable [${e.variableId}: ${((e) => t && t.variables && t.variables[e] || `Variable ${e}`)(e.variableId)}] >= ${e.variableValue}`), e.selfSwitchValid && n.push(`Self Switch [${e.selfSwitchCh}] = ON`), e.itemValid && n.push(`Item [${e.itemId}] in inventory`), e.actorValid && n.push(`Actor [${e.actorId}] in party`), n;
 }
-function Gd(e, t, n) {
+function tf(e, t, n) {
 	let r = e.parameters || [], i = (e) => n && n.switches && n.switches[e] || `Switch ${e}`, a = (e) => n && n.variables && n.variables[e] || `Variable ${e}`;
 	try {
 		switch (e.code) {
@@ -20997,14 +30652,14 @@ function Gd(e, t, n) {
 			case 354: return "Return to Title Screen";
 			case 355: return `Script: ${String(r[0] || "").substring(0, 60)}`;
 			case 356: return `Plugin Command: ${String(r[0] || "").substring(0, 60)}`;
-			default: return Hd(e.code);
+			default: return Qd(e.code);
 		}
 	} catch (t) {
-		return Hd(e.code);
+		return Qd(e.code);
 	}
 }
-var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
-	Kd = {
+var nf, rf, af, of, sf, cf = t((() => {
+	nf = {
 		0: "End",
 		101: "Show Text",
 		102: "Show Choices",
@@ -21127,18 +30782,18 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 		412: "End Branch",
 		413: "End Loop",
 		505: "Movement Route Step"
-	}, qd = /* @__PURE__ */ new Set([
+	}, rf = /* @__PURE__ */ new Set([
 		401,
 		405,
 		408,
 		505
-	]), Jd = /* @__PURE__ */ new Set([
+	]), af = /* @__PURE__ */ new Set([
 		411,
 		412,
 		413,
 		404,
 		403
-	]), Yd = {
+	]), of = {
 		101: "mdi-message-text-outline",
 		102: "mdi-format-list-bulleted",
 		105: "mdi-message-text",
@@ -21186,9 +30841,9 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 		354: "mdi-home",
 		355: "mdi-code-tags",
 		356: "mdi-puzzle"
-	}, Xd = "mdi-chevron-right";
-})), Qd, $d = t((() => {
-	Zd(), Qd = class {
+	}, sf = "mdi-chevron-right";
+})), lf, uf = t((() => {
+	cf(), lf = class {
 		constructor(e, t, n) {
 			this.commands = Array.isArray(e) ? e : [], this.db = t, this.dataSystem = n, this.i = 0;
 		}
@@ -21215,8 +30870,8 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			if (this.i >= this.commands.length) return null;
 			let e = this.commands[this.i];
 			if (!e || e.code === 0) return null;
-			if (qd.has(e.code)) return this.i++, null;
-			if (Jd.has(e.code)) return null;
+			if (rf.has(e.code)) return this.i++, null;
+			if (af.has(e.code)) return null;
 			switch (e.code) {
 				case 111: return this._parseConditionalBranch();
 				case 112: return this._parseLoop();
@@ -21233,7 +30888,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 						commandIndex: t,
 						params: e.parameters || [],
 						indent: e.indent,
-						label: Gd(e, this.db, this.dataSystem)
+						label: tf(e, this.db, this.dataSystem)
 					};
 				}
 			}
@@ -21291,11 +30946,11 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				params: i,
 				textLines: a,
 				indent: r.indent,
-				label: Gd(o, this.db, this.dataSystem)
+				label: tf(o, this.db, this.dataSystem)
 			};
 		}
 		_parseConditionalBranch() {
-			let e = this.i, t = this.commands[this.i], n = t.indent, r = Ud(t.parameters || [], this.dataSystem);
+			let e = this.i, t = this.commands[this.i], n = t.indent, r = $d(t.parameters || [], this.dataSystem);
 			this.i++;
 			let i = this._parseBlock(n), a = [];
 			return this.i < this.commands.length && this.commands[this.i].code === 411 && this.commands[this.i].indent === n && (this.i++, a = this._parseBlock(n)), this.i < this.commands.length && this.commands[this.i].code === 412 && this.commands[this.i].indent === n && this.i++, {
@@ -21359,8 +31014,8 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			};
 		}
 	};
-})), ef, tf = t((() => {
-	$d(), ef = class {
+})), df, ff = t((() => {
+	uf(), df = class {
 		constructor(e, t) {
 			this.db = e, this.dataSystem = t;
 		}
@@ -21412,7 +31067,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			};
 		}
 		_traceList(e, t, n) {
-			let r = new Qd(e, this.db, this.dataSystem).parse();
+			let r = new lf(e, this.db, this.dataSystem).parse();
 			return this._resolveNodes(r, t, n);
 		}
 		_resolveNodes(e, t, n) {
@@ -21508,8 +31163,8 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			};
 		}
 	};
-})), J, nf, rf, af = t((() => {
-	jd(), Rd(), Bd(), Ri(), Id(), ac(), E(), fi(), tf(), Zd(), A(), J = {
+})), J, pf, mf, hf = t((() => {
+	Vd(), Jd(), Xd(), Ji(), Kd(), hc(), E(), Si(), ff(), cf(), A(), J = {
 		"event-ref": {
 			icon: "mdi-link-variant",
 			color: "info"
@@ -21558,16 +31213,16 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			icon: null,
 			color: "secondary"
 		}
-	}, nf = [
+	}, pf = [
 		"None",
 		"Autorun",
 		"Parallel"
-	], rf = {
+	], mf = {
 		name: "EventAnalyzerPanel",
 		components: {
-			EventContext: Ld,
-			EventReferenceTable: zd,
-			VirtualList: Li
+			EventContext: qd,
+			EventReferenceTable: Yd,
+			VirtualList: qi
 		},
 		template: "\n<section class=\"event-workspace\" :aria-label=\"$cheatT('Event explorer')\">\n  <aside class=\"event-finder\">\n    <div class=\"workspace-rail-heading\"><strong>{{ $cheatT('Find an event') }}</strong><button type=\"button\" class=\"workspace-icon\" :title=\"$cheatT('Refresh game data')\" :aria-label=\"$cheatT('Reload game data')\" @click=\"reload\"><v-icon small>mdi-refresh</v-icon></button></div>\n    <div class=\"workspace-segments\" role=\"group\" :aria-label=\"$cheatT('Event source')\">\n      <button v-for=\"mode in [{id:'facing',label:'Facing'},{id:'nearby',label:'Nearby'},{id:'browse',label:'Browse'}]\" :key=\"mode.id\" type=\"button\" :class=\"{'is-selected':entryMode===mode.id}\" :aria-pressed=\"String(entryMode===mode.id)\" @click=\"setEntryMode(mode.id)\">{{$cheatT(mode.label)}}</button>\n    </div>\n    <event-context v-if=\"entryMode!=='browse'\" :mode=\"entryMode\" :selected-event-id=\"selectedEventId\" :selected-map-id=\"selectedMapId\" @nearby=\"setEntryMode('nearby')\" @inspect=\"selectEvent($event.mapId,$event.eventId)\"/>\n    <div v-else class=\"event-browser\">\n      <v-select v-model=\"rootType\" :items=\"[{text:$cheatT('Map events'),value:'map'},{text:$cheatT('Common events'),value:'common'},{text:$cheatT('Battle events'),value:'battle'}]\" :label=\"$cheatT('Event type')\" dense outlined hide-details @keydown.stop/>\n      <v-autocomplete v-if=\"rootType==='map'\" v-model=\"selectedMapId\" :items=\"availableMaps\" item-text=\"name\" item-value=\"id\" :label=\"$cheatT('Map')\" dense outlined hide-details @change=\"onMapChange\" @keydown.stop/>\n      <v-text-field v-model=\"eventSearch\" :label=\"$cheatT('Name or event ID')\" dense outlined hide-details clearable @keydown.stop/>\n      <div v-if=\"loadingMaps\" class=\"workspace-rail-note\" role=\"status\">{{ $cheatT('Loading events...') }}</div>\n      <virtual-list :items=\"browseRows\" :item-size=\"56\" :height=\"250\"><template v-slot:default=\"{item}\"><button type=\"button\" class=\"workspace-choice event-choice\" :class=\"{'is-selected':selectedRecordId===item.id}\" @click=\"chooseBrowseRecord(item)\"><strong>{{item.name}}</strong><small>#{{item.id}}</small></button></template></virtual-list>\n      <p v-if=\"!loadingMaps && !browseRows.length\" class=\"workspace-empty\">{{ $cheatT('No events match this source.') }}</p>\n      <details class=\"workspace-advanced\"><summary>{{ $cheatT('Data tools') }}</summary><p class=\"caption\">{{ $cheatT('Other maps load when you select them.') }}</p><v-btn x-small outlined :loading=\"loadingMaps\" @click=\"loadAllMaps\">{{ $cheatT('Preload all maps') }}</v-btn><span v-if=\"loadProgress.total\" class=\"workspace-rail-note\">{{loadProgress.loaded}} / {{loadProgress.total}}</span></details>\n    </div>\n  </aside>\n  <main class=\"event-inspector\">\n    <v-alert v-if=\"traceError\" type=\"error\" dense>{{traceError}}</v-alert>\n    <template v-if=\"hasSelection\">\n      <header class=\"workspace-inspector-heading\"><div><span class=\"workspace-eyebrow\">{{rootType==='map'?$cheatT('Map event'):rootType==='common'?$cheatT('Common event'):$cheatT('Battle event')}} #{{selectedRecordId}}</span><h3>{{selectedTitle}}</h3></div><button v-if=\"rootType==='map' && selectedIsLive\" type=\"button\" class=\"workspace-icon\" :title=\"$cheatT('Show event on map')\" :aria-label=\"$cheatT('Show event on map')\" @click=\"showOnMap\"><v-icon small>mdi-map-outline</v-icon></button></header>\n      <div class=\"event-page-bar\"><span>{{rootType==='map'?$cheatT('Map ')+selectedMapId:rootType==='common'?$cheatT('Reusable event'):$cheatT('Troop event')}}</span><v-select v-if=\"rootType==='map' && mapPageItems.length>1\" v-model=\"selectedPageIndex\" :items=\"mapPageItems\" item-text=\"label\" item-value=\"value\" :label=\"$cheatT('Event page')\" dense outlined hide-details @keydown.stop/><v-select v-else-if=\"rootType==='battle' && battlePageItems.length>1\" v-model=\"selectedBattlePageIndex\" :items=\"battlePageItems\" item-text=\"label\" item-value=\"value\" :label=\"$cheatT('Battle page')\" dense outlined hide-details @keydown.stop/><span v-else-if=\"rootType!=='common'\">{{ $cheatT('Page 1') }}</span></div>\n      <div class=\"inspector-views\" role=\"group\" :aria-label=\"$cheatT('Event detail view')\">\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='overview'}\" :aria-pressed=\"String(detailTab==='overview')\" @click=\"openDetail('overview')\">{{ $cheatT('Details') }}</button>\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='references'}\" :aria-pressed=\"String(detailTab==='references')\" @click=\"openDetail('references')\">{{ $cheatT('Switches & variables') }}</button>\n        <button type=\"button\" :class=\"{'is-selected':detailTab==='tree'}\" :aria-pressed=\"String(detailTab==='tree')\" @click=\"openDetail('tree')\">{{ $cheatT('Commands') }}</button>\n      </div>\n      <section v-if=\"detailTab==='overview'\" class=\"event-overview\">\n        <div class=\"event-facts\"><div><span>{{ $cheatT('Starts by') }}</span><strong>{{selectedTrigger}}</strong></div><div><span>{{ $cheatT('Commands') }}</span><strong>{{selectedCommandCount}}</strong></div></div>\n        <h4>{{ $cheatT('What makes this event available?') }}</h4>\n        <ul v-if=\"selectedConditions.length\" class=\"event-conditions\"><li v-for=\"(line,i) in selectedConditions\" :key=\"i\">{{line}}</li></ul>\n        <p v-else class=\"workspace-secondary\">{{ $cheatT('No page conditions. This page does not require a switch or variable to be enabled.') }}</p>\n        <button type=\"button\" class=\"workspace-next-action\" @click=\"openDetail('references')\"><span><strong>{{ $cheatT('Inspect its switches and variables') }}</strong><small>{{ $cheatT('See current values and change them here.') }}</small></span><v-icon small>mdi-chevron-right</v-icon></button>\n        <p class=\"workspace-safe-note\"><v-icon x-small>mdi-eye-outline</v-icon>{{ $cheatT('Inspecting does not run this event.') }}</p>\n      </section>\n      <section v-if=\"detailTab==='references'\" class=\"event-values\">\n        <p class=\"workspace-secondary\">{{rootType==='map'?$cheatT('References from all pages of this event.'):$cheatT('References on the selected event page.')}} {{ $cheatT('Edits change the live game values.') }}</p>\n        <event-reference-table compact :rows=\"referenceRows\" @change=\"refreshReferences\"/>\n      </section>\n      <section v-show=\"detailTab==='tree'\" class=\"event-commands\">\n        <div class=\"event-command-tools\"><span>{{nodeCount}} {{ $cheatT('commands and branches') }}</span><v-btn x-small text :loading=\"tracing\" @click=\"trace\">{{ $cheatT('Refresh') }}</v-btn><v-btn x-small text :disabled=\"!treeItems.length\" @click=\"expandAll\">{{ $cheatT('Expand') }}</v-btn><v-btn x-small text :disabled=\"!treeItems.length\" @click=\"collapseAll\">{{ $cheatT('Collapse') }}</v-btn></div>\n                <v-treeview\n            v-if=\"treeItems.length > 0\"\n            :items=\"treeItems\"\n            :open.sync=\"openItems\"\n            item-key=\"id\"\n            item-text=\"name\"\n            dense\n            class=\"event-analyzer-tree pa-0\">\n\n            <template v-slot:prepend=\"{ item }\">\n                <v-icon\n                    :color=\"item.color\"\n                    small\n                    class=\"mr-1\">\n                    {{ item.icon }}\n                </v-icon>\n            </template>\n\n            <template v-slot:label=\"{ item }\">\n                <div class=\"d-flex align-center\">\n                    <span\n                        :class=\"[\n                            'caption',\n                            item.kind === 'cycle-ref'    ? 'cheat-text-warning font-weight-bold' :\n                            item.kind === 'event-ref'    ? 'cheat-text-info' :\n                            item.kind === 'event-end'    ? 'cheat-muted font-italic' :\n                            item.kind === 'battle-ref'   ? 'cheat-text-primary' :\n                            item.kind === 'branch'       ? 'cheat-text-warning' :\n                            item.kind === 'branch-true'  ? 'cheat-text-success' :\n                            item.kind === 'branch-false' ? 'cheat-text-error' :\n                            item.kind === 'choices'      ? 'cheat-text-accent' :\n                            item.kind === 'loop'         ? 'cheat-text-info' :\n                            ''\n                        ]\">\n                        {{ item.name }}\n                    </span>\n                    \n                    <!-- Run button -->\n                    <v-btn\n                        v-if=\"executionUnlocked && item.eventKey && item.commandIndex !== undefined\"\n                        x-small text class=\"ml-2 pa-0 cheat-text-success event-analyzer__run\"\n                        @click.stop=\"confirmExecution(item)\">\n                        <v-icon x-small color=\"success\" left>mdi-play</v-icon>\n                        <span class=\"caption\">{{ $cheatT('Run') }}</span>\n                    </v-btn>\n\n                    <!-- Jump-to button for battle refs -->\n                    <v-btn\n                        v-if=\"item.kind === 'battle-ref' && item.troopId\"\n                        x-small text class=\"ml-1 pa-0 event-analyzer__run\"\n                        @click.stop=\"jumpToBattleEvent(item.troopId)\">\n                        <v-icon x-small>mdi-arrow-right-circle-outline</v-icon>\n                        <span class=\"caption\">{{ $cheatT('Jump →') }}</span>\n                    </v-btn>\n                </div>\n            </template>\n\n        </v-treeview>\n        <p v-if=\"!tracing && !treeItems.length\" class=\"workspace-secondary\">{{ $cheatT('No commands on this page.') }}</p>\n        <details class=\"workspace-advanced\"><summary>{{ $cheatT('Advanced: run game commands') }}</summary><p class=\"caption\">{{ $cheatT('Running commands can change progress or start a battle. Reading the tree is safe.') }}</p><v-checkbox v-model=\"executionUnlocked\" :label=\"$cheatT('Show Run actions')\" dense hide-details/></details>\n      </section>\n    </template>\n    <div v-else class=\"workspace-empty event-inspector-empty\" role=\"status\"><v-icon large>mdi-magnify-scan</v-icon><h3>{{selectingEvent?$cheatT('Loading event...'):$cheatT('Choose an event to understand it')}}</h3><p v-if=\"!selectingEvent\">{{ $cheatT('Face an object in the game, choose a nearby event, or browse another map.') }}</p><v-btn v-if=\"!selectingEvent\" small outlined @click=\"setEntryMode('nearby')\">{{ $cheatT('Explore nearby events') }}</v-btn></div>\n  </main>\n  <v-dialog :value=\"!!pendingRun\" @input=\"pendingRun=null\" max-width=\"420\"><v-card><v-card-title class=\"subtitle-1\">{{ $cheatT('Run game commands?') }}</v-card-title><v-card-text>{{ $cheatT('This can change game progress, start battles or replace the current event flow. Inspecting the tree does not require running it.') }}</v-card-text><v-card-actions><v-btn text @click=\"pendingRun=null\">{{ $cheatT('Cancel') }}</v-btn><v-btn text color=\"warning\" @click=\"runConfirmed\">{{ $cheatT('Run commands') }}</v-btn></v-card-actions></v-card></v-dialog>\n</section>\n  ",
 		data() {
@@ -21603,14 +31258,14 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			};
 		},
 		created() {
-			this._treeId = 0, this.db = new Ad(), this.db.loadFromGlobals(), this.dbVersion++;
+			this._treeId = 0, this.db = new Bd(), this.db.loadFromGlobals(), this.dbVersion++;
 			let e = this.db.getCurrentMapId();
 			this.liveMapId = e, this._liveMapData = w().$dataMap, e && (this.selectedMapId = e);
 			let t = this.db.getAllCommonEvents();
 			t.length > 0 && (this.selectedCeId = t[0].id);
 			let n = this.db.getAllBattleTroops();
 			n.length > 0 && (this.selectedTroopId = n[0].id);
-			let r = Nd(w());
+			let r = Ud(w());
 			r && this.selectEvent(e, r);
 		},
 		mounted() {
@@ -21694,10 +31349,10 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				}
 				if (this.rootType === "battle") {
 					let e = this.selectedTroop, t = e && e.pages[this.selectedBattlePageIndex];
-					return Pd(t && t.conditions, w().$dataSystem);
+					return Wd(t && t.conditions, w().$dataSystem);
 				}
 				let e = this.selectedDataEvent, t = e && e.pages[this.selectedPageIndex];
-				return t ? Wd(t.conditions, w().$dataSystem) : [];
+				return t ? ef(t.conditions, w().$dataSystem) : [];
 			},
 			selectedCommandCount() {
 				if (this.rootType === "common") return this.selectedCommon ? this.selectedCommon.list.length : 0;
@@ -21745,7 +31400,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				return this.rootType === "map" ? this.selectedMapId > 0 && this.selectedEventId > 0 && this.mapIsLoaded : this.rootType === "common" ? this.selectedCeId > 0 : this.rootType === "battle" && this.selectedTroopId > 0;
 			},
 			pageConditionLines() {
-				return !this.traceTree || !this.traceTree.conditions ? [] : Wd(this.traceTree.conditions, window.$dataSystem);
+				return !this.traceTree || !this.traceTree.conditions ? [] : ef(this.traceTree.conditions, window.$dataSystem);
 			},
 			nodeCount() {
 				return this._countNodes(this.treeItems);
@@ -21762,7 +31417,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				if (this.entryMode = e, e === "browse") return;
 				let t = w(), n = t.$gameMap ? t.$gameMap.mapId() : 0;
 				if (e === "facing") {
-					let e = Nd(t);
+					let e = Ud(t);
 					if (e) {
 						this.selectEvent(n, e);
 						return;
@@ -21797,10 +31452,10 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			},
 			refreshReferences() {
 				let e = this.selectedDataEvent;
-				if (this.rootType === "map") this.referenceRows = e ? Ks(e, "Selected event (all pages)", null, this.selectedMapId) : [];
+				if (this.rootType === "map") this.referenceRows = e ? nc(e, "Selected event (all pages)", null, this.selectedMapId) : [];
 				else {
-					let e = this.rootType === "common" ? this.selectedCommon : this.selectedTroop, t = Fd(e, this.rootType, this.selectedBattlePageIndex);
-					this.referenceRows = e && t[0] ? Ks({
+					let e = this.rootType === "common" ? this.selectedCommon : this.selectedTroop, t = Gd(e, this.rootType, this.selectedBattlePageIndex);
+					this.referenceRows = e && t[0] ? nc({
 						id: 0,
 						name: e.name,
 						pages: t
@@ -21809,7 +31464,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			},
 			showOnMap() {
 				let e = w().$gameMap.event(this.selectedEventId), t = this.selectedDataEvent;
-				t && di({
+				t && xi({
 					mapId: this.selectedMapId,
 					eventId: this.selectedEventId,
 					id: this.selectedEventId,
@@ -21824,7 +31479,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				if (!(!e.db || !e.canTrace)) {
 					e.tracing = !0, e.traceTree = null, e.traceError = null, e.treeItems = [], e.openItems = [], e._treeId = 0;
 					try {
-						let t = new ef(e.db, window.$dataSystem), n = null;
+						let t = new df(e.db, window.$dataSystem), n = null;
 						e.rootType === "map" ? n = t.traceMapEvent(e.selectedMapId, e.selectedEventId, e.selectedPageIndex) : e.rootType === "common" ? n = t.traceCommonEvent(e.selectedCeId) : e.rootType === "battle" && (n = t.traceBattleEvent(e.selectedTroopId, e.selectedBattlePageIndex)), n ? (e.traceTree = n, e.treeItems = e._toTreeItems(n.nodes), e.openItems = e.treeItems.map((e) => e.id)) : e.traceError = "Could not trace — event or page not found. Try loading the map first.";
 					} catch (t) {
 						console.error("[EventAnalyzer] Trace error", t), e.traceError = String(t);
@@ -21952,7 +31607,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 							kind: "command",
 							eventKey: e.eventKey,
 							commandIndex: e.commandIndex,
-							icon: Vd(e.code),
+							icon: Zd(e.code),
 							color: n.color,
 							children: []
 						};
@@ -22108,7 +31763,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				return t.switch1Valid && n.push(`S${t.switch1Id}`), t.switch2Valid && n.push(`S${t.switch2Id}`), t.variableValid && n.push(`V${t.variableId}>=${t.variableValue}`), t.selfSwitchValid && n.push(`SS${t.selfSwitchCh}`), n.length > 0 ? ` (${n.join(", ")})` : "";
 			},
 			formatTrigger(e) {
-				return nf[e] || String(e);
+				return pf[e] || String(e);
 			},
 			getSwitchName(e) {
 				let t = window.$dataSystem;
@@ -22116,14 +31771,14 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 			}
 		}
 	};
-})), of, sf, cf, lf, uf = t((() => {
-	Oc(), Je(), C(), E(), ht(), O(), A(), of = "cheatModal.windowOpacity", sf = lt, cf = D([{
+})), gf, _f, vf, yf, bf = t((() => {
+	Rc(), Je(), C(), E(), ht(), O(), A(), gf = "cheatModal.windowOpacity", _f = lt, vf = D([{
 		text: "Current",
 		value: "current"
 	}, {
 		text: "Legacy",
 		value: "legacy"
-	}]), lf = {
+	}]), yf = {
 		name: "AppearancePanel",
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">{{ $cheatT(\"Appearance\") }}</div>\n            <div class=\"cheat-panel__meta\">{{ $cheatT(\"Window size, opacity and color theme\") }}</div>\n        </div>\n    </div>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT(\"Interface language\") }}</div>\n        <v-select\n            v-model=\"uiLocale\"\n            :items=\"languageOptions\"\n            item-text=\"label\"\n            item-value=\"id\"\n            :label=\"$cheatT('Language')\"\n            dense\n            outlined\n            hide-details\n            @change=\"onLocaleChange\" />\n        <div class=\"caption mt-2\">{{ $cheatT(\"Choose the language used by the cheat UI. This does not change the game translation output.\") }}</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT(\"Window\") }}</div>\n        <div class=\"cheat-grid cheat-grid--two\">\n            <v-text-field\n                v-model=\"overlayWidth\"\n                type=\"number\"\n                :label=\"$cheatT('Width (px)')\"\n                dense\n                outlined\n                hide-details\n                @keydown.stop\n                @change=\"onLayoutChange\" />\n            <v-text-field\n                v-model=\"overlayHeight\"\n                type=\"number\"\n                :label=\"$cheatT('Height (px)')\"\n                dense\n                outlined\n                hide-details\n                @keydown.stop\n                @change=\"onLayoutChange\" />\n        </div>\n        <div class=\"cheat-inline cheat-inline--top\">\n            <v-btn small outlined @click=\"resetOverlaySize\">{{ $cheatT(\"Reset to 880 x 660\") }}</v-btn>\n            <span class=\"caption\">{{ $cheatT(\"Size is clamped to the game window.\") }}</span>\n        </div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-slider__head\">\n            <span class=\"cheat-slider__label\">{{ $cheatT(\"Window opacity\") }}</span>\n            <span class=\"cheat-value\">{{ Math.round(windowOpacity * 100) }}%</span>\n        </div>\n        <v-slider\n            data-feature=\"window-opacity\"\n            v-model=\"windowOpacity\"\n            :min=\"0.1\"\n            :max=\"1\"\n            :step=\"0.05\"\n            color=\"primary\"\n            hide-details\n            @change=\"onOpacityChange\" />\n        <div class=\"caption\">{{ $cheatT(\"The overlay becomes fully opaque while the pointer is over it.\") }}</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT(\"Accent color\") }}</div>\n        <div class=\"cheat-swatches\" role=\"radiogroup\" :aria-label=\"$cheatT('Accent colors')\">\n            <button\n                v-for=\"option in colorOptions\"\n                :key=\"option.value\"\n                type=\"button\"\n                role=\"radio\"\n                class=\"cheat-swatch\"\n                :class=\"{ 'is-selected': primaryColor === option.value, 'cheat-swatch--default': option.isDefault }\"\n                :style=\"{ backgroundColor: option.value }\"\n                :aria-label=\"$cheatT(option.text)\"\n                :aria-checked=\"primaryColor === option.value ? 'true' : 'false'\"\n                :title=\"$cheatT(option.text)\"\n                @click=\"selectColor(option.value)\"><span v-if=\"option.isDefault\">{{ $cheatT(\"Default\") }}</span></button>\n        </div>\n        <div class=\"caption mt-1\">{{ $cheatT(\"Used for selection, focus rings and primary actions.\") }}</div>\n    </section>\n\n    <section class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT(\"Theme\") }}</div>\n\n        <div class=\"cheat-grid cheat-grid--toggles\">\n            <v-select\n            v-model=\"themeStyle\"\n            :items=\"themeStyles\"\n            :label=\"$cheatT('Color theme')\"\n            class=\"mb-2\"\n            dense\n            outlined\n            hide-details\n            @change=\"onStyleChange\" />\n            <v-btn\n                icon\n                dense\n                outlined\n                :title=\"isDarkMode ? $cheatT('Switch to light mode') : $cheatT('Switch to dark mode')\"\n                :aria-label=\"isDarkMode ? $cheatT('Switch to light mode') : $cheatT('Switch to dark mode')\"\n                @click=\"toggleTheme\">\n                <v-icon>{{ isDarkMode ? 'mdi-weather-sunny' : 'mdi-weather-night' }}</v-icon>\n            </v-btn>\n        </div>\n          <v-checkbox\n                  v-model=\"useGameFont\"\n                  :label=\"$cheatT('Game font')\"\n                  class=\"cheat-checkbox\"\n                  hide-details\n                  dense\n                  @change=\"onLayoutChange\" />\n        <div class=\"caption\">{{ $cheatT(\"The game font falls back to a readable system font when unavailable.\") }}</div>\n    </section>\n</v-card>\n    ",
 		data() {
@@ -22132,17 +31787,17 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				useGameFont: We("cheatModal.gameFont", !1),
 				overlayWidth: Ke("cheatModal.width", K.width),
 				overlayHeight: Ke("cheatModal.height", K.height),
-				windowOpacity: Ke(of, .9),
-				isDarkMode: We(sf, !0),
+				windowOpacity: Ke(gf, .9),
+				isDarkMode: We(_f, !0),
 				primaryColor: e,
 				colorOptions: mt,
 				themeStyle: Ye(),
-				uiLocale: kt(),
-				languageOptions: Vt
+				uiLocale: zt(),
+				languageOptions: Zt
 			};
 		},
 		computed: { themeStyles() {
-			return cf.map((e) => ({
+			return vf.map((e) => ({
 				text: k(e.text),
 				value: e.value
 			}));
@@ -22152,7 +31807,7 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 		},
 		methods: {
 			onLocaleChange(e) {
-				Mt(e);
+				Ht(e);
 			},
 			onLayoutChange() {
 				Ge("cheatModal.gameFont", this.useGameFont), qe("cheatModal.width", Math.max(320, Math.min(4096, Number(this.overlayWidth) || K.width))), qe("cheatModal.height", Math.max(240, Math.min(2160, Number(this.overlayHeight) || K.height))), window.dispatchEvent(new CustomEvent("cheat-layout-change"));
@@ -22166,13 +31821,13 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 				this.primaryColor = e, this.onColorChange();
 			},
 			onOpacityChange(e) {
-				qe(of, e), window.dispatchEvent(new CustomEvent("cheat-appearance-change", { detail: { windowOpacity: e } }));
+				qe(gf, e), window.dispatchEvent(new CustomEvent("cheat-appearance-change", { detail: { windowOpacity: e } }));
 			},
 			toggleTheme() {
 				this.isDarkMode = !this.isDarkMode, this.onThemeChange();
 			},
 			onThemeChange() {
-				Ge(sf, this.isDarkMode), this.applyTheme();
+				Ge(_f, this.isDarkMode), this.applyTheme();
 			},
 			onStyleChange() {
 				S.setItem(dt, this.themeStyle), this.applyTheme();
@@ -22193,46 +31848,46 @@ var Kd, qd, Jd, Yd, Xd, Zd = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/database/DatabaseEditorState.js
-function df(e) {
+function xf(e) {
 	return JSON.parse(JSON.stringify(e));
 }
-function ff(e, t, n, r, i) {
+function Sf(e, t, n, r, i) {
 	if (typeof e != "number" && typeof e != "string" || String(e).trim() === "") throw Error(t + ": enter a number.");
 	let a = Number(e);
 	if (!Number.isFinite(a) || a < n || a > r || i && Math.floor(a) !== a) throw Error(t + ": invalid number or range.");
 	return a;
 }
 function Y(e, t, n, r) {
-	return ff(e, t, n === void 0 ? 0 : n, r === void 0 ? 99999999 : r, !0);
+	return Sf(e, t, n === void 0 ? 0 : n, r === void 0 ? 99999999 : r, !0);
 }
-function pf(e, t, n) {
+function Cf(e, t, n) {
 	if (!Array.isArray(e) || n !== void 0 && e.length !== n) throw Error(t + ": invalid array shape.");
 	return e;
 }
-function mf(e, t) {
+function wf(e, t) {
 	if (!e || typeof e != "object" || Array.isArray(e)) throw Error(t + ": invalid row.");
 	return Object.assign({}, e);
 }
-function hf(e, t, n, r) {
+function Tf(e, t, n, r) {
 	let i = Y(e, t, +!r);
 	if (i === 0 && r) return i;
 	if (n && !n.some((e) => e.id === i)) throw Error(t + ": database reference not found.");
 	return i;
 }
-function gf(e, t, n, r) {
-	e.dataId = hf(e.dataId, "dataId (" + n + ")", t[n], r);
+function Ef(e, t, n, r) {
+	e.dataId = Tf(e.dataId, "dataId (" + n + ")", t[n], r);
 }
-function _f(e, t, n) {
-	return pf(t, e).map((t, r) => {
-		let i = e + " row " + (r + 1), a = mf(t, i);
+function Df(e, t, n) {
+	return Cf(t, e).map((t, r) => {
+		let i = e + " row " + (r + 1), a = wf(t, i);
 		if (e === "actions") {
-			a.skillId = hf(a.skillId, i + " skill", n.skills), a.rating = Y(a.rating, i + " rating", 1, 9), a.conditionType = Y(a.conditionType, i + " condition", 0, 6);
+			a.skillId = Tf(a.skillId, i + " skill", n.skills), a.rating = Y(a.rating, i + " rating", 1, 9), a.conditionType = Y(a.conditionType, i + " condition", 0, 6);
 			let e = a.conditionType === 2 || a.conditionType === 3;
-			if (a.conditionParam1 = ff(a.conditionParam1, i + " condition lower / first", 0, e ? 1 : 99999999, !e), a.conditionParam2 = ff(a.conditionParam2, i + " condition upper / interval", 0, e ? 1 : 99999999, !e), e && a.conditionParam1 > a.conditionParam2) throw Error(i + " condition: lower must not exceed upper.");
-			a.conditionType === 4 && (a.conditionParam1 = hf(a.conditionParam1, i + " condition state", n.states)), a.conditionType === 5 && (a.conditionParam1 = Y(a.conditionParam1, i + " condition party level", 1)), a.conditionType === 6 && (a.conditionParam1 = hf(a.conditionParam1, i + " condition switch", n.switches));
-		} else if (e === "learnings") a.level = Y(a.level, i + " level", 1, 1e3), a.skillId = hf(a.skillId, i + " skill", n.skills);
+			if (a.conditionParam1 = Sf(a.conditionParam1, i + " condition lower / first", 0, e ? 1 : 99999999, !e), a.conditionParam2 = Sf(a.conditionParam2, i + " condition upper / interval", 0, e ? 1 : 99999999, !e), e && a.conditionParam1 > a.conditionParam2) throw Error(i + " condition: lower must not exceed upper.");
+			a.conditionType === 4 && (a.conditionParam1 = Tf(a.conditionParam1, i + " condition state", n.states)), a.conditionType === 5 && (a.conditionParam1 = Y(a.conditionParam1, i + " condition party level", 1)), a.conditionType === 6 && (a.conditionParam1 = Tf(a.conditionParam1, i + " condition switch", n.switches));
+		} else if (e === "learnings") a.level = Y(a.level, i + " level", 1, 1e3), a.skillId = Tf(a.skillId, i + " skill", n.skills);
 		else if (a.code = Y(a.code, i + " code"), a.dataId = Y(a.dataId, i + " dataId"), e === "traits") {
-			a.value = ff(a.value, i + " value", -99999999, 99999999, !1);
+			a.value = Sf(a.value, i + " value", -99999999, 99999999, !1);
 			let e = {
 				11: "elements",
 				13: "states",
@@ -22248,8 +31903,8 @@ function _f(e, t, n) {
 				53: "equipTypes",
 				54: "equipTypes"
 			};
-			e[a.code] && gf(a, n, e[a.code], !1), [12, 21].indexOf(a.code) >= 0 && (a.dataId = Y(a.dataId, i + " parameter", 0, 7)), [22, 23].indexOf(a.code) >= 0 && (a.dataId = Y(a.dataId, i + " parameter", 0, 9));
-		} else a.value1 = ff(a.value1, i + " value1", -99999999, 99999999, !1), a.value2 = ff(a.value2, i + " value2", -99999999, 99999999, !1), [21, 22].indexOf(a.code) >= 0 && gf(a, n, "states", a.code === 21), a.code === 43 && gf(a, n, "skills", !1), a.code === 44 && gf(a, n, "commonEvents", !1), [
+			e[a.code] && Ef(a, n, e[a.code], !1), [12, 21].indexOf(a.code) >= 0 && (a.dataId = Y(a.dataId, i + " parameter", 0, 7)), [22, 23].indexOf(a.code) >= 0 && (a.dataId = Y(a.dataId, i + " parameter", 0, 9));
+		} else a.value1 = Sf(a.value1, i + " value1", -99999999, 99999999, !1), a.value2 = Sf(a.value2, i + " value2", -99999999, 99999999, !1), [21, 22].indexOf(a.code) >= 0 && Ef(a, n, "states", a.code === 21), a.code === 43 && Ef(a, n, "skills", !1), a.code === 44 && Ef(a, n, "commonEvents", !1), [
 			31,
 			32,
 			33,
@@ -22259,10 +31914,10 @@ function _f(e, t, n) {
 		return a;
 	});
 }
-function vf(e, t, n, r) {
-	if (!Tf[e]) throw Error("Unsupported database kind.");
+function Of(e, t, n, r) {
+	if (!Ff[e]) throw Error("Unsupported database kind.");
 	let i = {}, a = r || {};
-	return Tf[e].forEach((r) => {
+	return Ff[e].forEach((r) => {
 		if (!Object.prototype.hasOwnProperty.call(n, r) || JSON.stringify(t[r]) === JSON.stringify(n[r])) return;
 		let o = t[r];
 		if ([
@@ -22270,11 +31925,11 @@ function vf(e, t, n, r) {
 			"effects",
 			"actions",
 			"learnings"
-		].indexOf(r) >= 0) o = _f(r, o, a);
-		else if (r === "params") o = pf(o, "params", 8).map((t, r) => e === "class" ? pf(t, "params curve " + r, n.params[r].length).map((e, t) => Y(e, "params " + r + " level " + t)) : Y(t, "params " + r));
-		else if (r === "expParams") o = pf(o, r, 4).map((e, t) => Y(e, r + " " + t));
+		].indexOf(r) >= 0) o = Df(r, o, a);
+		else if (r === "params") o = Cf(o, "params", 8).map((t, r) => e === "class" ? Cf(t, "params curve " + r, n.params[r].length).map((e, t) => Y(e, "params " + r + " level " + t)) : Y(t, "params " + r));
+		else if (r === "expParams") o = Cf(o, r, 4).map((e, t) => Y(e, r + " " + t));
 		else if (r === "damage") {
-			if (o = mf(o, r), o.type = Y(o.type, "damage type", 0, 6), o.elementId = Y(o.elementId, "damage element", -1), o.elementId > 0 && (o.elementId = hf(o.elementId, "damage element", a.elements)), o.variance = Y(o.variance, "damage variance", 0, 100), typeof o.formula != "string" || typeof o.critical != "boolean") throw Error("damage formula must be text and critical must be boolean.");
+			if (o = wf(o, r), o.type = Y(o.type, "damage type", 0, 6), o.elementId = Y(o.elementId, "damage element", -1), o.elementId > 0 && (o.elementId = Tf(o.elementId, "damage element", a.elements)), o.variance = Y(o.variance, "damage variance", 0, 100), typeof o.formula != "string" || typeof o.critical != "boolean") throw Error("damage formula must be text and critical must be boolean.");
 		} else {
 			let e = {
 				successRate: [0, 100],
@@ -22289,8 +31944,8 @@ function vf(e, t, n, r) {
 		JSON.stringify(o) !== JSON.stringify(n[r]) && (i[r] = o);
 	}), i;
 }
-function yf(e, t, n) {
-	if (!Tf[t]) throw Error("Unsupported database kind.");
+function kf(e, t, n) {
+	if (!Ff[t]) throw Error("Unsupported database kind.");
 	let r = e ? e.list("skill") : [];
 	return {
 		kind: t,
@@ -22304,25 +31959,25 @@ function yf(e, t, n) {
 		status: ""
 	};
 }
-function bf(e, t, n) {
+function Af(e, t, n) {
 	if (!Number.isInteger(n) || !e.rows.some((e) => e.id === n)) throw Error("Select a valid database record.");
 	let r = t.read(e.kind, n);
 	if (!r) throw Error("Database record is no longer available.");
-	e.selectedId = n, e.original = df(r), e.draft = df(r), e.edited = t.isEdited(e.kind, n), e.error = "", e.status = "";
+	e.selectedId = n, e.original = xf(r), e.draft = xf(r), e.edited = t.isEdited(e.kind, n), e.error = "", e.status = "";
 }
-function xf(e, t) {
+function jf(e, t) {
 	if (!e.draft) throw Error("Select a database record first.");
-	let n = vf(e.kind, e.draft, e.original, e.references), r = t.apply(e.kind, e.selectedId, n);
-	return e.original = df(r), e.draft = df(r), e.edited = t.isEdited(e.kind, e.selectedId), e.error = "", e.status = "Applied. Save the game to keep these changes.", n;
+	let n = Of(e.kind, e.draft, e.original, e.references), r = t.apply(e.kind, e.selectedId, n);
+	return e.original = xf(r), e.draft = xf(r), e.edited = t.isEdited(e.kind, e.selectedId), e.error = "", e.status = "Applied. Save the game to keep these changes.", n;
 }
-function Sf(e, t) {
-	bf(e, t, e.selectedId);
+function Mf(e, t) {
+	Af(e, t, e.selectedId);
 }
-function Cf(e, t) {
+function Nf(e, t) {
 	if (!e.selectedId) throw Error("Select a database record first.");
-	t.reset(e.kind, e.selectedId), bf(e, t, e.selectedId), e.status = "Reset to original. Save the game to keep this reset.";
+	t.reset(e.kind, e.selectedId), Af(e, t, e.selectedId), e.status = "Reset to original. Save the game to keep this reset.";
 }
-function wf(e) {
+function Pf(e) {
 	let t = {}, n = {
 		skills: "$dataSkills",
 		states: "$dataStates",
@@ -22351,8 +32006,8 @@ function wf(e) {
 		})).filter((e) => e.id > 0);
 	}), t;
 }
-var Tf, Ef = t((() => {
-	Tf = {
+var Ff, If = t((() => {
+	Ff = {
 		enemy: [
 			"params",
 			"exp",
@@ -22383,47 +32038,47 @@ var Tf, Ef = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/database/EnemyProfileState.js
-function Df(e) {
+function Lf(e) {
 	try {
 		var t = window[e];
 		if (Array.isArray(t)) return t;
 	} catch (e) {}
 	return [];
 }
-function Of(e, t) {
-	return Df(e)[t] || null;
+function Rf(e, t) {
+	return Lf(e)[t] || null;
 }
-function kf(e, t) {
+function zf(e, t) {
 	try {
 		var n = window.$dataSystem && window.$dataSystem.terms, r = n && n[e];
 		if (Array.isArray(r) && r.length) return r;
 	} catch (e) {}
 	return t;
 }
-function Af() {
+function Bf() {
 	try {
 		var e = window.$dataSystem && window.$dataSystem.switches;
 		if (Array.isArray(e)) return e;
 	} catch (e) {}
 	return [];
 }
-function jf(e, t, n) {
+function Vf(e, t, n) {
 	var r = e[t];
 	return typeof r == "string" && r ? r : n;
 }
-function Mf() {
-	return kf("params", Uf);
+function Hf() {
+	return zf("params", $f);
 }
-function Nf(e, t) {
+function Uf(e, t) {
 	var n = Number(e);
 	return Number.isFinite(n) ? n : t;
 }
-function Pf(e) {
-	var t = Nf(e, 0);
+function Wf(e) {
+	var t = Uf(e, 0);
 	return t > 0 ? t : 0;
 }
-function Ff(e) {
-	for (var t = Array.isArray(e.params) ? e.params : [], n = Mf(), r = Math.max(t.length, 8), i = [], a = 0; a < r; a++) {
+function Gf(e) {
+	for (var t = Array.isArray(e.params) ? e.params : [], n = Hf(), r = Math.max(t.length, 8), i = [], a = 0; a < r; a++) {
 		var o = Number(t[a]);
 		Number.isFinite(o) && i.push({
 			id: a,
@@ -22433,16 +32088,16 @@ function Ff(e) {
 	}
 	return i;
 }
-function If(e) {
+function Kf(e) {
 	return { battler: !!(e && e.battlerName && String(e.battlerName)) };
 }
-function Lf(e) {
+function qf(e) {
 	for (var t = Array.isArray(e.dropItems) ? e.dropItems : [], n = [], r = 0; r < t.length; r++) {
 		var i = t[r];
 		if (i) {
-			var a = Wf[Number(i.kind)];
+			var a = ep[Number(i.kind)];
 			if (a) {
-				var o = Nf(i.dataId, 0), s = Of(a.table, o), c = Nf(i.denominator, 0), l = 0, u = "Unknown chance";
+				var o = Uf(i.dataId, 0), s = Rf(a.table, o), c = Uf(i.denominator, 0), l = 0, u = "Unknown chance";
 				c === 1 ? (l = 100, u = "Always") : c > 1 && (l = Math.round(100 / c * 10) / 10, u = "1 in " + c + " · " + l + "%"), n.push({
 					index: r,
 					kind: a.kind,
@@ -22457,64 +32112,64 @@ function Lf(e) {
 	}
 	return n;
 }
-function Rf(e) {
-	var t = Of("$dataStates", e);
+function Jf(e) {
+	var t = Rf("$dataStates", e);
 	return t && t.name ? String(t.name) : "State " + e;
 }
-function zf(e) {
-	var t = Nf(e, 0);
+function Yf(e) {
+	var t = Uf(e, 0);
 	return t < 0 ? t = 0 : t > 1 && (t = 1), Math.round(t * 1e3) / 10 + "%";
 }
-function Bf(e) {
-	var t = Nf(e.conditionType, 0), n = e.conditionParam1, r = e.conditionParam2;
+function Xf(e) {
+	var t = Uf(e.conditionType, 0), n = e.conditionParam1, r = e.conditionParam2;
 	switch (t) {
-		case 1: return "Turn " + Pf(n) + "+";
-		case 2: return "HP " + zf(n) + "-" + zf(r);
-		case 3: return "MP " + zf(n) + "-" + zf(r);
-		case 4: return "State: " + Rf(Nf(n, 0));
-		case 5: return "Party level " + Pf(n) + "+";
-		case 6: return "Switch: " + jf(Af(), Nf(n, 0), "Switch " + Nf(n, 0)) + " ON";
+		case 1: return "Turn " + Wf(n) + "+";
+		case 2: return "HP " + Yf(n) + "-" + Yf(r);
+		case 3: return "MP " + Yf(n) + "-" + Yf(r);
+		case 4: return "State: " + Jf(Uf(n, 0));
+		case 5: return "Party level " + Wf(n) + "+";
+		case 6: return "Switch: " + Vf(Bf(), Uf(n, 0), "Switch " + Uf(n, 0)) + " ON";
 		default: return "Always";
 	}
 }
-function Vf(e) {
+function Zf(e) {
 	for (var t = Array.isArray(e.actions) ? e.actions : [], n = [], r = 0; r < t.length; r++) {
 		var i = t[r];
 		if (i) {
-			var a = Nf(i.skillId, 0);
+			var a = Uf(i.skillId, 0);
 			if (!(a <= 0)) {
-				var o = Of("$dataSkills", a);
+				var o = Rf("$dataSkills", a);
 				n.push({
 					index: r,
 					skillId: a,
 					name: o && o.name ? String(o.name) : "Skill #" + a,
-					rating: Nf(i.rating, 0),
-					condition: Bf(i)
+					rating: Uf(i.rating, 0),
+					condition: Xf(i)
 				});
 			}
 		}
 	}
 	return n;
 }
-function Hf(e) {
+function Qf(e) {
 	var t = Number(e);
 	if (!Number.isInteger(t) || t <= 0) return null;
-	var n = Of("$dataEnemies", t);
+	var n = Rf("$dataEnemies", t);
 	return n ? {
 		id: t,
 		name: n.name ? String(n.name) : "Enemy #" + t,
 		description: typeof n.description == "string" ? n.description : typeof n.profile == "string" ? n.profile : "",
-		exp: Pf(n.exp),
-		gold: Pf(n.gold),
-		attributes: Ff(n),
-		art: If(n),
-		actions: Vf(n),
-		drops: Lf(n),
-		traits: vr(n.traits)
+		exp: Wf(n.exp),
+		gold: Wf(n.gold),
+		attributes: Gf(n),
+		art: Kf(n),
+		actions: Zf(n),
+		drops: qf(n),
+		traits: Or(n.traits)
 	} : null;
 }
-var Uf, Wf, Gf = t((() => {
-	Ar(), Uf = [
+var $f, ep, tp = t((() => {
+	Br(), $f = [
 		"MHP",
 		"MMP",
 		"ATK",
@@ -22523,7 +32178,7 @@ var Uf, Wf, Gf = t((() => {
 		"MDF",
 		"AGI",
 		"LUK"
-	], Wf = {
+	], ep = {
 		1: {
 			table: "$dataItems",
 			kind: "item",
@@ -22540,8 +32195,8 @@ var Uf, Wf, Gf = t((() => {
 			label: "Armor"
 		}
 	};
-})), Kf, qf, Jf = t((() => {
-	ci(), A(), Kf = [
+})), np, rp, ip = t((() => {
+	vi(), A(), np = [
 		"Always",
 		"Turn (first / interval)",
 		"HP ratio (min / max)",
@@ -22549,7 +32204,7 @@ var Uf, Wf, Gf = t((() => {
 		"Affected by state",
 		"Party level at least",
 		"Switch is ON"
-	], qf = {
+	], rp = {
 		name: "DatabaseRowsEditor",
 		props: {
 			value: {
@@ -22618,7 +32273,7 @@ var Uf, Wf, Gf = t((() => {
 					return [
 						n("skillId", k("Skill"), t("skills")),
 						n("rating", k("Rating (1..9)")),
-						n("conditionType", k("Condition"), Kf.map((e, t) => ({
+						n("conditionType", k("Condition"), np.map((e, t) => ({
 							text: k(e),
 							value: t
 						}))),
@@ -22626,7 +32281,7 @@ var Uf, Wf, Gf = t((() => {
 						n("conditionParam2", k(r === 2 || r === 3 ? "Maximum ratio (0..1)" : "Interval / second"))
 					];
 				}
-				let r = Number(e.code), i = this.type === "traits" ? ni : ri, a = (this.type === "traits" ? {
+				let r = Number(e.code), i = this.type === "traits" ? fi : pi, a = (this.type === "traits" ? {
 					11: "elements",
 					13: "states",
 					14: "states",
@@ -22661,7 +32316,7 @@ var Uf, Wf, Gf = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/database/EnemyEncounters.js
-function Yf(e) {
+function ap(e) {
 	let t = e && e.$dataTroops, n = e && e.$dataEnemies;
 	return !Array.isArray(t) || !n ? [] : t.reduce((e, t, r) => {
 		if (!t || !Array.isArray(t.members)) return e;
@@ -22695,14 +32350,14 @@ function Yf(e) {
 		}), e;
 	}, []);
 }
-var Xf = t((() => {})), Zf, Qf = t((() => {
-	E(), Xf(), B(), Ni(), Ri(), A(), Zf = {
+var op = t((() => {})), sp, cp = t((() => {
+	E(), op(), B(), Ui(), Ji(), A(), sp = {
 		name: "EncounterBrowser",
 		inject: { cheatRuntime: { default: null } },
 		components: {
 			GameAsset: z,
-			DatabaseTooltip: Mi,
-			VirtualList: Li
+			DatabaseTooltip: Hi,
+			VirtualList: qi
 		},
 		data() {
 			return {
@@ -22751,7 +32406,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 			reload() {
 				this.cancel(), this.error = "";
 				try {
-					this.encounters = Object.freeze(Yf(w()));
+					this.encounters = Object.freeze(ap(w()));
 					let e = this.selected || this.encounters[0];
 					this.selectedTroopId = e ? e.troopId : null, this.updateAvailability(), this.refreshMapEvents();
 				} catch (e) {
@@ -22817,8 +32472,8 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 			}
 		}
 	};
-})), $f, ep = t((() => {
-	B(), $f = {
+})), lp, up = t((() => {
+	B(), lp = {
 		name: "EnemyProfileDialog",
 		components: { GameAsset: z },
 		props: {
@@ -22855,16 +32510,16 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 		},
 		template: "\n<v-dialog :value=\"value\" @input=\"$emit('input', $event)\" max-width=\"820\" scrollable>\n  <v-card v-if=\"profile\" class=\"profile-sheet profile-sheet--enemy\" role=\"document\" :aria-labelledby=\"titleId\">\n    <div class=\"profile-sheet__header\">\n      <div class=\"profile-sheet__art\" :aria-label=\"$cheatT('Enemy artwork')\">\n        <figure v-if=\"profile.art.battler\" class=\"profile-sheet__art-frame profile-sheet__art-frame--battler\">\n          <game-asset kind=\"enemy\" :record-id=\"profile.id\" :label=\"profile.name + $cheatT(' battler')\" :size=\"128\" :navigate=\"false\" aria-hidden=\"true\"/>\n          <figcaption>{{ $cheatT('Battler') }}</figcaption>\n        </figure>\n      </div>\n      <div class=\"profile-sheet__identity\">\n        <p class=\"profile-sheet__eyebrow\">{{ $cheatT('Enemy profile · Enemy #') }}{{ profile.id }}</p>\n        <h2 :id=\"titleId\" class=\"profile-sheet__name\">{{ profile.name }}</h2>\n        <div class=\"profile-sheet__tags\">\n          <span class=\"profile-sheet__tag\">{{ $cheatT('EXP') }} {{ profile.exp }}</span>\n          <span class=\"profile-sheet__tag\">{{ $cheatT('Gold') }} {{ profile.gold }}</span>\n          <span class=\"profile-sheet__tag\">{{ profile.actions.length }} {{ $cheatT('actions') }}</span>\n          <span class=\"profile-sheet__tag\">{{ profile.drops.length }} {{ $cheatT('drops') }}</span>\n        </div>\n      </div>\n      <button type=\"button\" class=\"cheat-icon-button profile-sheet__close\" :title=\"$cheatT('Close enemy profile')\" :aria-label=\"$cheatT('Close enemy profile')\" @click=\"close\">\n        <v-icon small>mdi-close</v-icon>\n      </button>\n    </div>\n\n    <div class=\"profile-sheet__body\">\n      <section class=\"profile-sheet__bio\" :aria-labelledby=\"titleId + '-bio'\">\n        <h3 :id=\"titleId + '-bio'\" class=\"profile-sheet__section-title\">{{ $cheatT('Description') }}</h3>\n        <p>{{ profile.description || $cheatT('No description recorded.') }}</p>\n      </section>\n\n      <div class=\"profile-sheet__grid\">\n        <div class=\"profile-sheet__column\">\n          <section class=\"profile-sheet__section\" :aria-labelledby=\"titleId + '-rewards'\">\n            <h3 :id=\"titleId + '-rewards'\" class=\"profile-sheet__section-title\">{{ $cheatT('Rewards') }}</h3>\n            <dl class=\"profile-sheet__stats profile-sheet__stats--rewards\">\n              <div class=\"profile-sheet__stat\">\n                <dt>{{ $cheatT('EXP') }}</dt>\n                <dd>{{ profile.exp }}</dd>\n              </div>\n              <div class=\"profile-sheet__stat\">\n                <dt>{{ $cheatT('Gold') }}</dt>\n                <dd>{{ profile.gold }}</dd>\n              </div>\n            </dl>\n          </section>\n\n          <section class=\"profile-sheet__section\" :aria-labelledby=\"titleId + '-attributes'\">\n            <h3 :id=\"titleId + '-attributes'\" class=\"profile-sheet__section-title\">{{ $cheatT('Attributes') }}</h3>\n            <dl v-if=\"profile.attributes.length\" class=\"profile-sheet__stats\">\n              <div v-for=\"attribute in profile.attributes\" :key=\"attribute.id\" class=\"profile-sheet__stat\">\n                <dt>{{ attribute.name }}</dt>\n                <dd>{{ attribute.value }}</dd>\n              </div>\n            </dl>\n            <p v-else class=\"profile-sheet__note\">{{ $cheatT('No base parameters recorded.') }}</p>\n          </section>\n        </div>\n\n        <div class=\"profile-sheet__column\">\n          <section class=\"profile-sheet__section\" :aria-labelledby=\"titleId + '-actions'\">\n            <h3 :id=\"titleId + '-actions'\" class=\"profile-sheet__section-title\">{{ $cheatT('Actions ·') }} {{ profile.actions.length }}</h3>\n            <ul v-if=\"profile.actions.length\" class=\"profile-sheet__list\">\n              <li v-for=\"action in profile.actions\" :key=\"action.index\">\n                <game-asset kind=\"skill\" :record-id=\"action.skillId\" :label=\"action.name\" :size=\"22\" :navigate=\"false\" aria-hidden=\"true\"/>\n                <span class=\"profile-sheet__list-name\">{{ action.name }}</span>\n                <span class=\"profile-sheet__list-detail\">{{ action.condition }} {{ $cheatT('· Rating') }} {{ action.rating }}</span>\n              </li>\n            </ul>\n            <p v-else class=\"profile-sheet__note\">{{ $cheatT('No actions configured.') }}</p>\n          </section>\n\n          <section class=\"profile-sheet__section\" :aria-labelledby=\"titleId + '-drops'\">\n            <h3 :id=\"titleId + '-drops'\" class=\"profile-sheet__section-title\">{{ $cheatT('Drops ·') }} {{ profile.drops.length }}</h3>\n            <ul v-if=\"profile.drops.length\" class=\"profile-sheet__list\">\n              <li v-for=\"drop in profile.drops\" :key=\"drop.index\">\n                <game-asset :kind=\"drop.kind\" :record-id=\"drop.itemId\" :label=\"drop.name\" :size=\"22\" :navigate=\"false\" aria-hidden=\"true\"/>\n                <span class=\"profile-sheet__list-name\">{{ drop.name }}</span>\n                <span class=\"profile-sheet__list-detail\">{{ drop.chanceText }}</span>\n              </li>\n            </ul>\n            <p v-else class=\"profile-sheet__note\">{{ $cheatT('No drops configured.') }}</p>\n          </section>\n        </div>\n      </div>\n\n      <section class=\"profile-sheet__traits\" :aria-labelledby=\"titleId + '-traits'\">\n        <h3 :id=\"titleId + '-traits'\" class=\"profile-sheet__section-title\">{{ $cheatT('Traits ·') }} {{ profile.traits.length }}</h3>\n        <dl v-if=\"profile.traits.length\" class=\"profile-sheet__trait-list\">\n          <div v-for=\"row in profile.traits\" :key=\"row.id\" class=\"profile-sheet__trait\">\n            <dt>{{ $cheatT(row.label) }}</dt>\n            <dd>\n              <span v-for=\"(item, index) in row.items\" :key=\"index\" class=\"profile-sheet__trait-item\">{{ item }}</span>\n            </dd>\n          </div>\n        </dl>\n        <p v-else class=\"profile-sheet__note\">{{ $cheatT('No traits on this enemy record.') }}</p>\n      </section>\n    </div>\n\n    <div class=\"profile-sheet__footer\">\n      <span class=\"profile-sheet__note\">{{ $cheatT('Read-only summary · Edit values in the Enemy records panel.') }}</span>\n      <v-btn text small @click=\"close\">{{ $cheatT('Close') }}</v-btn>\n    </div>\n  </v-card>\n</v-dialog>\n  "
 	};
-})), tp, np = t((() => {
-	E(), Ef(), Gf(), ci(), Jf(), Ni(), Qf(), ep(), Ri(), B(), A(), tp = {
+})), dp, fp = t((() => {
+	E(), If(), tp(), vi(), ip(), Ui(), cp(), up(), Ji(), B(), A(), dp = {
 		name: "DatabaseEditorPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			DatabaseRowsEditor: qf,
-			DatabaseTooltip: Mi,
-			EncounterBrowser: Zf,
-			EnemyProfileDialog: $f,
-			VirtualList: Li,
+			DatabaseRowsEditor: rp,
+			DatabaseTooltip: Hi,
+			EncounterBrowser: sp,
+			EnemyProfileDialog: lp,
+			VirtualList: qi,
 			GameAsset: z
 		},
 		props: { kind: {
@@ -23046,7 +32701,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 		methods: {
 			openProfile() {
 				try {
-					this.profile = this.state ? Hf(this.state.selectedId) : null, this.profileOpen = !!this.profile, this.profile || (this.error = k("The selected enemy record is no longer available."));
+					this.profile = this.state ? Qf(this.state.selectedId) : null, this.profileOpen = !!this.profile, this.profile || (this.error = k("The selected enemy record is no longer available."));
 				} catch (e) {
 					this.profile = null, this.profileOpen = !1, this.error = e.message;
 				}
@@ -23081,7 +32736,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 				try {
 					let e = this.cheatRuntime || T();
 					if (!e) throw Error(k("Game feature runtime is not ready. Reload this panel after the game starts."));
-					this.state = yf(e.database, this.kind, wf(w())), this.paramNames = Zr(w()).slice(), this.cacheDescriptions(), this.state.rows.length && bf(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
+					this.state = kf(e.database, this.kind, Pf(w())), this.paramNames = si(w()).slice(), this.cacheDescriptions(), this.state.rows.length && Af(this.state, e.database, this.state.rows[0].id), this.refreshMapEvents();
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23095,7 +32750,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 			select(e) {
 				try {
 					let t = this.cheatRuntime || T();
-					bf(this.state, t.database, e), this.level = 1, this.refreshMapEvents();
+					Af(this.state, t.database, e), this.level = 1, this.refreshMapEvents();
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23103,7 +32758,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 			apply() {
 				try {
 					let e = this.cheatRuntime || T();
-					xf(this.state, e.database), this.state.rows = Object.freeze(e.database.list(this.kind)), this.cacheDescriptions(), this.error = "";
+					jf(this.state, e.database), this.state.rows = Object.freeze(e.database.list(this.kind)), this.cacheDescriptions(), this.error = "";
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23111,7 +32766,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 			discard() {
 				try {
 					let e = this.cheatRuntime || T();
-					Sf(this.state, e.database), this.error = "";
+					Mf(this.state, e.database), this.error = "";
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23133,7 +32788,7 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 				this.confirmation = "";
 				try {
 					let t = this.cheatRuntime || T();
-					if (e === "reset" ? (Cf(this.state, t.database), this.state.rows = Object.freeze(t.database.list(this.kind)), this.cacheDescriptions()) : e === "reload" ? this.initialize() : e && e.select ? this.select(e.select) : e && e.mapEvent ? t.battle.startMapEvent(e.mapEvent) : e === "selected-enemy" ? t.battle.startEnemies([this.state.selectedId]) : e === "troop" ? t.battle.startTroop(this.troopId) : e === "roster" ? t.battle.startEnemies(this.roster.slice()) : e === "summon" && t.battle.summon(this.state.selectedId), e === "selected-enemy" || e === "troop" || e === "roster" || e === "summon" || e && e.mapEvent) {
+					if (e === "reset" ? (Nf(this.state, t.database), this.state.rows = Object.freeze(t.database.list(this.kind)), this.cacheDescriptions()) : e === "reload" ? this.initialize() : e && e.select ? this.select(e.select) : e && e.mapEvent ? t.battle.startMapEvent(e.mapEvent) : e === "selected-enemy" ? t.battle.startEnemies([this.state.selectedId]) : e === "troop" ? t.battle.startTroop(this.troopId) : e === "roster" ? t.battle.startEnemies(this.roster.slice()) : e === "summon" && t.battle.summon(this.state.selectedId), e === "selected-enemy" || e === "troop" || e === "roster" || e === "summon" || e && e.mapEvent) {
 						window.dispatchEvent(new CustomEvent("cheat-return-to-game"));
 						let e = w();
 						e !== window && e.dispatchEvent(new e.CustomEvent("cheat-return-to-game")), e.focus && e.focus();
@@ -23158,57 +32813,57 @@ var Xf = t((() => {})), Zf, Qf = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/history/MessageLogPanelState.js
-function rp(e, t = T()) {
+function pp(e, t = T()) {
 	return t ? t.history.list(e) : [];
 }
-function ip(e = T()) {
+function mp(e = T()) {
 	return e && e.messageLogPreferences ? e.messageLogPreferences.read() : Object.assign({}, Ie);
 }
-function ap(e = T()) {
+function hp(e = T()) {
 	return e && e.messageLogPreferences ? e.messageLogPreferences.revision() : 0;
 }
-function op(e, t = T()) {
+function gp(e, t = T()) {
 	t && t.messageLogPreferences && t.messageLogPreferences.write(e);
 }
-function sp(e = T()) {
+function _p(e = T()) {
 	e && e.messageLogPreferences && e.messageLogPreferences.reset();
 }
-var cp = t((() => {
+var vp = t((() => {
 	Le(), E();
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/history/MessageLogScroll.js
-function lp(e, t = hp) {
+function yp(e, t = Tp) {
 	if (!e) return !0;
 	let n = Number(e.scrollTop) || 0, r = Number(e.clientHeight) || 0, i = (Number(e.scrollHeight) || 0) - r;
 	return i <= 0 || i - n <= t;
 }
-function up(e, t = hp) {
+function bp(e, t = Tp) {
 	if (!e) return 0;
 	let n = Number(e.scrollHeight) || 0, r = Number(e.clientHeight) || 0;
 	return Math.max(0, n - r - Math.min(t, 0));
 }
-function dp() {
-	return { ...gp };
+function xp() {
+	return { ...Ep };
 }
-function fp(e) {
-	return gp = {
-		...gp,
+function Sp(e) {
+	return Ep = {
+		...Ep,
 		...e,
 		known: !0
-	}, { ...gp };
+	}, { ...Ep };
 }
-function pp(e, t = hp) {
-	return fp({
+function Cp(e, t = Tp) {
+	return Sp({
 		scrollTop: Math.max(0, Number(e && e.scrollTop) || 0),
-		followLatest: lp(e, t)
+		followLatest: yp(e, t)
 	});
 }
-function mp(e, t, n = hp) {
-	return !e || !e.known || e.followLatest ? up(t, n) : Math.max(0, Number(e.scrollTop) || 0);
+function wp(e, t, n = Tp) {
+	return !e || !e.known || e.followLatest ? bp(t, n) : Math.max(0, Number(e.scrollTop) || 0);
 }
-var hp, gp, _p = t((() => {
-	hp = 32, gp = {
+var Tp, Ep, Dp = t((() => {
+	Tp = 32, Ep = {
 		scrollTop: 0,
 		followLatest: !0,
 		known: !1
@@ -23216,12 +32871,12 @@ var hp, gp, _p = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/FileTransfer.js
-function vp(e, t, n) {
+function Op(e, t, n) {
 	let r = new Blob([t], { type: n || "text/plain;charset=utf-8" }), i = URL.createObjectURL(r), a = document.createElement("a");
 	a.href = i, a.download = e, document.body.appendChild(a), a.click(), document.body.removeChild(a), setTimeout(() => URL.revokeObjectURL(i), 1e3);
 }
-var yp = t((() => {})), bp, xp = t((() => {
-	E(), fi(), bp = {
+var kp = t((() => {})), Ap, jp = t((() => {
+	E(), Si(), Ap = {
 		name: "MessagePortrait",
 		inject: { cheatRuntime: { default: null } },
 		props: {
@@ -23257,7 +32912,7 @@ var yp = t((() => {})), bp, xp = t((() => {
 		},
 		methods: {
 			openActor() {
-				this.actorId && li(this.actorId);
+				this.actorId && yi(this.actorId);
 			},
 			async draw() {
 				var e = this;
@@ -23277,8 +32932,8 @@ var yp = t((() => {})), bp, xp = t((() => {
 			}
 		}
 	};
-})), Sp, Cp = t((() => {
-	B(), Sp = {
+})), Mp, Np = t((() => {
+	B(), Mp = {
 		name: "MessageTextContent",
 		components: { GameAsset: z },
 		props: { text: String },
@@ -23292,7 +32947,7 @@ var yp = t((() => {})), bp, xp = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/GameFont.js
-function wp(e, t, n) {
+function Pp(e, t, n) {
 	if (!e || !t || !e.classList) return;
 	if (e.classList.toggle("cheat-game-font", !!n), !n) {
 		e.style.removeProperty("--cheat-game-font");
@@ -23320,25 +32975,25 @@ function wp(e, t, n) {
 	let s = i.createElement("style");
 	s.id = "cheat-game-fonts", s.textContent = a.join("\n"), i.head.appendChild(s);
 }
-var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
-	cp(), E(), _p(), yp(), xp(), Cp(), B(), Tp(), Le(), O(), Ep = D([{
+var Fp = t((() => {})), Ip, Lp, Rp, zp = t((() => {
+	vp(), E(), Dp(), kp(), jp(), Np(), B(), Fp(), Le(), O(), Ip = D([{
 		text: "Game font (default)",
 		value: "game"
 	}, {
 		text: "Plugin font (fallback)",
 		value: "plugin"
-	}]), Dp = D([{
+	}]), Lp = D([{
 		text: "Default (16 px)",
 		value: "default"
 	}, {
 		text: "Custom",
 		value: "custom"
-	}]), Op = {
+	}]), Rp = {
 		name: "MessageLogPanel",
 		inject: { cheatRuntime: { default: null } },
 		components: {
-			MessagePortrait: bp,
-			MessageTextContent: Sp,
+			MessagePortrait: Ap,
+			MessageTextContent: Mp,
 			GameAsset: z
 		},
 		data() {
@@ -23347,19 +33002,19 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 				rows: [],
 				error: "",
 				confirmClear: !1,
-				preferences: ip(),
+				preferences: mp(),
 				followLatest: !0
 			};
 		},
 		computed: {
 			fontModes() {
-				return Ep.map((e) => ({
+				return Ip.map((e) => ({
 					text: this.$cheatT(e.text),
 					value: e.value
 				}));
 			},
 			sizeModes() {
-				return Dp.map((e) => ({
+				return Lp.map((e) => ({
 					text: this.$cheatT(e.text),
 					value: e.value
 				}));
@@ -23369,7 +33024,7 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 			this.followLatest = !0, this._pendingScroll = !0, this.refresh();
 		} },
 		mounted() {
-			let e = dp();
+			let e = xp();
 			this.followLatest = e.followLatest, this._lastScrollTop = e.scrollTop, this._applyingScroll = !1, this.applyFontPreference(), this.refresh(), this._timer = setInterval(this.refresh, 1e3);
 		},
 		beforeDestroy() {
@@ -23383,19 +33038,19 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 			applyFontPreference() {
 				if (!this.$el) return;
 				let e = this.preferences.fontMode === "game";
-				wp(this.$el, w(), e), e ? this.$el.style.removeProperty("font-family") : (this.$el.style.fontFamily = Fe, this.$el.style.setProperty("--cheat-game-font", Fe));
+				Pp(this.$el, w(), e), e ? this.$el.style.removeProperty("font-family") : (this.$el.style.fontFamily = Fe, this.$el.style.setProperty("--cheat-game-font", Fe));
 			},
 			savePreferences() {
-				op(this.preferences), this.preferences = ip(), this._preferenceRevision = ap(), this.applyFontPreference();
+				gp(this.preferences), this.preferences = mp(), this._preferenceRevision = hp(), this.applyFontPreference();
 			},
 			resetPreferences() {
-				sp(), this._preferenceRevision = null, this.refresh();
+				_p(), this._preferenceRevision = null, this.refresh();
 			},
 			refresh() {
-				let e = D(rp(this.search)), t = e.length ? e[e.length - 1].id : null, n = t !== this._newestId;
+				let e = D(pp(this.search)), t = e.length ? e[e.length - 1].id : null, n = t !== this._newestId;
 				this.rows = e, this._newestId = t;
-				let r = ap();
-				r !== this._preferenceRevision && (this.preferences = ip(), this._preferenceRevision = r, this.applyFontPreference()), (n || this._pendingScroll) && this.applyScroll();
+				let r = hp();
+				r !== this._preferenceRevision && (this.preferences = mp(), this._preferenceRevision = r, this.applyFontPreference()), (n || this._pendingScroll) && this.applyScroll();
 			},
 			historyEl() {
 				return this.$refs.history || null;
@@ -23404,18 +33059,18 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 				this._pendingScroll = !1, this.$nextTick(() => {
 					let e = this.historyEl();
 					if (!e) return;
-					let t = mp(dp(), e);
-					this._applyingScroll = !0, e.scrollTop = t, this._lastScrollTop = e.scrollTop, this.followLatest = lp(e), this.$nextTick(() => {
+					let t = wp(xp(), e);
+					this._applyingScroll = !0, e.scrollTop = t, this._lastScrollTop = e.scrollTop, this.followLatest = yp(e), this.$nextTick(() => {
 						this._applyingScroll = !1;
 					});
 				});
 			},
 			onHistoryScroll() {
 				let e = this.historyEl();
-				!e || this._applyingScroll || (this._lastScrollTop = e.scrollTop, this.followLatest = lp(e), pp(e));
+				!e || this._applyingScroll || (this._lastScrollTop = e.scrollTop, this.followLatest = yp(e), Cp(e));
 			},
 			persistScrollPosition() {
-				fp({
+				Sp({
 					scrollTop: Math.max(0, Number(this._lastScrollTop) || 0),
 					followLatest: this.followLatest
 				});
@@ -23427,7 +33082,7 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 			exportLog() {
 				try {
 					let e = this.cheatRuntime || T();
-					e && vp("cheat-dialogue.txt", e.history.exportText());
+					e && Op("cheat-dialogue.txt", e.history.exportText());
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23437,22 +33092,22 @@ var Tp = t((() => {})), Ep, Dp, Op, kp = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesPanelState.js
-function Ap(e) {
-	if (!e) return Mp();
-	let t = e.$gameScreen, n = jp(t), r = e.$gameTimer, i = r && Number(r._frames) || 0, a = e.AudioManager;
+function Bp(e) {
+	if (!e) return Hp();
+	let t = e.$gameScreen, n = Vp(t), r = e.$gameTimer, i = r && Number(r._frames) || 0, a = e.AudioManager;
 	return {
 		gameReady: !!t,
 		pictures: n,
-		pictureSignature: Np(n),
+		pictureSignature: Up(n),
 		timerSeconds: Math.ceil(i / 60),
 		timerWorking: !!(r && r._working),
-		bgm: Pp(a, "_currentBgm"),
-		bgs: Pp(a, "_currentBgs"),
-		me: Pp(a, "_currentMe"),
-		seCount: Fp(a)
+		bgm: Wp(a, "_currentBgm"),
+		bgs: Wp(a, "_currentBgs"),
+		me: Wp(a, "_currentMe"),
+		seCount: Gp(a)
 	};
 }
-function jp(e) {
+function Vp(e) {
 	if (!e || !Array.isArray(e._pictures)) return [];
 	let t = typeof e.maxPictures == "function" && Number(e.maxPictures()) || 100, n = [];
 	for (let r = 1; r <= t * 2; r += 1) {
@@ -23476,7 +33131,7 @@ function jp(e) {
 	}
 	return n;
 }
-function Mp() {
+function Hp() {
 	return {
 		gameReady: !1,
 		pictures: [],
@@ -23489,7 +33144,7 @@ function Mp() {
 		seCount: 0
 	};
 }
-function Np(e) {
+function Up(e) {
 	return e.map((e) => [
 		e.realId,
 		e.name,
@@ -23501,61 +33156,61 @@ function Np(e) {
 		e.scaleY
 	].join(":")).join("|");
 }
-function Pp(e, t) {
+function Wp(e, t) {
 	let n = e && e[t];
 	return n && n.name ? String(n.name) : "";
 }
-function Fp(e) {
+function Gp(e) {
 	return !e || !Array.isArray(e._seBuffers) ? 0 : e._seBuffers.length;
 }
-var Ip = t((() => {}));
+var Kp = t((() => {}));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/utilities/UtilitiesCommands.js
-function Lp(e, t) {
-	let n = Wp(e), r = Gp(n), i = Number(t);
+function qp(e, t) {
+	let n = em(e), r = tm(n), i = Number(t);
 	if (!Number.isInteger(i) || i < 1 || i > r * 2) throw Error("Invalid picture id");
 	let a = i > r;
-	return a === Kp(e) && typeof n.erasePicture == "function" ? n.erasePicture(a ? i - r : i) : n._pictures[i] = null, !0;
+	return a === nm(e) && typeof n.erasePicture == "function" ? n.erasePicture(a ? i - r : i) : n._pictures[i] = null, !0;
 }
-function Rp(e) {
-	let t = Up(e);
+function Jp(e) {
+	let t = $p(e);
 	if (typeof t.clearPictures == "function") return t.clearPictures(), !0;
 	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
 	for (let e = 0; e < t._pictures.length; e += 1) t._pictures[e] = null;
 	return !0;
 }
-function zp(e, t) {
-	let n = qp[t];
+function Yp(e, t) {
+	let n = rm[t];
 	if (!n) throw Error("Unknown screen effect");
-	let r = Up(e);
+	let r = $p(e);
 	if (typeof r[n.method] != "function") throw Error(n.label + " cannot be cleared");
 	return r[n.method](), !0;
 }
-function Bp(e) {
-	let t = Up(e), n = 0;
-	for (let e of Object.keys(qp)) {
-		let r = qp[e].method;
+function Xp(e) {
+	let t = $p(e), n = 0;
+	for (let e of Object.keys(rm)) {
+		let r = rm[e].method;
 		typeof t[r] == "function" && (t[r](), n += 1);
 	}
 	if (n === 0) throw Error("Screen effects are unavailable");
 	return n;
 }
-function Vp(e, t) {
+function Zp(e, t) {
 	let n = e && e.AudioManager;
 	if (!n) throw Error("Audio is unavailable");
 	if (t === "all") {
 		if (typeof n.stopAll == "function") return n.stopAll(), !0;
 		let e = !1;
-		for (let t of Object.keys(Jp)) typeof n[Jp[t].method] == "function" && (n[Jp[t].method](), e = !0);
+		for (let t of Object.keys(im)) typeof n[im[t].method] == "function" && (n[im[t].method](), e = !0);
 		if (!e) throw Error("Audio controls are unavailable");
 		return !0;
 	}
-	let r = Jp[t];
+	let r = im[t];
 	if (!r) throw Error("Unknown audio channel");
 	if (typeof n[r.method] != "function") throw Error(r.label + " cannot be stopped");
 	return n[r.method](), !0;
 }
-function Hp(e, t, n) {
+function Qp(e, t, n) {
 	let r = e && e.$gameTimer;
 	if (!r || typeof r.start != "function") throw Error("Game timer is unavailable");
 	let i = Number(t);
@@ -23571,28 +33226,28 @@ function Hp(e, t, n) {
 		working: !!n
 	};
 }
-function Up(e) {
+function $p(e) {
 	let t = e && e.$gameScreen;
 	if (!t) throw Error("Screen controls are unavailable");
 	return t;
 }
-function Wp(e) {
-	let t = Up(e);
+function em(e) {
+	let t = $p(e);
 	if (!Array.isArray(t._pictures)) throw Error("Pictures are unavailable");
 	return t;
 }
-function Gp(e) {
+function tm(e) {
 	if (typeof e.maxPictures == "function") {
 		let t = Number(e.maxPictures());
 		if (Number.isFinite(t) && t > 0) return Math.floor(t);
 	}
 	return 100;
 }
-function Kp(e) {
+function nm(e) {
 	return !!(e && e.$gameParty && typeof e.$gameParty.inBattle == "function" && e.$gameParty.inBattle());
 }
-var qp, Jp, Yp = t((() => {
-	qp = Object.freeze({
+var rm, im, am = t((() => {
+	rm = Object.freeze({
 		fade: {
 			method: "clearFade",
 			label: "Fade"
@@ -23613,7 +33268,7 @@ var qp, Jp, Yp = t((() => {
 			method: "clearWeather",
 			label: "Weather"
 		}
-	}), Jp = Object.freeze({
+	}), im = Object.freeze({
 		bgm: {
 			method: "stopBgm",
 			label: "BGM"
@@ -23631,8 +33286,8 @@ var qp, Jp, Yp = t((() => {
 			label: "Sound effects"
 		}
 	});
-})), Xp, Zp = t((() => {
-	E(), L(), Ip(), Yp(), Xp = {
+})), om, sm = t((() => {
+	E(), L(), Kp(), am(), om = {
 		name: "UtilitiesPanel",
 		template: "\n<v-card flat class=\"cheat-panel\">\n    <div class=\"cheat-panel__head\">\n        <div>\n            <div class=\"cheat-panel__title\">{{ $cheatT('Utilities') }}</div>\n            <div class=\"cheat-panel__meta\">{{ gameReady ? $cheatT('Live picture, screen, audio and timer controls') : $cheatT('Waiting for a game session') }}</div>\n        </div>\n        <v-btn\n            small\n            text\n            :title=\"$cheatT('Reload utilities from the game')\"\n            :aria-label=\"$cheatT('Reload utilities from the game')\"\n            @click=\"refresh\">\n            <v-icon left small>mdi-refresh</v-icon>\n            {{ $cheatT('Refresh') }}\n        </v-btn>\n    </div>\n\n    <v-alert v-if=\"!gameReady\" dense text type=\"info\" class=\"mb-3\">\n        {{ $cheatT('Start or load a game to use these utilities.') }}\n    </v-alert>\n    <v-alert v-if=\"error\" dense text type=\"error\" class=\"mb-3\">{{ error }}</v-alert>\n\n    <section data-feature=\"pictures\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Pictures') }}</div>\n        <p class=\"caption cheat-muted mb-2\">{{ $cheatT('Map and battle pictures are listed separately. Erasing a picture removes it immediately; the event that showed it does not run again.') }}</p>\n        <p v-if=\"!pictures.length\" class=\"caption cheat-muted\">{{ $cheatT('No pictures are showing.') }}</p>\n        <div v-for=\"picture in pictures\" :key=\"picture.realId\" class=\"cheat-row\">\n            <v-icon small class=\"mr-2\">mdi-image</v-icon>\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2 cheat-break-word\">{{ picture.name }}</div>\n                <div class=\"caption cheat-muted\">\n                    {{ picture.battle ? $cheatT('Battle') : $cheatT('Map') }} #{{ picture.id }} &middot; {{ picture.originLabel }} &middot; {{ picture.x }}, {{ picture.y }} &middot; {{ picture.opacityPercent }}%\n                </div>\n            </div>\n            <v-btn\n                icon\n                x-small\n                :title=\"$cheatT('Erase this picture')\"\n                :aria-label=\"$cheatT('Erase ') + picture.name\"\n                @click=\"erase(picture)\">\n                <v-icon small>mdi-delete</v-icon>\n            </v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady || !pictures.length\" @click=\"eraseAll\">\n                <v-icon left small>mdi-delete</v-icon>\n                {{ $cheatT('Erase all pictures') }}\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"screen-effects\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Screen effects') }}</div>\n        <p class=\"caption cheat-muted mb-2\">{{ $cheatT('Clear a fade, tone, flash, shake or weather effect without waiting for the event to finish.') }}</p>\n        <div class=\"cheat-actions\">\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear fade')\" @click=\"clearEffect('fade')\">{{ $cheatT('Fade') }}</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear tone')\" @click=\"clearEffect('tone')\">{{ $cheatT('Tone') }}</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear flash')\" @click=\"clearEffect('flash')\">{{ $cheatT('Flash') }}</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear shake')\" @click=\"clearEffect('shake')\">{{ $cheatT('Shake') }}</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear weather')\" @click=\"clearEffect('weather')\">{{ $cheatT('Weather') }}</v-btn>\n            <v-btn small outlined :disabled=\"!gameReady\" :title=\"$cheatT('Clear every screen effect')\" @click=\"clearEffects\">{{ $cheatT('Clear all') }}</v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"audio\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Audio') }}</div>\n        <p class=\"caption cheat-muted mb-2\">{{ $cheatT('Stop a channel or silence everything that is currently playing.') }}</p>\n        <div v-for=\"channel in audioChannels\" :key=\"channel.id\" class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">{{ channel.label }}</div>\n                <div class=\"caption cheat-muted cheat-break-word\">{{ channel.name || $cheatT('Not playing') }}</div>\n            </div>\n            <v-btn small text :disabled=\"!channel.name\" @click=\"stopAudio(channel.id)\">{{ $cheatT('Stop') }}</v-btn>\n        </div>\n        <div class=\"cheat-row\">\n            <div class=\"cheat-row__main\">\n                <div class=\"body-2\">{{ $cheatT('Sound effects') }}</div>\n                <div class=\"caption cheat-muted\">{{ seCount }} {{ $cheatT('playing') }}</div>\n            </div>\n            <v-btn small text :disabled=\"!seCount\" @click=\"stopAudio('se')\">{{ $cheatT('Stop') }}</v-btn>\n        </div>\n        <div class=\"cheat-actions mt-2\">\n            <v-btn small outlined :disabled=\"!gameReady\" @click=\"stopAudio('all')\">\n                <v-icon left small>mdi-close</v-icon>\n                {{ $cheatT('Stop all audio') }}\n            </v-btn>\n        </div>\n    </section>\n\n    <section data-feature=\"timer\" class=\"cheat-section\">\n        <div class=\"cheat-section__title\">{{ $cheatT('Game Timer') }}</div>\n        <div class=\"caption cheat-muted mb-2\">{{ $cheatT('Current:') }} {{ timerSeconds }} {{ $cheatT('seconds,') }} {{ timerWorking ? $cheatT('running') : $cheatT('stopped') }}</div>\n        <div class=\"cheat-inline\">\n            <v-text-field\n                v-model.number=\"seconds\"\n                type=\"number\"\n                min=\"0\"\n                max=\"35791394\"\n                :label=\"$cheatT('Seconds')\"\n                dense\n                outlined\n                hide-details\n                class=\"cheat-field-max130\"\n                @keydown.stop />\n            <v-checkbox\n                v-model=\"timerRunning\"\n                :label=\"$cheatT('Running')\"\n                dense\n                hide-details\n                class=\"mt-0\" />\n            <v-btn small text :disabled=\"!gameReady\" @click=\"setTimer\">{{ $cheatT('Set timer') }}</v-btn>\n        </div>\n    </section>\n</v-card>\n    ",
 		data() {
@@ -23681,8 +33336,8 @@ var qp, Jp, Yp = t((() => {
 		},
 		methods: {
 			refresh() {
-				let e = Ap(w());
-				e.pictureSignature !== this.pictureSignature && (this.pictureSignature = e.pictureSignature, this.pictures = e.pictures), Cn(this, {
+				let e = Bp(w());
+				e.pictureSignature !== this.pictureSignature && (this.pictureSignature = e.pictureSignature, this.pictures = e.pictures), Nn(this, {
 					gameReady: e.gameReady,
 					timerSeconds: e.timerSeconds,
 					timerWorking: e.timerWorking,
@@ -23702,23 +33357,23 @@ var qp, Jp, Yp = t((() => {
 				this.refresh();
 			},
 			erase(e) {
-				this.run((t) => Lp(t, e.realId));
+				this.run((t) => qp(t, e.realId));
 			},
 			eraseAll() {
-				this.run(Rp);
+				this.run(Jp);
 			},
 			clearEffect(e) {
-				this.run((t) => zp(t, e));
+				this.run((t) => Yp(t, e));
 			},
 			clearEffects() {
-				this.run(Bp);
+				this.run(Xp);
 			},
 			stopAudio(e) {
-				this.run((t) => Vp(t, e));
+				this.run((t) => Zp(t, e));
 			},
 			setTimer() {
 				this.run((e) => {
-					let t = Hp(e, this.seconds, this.timerRunning);
+					let t = Qp(e, this.seconds, this.timerRunning);
 					this.seconds = t.seconds;
 				});
 			}
@@ -23727,13 +33382,13 @@ var qp, Jp, Yp = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/panels/options/GameOptionsPanelState.js
-function Qp(e = T()) {
+function cm(e = T()) {
 	return e ? e.options.list() : [];
 }
-var $p = t((() => {
+var lm = t((() => {
 	E();
-})), em, tm = t((() => {
-	E(), $p(), yp(), A(), em = {
+})), um, dm = t((() => {
+	E(), lm(), kp(), A(), um = {
 		name: "GameOptionsPanel",
 		inject: { cheatRuntime: { default: null } },
 		data() {
@@ -23752,7 +33407,7 @@ var $p = t((() => {
 		template: "<v-card flat class=\"pa-1\"><div class=\"d-flex align-center subtitle-1\">{{ $cheatT('Game Options') }}<v-spacer/><v-btn text x-small @click=\"refresh\">{{ $cheatT('Reload') }}</v-btn></div><p class=\"caption\">{{ $cheatT('Game-specific controls appear first when safe to discover. Only options changed here are added to your portable backup.') }}</p><v-alert v-if=\"error\" dense type=\"error\">{{error}}</v-alert><v-alert v-if=\"status\" dense type=\"info\">{{status}}</v-alert>\n    <div v-for=\"row in rows\" :key=\"row.symbol\" :data-feature=\"anchor(row.symbol)\" class=\"cheat-game-option\" :class=\"{ 'cheat-game-option--boolean': row.type === 'boolean' }\"><div class=\"d-flex align-center\"><v-checkbox v-if=\"row.type==='boolean'\" :input-value=\"row.value\" :label=\"$cheatT(row.label) + (row.custom ? $cheatT(' (game)') : '')\" :disabled=\"!row.supported\" dense hide-details class=\"mt-0\" @change=\"set(row,$event)\"/><v-text-field v-else-if=\"row.type==='number'\" :value=\"row.value\" :label=\"$cheatT(row.label) + (row.custom ? $cheatT(' (game)') : '')\" type=\"number\" :min=\"row.min\" :max=\"row.max\" :step=\"row.step\" :disabled=\"!row.supported\" dense outlined hide-details @keydown.stop @change=\"set(row,Number($event))\"/><span v-else class=\"body-2\">{{ $cheatT(row.label) }}</span><v-btn v-if=\"row.included\" text x-small :title=\"$cheatT('Keep current value, exclude it from future backups')\" @click=\"exclude(row)\">{{ $cheatT('Exclude from Backup') }}</v-btn></div><div v-if=\"!row.supported\" class=\"caption cheat-muted\">{{ $cheatT(row.reason) }}</div></div>\n    <v-divider class=\"my-3\"/><div data-feature=\"settings-profile\" class=\"subtitle-2\">{{ $cheatT('Portable Settings Backup') }}</div><p class=\"caption\">{{ $cheatT('Includes changed game options, supported appearance preferences and shortcut bindings. Excludes locks, favorites, dialogue and database edits. Installer recovery backups are separate.') }}</p>\n    <v-btn small class=\"mr-1\" @click=\"exportProfile\">{{ $cheatT('Export File') }}</v-btn><v-btn small text @click=\"$refs.file.click()\">{{ $cheatT('Open File') }}</v-btn><input ref=\"file\" type=\"file\" accept=\".json,application/json\" class=\"d-none\" @change=\"readFile\"/>\n    <v-textarea v-model=\"profileText\" :label=\"$cheatT('Settings JSON (paste or open a file)')\" rows=\"4\" outlined dense class=\"mt-2\" hide-details @keydown.stop/><v-btn small class=\"mt-2\" :disabled=\"!profileText.trim()\" @click=\"previewImport\">{{ $cheatT('Preview Import') }}</v-btn>\n    <v-dialog v-model=\"confirmImport\" max-width=\"480\"><v-card><v-card-title class=\"subtitle-1\">{{ $cheatT('Restore Settings?') }}</v-card-title><v-card-text v-if=\"preview\" class=\"cheat-dialog-scroll\"><div v-for=\"(row,i) in preview.changes\" :key=\"'c'+i\">{{ $cheatT(row.label) }}: {{row.value}}</div><div v-for=\"(row,i) in preview.ignored\" :key=\"'i'+i\" class=\"cheat-text-warning\">{{ $cheatT('Skipped') }} {{row.symbol}}: {{ $cheatT(row.reason) }}</div><p class=\"caption cheat-muted mt-2\">{{ $cheatT('Unlisted game settings are left unchanged.') }}</p></v-card-text><v-card-actions><v-btn text @click=\"confirmImport=false\">{{ $cheatT('Cancel') }}</v-btn><v-btn text color=\"primary\" @click=\"importProfile\">{{ $cheatT('Apply') }}</v-btn></v-card-actions></v-card></v-dialog>\n  </v-card>",
 		methods: {
 			refresh() {
-				this.rows = Qp(this.cheatRuntime || T());
+				this.rows = cm(this.cheatRuntime || T());
 			},
 			anchor(e) {
 				return e === "alwaysDash" ? "always-dash" : e === "commandRemember" ? "command-remember" : /Volume$/.test(e) ? "volume" : e;
@@ -23770,7 +33425,7 @@ var $p = t((() => {
 			exportProfile() {
 				try {
 					let e = this.cheatRuntime || T();
-					this.profileText = e.options.exportProfile(), vp("cheat-settings-profile.json", this.profileText, "application/json");
+					this.profileText = e.options.exportProfile(), Op("cheat-settings-profile.json", this.profileText, "application/json");
 				} catch (e) {
 					this.error = e.message;
 				}
@@ -23814,14 +33469,14 @@ var $p = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/FeatureCatalog.js
-function nm(e) {
+function fm(e) {
 	return Object.assign({}, e);
 }
-function rm(e) {
+function pm(e) {
 	return String(e || "").toLowerCase().replace(/\+/g, " ").replace(/\s+/g, " ").trim();
 }
-function im(e, t) {
-	let n = om.map((e) => ({
+function mm(e, t) {
+	let n = gm.map((e) => ({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -23830,7 +33485,7 @@ function im(e, t) {
 		description: "Open " + e[1],
 		keywords: e[0] === "map-events" ? "map events npc characters realistic minimap" : ""
 	}));
-	return sm.forEach((e) => n.push({
+	return _m.forEach((e) => n.push({
 		id: e[0],
 		label: e[1],
 		panel: e[2],
@@ -23850,10 +33505,10 @@ function im(e, t) {
 		});
 	}), n;
 }
-function am(e, t, n) {
-	let r = rm(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
-	return (t || im()).map((e, t) => {
-		let n = rm(e.label), a = rm([
+function hm(e, t, n) {
+	let r = pm(e), i = r.split(" ").filter(Boolean), a = n === void 0 ? 20 : Math.max(0, Math.min(50, Number(n) || 0));
+	return (t || mm()).map((e, t) => {
+		let n = pm(e.label), a = pm([
 			e.label,
 			e.keywords,
 			e.description,
@@ -23862,13 +33517,13 @@ function am(e, t, n) {
 		return {
 			row: e,
 			index: t,
-			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : rm(e.keywords).includes(r) || rm(e.shortcut) === r ? 2 : 3 : 0,
+			rank: r ? n === r ? 0 : n.indexOf(r) === 0 ? 1 : pm(e.keywords).includes(r) || pm(e.shortcut) === r ? 2 : 3 : 0,
 			match: i.every((e) => a.includes(e))
 		};
-	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => nm(e.row));
+	}).filter((e) => e.match).sort((e, t) => e.rank - t.rank || e.index - t.index).slice(0, a).map((e) => fm(e.row));
 }
-var om, sm, cm = t((() => {
-	om = [
+var gm, _m, vm = t((() => {
+	gm = [
 		[
 			"general",
 			"General",
@@ -23992,7 +33647,7 @@ var om, sm, cm = t((() => {
 			"Game Options",
 			"game-options-panel"
 		]
-	], sm = [
+	], _m = [
 		[
 			"floating-minimap",
 			"Floating Minimap",
@@ -24108,8 +33763,8 @@ var om, sm, cm = t((() => {
 			"time countdown clock"
 		]
 	];
-})), lm, um = t((() => {
-	cm(), A(), lm = {
+})), ym, bm = t((() => {
+	vm(), A(), ym = {
 		name: "FeatureFinder",
 		props: {
 			value: Boolean,
@@ -24126,11 +33781,11 @@ var om, sm, cm = t((() => {
 		},
 		computed: {
 			results() {
-				return am(this.search, this.catalog);
+				return hm(this.search, this.catalog);
 			},
 			resultSummary() {
 				let e = this.results.length;
-				return this.search ? Rt("{count} match", "{count} matches", e, { count: e }) : Rt("{count} feature", "{count} features", e, { count: e });
+				return this.search ? Jt("{count} match", "{count} matches", e, { count: e }) : Jt("{count} feature", "{count} features", e, { count: e });
 			}
 		},
 		watch: {
@@ -24167,8 +33822,8 @@ var om, sm, cm = t((() => {
 			}
 		}
 	};
-})), dm, fm = t((() => {
-	Oc(), dm = {
+})), xm, Sm = t((() => {
+	Rc(), xm = {
 		name: "OverlayResize",
 		props: {
 			width: Number,
@@ -24185,7 +33840,7 @@ var om, sm, cm = t((() => {
 					width: t,
 					height: n
 				};
-				this._stop = Dc(e, (e, i) => {
+				this._stop = Lc(e, (e, i) => {
 					r = {
 						width: t + e,
 						height: n + i
@@ -24209,7 +33864,7 @@ var om, sm, cm = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/NavigationModule.js
-function pm(e) {
+function Cm(e) {
 	let t = D(e), n = {}, r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Map();
 	function a(e, t, o) {
 		if (Array.isArray(e)) for (let n of e) a(n, t, o);
@@ -24241,7 +33896,7 @@ function pm(e) {
 		}
 	});
 }
-function mm(e, t = []) {
+function wm(e, t = []) {
 	let n = {
 		navTreeModel: void 0,
 		openGroups: [...t]
@@ -24301,8 +33956,8 @@ function mm(e, t = []) {
 		}
 	};
 }
-function hm(e, t = []) {
-	let n = pm(e), r = mm(n, t);
+function Tm(e, t = []) {
+	let n = Cm(e), r = wm(n, t);
 	return {
 		model: n,
 		state: r,
@@ -24323,8 +33978,8 @@ function hm(e, t = []) {
 		getDefaultItem: () => n.getDefaultItem()
 	};
 }
-var gm, _m = t((() => {
-	O(), gm = Object.freeze([
+var Em, Dm = t((() => {
+	O(), Em = Object.freeze([
 		{
 			label: "Play",
 			items: Object.freeze([
@@ -24476,9 +34131,9 @@ var gm, _m = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/PanelRegistryModule.js
-function vm(e, t = {}) {
+function Om(e, t = {}) {
 	let n = Object.freeze({
-		...xm,
+		...jm,
 		...t
 	}), r = Object.freeze({ ...e });
 	return Object.freeze({
@@ -24495,7 +34150,7 @@ function vm(e, t = {}) {
 			return e || "general-panel";
 		},
 		register(e, t, i) {
-			return vm({
+			return Om({
 				...r,
 				[e]: t
 			}, i ? {
@@ -24517,7 +34172,7 @@ function vm(e, t = {}) {
 		}
 	});
 }
-function ym(e, t) {
+function km(e, t) {
 	let n = { currentComponentName: t || "general-panel" }, r = /* @__PURE__ */ new Set();
 	function i() {
 		for (let e of r) e(n);
@@ -24553,8 +34208,8 @@ function ym(e, t) {
 		getAll: () => e.getAll()
 	};
 }
-function bm(e, t, n) {
-	let r = vm(e, n), i = ym(r, t);
+function Am(e, t, n) {
+	let r = Om(e, n), i = km(r, t);
 	return {
 		registry: r,
 		state: i,
@@ -24570,8 +34225,8 @@ function bm(e, t, n) {
 		getDatabaseKind: (e) => i.getDatabaseKind(e)
 	};
 }
-var xm, Sm = t((() => {
-	xm = Object.freeze({
+var jm, Mm = t((() => {
+	jm = Object.freeze({
 		"enemy-editor-panel": "enemy",
 		"skill-editor-panel": "skill",
 		"class-editor-panel": "class"
@@ -24579,7 +34234,7 @@ var xm, Sm = t((() => {
 }));
 //#endregion
 //#region cheat-engine/www/cheat/js/ui/ProfileSyncModule.js
-function Cm(e, t) {
+function Nm(e, t) {
 	let n = t || (typeof window < "u" ? window.Vue : null);
 	if (!n || typeof n.observable != "function") return e;
 	try {
@@ -24588,19 +34243,19 @@ function Cm(e, t) {
 		return e;
 	}
 }
-function wm(e, t, n = {}) {
-	let { isWindow: r = !1, vue: i } = n, a = Cm({
-		windowOpacity: Ke(Em, .9),
-		isSidebarVisible: We(Tm, !0),
+function Pm(e, t, n = {}) {
+	let { isWindow: r = !1, vue: i } = n, a = Nm({
+		windowOpacity: Ke(Im, .9),
+		isSidebarVisible: We(Fm, !0),
 		primaryColor: null,
-		darkMode: We(km, !0),
-		gameFont: We(Om, !1)
+		darkMode: We(zm, !0),
+		gameFont: We(Rm, !1)
 	}, i), o = /* @__PURE__ */ new Set(), s = !1;
 	function c() {
 		for (let e of o) e(a);
 	}
 	function l() {
-		let e = S.getItem(Dm), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : ct;
+		let e = S.getItem(Lm), t = typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) ? e : ct;
 		return a.primaryColor = t, t;
 	}
 	function u(n) {
@@ -24622,12 +34277,12 @@ function wm(e, t, n = {}) {
 	}
 	function f() {
 		let n = Ye();
-		at(e, t.closest(".v-application") || t, n), a.windowOpacity = Ke(Em, .9), a.isSidebarVisible = We(Tm, !0), a.darkMode = We(km, !0), a.gameFont = We(Om, !1), e.theme.dark = a.darkMode, u(l()), c();
+		at(e, t.closest(".v-application") || t, n), a.windowOpacity = Ke(Im, .9), a.isSidebarVisible = We(Fm, !0), a.darkMode = We(zm, !0), a.gameFont = We(Rm, !1), e.theme.dark = a.darkMode, u(l()), c();
 	}
 	function p() {
-		a.gameFont = We(Om, !1);
+		a.gameFont = We(Rm, !1);
 		let e = w();
-		e && wp(t, e, a.gameFont), c();
+		e && Pp(t, e, a.gameFont), c();
 	}
 	function m(e) {
 		let t = e && e.detail;
@@ -24656,25 +34311,25 @@ function wm(e, t, n = {}) {
 		e && e !== window && _(e), s = !1;
 	}
 	function ee() {
-		return a.isSidebarVisible = !a.isSidebarVisible, Ge(Tm, a.isSidebarVisible), c(), a.isSidebarVisible;
+		return a.isSidebarVisible = !a.isSidebarVisible, Ge(Fm, a.isSidebarVisible), c(), a.isSidebarVisible;
 	}
 	function te(e) {
 		a.windowOpacity = Math.max(0, Math.min(1, e)), c();
 	}
 	function ne(e) {
-		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, S.setItem(Dm, e), u(e), c());
+		typeof e == "string" && /^#[0-9a-f]{6}$/i.test(e) && (a.primaryColor = e, S.setItem(Lm, e), u(e), c());
 	}
 	function b(t) {
 		a.darkMode = !!t, e.theme.dark = a.darkMode, u(a.primaryColor || l()), c();
 	}
 	function re(e) {
-		a.gameFont = !!e, Ge(Om, a.gameFont);
+		a.gameFont = !!e, Ge(Rm, a.gameFont);
 		let n = w();
-		n && wp(t, n, a.gameFont), c();
+		n && Pp(t, n, a.gameFont), c();
 	}
 	l(), u(a.primaryColor);
 	let ie = w();
-	return ie && wp(t, ie, a.gameFont), v(), f(), {
+	return ie && Pp(t, ie, a.gameFont), v(), f(), {
 		get windowOpacity() {
 			return r ? 1 : a.windowOpacity;
 		},
@@ -24709,37 +34364,37 @@ function wm(e, t, n = {}) {
 		}
 	};
 }
-var Tm, Em, Dm, Om, km, Am = t((() => {
-	ht(), Je(), C(), E(), Tp(), Tm = "cheatModal.sidebarVisible", Em = "cheatModal.windowOpacity", Dm = "cheatModal.themePrimaryColor", Om = "cheatModal.gameFont", km = "cheatModal.themeDarkMode";
-})), jm = /* @__PURE__ */ n({ default: () => Mm }), Mm, Nm = t((() => {
-	Fn(), ea(), fa(), xa(), _s(), bs(), Cs(), lc(), mc(), gc(), Gc(), qc(), lu(), Jl(), Lu(), dd(), kd(), af(), uf(), np(), kp(), Zp(), tm(), um(), fm(), Oc(), cm(), O(), Au(), _m(), Sm(), Am(), Je(), C(), Mm = {
+var Fm, Im, Lm, Rm, zm, Bm = t((() => {
+	ht(), Je(), C(), E(), Fp(), Fm = "cheatModal.sidebarVisible", Im = "cheatModal.windowOpacity", Lm = "cheatModal.themePrimaryColor", Rm = "cheatModal.gameFont", zm = "cheatModal.themeDarkMode";
+})), Vm = /* @__PURE__ */ n({ default: () => Hm }), Hm, Um = t((() => {
+	Gn(), ua(), Sa(), ja(), Ds(), As(), Ns(), yc(), wc(), Ec(), tl(), rl(), yu(), iu(), qu(), xd(), zd(), hf(), bf(), fp(), zp(), sm(), dm(), bm(), Sm(), Rc(), vm(), O(), Bu(), Dm(), Mm(), Bm(), Je(), C(), Hm = {
 		name: "CheatModal",
 		components: {
-			GeneralPanel: Pn,
-			ActorSettingPanel: $i,
-			HealthSettingPanel: da,
-			StatsSettingPanel: ba,
-			ItemSettingPanel: gs,
-			WeaponSettingPanel: ys,
-			ArmorSettingPanel: Ss,
-			VariableSettingPanel: cc,
-			SwitchSettingPanel: pc,
-			WatcherPanel: hc,
-			SaveRecallPanel: Wc,
-			MapEventPanel: cu,
-			MinimapPanel: ql,
-			TeleportPanel: Kc,
-			ShortcutPanel: Iu,
-			TranslateSettingsPanel: ud,
-			AboutPanel: Od,
-			EventAnalyzerPanel: rf,
-			AppearancePanel: lf,
-			DatabaseEditorPanel: tp,
-			MessageLogPanel: Op,
-			UtilitiesPanel: Xp,
-			GameOptionsPanel: em,
-			FeatureFinder: lm,
-			OverlayResize: dm
+			GeneralPanel: Wn,
+			ActorSettingPanel: la,
+			HealthSettingPanel: xa,
+			StatsSettingPanel: Aa,
+			ItemSettingPanel: Es,
+			WeaponSettingPanel: ks,
+			ArmorSettingPanel: Ms,
+			VariableSettingPanel: vc,
+			SwitchSettingPanel: Cc,
+			WatcherPanel: Tc,
+			SaveRecallPanel: el,
+			MapEventPanel: vu,
+			MinimapPanel: ru,
+			TeleportPanel: nl,
+			ShortcutPanel: Ku,
+			TranslateSettingsPanel: bd,
+			AboutPanel: Rd,
+			EventAnalyzerPanel: mf,
+			AppearancePanel: yf,
+			DatabaseEditorPanel: dp,
+			MessageLogPanel: Rp,
+			UtilitiesPanel: om,
+			GameOptionsPanel: um,
+			FeatureFinder: ym,
+			OverlayResize: xm
 		},
 		template: "\n<v-card\n    :dark=\"$vuetify.theme.dark\"\n    class=\"cheat-shell z-index-cheat-0\"\n    :class=\"{ 'cheat-shell--window': isWindow }\"\n    :style=\"{ position: 'fixed', top: 0, left: 0, opacity: effectiveOpacity, transition: 'opacity 0.2s' }\"\n    :width=\"isWindow ? '100vw' : overlaySize.width\"\n    :height=\"isWindow ? '100vh' : overlaySize.height\"\n    role=\"dialog\"\n    :aria-label=\"$cheatT('Cheat engine')\"\n    @mouseenter=\"isHovered = true\"\n    @mouseleave=\"isHovered = false\"\n    @wheel.stop\n>\n    <header class=\"cheat-shell__bar\">\n        <button\n            type=\"button\"\n            class=\"cheat-icon-button\"\n            :title=\"isSidebarVisible ? $cheatT('Hide sidebar') : $cheatT('Show sidebar')\"\n            :aria-label=\"isSidebarVisible ? $cheatT('Hide sidebar') : $cheatT('Show sidebar')\"\n            :aria-expanded=\"isSidebarVisible ? 'true' : 'false'\"\n            @click=\"toggleSidebar\">\n            <v-icon small>{{ isSidebarVisible ? 'mdi-menu-open' : 'mdi-menu' }}</v-icon>\n        </button>\n        <div class=\"cheat-shell__titles\">\n            <div class=\"cheat-shell__title\">{{ $cheatT(navigation.getActiveLabel()) }}</div>\n            <div class=\"cheat-shell__subtitle\">{{ navigation.getActiveGroupLabel() ? $cheatT(navigation.getActiveGroupLabel()) : $cheatT('Cheat engine') }}</div>\n        </div>\n        <span class=\"cheat-shell__spacer\"></span>\n        <button\n            type=\"button\"\n            class=\"cheat-bar__action\"\n            :title=\"$cheatT('Find a feature')\"\n            :aria-label=\"$cheatT('Find a feature')\"\n            @click=\"openFinder\">\n            <v-icon small>mdi-magnify</v-icon>\n            <span>{{ $cheatT(\"Find\") }}</span>\n            <kbd v-if=\"finderShortcut\" class=\"ml-2\">{{ finderShortcut }}</kbd>\n        </button>\n    </header>\n    <div class=\"cheat-body\">\n        <nav v-if=\"isSidebarVisible\" class=\"cheat-nav\" :aria-label=\"$cheatT('Cheat panels')\">\n            <div v-for=\"group in navigation.getNavGroups()\" :key=\"group.label\" class=\"cheat-nav__group\">\n                <div class=\"cheat-nav__heading\">{{ $cheatT(group.label) }}</div>\n                <template v-for=\"item in group.items\">\n                    <button\n                        v-if=\"!item.children\"\n                        :key=\"item.component\"\n                        type=\"button\"\n                        class=\"cheat-nav__item\"\n                        :class=\"{ 'is-active': navigation.isNavItemActive(item) }\"\n                        :aria-current=\"navigation.isNavItemActive(item) ? 'page' : null\"\n                        @click=\"selectNavItem(item)\">\n                        <v-icon small>{{ item.icon }}</v-icon>\n                        <span>{{ $cheatT(item.name) }}</span>\n                    </button>\n                    <div v-else :key=\"item.name\" class=\"cheat-nav__subgroup\">\n                        <button\n                            type=\"button\"\n                            class=\"cheat-nav__item cheat-nav__parent\"\n                            :aria-expanded=\"navigation.isGroupOpen(item) ? 'true' : 'false'\"\n                            @click=\"navigation.toggleGroup(item)\">\n                            <v-icon small>{{ item.icon }}</v-icon>\n                            <span>{{ $cheatT(item.name) }}</span>\n                            <v-icon small class=\"cheat-nav__chevron\">mdi-chevron-down</v-icon>\n                        </button>\n                        <div v-show=\"navigation.isGroupOpen(item)\" class=\"cheat-nav__children\">\n                            <button\n                                v-for=\"child in item.children\"\n                                :key=\"child.component\"\n                                type=\"button\"\n                                class=\"cheat-nav__item\"\n                                :class=\"{ 'is-active': navigation.isNavItemActive(child) }\"\n                                :aria-current=\"navigation.isNavItemActive(child) ? 'page' : null\"\n                                @click=\"selectNavItem(child)\">\n                                <v-icon small>{{ child.icon }}</v-icon>\n                                <span>{{ $cheatT(child.name) }}</span>\n                            </button>\n                        </div>\n                    </div>\n                </template>\n            </div>\n        </nav>\n        <main class=\"cheat-content\">\n            <component\n                ref=\"panel\"\n                :is=\"panelRegistry.getActiveComponent()\"\n                :key=\"panelRegistry.getActiveKey()\"\n                v-bind=\"panelRegistry.getActiveProps()\"\n            ></component>\n        </main>\n    </div>\n    <feature-finder v-model=\"finderOpen\" :catalog=\"featureCatalog\" @navigate=\"navigateFeature\"></feature-finder>\n    <overlay-resize v-if=\"!isWindow\" :width=\"overlaySize.width\" :height=\"overlaySize.height\" @resize=\"resizeOverlay\"/>\n</v-card>\n    ",
 		model: {
@@ -24775,7 +34430,7 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 		} },
 		computed: {
 			overlaySize() {
-				return Ec(this.overlayWidth, this.overlayHeight, this.viewportWidth, this.viewportHeight);
+				return Ic(this.overlayWidth, this.overlayHeight, this.viewportWidth, this.viewportHeight);
 			},
 			effectiveOpacity() {
 				return this.profile ? this.profile.getEffectiveOpacity(this.isHovered) : this.isWindow || this.isHovered ? 1 : .9;
@@ -24793,40 +34448,40 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 			}
 		},
 		created() {
-			this.navigation = hm(gm, ["Items", "Settings"]);
+			this.navigation = Tm(Em, ["Items", "Settings"]);
 			let e = {
-				GeneralPanel: Pn,
-				ActorSettingPanel: $i,
-				HealthSettingPanel: da,
-				StatsSettingPanel: ba,
-				ItemSettingPanel: gs,
-				WeaponSettingPanel: ys,
-				ArmorSettingPanel: Ss,
-				VariableSettingPanel: cc,
-				SwitchSettingPanel: pc,
-				WatcherPanel: hc,
-				SaveRecallPanel: Wc,
-				MapEventPanel: cu,
-				MinimapPanel: ql,
-				TeleportPanel: Kc,
-				ShortcutPanel: Iu,
-				TranslateSettingsPanel: ud,
-				AboutPanel: Od,
-				EventAnalyzerPanel: rf,
-				AppearancePanel: lf,
-				DatabaseEditorPanel: tp,
-				MessageLogPanel: Op,
-				UtilitiesPanel: Xp,
-				GameOptionsPanel: em
+				GeneralPanel: Wn,
+				ActorSettingPanel: la,
+				HealthSettingPanel: xa,
+				StatsSettingPanel: Aa,
+				ItemSettingPanel: Es,
+				WeaponSettingPanel: ks,
+				ArmorSettingPanel: Ms,
+				VariableSettingPanel: vc,
+				SwitchSettingPanel: Cc,
+				WatcherPanel: Tc,
+				SaveRecallPanel: el,
+				MapEventPanel: vu,
+				MinimapPanel: ru,
+				TeleportPanel: nl,
+				ShortcutPanel: Ku,
+				TranslateSettingsPanel: bd,
+				AboutPanel: Rd,
+				EventAnalyzerPanel: mf,
+				AppearancePanel: yf,
+				DatabaseEditorPanel: dp,
+				MessageLogPanel: Rp,
+				UtilitiesPanel: om,
+				GameOptionsPanel: um
 			};
-			this.panelRegistry = bm(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
+			this.panelRegistry = Am(e, this.currentComponentName, {}), this._unsubNavigation = this.navigation.onChange(() => {
 				this.$forceUpdate();
 			}), this._unsubPanelRegistry = this.panelRegistry.onChange(() => {
 				this.$forceUpdate();
 			});
 		},
 		mounted() {
-			this.profile = wm(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
+			this.profile = Pm(this.$vuetify, this.$el, { isWindow: this.isWindow }), this._unsubProfile = this.profile.onChange(() => {
 				this.$forceUpdate();
 			}), this._layoutChanged = () => {
 				this.overlayWidth = Ke("cheatModal.width", K.width), this.overlayHeight = Ke("cheatModal.height", K.height);
@@ -24858,11 +34513,11 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 		},
 		methods: {
 			resizeOverlay(e) {
-				let t = Ec(e.width, e.height, window.innerWidth, window.innerHeight);
+				let t = Ic(e.width, e.height, window.innerWidth, window.innerHeight);
 				this.overlayWidth = t.width, this.overlayHeight = t.height, e.commit && (S.setItem("cheatModal.width", t.width), S.setItem("cheatModal.height", t.height));
 			},
 			openFinder() {
-				this.featureCatalog = D(im(q.shortcutSettings, q.shortcutConfig)), this.finderOpen = !0;
+				this.featureCatalog = D(mm(q.shortcutSettings, q.shortcutConfig)), this.finderOpen = !0;
 			},
 			selectNavItem(e) {
 				!e || !e.component || (this.navigation.select(e), this.panelRegistry.setComponent(e.component), this.$emit("change", e.component));
@@ -24885,8 +34540,8 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 			}
 		}
 	};
-})), Pm = /* @__PURE__ */ n({ default: () => Fm }), Fm, Im = t((() => {
-	M(), Fm = {
+})), Wm = /* @__PURE__ */ n({ default: () => Gm }), Gm, Km = t((() => {
+	M(), Gm = {
 		name: "AlertSnackbar",
 		template: "\n<v-snackbar\n    app\n    top\n    left\n    v-model=\"showSnackbar\"\n    :timeout=\"timeout\"\n    :class=\"['z-index-cheat-1', 'cheat-snackbar', 'cheat-snackbar--' + level]\">\n    <span \n        v-for=\"(line, idx) in text\"\n        :key=\"idx\"\n        class=\"font-weight-bold caption d-block\">\n        {{ line }}\n    </span>\n    <template v-slot:action=\"{ attrs }\">\n    <v-btn\n        x-small\n        class=\"cheat-snackbar__close\"\n        icon\n        v-bind=\"attrs\"\n        @click=\"showSnackbar = false\">\n        <v-icon small>mdi-close</v-icon>\n    </v-btn>\n    </template>\n</v-snackbar>\n    ",
 		data() {
@@ -24927,8 +34582,8 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 			this.showSnackbar = !1, this.text = e.text.split("\n"), this.timeout = e.timeout, e.level && (this.level = e.level), this.showSnackbar = !0;
 		} }
 	};
-})), Lm = /* @__PURE__ */ n({ default: () => Rm }), Rm, zm = t((() => {
-	dc(), Rm = {
+})), qm = /* @__PURE__ */ n({ default: () => Jm }), Jm, Ym = t((() => {
+	xc(), Jm = {
 		name: "ConfirmDialog",
 		template: "\n  <v-dialog v-model=\"showDialog\" v-if=\"options\" :width=\"options.width\">\n    <v-card\n        class=\"pt-4\">\n      <v-card-text\n        class=\"subtitle-1\">\n        <template v-for=\"(msg, idx) in messageArray\">\n          <span :key=\"idx\">{{msg}}</span>\n          <br :key=\"-idx - 1\"/>\n        </template>\n      </v-card-text>\n\n      <v-card-actions>\n        <v-spacer></v-spacer>\n        <v-btn\n          v-for=\"(action, idx) in options.actions\"\n          :key=\"idx\"\n          text\n          class=\"font-weight-bold\"\n          :color=\"action.color\"\n          @click=\"action.action\">\n          <v-icon\n            v-if=\"!action.iconRight\"\n            class=\"mr-1\">\n            {{action.icon}}\n          </v-icon>\n          <span>{{ $cheatT(action.label) }}</span>\n          <v-icon\n            v-if=\"action.iconRight\"\n            class=\"ml-1\">\n            {{action.icon}}\n          </v-icon>\n        </v-btn>\n      </v-card-actions>\n    </v-card>\n  </v-dialog>\n  ",
 		data: () => ({
@@ -24936,7 +34591,7 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 			options: void 0
 		}),
 		mounted() {
-			uc.show = this.show, uc.close = this.close;
+			bc.show = this.show, bc.close = this.close;
 		},
 		computed: { messageArray() {
 			return this.options ? this.options.message.split("\n") : [];
@@ -24970,8 +34625,8 @@ var Tm, Em, Dm, Om, km, Am = t((() => {
 			}
 		}
 	};
-})), Bm, Vm = t((() => {
-	B(), Bm = {
+})), Xm, Zm = t((() => {
+	B(), Xm = {
 		name: "TcgCard",
 		components: { GameAsset: z },
 		props: {
@@ -25048,7 +34703,7 @@ function Q(e, t, n) {
 	var r = e && e.$dataSystem, i = r && r[t];
 	return i && i[n] ? String(i[n]) : "";
 }
-function Hm(e, t) {
+function Qm(e, t) {
 	var n = e && e.meta;
 	if (n && typeof n == "object") {
 		for (var r in n) if (Object.prototype.hasOwnProperty.call(n, r) && r.toLowerCase() === t.toLowerCase()) {
@@ -25062,32 +34717,32 @@ function Hm(e, t) {
 	var o = RegExp("<" + t + ":([^>]*)>", "i").exec(a);
 	return o ? X(o[1], 120) : "";
 }
-function Um(e) {
-	return X(e.description || Hm(e, "description") || "", Ah);
+function $m(e) {
+	return X(e.description || Qm(e, "description") || "", Bh);
 }
-function Wm(e) {
-	var t = Hm(e, "rarity") || Hm(e, "grade") || Hm(e, "tier");
+function eh(e) {
+	var t = Qm(e, "rarity") || Qm(e, "grade") || Qm(e, "tier");
 	if (!t) return null;
 	var n = t.toLowerCase().replace(/[^a-z]/g, ""), r = parseInt(t, 10);
-	return Rh.indexOf(n) < 0 && (n = r >= 1 && r <= 5 ? Rh[r - 1] : ""), n ? {
+	return Jh.indexOf(n) < 0 && (n = r >= 1 && r <= 5 ? Jh[r - 1] : ""), n ? {
 		key: n,
-		label: zh[n],
-		foil: n === "epic" || n === "legendary" || !!Hm(e, "holo") || !!Hm(e, "foil")
+		label: Yh[n],
+		foil: n === "epic" || n === "legendary" || !!Qm(e, "holo") || !!Qm(e, "foil")
 	} : null;
 }
-function Gm(e) {
+function th(e) {
 	var t = Math.round(Number(e) * 1e4) / 100;
 	return (t > 0 ? "+" : "") + t + "%";
 }
-function Km(e, t) {
-	var n = Z(e, 0), r = Z(t, 0), i = n ? Gm(n) : "";
+function nh(e, t) {
+	var n = Z(e, 0), r = Z(t, 0), i = n ? th(n) : "";
 	return r && (i += (i ? " +" : "+") + r), i || "0";
 }
-function qm(e) {
+function rh(e) {
 	return (e > 0 ? "+" : "") + e;
 }
-function Jm(e) {
-	var t = X(e, Mh), n = t.indexOf(" = ");
+function ih(e) {
+	var t = X(e, Hh), n = t.indexOf(" = ");
 	if (n > 0) return {
 		label: t.slice(0, n),
 		value: t.slice(n + 3)
@@ -25101,17 +34756,17 @@ function Jm(e) {
 		value: t
 	};
 }
-function Ym(e, t, n) {
+function ah(e, t, n) {
 	var r = {
 		title: e,
 		rows: [],
 		text: ""
 	};
-	if (n && (r.text = X(n, Ah)), Array.isArray(t)) {
-		for (var i = [], a = 0; a < t.length && i.length < jh; a++) {
+	if (n && (r.text = X(n, Bh)), Array.isArray(t)) {
+		for (var i = [], a = 0; a < t.length && i.length < Vh; a++) {
 			var o = t[a];
 			if (o) {
-				var s = X(o[0], 48), c = X(o[1], Mh);
+				var s = X(o[0], 48), c = X(o[1], Hh);
 				c !== "" && i.push({
 					label: s,
 					value: c
@@ -25122,50 +34777,50 @@ function Ym(e, t, n) {
 	}
 	return r;
 }
-function Xm(e, t) {
+function oh(e, t) {
 	var n = [], r = t && t.traits;
 	if (!Array.isArray(r)) return n;
-	for (var i = 0; i < r.length && i < jh; i++) try {
-		var a = Jm(Qr(e, r[i]));
+	for (var i = 0; i < r.length && i < Vh; i++) try {
+		var a = ih(ci(e, r[i]));
 		a.value && n.push([a.label, a.value]);
 	} catch (e) {}
 	return n;
 }
-function Zm(e, t) {
+function sh(e, t) {
 	var n = [], r = t && t.effects;
 	if (!Array.isArray(r)) return n;
-	for (var i = 0; i < r.length && i < jh; i++) try {
-		var a = Jm($r(e, r[i]));
+	for (var i = 0; i < r.length && i < Vh; i++) try {
+		var a = ih(li(e, r[i]));
 		a.value && n.push([a.label, a.value]);
 	} catch (e) {}
 	return n;
 }
-function Qm(e, t) {
+function ch(e, t) {
 	var n = [], r = t && t.params;
 	if (!Array.isArray(r)) return n;
-	for (var i = Zr(e), a = 0; a < r.length && a < 8; a++) {
+	for (var i = si(e), a = 0; a < r.length && a < 8; a++) {
 		var o = r[a];
-		Array.isArray(o) || (o = Z(o, 0), o !== 0 && n.push([i[a] || kh[a] || "Parameter " + (a + 1), qm(o)]));
+		Array.isArray(o) || (o = Z(o, 0), o !== 0 && n.push([i[a] || zh[a] || "Parameter " + (a + 1), rh(o)]));
 	}
 	return n;
 }
-function $m(e, t, n) {
+function lh(e, t, n) {
 	return {
 		label: e,
 		value: t,
 		tone: n || "neutral"
 	};
 }
-function eh(e, t) {
+function uh(e, t) {
 	return Number(t) === 0 ? "Normal attack states" : e.$dataStates && e.$dataStates[t] ? String(e.$dataStates[t].name || "State " + t) : "State " + t;
 }
-function th(e, t) {
+function dh(e, t) {
 	return e.$dataSkills && e.$dataSkills[t] ? String(e.$dataSkills[t].name || "Skill " + t) : "Skill " + t;
 }
-function nh(e, t) {
+function fh(e, t) {
 	return Q(e, "elements", t) || "Element " + t;
 }
-function rh(e, t) {
+function ph(e, t) {
 	return e.$dataAnimations && e.$dataAnimations[t] ? String(e.$dataAnimations[t].name || "") : "";
 }
 function $(e, t, n) {
@@ -25175,53 +34830,53 @@ function $(e, t, n) {
 		tone: n || "neutral"
 	};
 }
-function ih(e, t, n) {
+function mh(e, t, n) {
 	return {
 		stateId: Z(e, 0) > 0 ? Z(e, 0) : 0,
 		label: X(t, 48),
 		tone: n || "neutral"
 	};
 }
-function ah(e, t, n) {
+function hh(e, t, n) {
 	return {
 		skillId: Z(e, 0) > 0 ? Z(e, 0) : 0,
 		label: X(t, 48),
 		tone: n || "neutral"
 	};
 }
-function oh(e, t) {
+function gh(e, t) {
 	return {
 		dot: !0,
 		label: X(e, 48),
 		tone: t || "neutral"
 	};
 }
-function sh(e, t) {
-	var n = Qr(e, t), r = n.lastIndexOf(" = ");
+function _h(e, t) {
+	var n = ci(e, t), r = n.lastIndexOf(" = ");
 	return r > 0 ? n.slice(0, r) : n;
 }
-function ch(e, t) {
+function vh(e, t) {
 	var n = [], r = t && t.effects;
 	if (!Array.isArray(r)) return n;
 	for (var i = 0; i < r.length && n.length < 6; i++) {
 		var a = r[i];
 		if (a) {
 			var o = Z(a.code, 0);
-			if (o === 11) n.push($("mdi-heart", "HP " + Km(a.value1, a.value2), "positive"));
-			else if (o === 12) n.push($("mdi-flask", "MP " + Km(a.value1, a.value2), "positive"));
-			else if (o === 13) n.push($("mdi-star", "TP " + qm(Z(a.value1, 0)), "positive"));
-			else if (o === 21) n.push(ih(a.dataId, eh(e, a.dataId) + " " + Gm(a.value1), "negative"));
-			else if (o === 22) n.push(ih(a.dataId, "Cure " + eh(e, a.dataId), "positive"));
+			if (o === 11) n.push($("mdi-heart", "HP " + nh(a.value1, a.value2), "positive"));
+			else if (o === 12) n.push($("mdi-flask", "MP " + nh(a.value1, a.value2), "positive"));
+			else if (o === 13) n.push($("mdi-star", "TP " + rh(Z(a.value1, 0)), "positive"));
+			else if (o === 21) n.push(mh(a.dataId, uh(e, a.dataId) + " " + th(a.value1), "negative"));
+			else if (o === 22) n.push(mh(a.dataId, "Cure " + uh(e, a.dataId), "positive"));
 			else if (o === 31 || o === 32) {
-				var s = Zr(e)[Z(a.dataId, 0)] || "Param";
+				var s = si(e)[Z(a.dataId, 0)] || "Param";
 				n.push($("mdi-arrow-up", s + (o === 31 ? " up" : " down"), o === 31 ? "positive" : "negative")), o === 32 && (n[n.length - 1].down = !0);
 			} else if (o === 33 || o === 34) {
-				var c = Zr(e)[Z(a.dataId, 0)] || "Param";
+				var c = si(e)[Z(a.dataId, 0)] || "Param";
 				n.push($("mdi-cancel", "Clear " + c, "neutral"));
 			} else if (o === 42) {
-				var l = Zr(e)[Z(a.dataId, 0)] || "Param";
+				var l = si(e)[Z(a.dataId, 0)] || "Param";
 				n.push($("mdi-star", l + " +" + Z(a.value1, 0), "positive"));
-			} else if (o === 43) n.push(ah(a.dataId, "Learn " + th(e, a.dataId), "positive"));
+			} else if (o === 43) n.push(hh(a.dataId, "Learn " + dh(e, a.dataId), "positive"));
 			else if (o === 44) {
 				var u = e.$dataCommonEvents && e.$dataCommonEvents[a.dataId] ? e.$dataCommonEvents[a.dataId].name : "Common event";
 				n.push($("mdi-book-open-variant", "Event: " + u, "neutral"));
@@ -25230,47 +34885,47 @@ function ch(e, t) {
 	}
 	return n;
 }
-function lh(e, t) {
+function yh(e, t) {
 	var n = [], r = t && t.traits;
 	if (!Array.isArray(r)) return n;
 	for (var i = 0; i < r.length && n.length < 6; i++) {
 		var a = r[i];
 		if (a) {
 			var o = Z(a.code, 0), s = Z(a.dataId, 0), c = a.value;
-			if (o === 11) n.push(oh(nh(e, s) + " " + Gm(c), Z(c, 1) >= 1 ? "positive" : "negative"));
+			if (o === 11) n.push(gh(fh(e, s) + " " + th(c), Z(c, 1) >= 1 ? "positive" : "negative"));
 			else if (o === 12) {
-				var l = Zr(e)[s] || "Param";
-				n.push(oh(l + " " + Gm(c), "neutral"));
-			} else if (o === 13) n.push(ih(s, eh(e, s) + " " + Gm(c), Z(c, 1) <= 1 ? "positive" : "negative"));
-			else if (o === 14) n.push(ih(s, "Resist " + eh(e, s), "positive"));
+				var l = si(e)[s] || "Param";
+				n.push(gh(l + " " + th(c), "neutral"));
+			} else if (o === 13) n.push(mh(s, uh(e, s) + " " + th(c), Z(c, 1) <= 1 ? "positive" : "negative"));
+			else if (o === 14) n.push(mh(s, "Resist " + uh(e, s), "positive"));
 			else if (o === 21) {
-				var u = Zr(e)[s] || "Param";
-				n.push(oh(u + " " + Gm(c), Z(c, 1) >= 1 ? "positive" : "negative"));
+				var u = si(e)[s] || "Param";
+				n.push(gh(u + " " + th(c), Z(c, 1) >= 1 ? "positive" : "negative"));
 			} else if (o === 22 || o === 23) {
-				var d = Qr(e, a), f = d.indexOf(": "), p = d.lastIndexOf(" = "), m = f >= 0 ? d.slice(f + 2, p > f ? p : void 0) : d;
+				var d = ci(e, a), f = d.indexOf(": "), p = d.lastIndexOf(" = "), m = f >= 0 ? d.slice(f + 2, p > f ? p : void 0) : d;
 				p > 0 && (m += " " + d.slice(p + 3)), n.push($("mdi-star", m, "neutral"));
-			} else if (o === 31) n.push(oh(nh(e, s) + " attack", "neutral"));
-			else if (o === 32) n.push(ih(s, "Inflict " + eh(e, s) + " " + Gm(c), "negative"));
-			else if (o === 43) n.push(ah(s, "Learn " + th(e, s), "positive"));
-			else if (o === 44) n.push(ah(s, "Seal " + th(e, s), "negative"));
+			} else if (o === 31) n.push(gh(fh(e, s) + " attack", "neutral"));
+			else if (o === 32) n.push(mh(s, "Inflict " + uh(e, s) + " " + th(c), "negative"));
+			else if (o === 43) n.push(hh(s, "Learn " + dh(e, s), "positive"));
+			else if (o === 44) n.push(hh(s, "Seal " + dh(e, s), "negative"));
 			else if (o === 51 || o === 52) {
 				var h = (o === 51 ? Q(e, "weaponTypes", s) : Q(e, "armorTypes", s)) || "Equip";
 				n.push($("mdi-sword-cross", "Equip " + h, "neutral"));
-			} else o === 53 || o === 54 ? n.push($("mdi-lock", (o === 53 ? "Lock " : "Seal ") + "slot", "negative")) : o === 61 ? n.push($("mdi-repeat", "Extra action " + Gm(c), "positive")) : o === 63 ? n.push($("mdi-skull", sh(e, a), "negative")) : o === 64 ? n.push($("mdi-account-group", sh(e, a), "positive")) : n.push($("mdi-star", sh(e, a), "neutral"));
+			} else o === 53 || o === 54 ? n.push($("mdi-lock", (o === 53 ? "Lock " : "Seal ") + "slot", "negative")) : o === 61 ? n.push($("mdi-repeat", "Extra action " + th(c), "positive")) : o === 63 ? n.push($("mdi-skull", _h(e, a), "negative")) : o === 64 ? n.push($("mdi-account-group", _h(e, a), "positive")) : n.push($("mdi-star", _h(e, a), "neutral"));
 		}
 	}
 	return n;
 }
-function uh(e, t) {
+function bh(e, t) {
 	var n = [], r = t && t.learnings;
 	if (!Array.isArray(r)) return n;
 	for (var i = 0; i < r.length && n.length < 3; i++) {
 		var a = r[i];
-		a && n.push(ah(a.skillId, "Lv " + Z(a.level, 0) + " " + th(e, a.skillId), "neutral"));
+		a && n.push(hh(a.skillId, "Lv " + Z(a.level, 0) + " " + dh(e, a.skillId), "neutral"));
 	}
-	return r.length > n.length && n.push(oh("+" + (r.length - n.length) + " more skills", "neutral")), n;
+	return r.length > n.length && n.push(gh("+" + (r.length - n.length) + " more skills", "neutral")), n;
 }
-function dh(e, t, n) {
+function xh(e, t, n) {
 	var r = [];
 	function i(e, t) {
 		r.length >= 6 || t == null || t === "" || r.push({
@@ -25278,93 +34933,93 @@ function dh(e, t, n) {
 			value: X(t, 48)
 		});
 	}
-	var a = rh(e, n.animationId);
-	return t === "item" ? (i("Consumable", n.consumable ? "Yes" : "No"), i("Occasion", Ph[Z(n.occasion, 0)] || "Always"), Z(n.scope, 0) > 0 && i("Scope", Fh[Z(n.scope, 0)] || ""), n.hitType !== void 0 && i("Hit", Lh[Z(n.hitType, 0)] || ""), Z(n.speed, 0) !== 0 && i("Speed", qm(Z(n.speed, 0))), Z(n.successRate, 100) !== 100 && i("Success", Z(n.successRate, 100) + "%"), Z(n.repeats, 1) > 1 && i("Repeats", Z(n.repeats, 1)), Z(n.tpGain, 0) > 0 && i("TP Gain", Z(n.tpGain, 0)), Z(n.price, 0) > 0 && i("Sell", Math.floor(Z(n.price, 0) / 2) + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")), i("Animation", a)) : t === "weapon" || t === "armor" ? (i("Slot", Q(e, "equipTypes", Z(n.etypeId, 0))), i("Type", vh(e, t, n)), Z(n.price, 0) > 0 && i("Sell", Math.floor(Z(n.price, 0) / 2) + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")), i("Animation", a)) : t === "skill" ? (Z(n.scope, 0) > 0 && i("Scope", Fh[Z(n.scope, 0)] || ""), i("Occasion", Ph[Z(n.occasion, 0)] || ""), n.hitType !== void 0 && i("Hit", Lh[Z(n.hitType, 0)] || ""), Z(n.speed, 0) !== 0 && i("Speed", qm(Z(n.speed, 0))), Z(n.successRate, 100) !== 100 && i("Success", Z(n.successRate, 100) + "%"), Z(n.repeats, 1) > 1 && i("Repeats", Z(n.repeats, 1)), Z(n.tpGain, 0) > 0 && i("TP Gain", Z(n.tpGain, 0)), i("Animation", a)) : t === "class" && (Array.isArray(n.expParams) && (i("EXP Base", Z(n.expParams[0], 0)), i("EXP Extra", Z(n.expParams[1], 0))), i("Skills", Array.isArray(n.learnings) ? n.learnings.length : 0), i("Traits", Array.isArray(n.traits) ? n.traits.length : 0)), r;
+	var a = ph(e, n.animationId);
+	return t === "item" ? (i("Consumable", n.consumable ? "Yes" : "No"), i("Occasion", Wh[Z(n.occasion, 0)] || "Always"), Z(n.scope, 0) > 0 && i("Scope", Gh[Z(n.scope, 0)] || ""), n.hitType !== void 0 && i("Hit", qh[Z(n.hitType, 0)] || ""), Z(n.speed, 0) !== 0 && i("Speed", rh(Z(n.speed, 0))), Z(n.successRate, 100) !== 100 && i("Success", Z(n.successRate, 100) + "%"), Z(n.repeats, 1) > 1 && i("Repeats", Z(n.repeats, 1)), Z(n.tpGain, 0) > 0 && i("TP Gain", Z(n.tpGain, 0)), Z(n.price, 0) > 0 && i("Sell", Math.floor(Z(n.price, 0) / 2) + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")), i("Animation", a)) : t === "weapon" || t === "armor" ? (i("Slot", Q(e, "equipTypes", Z(n.etypeId, 0))), i("Type", Oh(e, t, n)), Z(n.price, 0) > 0 && i("Sell", Math.floor(Z(n.price, 0) / 2) + " " + (e.$dataSystem && e.$dataSystem.currencyUnit || "Gold")), i("Animation", a)) : t === "skill" ? (Z(n.scope, 0) > 0 && i("Scope", Gh[Z(n.scope, 0)] || ""), i("Occasion", Wh[Z(n.occasion, 0)] || ""), n.hitType !== void 0 && i("Hit", qh[Z(n.hitType, 0)] || ""), Z(n.speed, 0) !== 0 && i("Speed", rh(Z(n.speed, 0))), Z(n.successRate, 100) !== 100 && i("Success", Z(n.successRate, 100) + "%"), Z(n.repeats, 1) > 1 && i("Repeats", Z(n.repeats, 1)), Z(n.tpGain, 0) > 0 && i("TP Gain", Z(n.tpGain, 0)), i("Animation", a)) : t === "class" && (Array.isArray(n.expParams) && (i("EXP Base", Z(n.expParams[0], 0)), i("EXP Extra", Z(n.expParams[1], 0))), i("Skills", Array.isArray(n.learnings) ? n.learnings.length : 0), i("Traits", Array.isArray(n.traits) ? n.traits.length : 0)), r;
 }
-function fh(e, t) {
+function Sh(e, t) {
 	var n = [], r = t && t.damage;
 	if (!r) return n;
 	var i = Z(r.type, 0);
 	if (!i) return n;
-	var a = Ih[i] || "Damage", o = i === 3 || i === 6;
-	n.push(oh(a, o ? "positive" : "negative"));
+	var a = Kh[i] || "Damage", o = i === 3 || i === 6;
+	n.push(gh(a, o ? "positive" : "negative"));
 	var s = Z(r.elementId, 0);
-	return s > 0 && n.push(oh(nh(e, s), "neutral")), n;
+	return s > 0 && n.push(gh(fh(e, s), "neutral")), n;
 }
-function ph(e, t, n) {
+function Ch(e, t, n) {
 	var r = [];
-	return (t === "item" || t === "skill") && (r = r.concat(fh(e, n)), r = r.concat(ch(e, n))), r = r.concat(lh(e, n)), t === "class" && (r = r.concat(uh(e, n))), !r.length && t === "item" && Z(n.itypeId, 1) === 2 && r.push($("mdi-star", "Key item", "positive")), !r.length && (t === "weapon" || t === "armor") && r.push($(t === "armor" && _h(e, n) ? "mdi-star" : "mdi-sword-cross", vh(e, t, n), "neutral")), r.slice(0, 6);
+	return (t === "item" || t === "skill") && (r = r.concat(Sh(e, n)), r = r.concat(vh(e, n))), r = r.concat(yh(e, n)), t === "class" && (r = r.concat(bh(e, n))), !r.length && t === "item" && Z(n.itypeId, 1) === 2 && r.push($("mdi-star", "Key item", "positive")), !r.length && (t === "weapon" || t === "armor") && r.push($(t === "armor" && Dh(e, n) ? "mdi-star" : "mdi-sword-cross", Oh(e, t, n), "neutral")), r.slice(0, 6);
 }
-function mh(e, t) {
+function wh(e, t) {
 	var n = Z(t.price, 0);
 	if (n <= 0) return null;
 	var r = e.$dataSystem && e.$dataSystem.currencyUnit || "Gold";
-	return $m("Price", n + " " + r, "cost");
+	return lh("Price", n + " " + r, "cost");
 }
-function hh(e, t, n) {
+function Th(e, t, n) {
 	try {
-		return gh(e, t, n);
+		return Eh(e, t, n);
 	} catch (e) {
 		return [];
 	}
 }
-function gh(e, t, n) {
+function Eh(e, t, n) {
 	var r = [], i = Array.isArray(n.effects) ? n.effects : [];
 	if (t === "item") {
 		for (var a = 0; a < i.length && r.length < 1; a++) {
 			var o = i[a];
 			if (o) if (o.code === 11) {
 				var s = Z(o.value1, 0);
-				r.push($m("Recovery", Km(s, o.value2), "positive"));
+				r.push(lh("Recovery", nh(s, o.value2), "positive"));
 			} else if (o.code === 12) {
 				var c = Z(o.value1, 0);
-				r.push($m("MP", Km(c, o.value2), "positive"));
-			} else o.code === 13 && r.push($m("TP", qm(Z(o.value1, 0)), "positive"));
+				r.push(lh("MP", nh(c, o.value2), "positive"));
+			} else o.code === 13 && r.push(lh("TP", rh(Z(o.value1, 0)), "positive"));
 		}
-		var l = mh(e, n);
+		var l = wh(e, n);
 		l && r.push(l);
 	}
 	if (t === "weapon" || t === "armor") {
-		for (var u = Array.isArray(n.params) ? n.params : [], d = Zr(e), f = 0; f < u.length && r.length < 3; f++) {
+		for (var u = Array.isArray(n.params) ? n.params : [], d = si(e), f = 0; f < u.length && r.length < 3; f++) {
 			var p = Z(u[f], 0);
-			p !== 0 && r.push($m(d[f] || kh[f] || "Effect", qm(p), p > 0 ? "positive" : "negative"));
+			p !== 0 && r.push(lh(d[f] || zh[f] || "Effect", rh(p), p > 0 ? "positive" : "negative"));
 		}
-		var m = mh(e, n);
+		var m = wh(e, n);
 		m && r.push(m);
 	}
 	if (t === "skill") {
 		var h = Z(n.mpCost, 0), g = Z(n.tpCost, 0);
-		h > 0 && r.push($m("MP", String(h), "cost")), g > 0 && r.push($m("TP", String(g), "cost"));
+		h > 0 && r.push(lh("MP", String(h), "cost")), g > 0 && r.push(lh("TP", String(g), "cost"));
 		var _ = n.damage && Z(n.damage.elementId, 0);
-		_ > 0 && r.push($m("Element", Q(e, "elements", _) || "Element " + _, "neutral"));
+		_ > 0 && r.push(lh("Element", Q(e, "elements", _) || "Element " + _, "neutral"));
 		var v = Z(n.successRate, 100);
-		v < 100 && r.push($m("Success", v + "%", "neutral"));
+		v < 100 && r.push(lh("Success", v + "%", "neutral"));
 		var y = Z(n.repeats, 1);
-		y > 1 && r.push($m("Repeats", String(y), "neutral"));
+		y > 1 && r.push(lh("Repeats", String(y), "neutral"));
 		var ee = n.damage && Z(n.damage.type, 0);
-		ee > 0 && r.push($m("Kind", Ih[ee] || "Damage", "neutral"));
+		ee > 0 && r.push(lh("Kind", Kh[ee] || "Damage", "neutral"));
 	}
 	if (t === "class") {
-		for (var te = Array.isArray(n.params) ? n.params : [], ne = Zr(e), b = 0; b < te.length && r.length < 2; b++) {
+		for (var te = Array.isArray(n.params) ? n.params : [], ne = si(e), b = 0; b < te.length && r.length < 2; b++) {
 			var re = te[b];
 			if (!(!Array.isArray(re) || !re.length)) {
 				var ie = Z(re[re.length - 1], 0);
-				ie && r.push($m(ne[b] || kh[b] || "Parameter " + (b + 1), String(ie), "positive"));
+				ie && r.push(lh(ne[b] || zh[b] || "Parameter " + (b + 1), String(ie), "positive"));
 			}
 		}
 		var ae = Array.isArray(n.learnings) ? n.learnings : [];
-		ae.length && r.push($m("Skills", String(ae.length), "neutral"));
+		ae.length && r.push(lh("Skills", String(ae.length), "neutral"));
 	}
 	return r.slice(0, 3);
 }
-function _h(e, t) {
+function Dh(e, t) {
 	var n = Z(t.etypeId, 0), r = Q(e, "equipTypes", n).toLowerCase(), i = Q(e, "armorTypes", Z(t.atypeId, 0)).toLowerCase();
 	return n === 5 || r.indexOf("accessor") >= 0 || i.indexOf("accessor") >= 0;
 }
-function vh(e, t, n) {
-	return t === "item" ? Nh[Z(n.itypeId, 1)] || "Item" : t === "weapon" ? Q(e, "weaponTypes", Z(n.wtypeId, 0)) || "Weapon" : t === "armor" ? _h(e, n) ? "Accessory" : Q(e, "armorTypes", Z(n.atypeId, 0)) || "Armor" : t === "skill" ? Q(e, "skillTypes", Z(n.stypeId, 1)) || "Skill" : "Character Class";
+function Oh(e, t, n) {
+	return t === "item" ? Uh[Z(n.itypeId, 1)] || "Item" : t === "weapon" ? Q(e, "weaponTypes", Z(n.wtypeId, 0)) || "Weapon" : t === "armor" ? Dh(e, n) ? "Accessory" : Q(e, "armorTypes", Z(n.atypeId, 0)) || "Armor" : t === "skill" ? Q(e, "skillTypes", Z(n.stypeId, 1)) || "Skill" : "Character Class";
 }
-function yh(e) {
+function kh(e) {
 	return {
 		item: "Item",
 		weapon: "Weapon",
@@ -25373,10 +35028,10 @@ function yh(e) {
 		class: "Class"
 	}[e] || "Record";
 }
-function bh(e, t, n) {
+function Ah(e, t, n) {
 	if (t === "item") return Z(n.itypeId, 1) === 2 ? "quest" : n.consumable ? "vital" : "relic";
 	if (t === "weapon") return "might";
-	if (t === "armor") return _h(e, n) ? "accessory" : "guard";
+	if (t === "armor") return Dh(e, n) ? "accessory" : "guard";
 	if (t === "class") return "legacy";
 	if (t === "skill") {
 		var r = n.damage && Z(n.damage.type, 0);
@@ -25384,62 +35039,62 @@ function bh(e, t, n) {
 	}
 	return "relic";
 }
-function xh(e, t) {
+function jh(e, t) {
 	var n = [], r = [], i = Q(e, "skillTypes", Z(t.stypeId, 0));
-	i && r.push(["Type", i]), r.push(["Occasion", Ph[Z(t.occasion, 0)] || "Always"]);
-	var a = Fh[Z(t.scope, 0)];
+	i && r.push(["Type", i]), r.push(["Occasion", Wh[Z(t.occasion, 0)] || "Always"]);
+	var a = Gh[Z(t.scope, 0)];
 	t.scope !== void 0 && a && r.push(["Scope", a]);
 	var o = t.damage || {}, s = Z(o.type, 0);
-	s > 0 && r.push(["Damage", Ih[s] || "Damage " + s]);
+	s > 0 && r.push(["Damage", Kh[s] || "Damage " + s]);
 	var c = Z(t.hitType === void 0 ? o.hitType : t.hitType, 0);
-	s > 0 && r.push(["Hit", Lh[c] || "Certain"]), Z(t.mpCost, 0) && r.push(["MP Cost", String(Z(t.mpCost, 0))]), Z(t.tpCost, 0) && r.push(["TP Cost", String(Z(t.tpCost, 0))]), Z(t.tpGain, 0) && r.push(["TP Gain", String(Z(t.tpGain, 0))]);
+	s > 0 && r.push(["Hit", qh[c] || "Certain"]), Z(t.mpCost, 0) && r.push(["MP Cost", String(Z(t.mpCost, 0))]), Z(t.tpCost, 0) && r.push(["TP Cost", String(Z(t.tpCost, 0))]), Z(t.tpGain, 0) && r.push(["TP Gain", String(Z(t.tpGain, 0))]);
 	var l = Z(t.successRate, 100);
 	l !== 100 && r.push(["Success", l + "%"]);
 	var u = Z(t.repeats, 1);
 	u > 1 && r.push(["Repeats", String(u)]);
 	var d = Z(t.speed, 0);
-	d !== 0 && r.push(["Speed", qm(d)]);
+	d !== 0 && r.push(["Speed", rh(d)]);
 	var f = [];
-	if (Z(t.requiredWtypeId1, 0) && f.push(Q(e, "weaponTypes", t.requiredWtypeId1)), Z(t.requiredWtypeId2, 0) && f.push(Q(e, "weaponTypes", t.requiredWtypeId2)), f.length && r.push(["Requires", f.join(" or ")]), n.push(Ym("Skill", r)), s > 0) {
+	if (Z(t.requiredWtypeId1, 0) && f.push(Q(e, "weaponTypes", t.requiredWtypeId1)), Z(t.requiredWtypeId2, 0) && f.push(Q(e, "weaponTypes", t.requiredWtypeId2)), f.length && r.push(["Requires", f.join(" or ")]), n.push(ah("Skill", r)), s > 0) {
 		var p = [], m = Z(o.elementId, 0);
-		m > 0 && p.push(["Element", Q(e, "elements", m) || "Element " + m]), o.formula && p.push(["Formula", X(o.formula, Mh)]), Number(o.variance) !== 0 && p.push(["Variance", Z(o.variance, 0) + "%"]), o.critical && p.push(["Critical", "Yes"]), n.push(Ym("Damage", p));
+		m > 0 && p.push(["Element", Q(e, "elements", m) || "Element " + m]), o.formula && p.push(["Formula", X(o.formula, Hh)]), Number(o.variance) !== 0 && p.push(["Variance", Z(o.variance, 0) + "%"]), o.critical && p.push(["Critical", "Yes"]), n.push(ah("Damage", p));
 	}
-	var h = Zm(e, t);
-	h.length && n.push(Ym("Effects", h));
-	var g = Xm(e, t);
-	return g.length && n.push(Ym("Traits", g)), n;
+	var h = sh(e, t);
+	h.length && n.push(ah("Effects", h));
+	var g = oh(e, t);
+	return g.length && n.push(ah("Traits", g)), n;
 }
-function Sh(e, t, n) {
+function Mh(e, t, n) {
 	var r = [], i = [];
-	t === "item" && i.push(["Type", Nh[Z(n.itypeId, 1)] || "Item"]), t === "item" && i.push(["Consumable", n.consumable ? "Yes" : "No"]), t === "item" && i.push(["Occasion", Ph[Z(n.occasion, 0)] || "Always"]);
-	var a = Fh[Z(n.scope, 0)];
+	t === "item" && i.push(["Type", Uh[Z(n.itypeId, 1)] || "Item"]), t === "item" && i.push(["Consumable", n.consumable ? "Yes" : "No"]), t === "item" && i.push(["Occasion", Wh[Z(n.occasion, 0)] || "Always"]);
+	var a = Gh[Z(n.scope, 0)];
 	a && a !== "None" && i.push(["Scope", a]), t === "weapon" && i.push(["Weapon Type", Q(e, "weaponTypes", Z(n.wtypeId, 0)) || "Weapon"]), t === "armor" && i.push(["Armor Type", Q(e, "armorTypes", Z(n.atypeId, 0)) || "Armor"]);
 	var o = Z(n.etypeId, 0);
-	o > 0 && i.push(["Equip Slot", Q(e, "equipTypes", o) || "Slot " + o]), r.push(Ym(t === "item" ? "Use" : "Equipment", i));
-	var s = Qm(e, n);
-	s.length && r.push(Ym("Parameters", s));
-	var c = Zm(e, n);
-	c.length && r.push(Ym("Effects", c));
-	var l = Xm(e, n);
-	l.length && r.push(Ym("Traits", l));
+	o > 0 && i.push(["Equip Slot", Q(e, "equipTypes", o) || "Slot " + o]), r.push(ah(t === "item" ? "Use" : "Equipment", i));
+	var s = ch(e, n);
+	s.length && r.push(ah("Parameters", s));
+	var c = sh(e, n);
+	c.length && r.push(ah("Effects", c));
+	var l = oh(e, n);
+	l.length && r.push(ah("Traits", l));
 	var u = [], d = Z(n.price, 0);
 	if (d > 0) {
 		var f = e.$dataSystem && e.$dataSystem.currencyUnit || "Gold";
 		u.push(["Price", d + " " + f]), u.push(["Sell Value", Math.floor(d / 2) + " " + f]);
 	}
-	return u.length && r.push(Ym("Trade", u)), r;
+	return u.length && r.push(ah("Trade", u)), r;
 }
-function Ch(e, t) {
-	for (var n = [], r = Array.isArray(t.params) ? t.params : [], i = [], a = Zr(e), o = 0; o < r.length && o < 8; o++) {
+function Nh(e, t) {
+	for (var n = [], r = Array.isArray(t.params) ? t.params : [], i = [], a = si(e), o = 0; o < r.length && o < 8; o++) {
 		var s = r[o];
 		if (!(!Array.isArray(s) || !s.length)) {
 			var c = Z(s[1] === void 0 ? s[0] : s[1], 0), l = Z(s[s.length - 1], 0);
-			!c && !l || i.push([a[o] || kh[o] || "Parameter " + (o + 1), c + " → " + l]);
+			!c && !l || i.push([a[o] || zh[o] || "Parameter " + (o + 1), c + " → " + l]);
 		}
 	}
-	i.length && n.push(Ym("Growth · Lv1 → Lv99", i));
+	i.length && n.push(ah("Growth · Lv1 → Lv99", i));
 	var u = t.expParams;
-	Array.isArray(u) && u.length >= 2 && n.push(Ym("EXP Curve", [
+	Array.isArray(u) && u.length >= 2 && n.push(ah("EXP Curve", [
 		["Base", String(Z(u[0], 0))],
 		["Extra", String(Z(u[1], 0))],
 		["Acceleration", Z(u[2], 0) + " / " + Z(u[3], 0)]
@@ -25451,43 +35106,43 @@ function Ch(e, t) {
 			f.push(["Lv " + Z(m.level, 0), X(h, 80)]);
 		}
 	}
-	f.length && (d.length > f.length && f.push(["", "+" + (d.length - f.length) + " more"]), n.push(Ym("Learnable Skills", f)));
-	var g = Xm(e, t);
-	return g.length && n.push(Ym("Traits", g)), n;
+	f.length && (d.length > f.length && f.push(["", "+" + (d.length - f.length) + " more"]), n.push(ah("Learnable Skills", f)));
+	var g = oh(e, t);
+	return g.length && n.push(ah("Traits", g)), n;
 }
-function wh(e, t) {
-	var n = Um(e);
-	return n ? Ym(t === "class" ? "Class Description" : "Description", [], n) : null;
+function Ph(e, t) {
+	var n = $m(e);
+	return n ? ah(t === "class" ? "Class Description" : "Description", [], n) : null;
 }
-function Th(e, t, n) {
-	if (!e || !Object.prototype.hasOwnProperty.call(Oh, t)) return null;
-	var r = e[Oh[t]], i = r && r[Number(n)];
+function Fh(e, t, n) {
+	if (!e || !Object.prototype.hasOwnProperty.call(Rh, t)) return null;
+	var r = e[Rh[t]], i = r && r[Number(n)];
 	if (!i || typeof i != "object") return null;
-	var a = X(i.name, 128) || "#" + Number(n), o = vh(e, t, i), s = bh(e, t, i), c = Wm(i), l = Um(i), u = [], d = wh(i, t);
-	d && u.push(d), u = t === "skill" ? u.concat(xh(e, i)) : t === "class" ? u.concat(Ch(e, i)) : u.concat(Sh(e, t, i));
-	var f = c ? [Bh[s] || yh(t)] : [];
+	var a = X(i.name, 128) || "#" + Number(n), o = Oh(e, t, i), s = Ah(e, t, i), c = eh(i), l = $m(i), u = [], d = Ph(i, t);
+	d && u.push(d), u = t === "skill" ? u.concat(jh(e, i)) : t === "class" ? u.concat(Nh(e, i)) : u.concat(Mh(e, t, i));
+	var f = c ? [Xh[s] || kh(t)] : [];
 	return {
 		kind: t,
 		id: Number(n),
 		title: a,
 		category: o,
-		eyebrow: yh(t),
+		eyebrow: kh(t),
 		accent: s,
-		accentLabel: Bh[s] || "",
+		accentLabel: Xh[s] || "",
 		rarity: c,
 		serial: "No. " + String(Number(n)).padStart(4, "0"),
 		description: l,
-		stats: hh(e, t, i),
-		badges: ph(e, t, i),
-		facts: dh(e, t, i),
+		stats: Th(e, t, i),
+		badges: Ch(e, t, i),
+		facts: xh(e, t, i),
 		footer: f,
 		sections: u.slice(0, 13)
 	};
 }
-function Eh(e, t, n) {
+function Ih(e, t, n) {
 	var r = "#" + Number(n);
 	try {
-		var i = e && e[Oh[t]], a = i && i[Number(n)];
+		var i = e && e[Rh[t]], a = i && i[Number(n)];
 		a && a.name && (r = X(a.name, 128));
 	} catch (e) {}
 	return {
@@ -25495,9 +35150,9 @@ function Eh(e, t, n) {
 		id: Number(n),
 		title: r,
 		category: "Record",
-		eyebrow: yh(t),
+		eyebrow: kh(t),
 		accent: "relic",
-		accentLabel: Bh.relic,
+		accentLabel: Xh.relic,
 		rarity: null,
 		serial: "No. " + String(Number(n)).padStart(4, "0"),
 		description: "",
@@ -25510,24 +35165,24 @@ function Eh(e, t, n) {
 		}]
 	};
 }
-function Dh(e, t, n) {
+function Lh(e, t, n) {
 	try {
-		return Th(e, t, n);
+		return Fh(e, t, n);
 	} catch (r) {
 		try {
 			typeof console < "u" && console.error && console.error("[Cheat] TCG card failed for " + t + " #" + n, r && r.stack || r);
 		} catch (e) {}
-		return Eh(e, t, n);
+		return Ih(e, t, n);
 	}
 }
-var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
-	ci(), Oh = {
+var Rh, zh, Bh, Vh, Hh, Uh, Wh, Gh, Kh, qh, Jh, Yh, Xh, Zh = t((() => {
+	vi(), Rh = {
 		item: "$dataItems",
 		weapon: "$dataWeapons",
 		armor: "$dataArmors",
 		skill: "$dataSkills",
 		class: "$dataClasses"
-	}, kh = [
+	}, zh = [
 		"Max HP",
 		"Max MP",
 		"Attack",
@@ -25536,17 +35191,17 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 		"Magic Defense",
 		"Agility",
 		"Luck"
-	], Ah = 8192, jh = 80, Mh = 190, Nh = {
+	], Bh = 8192, Vh = 80, Hh = 190, Uh = {
 		1: "Regular Item",
 		2: "Key Item",
 		3: "Hidden Item A",
 		4: "Hidden Item B"
-	}, Ph = {
+	}, Wh = {
 		0: "Always",
 		1: "Battle Only",
 		2: "Menu Only",
 		3: "Never"
-	}, Fh = {
+	}, Gh = {
 		0: "None",
 		1: "One Enemy",
 		2: "All Enemies",
@@ -25559,7 +35214,7 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 		9: "All Allies or User",
 		10: "One Dead Ally",
 		11: "All Dead Allies"
-	}, Ih = {
+	}, Kh = {
 		0: "None",
 		1: "Physical HP",
 		2: "Magical HP",
@@ -25567,23 +35222,23 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 		4: "Physical MP",
 		5: "Magical MP",
 		6: "Certain MP"
-	}, Lh = {
+	}, qh = {
 		0: "Certain",
 		1: "Physical",
 		2: "Magical"
-	}, Rh = [
+	}, Jh = [
 		"common",
 		"uncommon",
 		"rare",
 		"epic",
 		"legendary"
-	], zh = {
+	], Yh = {
 		common: "Common",
 		uncommon: "Uncommon",
 		rare: "Rare",
 		epic: "Epic",
 		legendary: "Legendary"
-	}, Bh = {
+	}, Xh = {
 		vital: "Restorative",
 		relic: "Relic",
 		quest: "Key Item",
@@ -25593,10 +35248,10 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 		arcane: "Arcane",
 		legacy: "Legacy"
 	};
-})), Hh = /* @__PURE__ */ n({ default: () => Gh }), Uh, Wh, Gh, Kh = t((() => {
-	Vm(), E(), Vh(), Di(), Uh = 10, Wh = 10, Gh = {
+})), Qh = /* @__PURE__ */ n({ default: () => tg }), $h, eg, tg, ng = t((() => {
+	Zm(), E(), Zh(), Li(), $h = 10, eg = 10, tg = {
 		name: "TcgCardLayer",
-		components: { TcgCard: Bm },
+		components: { TcgCard: Xm },
 		data() {
 			return {
 				card: null,
@@ -25615,7 +35270,7 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 			return e >= 9 ? "500px" : e >= 5 ? "476px" : "440px";
 		} },
 		created() {
-			this._openedAt = 0, this._focusBaseline = 0, this._anchor = null, this._listening = !1, this._unsubscribe = hi(this.applyState);
+			this._openedAt = 0, this._focusBaseline = 0, this._anchor = null, this._listening = !1, this._unsubscribe = Ti(this.applyState);
 		},
 		beforeDestroy() {
 			this._unsubscribe && this._unsubscribe(), this._positionTimer && clearTimeout(this._positionTimer), this.detachWindowListeners();
@@ -25626,9 +35281,9 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 					this.card = null, this._anchor = null, this._positionTimer && clearTimeout(this._positionTimer), this._positionTimer = null, this.detachWindowListeners();
 					return;
 				}
-				let t = Dh(w(), e.kind, e.recordId);
+				let t = Lh(w(), e.kind, e.recordId);
 				if (!t) {
-					_i();
+					Di();
 					return;
 				}
 				this.card = t, this.side = e.side, this.pinned = e.pinned, this.closing = e.closing, this._anchor = e.anchor, this.attachWindowListeners(), this.$nextTick(() => {
@@ -25658,9 +35313,9 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 					width: 0
 				});
 				let o;
-				o = a.right + Wh + n <= e - Uh ? a.right + Wh : a.left - Wh - n >= Uh ? a.left - Wh - n : a.left + a.width / 2 - n / 2, o = Math.max(Uh, Math.min(o, e - Uh - n));
+				o = a.right + eg + n <= e - $h ? a.right + eg : a.left - eg - n >= $h ? a.left - eg - n : a.left + a.width / 2 - n / 2, o = Math.max($h, Math.min(o, e - $h - n));
 				let s = a.top - 6;
-				s + r > t - Uh && (s = t - Uh - r), s < Uh && (s = Uh);
+				s + r > t - $h && (s = t - $h - r), s < $h && (s = $h);
 				let c = this.$el.getBoundingClientRect(), l = parseFloat(this.style.left) || 0, u = parseFloat(this.style.top) || 0, d = c.left - l, f = c.top - u;
 				this.style = {
 					left: Math.round(o - d) + "px",
@@ -25679,22 +35334,22 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 			},
 			closeAndRestore() {
 				let e = document.activeElement, t = !!(e && this.$el && this.$el.contains(e));
-				_i(), t && this.restoreFocus();
+				Di(), t && this.restoreFocus();
 			},
 			keepOpen() {
-				yi();
+				ki();
 			},
 			onPointerLeave() {
-				this.pinned || vi(180);
+				this.pinned || Oi(180);
 			},
 			onFocusOut(e) {
-				this.pinned && (e && e.relatedTarget && this.$el.contains(e.relatedTarget) || vi(120));
+				this.pinned && (e && e.relatedTarget && this.$el.contains(e.relatedTarget) || Oi(120));
 			},
 			flipCard() {
-				xi(), this.position();
+				ji(), this.position();
 			},
 			showSide(e) {
-				bi(e), this.$nextTick(() => this.position());
+				Ai(e), this.$nextTick(() => this.position());
 			},
 			closeCard() {
 				this.closeAndRestore();
@@ -25705,8 +35360,8 @@ var Oh, kh, Ah, jh, Mh, Nh, Ph, Fh, Ih, Lh, Rh, zh, Bh, Vh = t((() => {
 		} },
 		template: "<div\n    v-if=\"card\"\n    class=\"tcg-card-layer\"\n    :class=\"{ 'is-closing': closing, 'is-pinned': pinned }\"\n    :style=\"[style, { '--tcg-card-height': cardHeight }]\"\n    role=\"dialog\"\n    aria-modal=\"false\"\n    :aria-label=\"$cheatT('Trading card: ') + card.title\"\n    @mouseenter=\"keepOpen\"\n    @mouseleave=\"onPointerLeave\"\n    @focusout=\"onFocusOut\"\n  >\n    <tcg-card ref=\"card\" :card=\"card\" :side=\"side\" @flip=\"flipCard\" @side=\"showSide\" @close=\"closeCard\"/>\n  </div>"
 	};
-})), qh = /* @__PURE__ */ n({ handleFeatureShortcut: () => Jh });
-function Jh(e, t, n) {
+})), rg = /* @__PURE__ */ n({ handleFeatureShortcut: () => ig });
+function ig(e, t, n) {
 	if (e.target && e.target.closest && e.target.closest(".cheat-shortcut-input")) return !1;
 	let r = x.fromEvent(e);
 	for (let i of ["openFeatureFinder", "openMessageLog"]) {
@@ -25715,34 +35370,34 @@ function Jh(e, t, n) {
 	}
 	return !1;
 }
-var Yh = t((() => {
+var ag = t((() => {
 	oe();
 }));
 y(), E();
-function Xh(e, t) {
+function og(e, t) {
 	let n = document.getElementById("error-display"), r = document.getElementById("status-text"), i = t && t.stack ? t.stack : t;
 	n && (n.textContent = e + (i ? "\n\nDetails: " + i : ""), n.style.display = "block"), r && (r.textContent = "Initialization Failed", r.style.color = "#ff5252");
 }
-async function Zh() {
+async function sg() {
 	window.onerror = function(e, t, n, r, i) {
-		return Xh("Global Script Error: " + e, i), !1;
+		return og("Global Script Error: " + e, i), !1;
 	};
 	let e = document.getElementById("status-text"), t = window.__cheatOpener || window.opener;
 	if (!t) {
-		Xh("Error: Game window not found. Please open the cheat from within the game.");
+		og("Error: Game window not found. Please open the cheat from within the game.");
 		return;
 	}
 	He(window, t), p("separate-window"), t.GeneralCheat && (window.GeneralCheat = t.GeneralCheat);
 	try {
-		let { Alert: e } = await Promise.resolve().then(() => (M(), Yt));
+		let { Alert: e } = await Promise.resolve().then(() => (M(), on));
 		window.Alert = e;
 	} catch (e) {
 		console.warn("Could not load local AlertHelper, trying to use opener's", e), t.Alert && (window.Alert = t.Alert);
 	}
 	e.textContent = "Loading Components...";
 	try {
-		let t = (await Promise.resolve().then(() => (Nm(), jm))).default, n = (await Promise.resolve().then(() => (Im(), Pm))).default, r = (await Promise.resolve().then(() => (zm(), Lm))).default, i = (await Promise.resolve().then(() => (Kh(), Hh))).default, { GLOBAL_SHORTCUT: a } = await Promise.resolve().then(() => (Au(), Du)), { handleFeatureShortcut: o } = await Promise.resolve().then(() => (Yh(), qh));
-		e.textContent = "Mounting UI...", Jt({
+		let t = (await Promise.resolve().then(() => (Um(), Vm))).default, n = (await Promise.resolve().then(() => (Km(), Wm))).default, r = (await Promise.resolve().then(() => (Ym(), qm))).default, i = (await Promise.resolve().then(() => (ng(), Qh))).default, { GLOBAL_SHORTCUT: a } = await Promise.resolve().then(() => (Bu(), Lu)), { handleFeatureShortcut: o } = await Promise.resolve().then(() => (ag(), rg));
+		e.textContent = "Mounting UI...", an({
 			Vue,
 			Vuetify,
 			components: {
@@ -25771,12 +35426,12 @@ async function Zh() {
 			}
 		});
 	} catch (e) {
-		throw Xh("Failed to load Vue components", e), e;
+		throw og("Failed to load Vue components", e), e;
 	}
 	console.log("Cheat Window Initialized & Linked to Game Context"), t.GeneralCheat && (t.GeneralCheat.__cheatWindow = window);
 }
-window.__cheatCompactMode || Zh().catch((e) => {
+window.__cheatCompactMode || sg().catch((e) => {
 	console.error("Critical Init Error:", e);
 });
 //#endregion
-export { Zh as startSeparateWindow };
+export { sg as startSeparateWindow };
