@@ -57,6 +57,44 @@ class InstallerEditionTests(unittest.TestCase):
         self.assertEqual((self.content / "js/main.js").read_text(), "// original game")
         self.assertFalse((self.content / "cheat").exists())
 
+    def test_install_language_seeds_ui_locale_and_preserves_other_settings(self):
+        offline = compact_archive(self.root)
+        settings = self.content / "cheat-settings/kv-storage.json"
+        settings.parent.mkdir(parents=True)
+        settings.write_text(
+            json.dumps({"other": "kept", "ui.locale": "es"}),
+            encoding="utf-8",
+        )
+        core.install_from_archive(self.game, offline, edition="offline", language="pt-BR")
+        self.assertEqual(
+            json.loads(settings.read_text(encoding="utf-8")),
+            {"other": "kept", "ui.locale": "pt-BR"},
+        )
+
+        core.install_from_archive(
+            self.game,
+            offline,
+            edition="offline",
+            clean_settings=True,
+            language="pl",
+        )
+        self.assertEqual(
+            json.loads(settings.read_text(encoding="utf-8")),
+            {"ui.locale": "pl"},
+        )
+
+    def test_unsupported_install_language_is_rejected_before_files_change(self):
+        offline = compact_archive(self.root)
+        with self.assertRaisesRegex(ValueError, "Unsupported Cheat UI language"):
+            core.install_from_archive(
+                self.game,
+                offline,
+                edition="offline",
+                language="zh-TW",
+            )
+        self.assertEqual((self.content / "js/main.js").read_text(), "// original game")
+        self.assertFalse((self.content / "cheat").exists())
+
     def test_wrong_edition_and_metadata_disagreement_are_rejected(self):
         offline = compact_archive(self.root)
         with self.assertRaises(ValueError):

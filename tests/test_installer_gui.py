@@ -77,6 +77,11 @@ class InstallerWindowTests(unittest.TestCase):
         self.assertFalse(self.app.review_card.winfo_manager())
         self.assertFalse(self.app.about_button.instate(["disabled"]))
         self.assertEqual(self.app.edition.get(), "offline")
+        self.assertEqual(self.app.plugin_language_var.get(), "English")
+        self.assertEqual(
+            list(self.app.plugin_language_combo.cget("values")),
+            [name for _code, name in installer_ui.SUPPORTED_LOCALES],
+        )
 
     def test_edition_change_invalidates_preflight_without_hiding_maintenance(self):
         self.inspect()
@@ -278,12 +283,22 @@ class InstallerWindowTests(unittest.TestCase):
                 content = Path(self.app.inspection.status["root_path"])
                 original_main = (content / "js/main.js").read_bytes()
                 original_html = (content / "index.html").read_bytes()
+                self.app.plugin_language_var.set("Polski")
+                self.app._plugin_language_changed()
                 with mock.patch.object(installer_ui.messagebox, "askyesno", return_value=True):
                     self.app.run_install()
                     self.wait_idle()
                     self.assertTrue((content / "cheat/init/import.js").exists())
+                    self.assertEqual(
+                        json.loads(
+                            (content / "cheat-settings/kv-storage.json").read_text(
+                                encoding="utf-8"
+                            )
+                        )["ui.locale"],
+                        "pl",
+                    )
                     self.assertIn("ready", self.app.notice_title.get().lower())
-                    (content / "cheat-settings").mkdir()
+                    (content / "cheat-settings").mkdir(exist_ok=True)
                     (content / "cheat-settings/preferences.json").write_text("keep")
                     self.app.run_install()
                     self.wait_idle()

@@ -11,6 +11,7 @@ It can:
 - detect RPG Maker MV or MZ automatically
 - install from the repository source tree
 - install from a packaged release archive
+- preselect the Cheat UI language during installation
 - back up original game files touched by the first install
 - back up the currently installed plugin before updates/reinstalls
 - restore any selected backup
@@ -31,7 +32,7 @@ py -3 tools\installer\gui.py
 ### Install in Three Steps
 
 1. **Choose your game.** Use **Browse...**, paste the game folder, or paste the path to `Game.exe`. The installer automatically checks the selection and detects MV or MZ. `Ctrl+O` opens the folder picker; **Check** checks the current selection again.
-2. **Review the result.** Check the game title, engine, installed version and detected release version. The installer finds the matching package beside the EXE. Keep both `.tar.gz` packages from the installer ZIP in that folder.
+2. **Review the result.** Check the game title, engine, installed version and detected release version. The installer finds the matching package beside the EXE. Keep both `.tar.gz` packages from the installer ZIP in that folder. Choose the **Cheat UI language** for the installed plugin; it defaults to the installer language.
 3. **Close the game and install.** Choose **Install plugin** or **Update / reinstall**, then confirm. Wait for **You're ready to play.** You can then open the game normally.
 
 The main action stays at the bottom of the window while the content scrolls. File operations run one at a time, with a progress indicator and current phase. The installer prevents closing through its Close button while an operation is running. Completion and errors remain on screen, not only in a popup or log.
@@ -47,6 +48,14 @@ from the selector at the bottom of the sidebar at any time.
 The choice is remembered and also applies to the save editor. It is separate from
 the plugin's translation output language, so the installer and the game text can
 use different languages.
+
+The install screen also has a **Cheat UI language** selector for the installed
+plugin. It starts with the installer's current language, and changing the
+installer language updates it until you pick one manually. The choice is written
+to `cheat-settings/kv-storage.json`, so the cheat starts in that language even
+when the game uses another one. It can be changed later in
+**Appearance > Language**. This only preselects the starting language: every
+supported language remains available in the installed plugin.
 
 ### Advanced Options
 
@@ -104,6 +113,16 @@ To force a clean plugin settings state:
 ```powershell
 .venv\Scripts\python.exe tools\installer\cli.py install --game-path "C:\Games\MyGame" --clean-settings
 ```
+
+To choose the language the installed cheat UI starts in:
+
+```powershell
+.venv\Scripts\python.exe tools\installer\cli.py install --game-path "C:\Games\MyGame" --language pl
+```
+
+`--language` accepts `en`, `pt-BR`, `es`, `fr`, `de`, `ru`, `pl`, `tr`,
+`zh-CN`, `ja` or `ko`. Without it, existing plugin settings keep their current
+language.
 
 ## Install from a release archive
 

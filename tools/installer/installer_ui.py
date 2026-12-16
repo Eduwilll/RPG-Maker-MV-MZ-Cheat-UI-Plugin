@@ -17,6 +17,7 @@ if __package__:
         SUPPORTED_LOCALES,
         get_locale,
         init_locale,
+        locale_code,
         locale_name,
         set_locale,
         t,
@@ -30,6 +31,7 @@ else:
         SUPPORTED_LOCALES,
         get_locale,
         init_locale,
+        locale_code,
         locale_name,
         set_locale,
         t,
@@ -119,6 +121,8 @@ class InstallerApp(tk.Tk):
         self.status_text = tk.StringVar(self, value=t("Ready when you are"))
         self.steps_text = tk.StringVar(self, value=t("1  CHOOSE GAME     /     2  REVIEW     /     3  INSTALL"))
         self.language_var = tk.StringVar(self, value=locale_name())
+        self.plugin_language_var = tk.StringVar(self, value=locale_name())
+        self._plugin_language_customized = False
         self.create_widgets()
         self.game_path.trace_add("write", self._inputs_changed)
         self.archive_path.trace_add("write", self._inputs_changed)
@@ -219,6 +223,19 @@ class InstallerApp(tk.Tk):
         self._track(ttk.Radiobutton(edition_row, text=t("Offline"), variable=self.edition, value="offline")).pack(side="left")
         self._track(ttk.Radiobutton(edition_row, text=t("Online (cached)"), variable=self.edition, value="online")).pack(side="left", padx=(12, 0))
         help_button(edition_row, t("Offline includes everything and is portable. Online downloads verified dependencies once into a shared cache on this computer, then works offline. The cache is kept when a game is uninstalled.")).pack(side="left", padx=(8, 0))
+        language_row = ttk.Frame(self.install_page)
+        language_row.pack(fill="x", pady=(0, 8))
+        ttk.Label(language_row, text=t("Cheat UI language")).pack(side="left", padx=(0, 12))
+        self.plugin_language_combo = self._track(ttk.Combobox(
+            language_row,
+            textvariable=self.plugin_language_var,
+            values=[name for _code, name in SUPPORTED_LOCALES],
+            state="readonly",
+            width=24,
+        ))
+        self.plugin_language_combo.pack(side="left")
+        self.plugin_language_combo.bind("<<ComboboxSelected>>", self._plugin_language_changed)
+        help_button(language_row, t("Choose the language the Cheat UI starts in after installation. It defaults to the installer language and can be changed later in Appearance.")).pack(side="left", padx=(8, 0))
         self._create_review(self.install_page)
         self._create_advanced(self.install_page)
         self.manage_page = ttk.Frame(content)
@@ -425,6 +442,10 @@ class InstallerApp(tk.Tk):
         self._refresh_save_editors_locale()
         self.language_combo.focus_set()
 
+    def _plugin_language_changed(self, _event=None):
+        if not self.runner.busy:
+            self._plugin_language_customized = True
+
     def _refresh_save_editors_locale(self):
         seen = set()
         editors = list(self.save_editor_windows.values())
@@ -453,6 +474,8 @@ class InstallerApp(tk.Tk):
         self.advanced_visible = False
         self.details_visible = False
         self.language_var.set(locale_name())
+        if not self._plugin_language_customized:
+            self.plugin_language_var.set(locale_name())
         self.title(t("RPG Maker Cheat UI - Installer"))
         self.create_widgets()
         if advanced:
@@ -576,6 +599,7 @@ class InstallerApp(tk.Tk):
         game_path = inspection.status["game_path"]
         version = self.version.get().strip() or None
         reset = self.clean_settings.get()
+        plugin_language = locale_code(self.plugin_language_var.get()) or get_locale()
         action_name = t("Update / reinstall") if inspection.status["installed"] else t("Install")
         confirmation = t(
             "{action} the Cheat UI for {title}?\n\nGame folder:\n{folder}\n\nClose the game before continuing. Game save files will not be changed.",
@@ -583,15 +607,16 @@ class InstallerApp(tk.Tk):
             title=inspection.title,
             folder=game_path,
         )
+        confirmation += "\n\n" + t("Cheat UI language: {language}", language=self.plugin_language_var.get())
         if reset:
             confirmation += "\n\n" + t("Reset preferences is ON: existing cheat-settings and translation cache will be removed.")
         if not messagebox.askyesno(t("{action} plugin", action=action_name), confirmation, parent=self):
             return
         options = self._inspection_options()
         if source.kind == "archive":
-            action = lambda: install_from_archive(game_path, source.path, version=version, clean_settings=reset, logger=self.runner.log, edition=options["edition"])
+            action = lambda: install_from_archive(game_path, source.path, version=version, clean_settings=reset, logger=self.runner.log, edition=options["edition"], language=plugin_language)
         else:
-            action = lambda: install_from_source(game_path, source.path, version=version or source.version, clean_settings=reset, logger=self.runner.log, edition=options["edition"])
+            action = lambda: install_from_source(game_path, source.path, version=version or source.version, clean_settings=reset, logger=self.runner.log, edition=options["edition"], language=plugin_language)
         self._start_job("install", lambda: self._operation(action, game_path, options))
 
     def run_restore(self):

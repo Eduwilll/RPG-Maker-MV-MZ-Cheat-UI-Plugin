@@ -69,8 +69,8 @@ MZ 게임에서 동작합니다. 오버레이는 게임의 NW.js 프로세스 �
 
 1. [Releases](https://github.com/Eduwilll/RPG-Maker-MV-MZ-Cheat-UI-Plugin/releases)에서
    `RPGMakerCheatInstaller-v*-windows.zip`을 받습니다.
-2. 설치 프로그램을 실행하고 게임 폴더를 선택한 뒤 **Offline**(권장) 또는
-   **Online (cached)**을 고르고 **Install**을 누릅니다.
+2. 설치 프로그램을 실행하고 게임 폴더를 선택한 뒤 **오프라인**(권장) 또는
+   **온라인(캐시됨)**을 고르고 **설치**를 누릅니다.
 3. 게임을 실행하고 **`Ctrl + C`**를 누릅니다.
 
 설치 프로그램이 MV/MZ를 자동 감지하고 원본 파일을 백업하며 FOSSIL 게임도
@@ -90,7 +90,7 @@ MZ 게임에서 동작합니다. 오버레이는 게임의 NW.js 프로세스 �
 - 인터랙티브 맵, 미니맵, 텔레포트, 저장 위치.
 - 화자 초상화와 검색/내보내기를 지원하는 메시지 로그.
 - 그림, 화면 효과, 오디오 채널, 게임 타이머 유틸리티.
-- 영어, 브라질 포르투갈어, 스페인어, 프랑스어, 독일어, 러시아어, 폴란드어, 터키어, 중국어 간체, 일본어, 한국어 인터페이스(Appearance에서 전환).
+- 영어, 브라질 포르투갈어, 스페인어, 프랑스어, 독일어, 러시아어, 폴란드어, 터키어, 중국어 간체, 일본어, 한국어 인터페이스(Appearance에서 전환). 설치 프로그램과 저장 편집기도 같은 언어를 사용하며, 설치할 때 플러그인 언어를 미리 선택할 수 있습니다.
 - LibreTranslate, Ollama, ezTrans와 로컬 번역 뱅크를 지원하는 선택형 번역.
 
 [전체 기능 보기 →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

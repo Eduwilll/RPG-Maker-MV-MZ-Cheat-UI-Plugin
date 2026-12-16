@@ -2,13 +2,16 @@
 
 ## Unreleased
 
+## v1.14.0 - Latest
+
 ### Localization
 - [Feat] **Localized Interface**: The cheat UI and the Windows installer are available in English, Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean. Both follow the host language on first run, offer a selector in Appearance (plugin) or the sidebar (installer), and remember the choice. Interface language stays independent from the translation feature's output language, so the UI and the translated game text can use different languages.
 - [Tweak] **Live Language Switch**: Changing the language re-renders the open overlay, separate window, installer and save editor immediately; no restart or reinstall is needed. The installer's language picker sits in the sidebar footer with a globe icon, native language names and a theme-matched menu, and keeps your place while switching.
+- [Feat] **Install-Time Language**: The Windows installer now lets you choose the Cheat UI language for the installed plugin. It defaults to the installer language, can be changed without reinstalling, and is written to the plugin settings so the first launch uses it even when the game language differs.
 - [Tweak] **Deterministic Dev-Sync Language**: Dev-sync now starts synced test games in English by default. Pass `-pt`, `-es`, `-fr`, `-de`, `-ru`, `-pl`, `-tr`, `-zh`, `-ja` or `-ko` to exercise the Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese or Korean catalogs.
 - [Docs] **Translated READMEs**: The project README is now available in Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean, with language links across all README files.
 
-## v1.13.0 - Latest
+## v1.13.0
 
 ### Collectible Database Cards
 - [Feat] **Trading-Card Tooltips**: Items, weapons, armors, skills and classes open a flippable trading-card style sheet. The front shows artwork, type, rarity when the record provides it, key stats, trait and effect chips with state/skill icons, quick facts and a short description; the back lists the full description, effects, traits, parameter growth, damage and trade data. Hover, focus or click to open, press Enter or click the card to flip, and press Escape to close. Cards clamp to the window and respect reduced motion.

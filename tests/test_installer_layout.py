@@ -128,6 +128,22 @@ class LayoutTests(unittest.TestCase):
         self.assertEqual(self.app.language_combo.get(), "日本語")
         self.assertIn("インストール", self.app.heading.cget("text"))
         self.assertIn("インストール", self.app.setup_button.cget("text"))
+        self.assertEqual(self.app.plugin_language_var.get(), i18n.locale_name("ja"))
+        self.assertEqual(self.errors, [])
+
+    def test_manual_cheat_ui_language_survives_installer_language_change(self):
+        from tools.installer import i18n, installer_ui
+
+        self.addCleanup(i18n.init_locale, "en")
+        self.app.plugin_language_var.set(i18n.locale_name("pl"))
+        self.app._plugin_language_changed()
+        with mock.patch.object(installer_ui, "set_locale", i18n.init_locale):
+            self.app.language_var.set(i18n.locale_name("de"))
+            self.app._change_locale()
+            self.app.update()
+
+        self.assertEqual(i18n.get_locale(), "de")
+        self.assertEqual(self.app.plugin_language_var.get(), i18n.locale_name("pl"))
         self.assertEqual(self.errors, [])
 
     def test_help_is_available_on_demand_and_dismissible(self):

@@ -184,6 +184,13 @@ def locale_name(locale=None):
     return dict(SUPPORTED_LOCALES)[DEFAULT_LOCALE]
 
 
+def locale_code(name):
+    for code, label in SUPPORTED_LOCALES:
+        if label == name:
+            return code
+    return None
+
+
 def locale_codes():
     return [code for code, _name in SUPPORTED_LOCALES]
 

@@ -9,9 +9,11 @@ from enum import Enum
 
 if __package__:
     from .dependency_cache import prepare_dependencies
+    from .i18n import SUPPORTED_LOCALES, normalize_locale
     from .package_layout import inspect_archive, read_package_metadata
 else:
     from dependency_cache import prepare_dependencies
+    from i18n import SUPPORTED_LOCALES, normalize_locale
     from package_layout import inspect_archive, read_package_metadata
 
 
@@ -23,6 +25,8 @@ BACKUP_REASON_PLUGIN = "plugin-version"
 INDEX_HTML_NAME = "index.html"
 FOSSIL_INDEX_HTML_NAME = "FOSSILindex.html"
 CHEAT_HTML_BOOTSTRAP_SRC = "cheat/init/import.js"
+KV_STORAGE_FILE = "kv-storage.json"
+UI_LOCALE_SETTING = "ui.locale"
 
 
 class GameType(Enum):
@@ -95,6 +99,41 @@ def read_package_version(project_root):
 
 def get_project_root():
     return os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
+
+def resolve_ui_locale(language):
+    """Normalize an install-time Cheat UI language, rejecting unsupported tags."""
+    if not language:
+        return None
+    normalized = normalize_locale(language)
+    if normalized:
+        return normalized
+    supported = ", ".join(code for code, _name in SUPPORTED_LOCALES)
+    raise ValueError(
+        f"Unsupported Cheat UI language: {language}. Choose one of: {supported}"
+    )
+
+
+def write_ui_locale(target, language):
+    """Seed the plugin's persisted UI language without discarding other settings."""
+    normalized = resolve_ui_locale(language)
+    if normalized is None:
+        return None
+    settings_path = os.path.join(target.settings_path, KV_STORAGE_FILE)
+    data = {}
+    if os.path.isfile(settings_path):
+        try:
+            with open(settings_path, "r", encoding="utf-8") as rf:
+                loaded = json.load(rf)
+            if isinstance(loaded, dict):
+                data = loaded
+        except (OSError, ValueError):
+            data = {}
+    data[UI_LOCALE_SETTING] = normalized
+    os.makedirs(target.settings_path, exist_ok=True)
+    with open(settings_path, "w", encoding="utf-8") as wf:
+        json.dump(data, wf, ensure_ascii=False, indent=2)
+    return normalized
 
 
 def validate_source_root(source_root):
@@ -189,6 +228,7 @@ def install_from_source(
     clean_settings=False,
     logger=None,
     edition="offline",
+    language=None,
     cache_root=None,
 ):
     project_root = get_project_root()
@@ -204,6 +244,7 @@ def install_from_source(
             source_root = os.path.join(project_root, "cheat-engine", "www")
     source_root = os.path.abspath(source_root)
     version = normalize_version_string(version or read_package_version(project_root))
+    ui_locale = resolve_ui_locale(language)
     target = detect_game(game_path)
 
     log(logger, f"Detected {target.game_type.value} game at {target.game_path}")
@@ -233,6 +274,9 @@ def install_from_source(
         ensure_mz_html_bootstraps(target, logger=logger)
     if not compact:
         copy_extra_source_files(source_root, target.root_path)
+    if ui_locale:
+        write_ui_locale(target, ui_locale)
+        log(logger, f"Cheat UI language set to {ui_locale}")
     installed_metadata = dict(metadata, engine=target.game_type.value) if compact else {}
     write_version_file(target.version_path, version, metadata=installed_metadata)
     validate_installed_layout(target)
@@ -256,10 +300,12 @@ def install_from_archive(
     clean_settings=False,
     logger=None,
     edition="offline",
+    language=None,
     cache_root=None,
 ):
     target = detect_game(game_path)
     archive_path = os.path.abspath(archive_path)
+    ui_locale = resolve_ui_locale(language)
 
     if not tarfile.is_tarfile(archive_path):
         raise RuntimeError(f"Unsupported archive: {archive_path}")
@@ -298,6 +344,10 @@ def install_from_archive(
         if target.game_type == GameType.MZ:
             log(logger, "Patching HTML entry points (FOSSIL-safe)")
             ensure_mz_html_bootstraps(target, logger=logger)
+
+        if ui_locale:
+            write_ui_locale(target, ui_locale)
+            log(logger, f"Cheat UI language set to {ui_locale}")
 
         if version:
             write_version_file(target.version_path, version)

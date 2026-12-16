@@ -453,9 +453,10 @@ export/import, and synchronizes with the separate cheat window.
 ## Interface language
 
 The cheat UI is available in English, Brazilian Portuguese, Spanish, French,
-German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean. On
-first launch it follows the game's language when it is one of these, otherwise
-it uses English.
+German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean. The
+Windows installer preselects the starting language and defaults it to the
+installer language. Without that choice, the first launch follows the game's
+language when it is one of these, otherwise it uses English.
 Change it at any time under **Appearance > Language**; the choice is saved with
 the plugin settings and applies to both the overlay and the separate window. The
 interface language is independent of the translation feature's output language,

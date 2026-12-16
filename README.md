@@ -93,7 +93,8 @@ games. Manual steps are in the [install guides](https://eduwilll.github.io/RPG-M
 - Utilities for pictures, screen effects, audio channels and the game timer.
 - Interface in English, Brazilian Portuguese, Spanish, French, German, Russian,
   Polish, Turkish, Simplified Chinese, Japanese and Korean, switchable in
-  Appearance.
+  Appearance. The installer and save editor share a language choice, and
+  installation can preselect the plugin language.
 - Optional LibreTranslate, Ollama or ezTrans translation with a local bank.
 
 [Full feature reference →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/features/features)

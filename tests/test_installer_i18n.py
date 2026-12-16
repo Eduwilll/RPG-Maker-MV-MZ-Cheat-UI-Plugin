@@ -37,6 +37,9 @@ class LocaleTests(unittest.TestCase):
         self.assertIsNone(i18n.normalize_locale("zh-TW"))
         self.assertIsNone(i18n.normalize_locale("zh-Hant"))
         self.assertIsNone(i18n.normalize_locale("C"))
+        self.assertEqual(i18n.locale_code("Polski"), "pl")
+        self.assertEqual(i18n.locale_code("Türkçe"), "tr")
+        self.assertIsNone(i18n.locale_code("Klingon"))
 
     def test_forced_locale_does_not_persist_and_missing_keys_fall_back(self):
         i18n.init_locale("pt-BR")

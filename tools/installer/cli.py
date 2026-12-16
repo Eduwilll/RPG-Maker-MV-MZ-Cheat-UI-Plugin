@@ -23,6 +23,10 @@ def main():
     install_parser.add_argument("--version", help="Version to write into cheat-version-description.json")
     install_parser.add_argument("--edition", choices=("offline", "online"), default="offline", help="Offline includes dependencies; Online downloads and caches them once.")
     install_parser.add_argument(
+        "--language",
+        help="Cheat UI language for the installed plugin. Accepts en, pt-BR, es, fr, de, ru, pl, tr, zh-CN, ja or ko.",
+    )
+    install_parser.add_argument(
         "--clean-settings",
         action="store_true",
         help="Delete existing cheat-settings in the target game during install.",
@@ -51,6 +55,7 @@ def main():
                 version=args.version,
                 clean_settings=args.clean_settings,
                 edition=args.edition,
+                language=args.language,
             )
         else:
             result = install_from_source(
@@ -59,6 +64,7 @@ def main():
                 version=args.version,
                 clean_settings=args.clean_settings,
                 edition=args.edition,
+                language=args.language,
             )
 
         target = result["target"]
