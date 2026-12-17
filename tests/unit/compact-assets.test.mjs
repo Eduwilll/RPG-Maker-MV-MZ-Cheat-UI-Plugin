@@ -5,6 +5,7 @@ import {
   renderEdition,
   compactLoader,
   compactWindow,
+  stripCompactPageTags,
 } from "../../tools/vendor/build-compact.mjs";
 import { shippedDependencies } from "../../tools/vendor/dependency-manifest.mjs";
 
@@ -45,12 +46,31 @@ test("classic loader executes the local NW bundle synchronously and popout keeps
   assert.doesNotMatch(html, /libs\/|window-init\.bundle/);
 });
 
+test("compact window tags are stripped case-insensitively until stable", () => {
+  const stripped = stripCompactPageTags(
+    '<LINK href="x"><SCRIPT>one</SCRIPT><scr<script>two</script>ipt>three</sCrIpT foo="bar">tail',
+  );
+  assert.equal(stripped, "tail");
+});
+
 test("unsupported old NW.js is rejected before modern bundle evaluation without stopping the game", () => {
   const banners = [];
   const context = {
-    window: {}, process: { versions: { nw: "0.25.0" } },
-    require() { throw new Error("Unsupported runtime must not load the bundle"); },
-    document: { body: { appendChild(node) { banners.push(node); } }, createElement() { return { style: {} }; } },
+    window: {},
+    process: { versions: { nw: "0.25.0" } },
+    require() {
+      throw new Error("Unsupported runtime must not load the bundle");
+    },
+    document: {
+      body: {
+        appendChild(node) {
+          banners.push(node);
+        },
+      },
+      createElement() {
+        return { style: {} };
+      },
+    },
     console: { error() {} },
   };
   new vm.Script(compactLoader()).runInNewContext(context);

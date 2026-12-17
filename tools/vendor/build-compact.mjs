@@ -50,14 +50,24 @@ export function compactLoader() {
 })();\n`;
 }
 
+export function stripCompactPageTags(html) {
+  let result = html.replace(/<link\b[^>]*>/gi, "");
+  let previous;
+  // Repeat until stable so removing one script element cannot reveal another.
+  do {
+    previous = result;
+    result = result.replace(/<script\b[^>]*>[\s\S]*?<\/script\b[^>]*>/gi, "");
+  } while (result !== previous);
+  return result;
+}
+
 export function compactWindow() {
-  return readFileSync(path.join(CHEAT, "window.html"), "utf8")
-    .replace(/<link\b[^>]*>/g, "")
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "")
-    .replace(
-      "</body>",
-      '<script>window.__cheatCompactMode="popout";window.__cheatCompactRoot=new URL(".",location.href).href;</script>\n<script src="./cheat-bundle.js"></script>\n</body>',
-    );
+  return stripCompactPageTags(
+    readFileSync(path.join(CHEAT, "window.html"), "utf8"),
+  ).replace(
+    "</body>",
+    '<script>window.__cheatCompactMode="popout";window.__cheatCompactRoot=new URL(".",location.href).href;</script>\n<script src="./cheat-bundle.js"></script>\n</body>',
+  );
 }
 
 export function renderEdition({ edition, core, prelude, manifest, assets }) {
@@ -167,7 +177,9 @@ async function compile(entry, name, { stripVendors = false } = {}) {
   return code;
 }
 
-export function buildLegacyOffline(outputRoot = path.join(ROOT, "output/runtime")) {
+export function buildLegacyOffline(
+  outputRoot = path.join(ROOT, "output/runtime"),
+) {
   const directory = path.join(outputRoot, "offline");
   rmSync(directory, { recursive: true, force: true });
   mkdirSync(path.join(directory, "cheat"), { recursive: true });
@@ -175,10 +187,7 @@ export function buildLegacyOffline(outputRoot = path.join(ROOT, "output/runtime"
   cpSync(CHEAT, path.join(directory, "cheat"), {
     recursive: true,
     filter(source) {
-      const relative = path
-        .relative(CHEAT, source)
-        .split(path.sep)
-        .join("/");
+      const relative = path.relative(CHEAT, source).split(path.sep).join("/");
       return (
         relative !== "init/setup.bundle.js" &&
         relative !== "init/bundle-manifest.json" &&
