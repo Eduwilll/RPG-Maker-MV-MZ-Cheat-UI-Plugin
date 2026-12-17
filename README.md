@@ -56,6 +56,9 @@ game's own NW.js process — no external trainer, memory scanner or account.
 - **Translation is opt-in.** Text goes only to the endpoint you choose. Local
   LibreTranslate, Ollama and ezTrans keep it on your machine; public or cloud
   engines receive only the text you translate.
+- **API keys stay out of browser storage.** Translator keys are kept in a
+  separate credentials entry in the desktop settings file and only in memory
+  for browser sessions.
 - **Reversible install.** The installer backs up the original game files and
   supports restore and uninstall. Database edits never rewrite `data/*.json`.
 - **One automatic request.** The plugin checks GitHub for a newer release at

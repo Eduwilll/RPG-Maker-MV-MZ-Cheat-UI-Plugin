@@ -2,7 +2,16 @@
 
 ## Unreleased
 
-## v1.14.0 - Latest
+## v1.14.1 - Latest
+
+### Security
+- [Fix] **API Key Storage**: Translator API keys are no longer written to browser `localStorage`. On desktop they remain in `cheat-settings/translate.json` in a separate `credentials` entry; in browser runtimes they stay in memory for the current session only. Existing keys are migrated out of the regular translation settings payload on first load, scrubbing legacy values from browser storage and old desktop settings data.
+- [Fix] **Compact Page Tag Stripping**: The Online compact build now strips `<link>` and `<script>` tags case-insensitively and repeats script removal until stable, so nested or attributed tags cannot survive into the generated pop-out page.
+
+### Testing
+- [Test] **Credential and Compact Coverage**: Added unit tests for browser memory-only credentials, legacy key migration and desktop file persistence, plus uppercase, attributed and reconstituted compact page tags. Preview server tests now wait robustly for slow CI startup and flush buffered Tk output.
+
+## v1.14.0
 
 ### Localization
 - [Feat] **Localized Interface**: The cheat UI and the Windows installer are available in English, Brazilian Portuguese, Spanish, French, German, Russian, Polish, Turkish, Simplified Chinese, Japanese and Korean. Both follow the host language on first run, offer a selector in Appearance (plugin) or the sidebar (installer), and remember the choice. Interface language stays independent from the translation feature's output language, so the UI and the translated game text can use different languages.
