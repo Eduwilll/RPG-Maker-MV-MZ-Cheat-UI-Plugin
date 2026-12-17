@@ -15,8 +15,11 @@ import {
   getLibreBaseDomains,
 } from "../../cheat-engine/www/cheat/js/translation/TranslationLibreUrl.js";
 import {
+  createDefaultTranslateCredentials,
   createDefaultTranslateSettings,
   getLibreCacheScope,
+  hasLegacyTranslateCredentials,
+  migrateTranslateCredentials,
   migrateTranslateSettings,
 } from "../../cheat-engine/www/cheat/js/translation/TranslateSettingsData.js";
 
@@ -87,9 +90,37 @@ test("new settings default the LibreTranslate target language to English", () =>
   const settings = createDefaultTranslateSettings();
   assert.equal(settings.endPointSelection, "libre");
   assert.equal(settings.libreTargetLang, "en");
-  assert.equal(settings.libreApiKey, "");
+  assert.equal("libreApiKey" in settings, false);
   assert.equal(settings.targets.items, true);
-  assert.equal(settings.llmConfig.apiKey, "");
+  assert.equal("apiKey" in settings.llmConfig, false);
+  const credentials = createDefaultTranslateCredentials();
+  assert.equal(credentials.libreApiKey, "");
+  assert.equal(credentials.llmApiKey, "");
+});
+
+test("legacy API keys migrate to credentials and are stripped from settings", () => {
+  const legacy = {
+    enabled: true,
+    libreApiKey: "libre-key",
+    llmConfig: {
+      apiKey: "llm-key",
+      model: "model-x",
+      apiUrl: "http://localhost:1234",
+      systemPrompt: "prompt",
+    },
+  };
+
+  assert.equal(hasLegacyTranslateCredentials(legacy), true);
+  assert.deepEqual(migrateTranslateCredentials(legacy), {
+    libreApiKey: "libre-key",
+    llmApiKey: "llm-key",
+  });
+
+  const migrated = migrateTranslateSettings(legacy);
+  assert.equal("libreApiKey" in migrated, false);
+  assert.equal("apiKey" in migrated.llmConfig, false);
+  assert.equal(migrated.llmConfig.model, "model-x");
+  assert.equal(hasLegacyTranslateCredentials(migrated), false);
 });
 
 test("older Lingva settings migrate to LibreTranslate", () => {
@@ -104,7 +135,7 @@ test("older Lingva settings migrate to LibreTranslate", () => {
   assert.equal(migrated.enabled, true);
   assert.equal(migrated.endPointSelection, "libreLocalBalanced");
   assert.equal(migrated.libreTargetLang, "zh-Hant");
-  assert.equal(migrated.libreApiKey, "");
+  assert.equal("libreApiKey" in migrated, false);
   assert.equal(migrated.targets.items, false);
   assert.equal(migrated.targets.dialogues, true);
   assert.equal(migrated.bulkTranslateChunkSize, 50);

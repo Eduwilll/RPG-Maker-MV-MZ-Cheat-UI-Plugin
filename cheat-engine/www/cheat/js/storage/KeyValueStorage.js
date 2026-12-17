@@ -11,6 +11,10 @@ export class KeyValueStorage {
     this.fileEncoding = "utf-8";
     this.fileSystem = null;
     this.path = null;
+    // Browser runtimes cannot use the game settings folder, so private items
+    // stay in memory only instead of being mirrored into localStorage.
+    /** @type {Map<string, string>} */
+    this.privateItems = new Map();
   }
 
   isDesktopRuntime() {
@@ -65,6 +69,27 @@ export class KeyValueStorage {
 
     if (!this.__resolveFileSystem()) {
       localStorage.setItem(filePath + ":" + key, value);
+      return;
+    }
+
+    this.__setItemToFile(key, value);
+  }
+
+  getPrivateItem(key) {
+    const filePath = this.__resolveFilePath();
+
+    if (!this.__resolveFileSystem()) {
+      return this.privateItems.get(filePath + ":" + key);
+    }
+
+    return this.__getItemFromFile(key);
+  }
+
+  setPrivateItem(key, value) {
+    const filePath = this.__resolveFilePath();
+
+    if (!this.__resolveFileSystem()) {
+      this.privateItems.set(filePath + ":" + key, String(value));
       return;
     }
 
