@@ -50,6 +50,15 @@ class BundleOnlySyncTests(unittest.TestCase):
         ]:
             write(source_cheat / name)
         write(
+            source_cheat / "init/import.js",
+            '  // bootstrap\n  __addScript("module", "cheat/init/setup.js");\n',
+        )
+        write(
+            source_cheat / "window.html",
+            '<!doctype html>\n<script type="module" src="./js/window-init.js"></script>\n'
+            '<script>showBootError("Failed to load js/window-init.js. Reinstall the cheat files.");</script>\n',
+        )
+        write(
             self.source_root / "_cheat_initialize/mv/js/main.js",
             "PluginManager.loadScript('../../cheat/init/import.js');",
         )
@@ -83,11 +92,24 @@ class BundleOnlySyncTests(unittest.TestCase):
         settings = self.game / "www/cheat-settings/kv-storage.json"
         return json.loads(settings.read_text(encoding="utf-8"))["ui.locale"]
 
+    def read_loader(self, relative):
+        return (self.target_cheat() / relative).read_text(encoding="utf-8")
+
     def test_default_sync_junctions_the_source_entry(self):
         self.run_sync(bundle_only=False)
         target_cheat = self.target_cheat()
         self.assertTrue((target_cheat / "init/setup.js").exists())
         self.assertTrue((target_cheat / "init/setup.bundle.js").exists())
+
+    def test_default_sync_loads_source_entries(self):
+        self.run_sync(bundle_only=False)
+        import_js = self.read_loader("init/import.js")
+        self.assertIn(dev.SOURCE_OVERLAY_ENTRY, import_js)
+        self.assertNotIn(dev.BUNDLE_OVERLAY_ENTRY, import_js)
+        window_html = self.read_loader("window.html")
+        self.assertIn(dev.SOURCE_WINDOW_TAG, window_html)
+        self.assertNotIn(dev.BUNDLE_WINDOW_TAG, window_html)
+        self.assertIn(dev.SOURCE_WINDOW_ERROR, window_html)
 
     def test_bundle_only_sync_excludes_source_modules(self):
         self.run_sync(bundle_only=True)
@@ -110,6 +132,17 @@ class BundleOnlySyncTests(unittest.TestCase):
         self.assertTrue((target_cheat / "libs/vue.js").exists())
         self.assertTrue((target_cheat / "css/main.css").exists())
 
+    def test_bundle_only_sync_rewrites_copied_loaders_to_bundles(self):
+        self.run_sync(bundle_only=True)
+        import_js = self.read_loader("init/import.js")
+        self.assertIn(dev.BUNDLE_OVERLAY_ENTRY, import_js)
+        self.assertNotIn(dev.SOURCE_OVERLAY_ENTRY, import_js)
+        window_html = self.read_loader("window.html")
+        self.assertIn(dev.BUNDLE_WINDOW_TAG, window_html)
+        self.assertNotIn(dev.SOURCE_WINDOW_TAG, window_html)
+        self.assertIn(dev.BUNDLE_WINDOW_ERROR, window_html)
+        self.assertNotIn(dev.SOURCE_WINDOW_ERROR, window_html)
+
     def test_bundle_only_validate_rejects_a_tree_without_the_bundle(self):
         self.run_sync(bundle_only=True)
         (self.target_cheat() / "init/setup.bundle.js").unlink()
@@ -124,6 +157,33 @@ class BundleOnlySyncTests(unittest.TestCase):
         (self.target_cheat() / "init/setup.js").unlink()
         with self.assertRaises(FileNotFoundError):
             dev.validate_dev_sync_install(dev.DevPaths(str(self.game)))
+
+    def test_default_validate_rejects_bundle_loaders(self):
+        self.run_sync(bundle_only=False)
+        import_path = self.target_cheat() / "init/import.js"
+        import_path.write_text(
+            import_path.read_text(encoding="utf-8").replace(
+                dev.SOURCE_OVERLAY_ENTRY, dev.BUNDLE_OVERLAY_ENTRY
+            ),
+            encoding="utf-8",
+        )
+        with self.assertRaises(RuntimeError):
+            dev.validate_dev_sync_install(dev.DevPaths(str(self.game)))
+
+    def test_bundle_only_validate_rejects_source_loaders(self):
+        self.run_sync(bundle_only=True)
+        window_path = self.target_cheat() / "window.html"
+        window_path.write_text(
+            window_path.read_text(encoding="utf-8").replace(
+                dev.BUNDLE_WINDOW_TAG, dev.SOURCE_WINDOW_TAG
+            ),
+            encoding="utf-8",
+        )
+        with self.assertRaises(RuntimeError):
+            dev.validate_dev_sync_install(
+                dev.DevPaths(str(self.game)),
+                require_source_entry=False,
+            )
 
     def test_sync_seeds_english_ui_by_default(self):
         self.run_sync(bundle_only=False)

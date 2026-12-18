@@ -33,6 +33,43 @@ BUNDLE_ONLY_KEEP_INIT = {'import.js', 'customize_functions.js', 'setup.bundle.js
 BUNDLE_ONLY_KEEP_DIRS = {'libs', 'css'}
 BUNDLE_ONLY_KEEP_JS_FILES = {'window-init.bundle.js'}
 
+SOURCE_OVERLAY_ENTRY = '__addScript("module", "cheat/init/setup.js");'
+BUNDLE_OVERLAY_ENTRY = '__addScript("module", "cheat/init/setup.bundle.js");'
+SOURCE_WINDOW_TAG = '<script type="module" src="./js/window-init.js"></script>'
+BUNDLE_WINDOW_TAG = '<script type="module" src="./js/window-init.bundle.js"></script>'
+SOURCE_WINDOW_ERROR = 'Failed to load js/window-init.js. Reinstall the cheat files.'
+BUNDLE_WINDOW_ERROR = 'Failed to load js/window-init.bundle.js. Reinstall the cheat files.'
+
+
+def replace_required(path, replacements):
+    with open(path, 'r', encoding='utf-8') as rf:
+        text = rf.read()
+    for old, new in replacements:
+        if old not in text:
+            raise RuntimeError(f'Expected loader content not found in {path}: {old}')
+        text = text.replace(old, new)
+    with open(path, 'w', encoding='utf-8') as wf:
+        wf.write(text)
+
+
+def point_copied_loaders_at_bundles(dest):
+    """Rewrite copied source loaders in a bundle-only target to load bundles.
+
+    The source tree defaults to editable source entries; only the bundle-only
+    copy switches to the generated setup.bundle.js and window-init.bundle.js.
+    """
+    replace_required(
+        os.path.join(dest, 'init', 'import.js'),
+        [(SOURCE_OVERLAY_ENTRY, BUNDLE_OVERLAY_ENTRY)],
+    )
+    replace_required(
+        os.path.join(dest, 'window.html'),
+        [
+            (SOURCE_WINDOW_TAG, BUNDLE_WINDOW_TAG),
+            (SOURCE_WINDOW_ERROR, BUNDLE_WINDOW_ERROR),
+        ],
+    )
+
 
 def quote_cmd_arg(value):
     return '"' + value.replace('"', '\\"') + '"'
@@ -45,8 +82,9 @@ def copy_bundle_only_tree(src, dest):
     (init/customize_functions.js), the generated overlay bundle
     (init/setup.bundle.js), the pop-out page with its generated bundle
     (window.html + js/window-init.bundle.js), and the vendored libs/css/fonts.
-    Every other .js is a source module inlined into a bundle, so it is excluded;
-    the game can only execute the generated bundles for plugin code.
+    The copied import.js and window.html loaders are rewritten to load those
+    bundles. Every other .js is a source module inlined into a bundle, so it is
+    excluded; the game can only execute the generated bundles for plugin code.
     """
     copied = 0
     for root, dirs, files in os.walk(src):
@@ -85,6 +123,7 @@ def copy_bundle_only_tree(src, dest):
             os.makedirs(dest_dir, exist_ok=True)
             shutil.copy2(os.path.join(root, name), os.path.join(dest_dir, name))
             copied += 1
+    point_copied_loaders_at_bundles(dest)
     print(f"  Copied {copied} bundle-only files to {dest}")
 
 
@@ -128,6 +167,7 @@ def validate_dev_sync_install(paths, require_source_entry=True):
         os.path.join('cheat', 'init', 'import.js'),
         os.path.join('cheat', 'init', 'setup.bundle.js'),
         os.path.join('cheat', 'js', 'window-init.bundle.js'),
+        os.path.join('cheat', 'window.html'),
         os.path.join('js', 'main.js'),
         'cheat-version-description.json',
     ]
@@ -142,6 +182,30 @@ def validate_dev_sync_install(paths, require_source_entry=True):
         required,
         'Dev-sync target',
     )
+
+    cheat_dir = paths.target.get_cheat_source_path()
+    with open(os.path.join(cheat_dir, 'init', 'import.js'), 'r', encoding='utf-8') as rf:
+        import_js = rf.read()
+    with open(os.path.join(cheat_dir, 'window.html'), 'r', encoding='utf-8') as rf:
+        window_html = rf.read()
+    if require_source_entry:
+        if SOURCE_OVERLAY_ENTRY not in import_js or BUNDLE_OVERLAY_ENTRY in import_js:
+            raise RuntimeError(
+                'Dev-sync target import.js does not load the overlay source entry (setup.js).'
+            )
+        if SOURCE_WINDOW_TAG not in window_html or BUNDLE_WINDOW_TAG in window_html:
+            raise RuntimeError(
+                'Dev-sync target window.html does not load the pop-out source entry (window-init.js).'
+            )
+    else:
+        if BUNDLE_OVERLAY_ENTRY not in import_js or SOURCE_OVERLAY_ENTRY in import_js:
+            raise RuntimeError(
+                'Bundle-only dev-sync target import.js does not load setup.bundle.js.'
+            )
+        if BUNDLE_WINDOW_TAG not in window_html or SOURCE_WINDOW_TAG in window_html:
+            raise RuntimeError(
+                'Bundle-only dev-sync target window.html does not load window-init.bundle.js.'
+            )
 
     main_js_path = os.path.join(paths.target.get_js_source_path(), 'main.js')
     with open(main_js_path, 'r', encoding='utf-8') as rf:
@@ -276,7 +340,7 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
     validate_source_layout(paths.source)
     print(f"Detected {paths.game_type.name} game at {paths.game_path}")
     if bundle_only:
-        print("Bundle-only mode: overlay will load setup.bundle.js without setup.js")
+        print("Bundle-only mode: overlay and pop-out load the generated bundles, not source modules")
 
     for runtime_dir in EPHEMERAL_RUNTIME_DIRS:
         target_runtime_path = os.path.join(paths.root, runtime_dir)
@@ -321,10 +385,10 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
     merge_directory(paths.source.get_js_source_path(), paths.target.get_js_source_path())
 
     # 4. Publish the 'cheat' folder
-    # Default is a junction so the source tree stays available for editing.
-    # The game still loads setup.bundle.js, so runtime edits need a rebuild.
-    # Bundle-only mode copies a filtered tree instead, excluding the source
-    # overlay entry (setup.js), so the target can only load setup.bundle.js.
+    # Default is a junction so the source tree stays linked and the game runs
+    # the source entries (setup.js and window-init.js) directly. Bundle-only
+    # mode copies a filtered tree and rewrites its loaders to the generated
+    # setup.bundle.js and window-init.bundle.js.
     cheat_src = paths.source.get_cheat_source_path()
     cheat_dst = paths.target.get_cheat_source_path()
     
@@ -348,8 +412,8 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
         copy_bundle_only_tree(cheat_src, cheat_dst)
     else:
         print(f"Linking: {cheat_src} <===> {cheat_dst}")
-        print("  Source is linked for editing; the game still loads setup.bundle.js.")
-        print("  Run 'pnpm run build:cheat' after runtime changes.")
+        print("  Source is linked for editing; the game loads setup.js and window-init.js.")
+        print("  Press [F5] to reload after edits; no bundle rebuild is required.")
 
         # Use Junctions on Windows (/J) as they don't require Admin privileges 
         # in most local developer environments.
@@ -376,13 +440,14 @@ def setup_dev_sync(game_path, version='vDEV-SYNC', bundle_only=False, locale='en
     print(f"UI language: {locale} (English by default; use -pt, -es, -fr, -de, -ru, -pl, -tr, -zh, -ja or -ko for translations)")
     if bundle_only:
         print("1. Copies only the runtime bundles and their assets.")
-        print("2. Source modules (panels, components, setup.js) are excluded.")
-        print("3. Run 'pnpm run build:cheat', re-run dev-sync, then press [F5].")
+        print("2. Source modules (panels, components, setup.js, window-init.js) are excluded.")
+        print("3. The copied loaders run setup.bundle.js and window-init.bundle.js.")
+        print("4. Run 'pnpm run build:cheat', re-run dev-sync, then press [F5].")
     else:
         print("1. The full cheat source tree is linked for editing.")
-        print("2. The game runs setup.bundle.js and window-init.bundle.js, not the source modules.")
-        print("3. Run 'pnpm run build:cheat' after runtime changes, then press [F5].")
-        print("4. For a target with only shipped files, add --bundle-only.")
+        print("2. The game runs the source modules setup.js and window-init.js, not the bundles.")
+        print("3. Press [F5] after edits; run 'pnpm run build:cheat' only to refresh committed bundles.")
+        print("4. For a target with only shipped bundle files, add --bundle-only.")
     print("="*40)
 
 
@@ -393,7 +458,7 @@ def build_parser():
     parser.add_argument('--mz', action='store_true', help='Target local MZ test game')
     parser.add_argument('--version', type=str, default='vDEV-SYNC', help='Version string to write to cheat-version-description.json')
     parser.add_argument('--validate-only', action='store_true', help='Validate an existing dev-sync target without changing files')
-    parser.add_argument('--bundle-only', action='store_true', help='Copy the cheat tree without the source setup.js entry, so the game loads only setup.bundle.js')
+    parser.add_argument('--bundle-only', action='store_true', help='Copy only the generated bundles and point the copied loaders at setup.bundle.js / window-init.bundle.js')
     language = parser.add_mutually_exclusive_group()
     language.add_argument('-en', '--en', dest='locale', action='store_const', const='en', help='Use English in the synced game (default)')
     language.add_argument('-pt', '--pt', dest='locale', action='store_const', const='pt-BR', help='Use Brazilian Portuguese in the synced game')

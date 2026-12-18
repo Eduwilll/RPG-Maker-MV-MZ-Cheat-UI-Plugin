@@ -45,7 +45,8 @@ The compact Online JS installs database save hooks before awaiting dependencies,
 then evaluates one deferred UI factory after vendor startup and game-window
 bridging. This avoids losing save edits during a failed or slow dependency
 download. The classic integration path remains `cheat/init/import.js` for
-MV/MZ/FOSSIL; Offline points it at `setup.js`, Online at `setup.bundle.js`.
+MV/MZ/FOSSIL; Offline uses it to load the source entry `setup.js`, while Online
+replaces it with the compact loader for `cheat-bundle.js`.
 
 Production caching requires NW.js. Browser tests inject local dependency bytes
 but still verify their release hashes. Test native NW.js separately, especially
@@ -53,13 +54,19 @@ old MV runtimes: a `chrome61` syntax target is not a complete compatibility test
 
 ## Development and legacy runtime bundles
 
-Source/dev-sync installations retain these generated files:
+The source tree retains these generated files for explicit `--bundle-only`
+dev-sync, bundle smoke checks and legacy bundle artifacts:
 
 - Overlay source: `cheat-engine/www/cheat/init/setup.js` and the modules it imports.
   Output: `cheat-engine/www/cheat/init/setup.bundle.js`.
 - Pop-out source: `cheat-engine/www/cheat/js/window-init.js` and the modules it
   imports. Output: `cheat-engine/www/cheat/js/window-init.bundle.js`.
 - Manifest: `cheat-engine/www/cheat/init/bundle-manifest.json`.
+
+The source entries in `cheat/init/import.js` and `cheat/window.html` load
+`setup.js` and `window-init.js` by default. `deploy/dev.py --bundle-only` copies
+the bundle-only tree and rewrites those copied loaders to load the generated
+bundles instead.
 
 Both surfaces run on the vendored Vue 2.7.16 build (`cheat/libs/vue.js`) and
 Vuetify 2.6.3 (`cheat/libs/vuetify.js`). Vue stays an external file rather than
@@ -77,10 +84,12 @@ pnpm run build:cheat
 ```
 :::
 
-These development bundles remain committed for dev-sync compatibility. Run the
-build after runtime JavaScript changes and include the bundles/manifest with the
-source edit. Compact release packaging instead consumes `build:compact` output;
-the installed EXE and Python packaging do not require Node.
+These development bundles remain committed so `--bundle-only` dev-sync and the
+bundle smoke fixtures can test the shipped artifact; default dev-sync runs the
+source entries directly. Run `pnpm run build:cheat` after runtime JavaScript
+changes and include the bundles/manifest with the source edit so the committed
+artifacts stay fresh. Compact release packaging instead consumes `build:compact`
+output; the installed EXE and Python packaging do not require Node.
 
 The build uses Vite in library mode with these deliberate constraints:
 

@@ -185,9 +185,10 @@ Use this when you need to validate behavior inside an actual RPG Maker MV or MZ 
 .venv\Scripts\python.exe deploy\dev.py --mz
 ```
 :::
-Default dev-sync links the source `cheat/` folder into the game. Add
+Default dev-sync links the source `cheat/` folder into the game and runs the
+editable source modules (`init/setup.js` and `js/window-init.js`). Add
 `--bundle-only` to copy only the generated bundles and test the shipped files;
-re-run `pnpm run build:cheat` before each bundle-only sync.
+re-run `pnpm run build:cheat` after runtime changes before each bundle-only sync.
 
 ### Choose the test-game UI language
 
@@ -207,9 +208,9 @@ Turkish, Simplified Chinese, Japanese or Korean; `-en` is the explicit default:
 The flags only seed the plugin's interface language; the translation feature's
 output language stays independent.
 
-### Bundle-only mode (test the shipped bundle)
+### Bundle-only mode (test the shipped bundles)
 
-Default dev-sync **junctions** the source `cheat/` folder, so the game sees every source module plus both generated bundles. To test the game with only the generated bundles available, add `--bundle-only`:
+Default dev-sync **junctions** the source `cheat/` folder, so the game runs the editable source entries (`init/setup.js` for the overlay and `js/window-init.js` for the pop-out) and sees every source module plus both generated bundles. Source edits take effect on <kbd>F5</kbd> without rebuilding. To test the game with only the generated bundles available, add `--bundle-only`:
 
 ::: code-group
 ```sh [.py]
@@ -218,7 +219,7 @@ Default dev-sync **junctions** the source `cheat/` folder, so the game sees ever
 ```
 :::
 
-In this mode the `cheat/` tree is **copied** instead of linked, keeping only `init/setup.bundle.js`, `init/import.js`, `init/customize_functions.js`, `window.html`, `js/window-init.bundle.js`, and the `libs/`/`css/` assets. All source modules (`CheatModal.js`, `MainComponent.js`, `js/*.js` including `js/window-init.js`, `panels/*.js`, and `init/setup.js`) are excluded. The target still loads the separate vendored files the bundles import (`cheat/libs/vue.js`, `cheat/libs/vuetify.js`, Vuetify CSS, the MDI subset and Roboto) plus the two bundles; the difference is that the ~150 plugin **source modules** are no longer present, so the only plugin code the game can execute is the generated bundles. "Bundle-only" means no source modules, not a single file. The sync validates that both bundles are present. Because the target is a copy (not a live link), rebuild and re-sync after every runtime change:
+In this mode the `cheat/` tree is **copied** instead of linked, keeping only `init/setup.bundle.js`, `init/import.js`, `init/customize_functions.js`, `window.html`, `js/window-init.bundle.js`, and the `libs/`/`css/` assets. The copied `init/import.js` and `window.html` loaders are rewritten to load `setup.bundle.js` and `window-init.bundle.js`. All source modules (`CheatModal.js`, `MainComponent.js`, `js/*.js` including `js/window-init.js`, `panels/*.js`, and `init/setup.js`) are excluded. The target still loads the separate vendored files the bundles import (`cheat/libs/vue.js`, `cheat/libs/vuetify.js`, Vuetify CSS, the MDI subset and Roboto) plus the two bundles; the difference is that the ~150 plugin **source modules** are no longer present, so the only plugin code the game can execute is the generated bundles. "Bundle-only" means no source modules, not a single file. The sync validates that both bundles are present and that the copied loaders point at them. Because the target is a copy (not a live link), rebuild and re-sync after every runtime change:
 
 ::: code-group
 ```sh [pnpm]
@@ -249,20 +250,23 @@ Use this when you want to confirm that a game still has the expected cheat boots
 - Detects whether the target is MV or MZ
 - Copies the correct injected `main.js`
 - Merges support files into the target game
-- Links the source `cheat/` folder into the game
+- Links the source `cheat/` folder into the game and runs the source entries by default, or with `--bundle-only` copies a bundle-only tree and rewrites its loaders to the generated bundles
 - Writes a development version descriptor
 - Seeds the interface language (English by default, or `-pt`/`-es`/`-fr`/`-de`/`-ru`/`-pl`/`-tr`/`-zh`/`-ja`/`-ko`)
-- Validates that the cheat bootstrap files are reachable after sync
+- Validates that the cheat bootstrap files and the expected source or bundle loaders are reachable after sync
 
 ### Typical edit loop
 
+Default (source) dev-sync:
+
 1. Run `deploy/dev.py` once for the target game.
 2. Edit files under `cheat-engine/www/cheat/`.
-3. Run `pnpm run build:cheat` after runtime JavaScript changes.
-4. Save changes.
-5. Press <kbd>F5</kbd> inside the game to reload.
+3. Save changes.
+4. Press <kbd>F5</kbd> inside the game to reload.
 
-Games load the generated bundles (`cheat/init/setup.bundle.js` for the overlay, `cheat/js/window-init.bundle.js` for the pop-out), not their source entries, so a source edit without the rebuild appears to do nothing. The unit suite fails when a committed bundle is stale.
+The linked tree makes the game load `cheat/init/setup.js` and `cheat/js/window-init.js` directly, so source edits appear without rebuilding. Before committing runtime JavaScript changes, still run `pnpm run build:cheat` so the committed bundles and manifest stay current; the unit suite fails when they are stale.
+
+For `--bundle-only`, run `pnpm run build:cheat`, re-run the same `--bundle-only` sync command, then press <kbd>F5</kbd>. The copied tree excludes source modules and its loaders run only `setup.bundle.js` and `window-init.bundle.js`.
 
 ## Where to make changes
 

@@ -197,33 +197,23 @@ export function buildLegacyOffline(
     },
   });
 
-  const importPath = path.join(directory, "cheat/init/import.js");
-  writeFileSync(
-    importPath,
-    readFileSync(importPath, "utf8")
-      .replace(
-        '__addScript("module", "cheat/init/setup.bundle.js");',
-        '__addScript("module", "cheat/init/setup.js");',
-      )
-      .replace(
-        "// setup.js is bundled by pnpm run build:cheat; the committed bundle keeps",
-        "// Offline edition: load the unbundled source tree directly.",
-      ),
+  const importText = readFileSync(
+    path.join(directory, "cheat/init/import.js"),
+    "utf8",
   );
+  if (!importText.includes('__addScript("module", "cheat/init/setup.js");'))
+    throw new Error("Offline source bootstrap must load setup.js");
 
-  const windowPath = path.join(directory, "cheat/window.html");
-  writeFileSync(
-    windowPath,
-    readFileSync(windowPath, "utf8")
-      .replace(
-        '<script type="module" src="./js/window-init.bundle.js"></script>',
-        '<script type="module" src="./js/window-init.js"></script>',
-      )
-      .replace(
-        "Failed to load js/window-init.bundle.js. Reinstall the cheat files.",
-        "Failed to load js/window-init.js. Reinstall the cheat files.",
-      ),
+  const windowText = readFileSync(
+    path.join(directory, "cheat/window.html"),
+    "utf8",
   );
+  if (
+    !windowText.includes(
+      '<script type="module" src="./js/window-init.js"></script>',
+    )
+  )
+    throw new Error("Offline source pop-out must load window-init.js");
 
   cpSync(
     path.join(ROOT, "cheat-engine/www/_cheat_initialize"),

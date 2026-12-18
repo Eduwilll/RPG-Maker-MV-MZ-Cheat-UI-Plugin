@@ -28,9 +28,9 @@ The plugin does not run as a normal RPG Maker plugin entry in `plugins.js`. Inst
 - The injected templates live under `cheat-engine/www/_cheat_initialize/`.
 - There are separate templates for MV and MZ because the two engines boot differently.
 - Those templates load `cheat/init/import.js` before the standard RPG Maker scripts.
-- `cheat/init/import.js` creates the app root, injects CSS and libraries, and then loads the prebuilt `cheat/init/setup.bundle.js`.
-- The bundle mounts the Vue app and renders `MainComponent`. It is generated from `cheat/init/setup.js` and its imports by `pnpm run build:cheat`.
-- The separate cheat window follows the same rule: `window.html` loads the generated `js/window-init.bundle.js`, which is built from `js/window-init.js`.
+- `cheat/init/import.js` creates the app root, injects CSS and libraries, and then loads the overlay entry: `cheat/init/setup.js` in the source/Offline tree, or the generated bundle when explicitly requested (`deploy/dev.py --bundle-only` rewrites the copied loader to `cheat/init/setup.bundle.js`; compact Online uses its own loader for `cheat-bundle.js`).
+- The overlay entry (source or bundle) mounts the Vue app and renders `MainComponent`. The bundle is generated from `cheat/init/setup.js` and its imports by `pnpm run build:cheat`.
+- The separate cheat window follows the same rule: `window.html` loads `js/window-init.js` in the source/Offline tree; `--bundle-only` rewrites the copied page to `js/window-init.bundle.js` (built from `js/window-init.js`), and compact Online's generated pop-out page loads `cheat-bundle.js`.
 - Both surfaces build their Vue root through `js/ui/CheatApp.js`, so the Vuetify theme shell is shared instead of duplicated.
 - `js/runtime/RpgMakerGlobals.js` owns the pop-out's global list and the live `Object.defineProperty` bridge; `js/runtime/CheatVersion.js` owns the packaged-version read and its numeric comparison.
 
@@ -38,7 +38,7 @@ This is the reason installation requires replacing the game's original `main.js`
 
 ## UI model
 
-The UI sources are plain JavaScript modules, not single-file Vue components. Both cheat surfaces ship generated bundles, so edit the source modules and rebuild; never edit `cheat/init/setup.bundle.js` or `cheat/js/window-init.bundle.js` directly.
+The UI sources are plain JavaScript modules, not single-file Vue components. The source tree runs the source entries by default, while generated bundles are used for explicit `--bundle-only` dev-sync and packaging; edit the source modules and rebuild the committed bundles when they change, and never edit `cheat/init/setup.bundle.js` or `cheat/js/window-init.bundle.js` directly.
 
 - `MainComponent.js` is the top-level controller.
 - `CheatModal.js` defines the left navigation tree and panel container.
@@ -46,7 +46,7 @@ The UI sources are plain JavaScript modules, not single-file Vue components. Bot
 - shared panel conventions now live under `cheat/js/panels/` for reusable panel-safe state shaping and translation display helpers.
 - feature-specific panel support modules can live under subfolders there, such as `cheat/js/panels/about/` for the About panel state reader.
 - The UI listens for global key events so the overlay can be opened while gameplay is running.
-- In NW.js, the UI can also open as a separate window using `window.html` plus the generated `window-init.bundle.js` (built from `window-init.js`).
+- In NW.js, the UI can also open as a separate window using `window.html` plus `window-init.js` in the source tree, or `window-init.bundle.js` in bundle-only/legacy bundles (built from `window-init.js`).
 - `js/ui/CheatApp.js` builds the Vue root for both surfaces and injects the feature runtime into every component as `this.cheatRuntime`. The locator (`js/runtime/FeatureRuntime.js`) remains as the fallback for the preview and pop-out.
 
 ## Feature runtime
@@ -249,7 +249,7 @@ The repo includes its own contributor tooling because testing inside a real game
 If you are new to the fork, learn these in order:
 
 1. The plugin replaces `main.js`; it is not a normal drop-in plugin script.
-2. The app is plain-module Vue 2 source shipped as a prebuilt overlay bundle.
+2. The app is a plain-module Vue 2 source tree; default dev-sync and the Offline edition run the source entries, and a prebuilt overlay bundle is used for packaging and bundle-only dev-sync.
 3. Most behavior depends on direct interaction with RPG Maker globals.
 4. Translation is batch-first and cache-driven, not draw-time API translation.
 5. Safe contributions require testing both in preview mode and in a real MV or MZ game.

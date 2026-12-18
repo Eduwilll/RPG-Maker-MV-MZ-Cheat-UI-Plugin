@@ -87,7 +87,8 @@ Release packaging consumes `output/runtime/<edition>/` from
 
 - `deploy/main.py` builds four archives: MV/MZ Offline and MV/MZ Online.
 - Packaging requires `pnpm run build:compact` output. Keep running
-  `pnpm run build:cheat` after runtime changes for source/dev-sync compatibility.
+  `pnpm run build:cheat` after runtime changes so the committed dev-sync bundles
+  and manifest stay fresh.
 - The release artifacts are written to `output/`.
 - The installer instructions in the docs mirror that package structure.
 

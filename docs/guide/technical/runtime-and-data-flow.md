@@ -8,12 +8,12 @@ When the plugin is installed into a game, the startup path is:
 
 1. The game launches its bootstrap: `js/main.js`, or `index.html` for MZ.
 2. MV loads `cheat/init/import.js` from `main.js` after the core scripts. MZ loads it from `index.html` before `main.js` has fetched `rmmz_core.js` and `rmmz_managers.js`.
-3. `import.js` creates the app root, injects CSS and libraries, and loads the prebuilt `cheat/init/setup.bundle.js`.
-4. That bundle waits for the engine globals (`TouchInput`, `DataManager`, the `Window_*` classes and the game data objects) before mounting the Vue app and rendering `MainComponent`. MV already has its core and plugin scripts loaded, so it can mount immediately; MZ also waits for the document load event so its deferred plugin scripts have run. This keeps MZ's early bootstrap from touching globals that do not exist yet. The bundle is generated from `setup.js` and its imports by `pnpm run build:cheat`.
+3. `import.js` creates the app root, injects CSS and libraries, and loads the overlay entry. The source/Offline tree loads `cheat/init/setup.js` directly; `deploy/dev.py --bundle-only` rewrites the copied loader to `cheat/init/setup.bundle.js`, and compact Online uses its own loader for `cheat-bundle.js`.
+4. That entry waits for the engine globals (`TouchInput`, `DataManager`, the `Window_*` classes and the game data objects) before mounting the Vue app and rendering `MainComponent`. MV already has its core and plugin scripts loaded, so it can mount immediately; MZ also waits for the document load event so its deferred plugin scripts have run. This keeps MZ's early bootstrap from touching globals that do not exist yet. The generated bundle is produced from `setup.js` and its imports by `pnpm run build:cheat`.
 5. `MainComponent` initializes RPG Maker customizations, registers keyboard listeners, and exposes helper actions.
 6. `CheatModal` renders the active panel tree.
 
-Opening the separate cheat window starts from `cheat/window.html` instead. It loads the generated `cheat/js/window-init.bundle.js`, which bridges the game globals and then mounts the same `CheatModal` in its own Vue app.
+Opening the separate cheat window starts from `cheat/window.html` instead. The source/Offline page loads `cheat/js/window-init.js`; `--bundle-only` rewrites its copied page to `js/window-init.bundle.js`, and compact Online ships a generated pop-out page. The entry bridges the game globals and then mounts the same `CheatModal` in its own Vue app.
 
 ## UI flow
 
@@ -24,7 +24,7 @@ The top-level UI is intentionally simple:
 - Each panel is a plain JavaScript Vue component.
 - Shared dialogs and snackbars are mounted once at the top level.
 
-This structure keeps the UI source small and module-based. The overlay entry is shipped as one prebuilt file so the game does not resolve roughly 150 separate module requests at startup; the source modules remain the unit contributors edit.
+This structure keeps the UI source small and module-based. Default dev-sync and the Offline edition load source modules directly; generated bundles, built by `pnpm run build:cheat`, are used by explicit `--bundle-only` dev-sync and packaging so the game can avoid resolving roughly 150 separate module requests at startup while contributors keep editing the source modules.
 
 ## Shortcut flow
 
@@ -152,9 +152,9 @@ When you need real-game testing:
 2. The script detects MV or MZ structure.
 3. It copies the right injected `main.js`.
 4. It merges support files.
-5. It creates a junction or symlink from your source `cheat/` folder into the target game.
+5. It creates a junction or symlink from your source `cheat/` folder into the target game, where the game loads the source entries `setup.js` and `window-init.js` directly. With `--bundle-only` it instead copies the filtered bundle-only tree and rewrites the copied loaders to run `setup.bundle.js` and `window-init.bundle.js`.
 
-After that, editing the source updates the game-linked folder immediately, and pressing <kbd>F5</kbd> in the running game refreshes the client.
+After that, editing the source updates the game-linked folder immediately, and pressing <kbd>F5</kbd> in the running game refreshes the client. In `--bundle-only` mode, rebuild with `pnpm run build:cheat` and re-run dev-sync after edits.
 
 ## Release flow
 

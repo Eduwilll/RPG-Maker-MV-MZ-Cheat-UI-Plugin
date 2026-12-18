@@ -309,9 +309,10 @@ function applyCheat() {
     '<link href="cheat/css/main.css" rel="stylesheet">';
 
   // import in body
-  // setup.js is bundled by pnpm run build:cheat; the committed bundle keeps
-  // startup to one script instead of ~150 native module requests.
-  __addScript("module", "cheat/init/setup.bundle.js");
+  // The source tree loads the editable entry. The compact Online release uses
+  // its own bundle loader and deploy/dev.py --bundle-only rewrites the copied
+  // bootstrap to load setup.bundle.js instead.
+  __addScript("module", "cheat/init/setup.js");
 }
 
 function hasCheatBootstrapped() {

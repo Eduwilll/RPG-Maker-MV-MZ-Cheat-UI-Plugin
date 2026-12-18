@@ -129,28 +129,36 @@ test("the shipped pop-out bundle is one self-contained ES module", () => {
   );
 });
 
-test("the bootstrap loads the generated overlay bundle", () => {
+test("the source bootstrap loads the editable overlay entry", () => {
   const importScript = readFileSync(
     path.join(ROOT, "cheat-engine/www/cheat/init/import.js"),
     "utf8",
   );
   assert.match(
     importScript,
-    /__addScript\("module", "cheat\/init\/setup\.bundle\.js"\)/,
+    /__addScript\("module", "cheat\/init\/setup\.js"\)/,
+  );
+  assert.ok(
+    !importScript.includes(
+      '__addScript("module", "cheat/init/setup.bundle.js")',
+    ),
+    "import.js must load the overlay source entry by default",
   );
 });
 
-test("the pop-out page loads the generated bundle", () => {
+test("the source pop-out page loads the editable window entry", () => {
   const windowHtml = readFileSync(
     path.join(ROOT, "cheat-engine/www/cheat/window.html"),
     "utf8",
   );
   assert.match(
     windowHtml,
-    /<script type="module" src="\.\/js\/window-init\.bundle\.js"><\/script>/,
+    /<script type="module" src="\.\/js\/window-init\.js"><\/script>/,
   );
   assert.ok(
-    !/<script[^>]+src="\.\/js\/window-init\.js"/.test(windowHtml),
-    "window.html must not load the source entry",
+    !windowHtml.includes(
+      '<script type="module" src="./js/window-init.bundle.js"></script>',
+    ),
+    "window.html must load the pop-out source entry by default",
   );
 });

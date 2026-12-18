@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Tooling
+- [Tweak] **Dev-Sync Source Default**: Default `deploy/dev.py` dev-sync now runs the editable overlay and pop-out source entries (`init/setup.js` and `js/window-init.js`), so edits reload with <kbd>F5</kbd> without rebuilding. `--bundle-only` copies the bundle-only tree and rewrites its loaders to `init/setup.bundle.js` and `js/window-init.bundle.js`.
+
 ## v1.14.1 - Latest
 
 ### Security
