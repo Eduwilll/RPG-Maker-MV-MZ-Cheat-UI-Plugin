@@ -38,7 +38,7 @@
     "playwright": "1.65.1",
     "prettier": "3.8.1",
     "typescript": "^6.0.3",
-    "vite": "8.1.6",
+    "vite": "8.1.7",
     "vitepress": "2.0.0-alpha.18",
     "vitepress-plugin-group-icons": "^1.7.5"
   },
