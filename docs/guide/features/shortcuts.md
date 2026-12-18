@@ -40,8 +40,6 @@ under **General > Game Speed** if you use left Ctrl for something else.
 
 You can change any of these bindings or add new ones in the **Shortcuts** tab:
 
-![Shortcut Panel](../../public/images/shortcut-panel.png)
-
 1. Open the cheat window (<kbd>Ctrl</kbd> + <kbd>C</kbd>).
 2. Go to the **Shortcuts** tab.
 3. Click the action you want to bind.

@@ -2,7 +2,7 @@
 
 The Cheat UI can translate game data (Items, Variables, Switches, Maps) in real-time. This guide explains how to use these features properly.
 
-![Translate Panel](../../public/images/translate-settings-panel.png)
+![Translate panel with provider status, setup controls and tabs](../../public/images/translate-panel-content.png)
 
 ## Before you begin
 

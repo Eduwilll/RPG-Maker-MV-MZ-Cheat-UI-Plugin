@@ -14,6 +14,8 @@ Press **Ctrl+P**, or choose **Find a Feature** in the sidebar. Search panels,
 settings, and your configured shortcuts. Use Up/Down and Enter to navigate, or
 click a result. Setting results scroll to and highlight the relevant control.
 
+![Find a feature dialog with search results](../../public/images/find-a-feature.png)
+
 ## Enemy, skill, and class editors
 
 The **Enemies**, **Skills**, and **Classes** panels expose structured editors for
@@ -38,6 +40,8 @@ them; **Original values** contains the confirmed reset action.
 Damage formulas are RPG Maker JavaScript. They are stored as text, not evaluated
 as a preview; invalid formulas can fail when the game uses the skill.
 
+![Skills panel with costs, damage and effects sections](../../public/images/skill-panel.png)
+
 The enemy panel also starts existing troops or temporary custom rosters and can
 summon reinforcements during safe battle phases. Starting an encounter is blocked
 while another battle, map event, message, or transfer is active. Unsupported battle
@@ -52,6 +56,8 @@ EXP and gold rewards, drops, actions and traits. The sheet reads the applied
 game record, not an unapplied editor draft, so apply changes before opening it
 when you want to review them. Close it with **Escape**, the close control or the
 footer button, then continue editing.
+
+![Enemy profile sheet with battler artwork, parameters and rewards](../../public/images/enemies-profile-panel.png)
 
 ## Collectible database cards
 
@@ -77,6 +83,17 @@ shown; missing data is omitted rather than invented. Descriptions and formulas
 are displayed as text, never executable HTML. Actor, enemy, and state tooltips
 keep their compact popovers.
 
+<div class="shot-grid">
+  <figure class="shot-card">
+    <img src="../../public/images/item-card-hover-panel.png" alt="Item collectible card opened over the Items table">
+    <figcaption>Item card with stats, chips and quick facts</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/skill-card-hover-panel.png" alt="Skill collectible card opened over the Skills panel">
+    <figcaption>Skill card with costs, damage and effects</figcaption>
+  </figure>
+</div>
+
 ## Utilities
 
 **Utilities** collects cleanup actions that normally need an event or a save
@@ -91,6 +108,8 @@ reload:
   everything including sound effects.
 - **Game timer**: read the remaining time and set whole seconds, running or
   stopped. The old timer lock is gone; this sets the timer once.
+
+![Utilities panel with pictures, screen effects, audio and game timer controls](../../public/images/utilities-panel.png)
 
 Battle pictures are listed separately from map pictures and use the id the
 event command shows (1-100 in each scene), even though the engine stores them in
@@ -142,9 +161,9 @@ Utility controls that affect the running game immediately.
 | Debug Menu | Opens the built-in RPG Maker debug menu |
 | Pop Out Window | Moves the cheat UI into a separate standalone window in NW.js |
 
-## Stats panel
+![General panel in the separate cheat window](../../public/images/general-popout-panel.png)
 
-![Stats Panel](../../public/images/stats-setting-panel.png)
+## Stats panel
 
 Change live party values without opening built-in game menus.
 
@@ -157,7 +176,7 @@ Change live party values without opening built-in game menus.
 
 ## Items panel
 
-![Items Panel](../../public/images/item-setting-panel.png)
+![Items panel with search, filters, quantities and locks](../../public/images/item-panel.png)
 
 - Search for items by name.
 - Add or remove items, weapons, and armors.
@@ -165,19 +184,13 @@ Change live party values without opening built-in game menus.
 
 ## Variables panel
 
-![Variables Panel](../../public/images/variable-setting-panel.png)
-
 Read and update game variables by name or ID. This is useful for event flags, progression values, and debugging route-specific behavior.
 
 ## Switches panel
 
-![Switches Panel](../../public/images/switch-setting-panel.png)
-
 Toggle boolean game switches in real time. Search helps when games have hundreds of named switches.
 
 ## Map and teleport tools
-
-![Teleport Panel](../../public/images/teleport-panel.png)
 
 | Feature | What it does |
 | --- | --- |
@@ -218,9 +231,23 @@ actor records, including non-party characters. Explicit actor IDs supplied by th
 game open that actor directly; otherwise you choose the matching record. Selecting
 one opens its editor without changing the event or recruiting the character.
 An analyzed event and a visible party member can also link back to the map.
+
+![Map event selection with Teleport, Actors, Analyze and Save point actions](../../public/images/map-minimap-event-panel.png)
+
 Saved points have tag-specific pins for shops, bosses, checkpoints, NPCs, farming
 and danger, with a generic marker for custom tags. **Layers & markers > Saved
 points** hides or shows them on the full map and floating minimap.
+
+<div class="shot-grid">
+  <figure class="shot-card">
+    <img src="../../public/images/map-minimap-popout.png" alt="Map and minimap panel in the separate cheat window">
+    <figcaption>Map / Minimap in the separate cheat window</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/map-minimap-popout-panel.png" alt="Separate cheat window showing the map and Watch overlay beside the game">
+    <figcaption>Map and Watch overlays beside the game</figcaption>
+  </figure>
+</div>
 
 ### Event Analyzer and Watch
 
@@ -229,6 +256,8 @@ for the object in front of you, **Nearby** for events ordered by distance, or
 **Browse** for map, common and battle events. A facing event opens automatically
 when available. Select another event in the left list to inspect it on the right;
 other maps load on demand without entering them.
+
+![Event Analyzer showing nearby events and the selected event details](../../public/images/event-analyser-panel.png)
 
 The inspector has **Details**, **Switches & variables** and **Commands** views.
 Details explains the trigger, page and conditions. Switches & variables exposes
@@ -394,9 +423,13 @@ snapshot for reference; it does not add editing controls. Close it with
 **Escape**, the close control or the footer button, then use the editor sections
 for changes.
 
+![Actor profile sheet with face portrait, sprites, battler and progression](../../public/images/actors-profile-panel.png)
+
 In **Skills**, type a name or ID to see matching rows immediately. **All**,
 **Available**, and **Learned** filter the list. Use each row's **Learn** or
 **Forget** action directly; no separate dropdown is required.
+
+![Actor Skills editor with Learn and Forget actions and switch review](../../public/images/actors-skills-panel.png)
 
 **Review switches** looks for native event links and skill-name matches. It
 shows current ON/OFF values, evidence, and whether a match is verified only by
@@ -416,7 +449,7 @@ it again. Save a backup first.
 
 ## Appearance, themes and transparency
 
-![Appearance panel with window size, opacity, accent colors and theme controls](../../public/images/appearance-panel.png)
+![Appearance panel with interface language, window size, opacity, accent colors and theme controls](../../public/images/appearance-en.png)
 
 Under Appearance, **Use game font in cheat UI** optionally uses the game's fonts
 without changing the game itself. It is off by default and retains a readable
@@ -462,6 +495,51 @@ the plugin settings and applies to both the overlay and the separate window. The
 interface language is independent of the translation feature's output language,
 so the UI can stay in your language while the game text is translated into
 another one.
+
+The Appearance panel updates immediately in each bundled language:
+
+<div class="shot-grid">
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-en.png" alt="Appearance panel in English">
+    <figcaption>English</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-pt.png" alt="Appearance panel in Brazilian Portuguese">
+    <figcaption>Português (Brasil)</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-es.png" alt="Appearance panel in Spanish">
+    <figcaption>Español</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-de.png" alt="Appearance panel in German">
+    <figcaption>Deutsch</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-jp.png" alt="Appearance panel in Japanese">
+    <figcaption>日本語</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-kr.png" alt="Appearance panel in Korean">
+    <figcaption>한국어</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-pl.png" alt="Appearance panel in Polish">
+    <figcaption>Polski</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-ru.png" alt="Appearance panel in Russian">
+    <figcaption>Русский</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-tr.png" alt="Appearance panel in Turkish">
+    <figcaption>Türkçe</figcaption>
+  </figure>
+  <figure class="shot-card">
+    <img src="../../public/images/appearance-zh.png" alt="Appearance panel in Simplified Chinese">
+    <figcaption>简体中文</figcaption>
+  </figure>
+</div>
 
 ## About and diagnostics
 
@@ -533,7 +611,7 @@ See [Shortcuts](/guide/features/shortcuts) for the full shortcut workflow.
 
 ## Translate panel
 
-![Translate Panel](../../public/images/translate-settings-panel.png)
+![Translate panel with provider status, setup controls and tabs](../../public/images/translate-panel-content.png)
 
 The translation system can batch-translate and cache multiple categories of game text.
 
