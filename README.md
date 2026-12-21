@@ -30,6 +30,8 @@
 
 **English** · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · [한국어](README_ko-kr.md)
 
+![RPG Maker MV/MZ Cheat Engine banner with the General overlay and live minimap](docs/public/images/covers/cover-github.png)
+
 A compact, local-first cheat overlay for RPG Maker MV and MZ, with live database
 editors, an interactive map, a searchable dialogue log and optional real-time
 translation.
@@ -65,8 +67,6 @@ game's own NW.js process — no external trainer, memory scanner or account.
   startup. It fails silently when offline.
 
 [Read the local, offline and privacy guide →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/local-and-offline)
-
-![Cheat UI General panel](docs/public/images/overlay-general.png)
 
 ## Quick start
 
@@ -164,7 +164,9 @@ py -3 deploy\dev.py --mv     # bundled MV test game that is in tests/MV folder
 py -3 deploy\dev.py --mz     # bundled MZ test game that is in tests/MZ folder
 ```
 
-Dev-sync into a real MV/MZ game and the release workflow are in the
+Dev-sync runs the editable source modules by default; add `--bundle-only` to
+test the generated bundles. Dev-sync into a real MV/MZ game and the release
+workflow are in the
 [Development & Test guide](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/development).
 
 ## Credits

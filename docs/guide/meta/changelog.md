@@ -2,10 +2,18 @@
 
 ## Unreleased
 
+## v1.14.2 - Latest
+
 ### Tooling
 - [Tweak] **Dev-Sync Source Default**: Default `deploy/dev.py` dev-sync now runs the editable overlay and pop-out source entries (`init/setup.js` and `js/window-init.js`), so edits reload with <kbd>F5</kbd> without rebuilding. `--bundle-only` copies the bundle-only tree and rewrites its loaders to `init/setup.bundle.js` and `js/window-init.bundle.js`.
+- [Tweak] **Vite Update**: Updated the documentation toolchain's Vite dependency from 8.1.6 to 8.1.7.
 
-## v1.14.1 - Latest
+### Documentation
+- [Docs] **Refreshed Screenshots**: Updated the feature guide with new screenshots for Find a Feature, items, skills, collectible cards, profiles, utilities, pop-out panels, map workflows, Event Analyzer, localized Appearance views and the Translate panel. Obsolete screenshots moved under `docs/public/images/legacy/`.
+- [Docs] **README Cover And Social Preview**: Added the new cover artwork set, placed `cover-github.png` at the top of the main README, and switched the docs site's social preview image to the same cover.
+- [Test] **Documentation Asset Check**: Added a unit test that verifies every local Markdown and HTML image reference in `docs/` and the READMEs resolves to an existing file.
+
+## v1.14.1
 
 ### Security
 - [Fix] **API Key Storage**: Translator API keys are no longer written to browser `localStorage`. On desktop they remain in `cheat-settings/translate.json` in a separate `credentials` entry; in browser runtimes they stay in memory for the current session only. Existing keys are migrated out of the regular translation settings payload on first load, scrubbing legacy values from browser storage and old desktop settings data.

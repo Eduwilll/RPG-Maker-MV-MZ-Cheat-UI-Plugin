@@ -40,7 +40,7 @@ export default defineConfig({
       "meta",
       {
         property: "og:image",
-        content: `${repoBase}images/overlay-general.png`,
+        content: `${repoBase}images/covers/cover-github.png`,
       },
     ],
     [
@@ -78,7 +78,7 @@ export default defineConfig({
       { text: "Plugins", link: "/guide/plugins/compatibility" },
       { text: "Translation", link: "/guide/translation/translation-usage" },
       { text: "Development", link: "/guide/introduction/development" },
-      { text: "v1.14.1", link: "/guide/meta/changelog" },
+      { text: "v1.14.2", link: "/guide/meta/changelog" },
       {
         text: "More",
         items: [

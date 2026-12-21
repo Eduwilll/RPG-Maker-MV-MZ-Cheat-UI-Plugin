@@ -30,6 +30,8 @@
 
 [English](README.md) · [Português (Brasil)](README_pt-br.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Русский](README_ru.md) · [Polski](README_pl.md) · [Türkçe](README_tr.md) · [简体中文](README_zh-cn.md) · [日本語](README_ja.md) · **한국어**
 
+![General 오버레이와 라이브 미니맵이 표시된 RPG Maker MV/MZ Cheat Engine 배너](docs/public/images/covers/cover-github.png)
+
 RPG Maker MV/MZ 게임을 위한 로컬 우선 치트 오버레이입니다. 실시간 데이터 편집,
 인터랙티브 맵, 검색 가능한 대화 로그, 선택형 실시간 번역을 제공합니다.
 
@@ -65,8 +67,6 @@ MZ 게임에서 동작합니다. 오버레이는 게임의 NW.js 프로세스 �
   조용히 넘어갑니다.
 
 [로컬·오프라인·개인정보 안내 →](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/local-and-offline)
-
-![Cheat UI General 패널](docs/public/images/overlay-general.png)
 
 ## 빠른 시작
 
@@ -137,8 +137,9 @@ MZ 게임에서 동작합니다. 오버레이는 게임의 NW.js 프로세스 �
 
 ## 개발
 
-UI는 Vue 2 + Vuetify로 만들었으며 에셋은 로컬에 번들됩니다. 브라우저 미리보기,
-dev-sync, 빌드 및 테스트는
+UI는 Vue 2 + Vuetify로 만들었으며 에셋은 로컬에 번들됩니다. 기본 dev-sync는
+편집 가능한 소스 모듈을 직접 실행하며, `--bundle-only`를 추가하면 생성된 번들을
+테스트할 수 있습니다. 브라우저 미리보기, 빌드 및 테스트는
 [개발 및 테스트](https://eduwilll.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/guide/introduction/development)
 문서에서 확인하세요.
 
